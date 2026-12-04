@@ -1,7 +1,7 @@
 """신수 설계표 검사기 — python -I -X utf8 tools/bestiary-design.py check [표 경로]
 
 본다: 세계 사전 여섯 · 신수마다 필수 칸 · 전승은 몸 특징 칸만, 다섯 세계는 세 표지(head · worn · weapon)만 ·
-열쇠 꼴 · 근거 주소 · 얼굴 · 머리 겹침 · 금지 낱말(어린 · 알몸) · 글자 그리기 말.
+열쇠 꼴 · 근거 주소 · 얼굴 · 머리 겹침 · 금지 낱말(어린 · 알몸) · 글자 그리기 말 · 실사로 끄는 얼굴 말 · 진한 입술.
 """
 import json, re, sys
 
@@ -16,6 +16,9 @@ REGIONS = {'east', 'west', 'south', 'africa', 'americas', 'oceania'}
 BANNED = re.compile(r'\b(girl|girls|teen|teenage|young girl|loli|child|children|kid|schoolgirl|nude|naked|nipples?|topless|bottomless)\b', re.I)
 TEXTY = re.compile(r'\b(reading|spelling out|the words?|inscribed with the name)\b', re.I)
 KEY = re.compile(r'^[a-z][a-z0-9_]*$')
+# 실사로 끄는 얼굴 · 몸 말(2026-12-04 사용자 「너무 실사로 가면 안될거 같은데」) · 진한 입술(「진한색 입술도 피하는게」)
+REAL_FACE = re.compile(r'\b(angular|sculpted|hollow(?:ed)?|high[- ]bridged?|squared jaw|strong jaw|firm jaw|sharp jawline|deep-set|classical nose|broad nose|(?<!-)toned|muscular|muscles?|sinewy|athletic|wrinkles?|pores)\b', re.I)
+DARK_LIP = re.compile(r'\b(plum|burgundy|wine|oxblood|maroon|bronze|brown|deep red|deep rose|dark|black|crimson|berry)\b[^,;]*\blips\b|\blips\b[^,;]*\b(plum|burgundy|wine|oxblood|maroon|bronze|brown|deep red|deep rose|dark|black|crimson|berry)\b', re.I)
 
 
 def check(D):
@@ -48,6 +51,13 @@ def check(D):
                 err.append(f'{at} src 는 https 주소')
         if 'adult' not in str(c.get('age', '')):
             err.append(f'{at} age 에 adult 말이 있어야 한다')
+        for f in ('face', 'build'):
+            m = REAL_FACE.search(str(c.get(f, '')))
+            if m:
+                err.append(f'{at} {f} 에 실사로 끄는 말: {m.group(0)}')
+        m = DARK_LIP.search(str(c.get('face', '')))
+        if m:
+            err.append(f'{at} face 입술 색이 진하다: {m.group(0)}')
         if 'fully open' not in str(c.get('face', '')):
             warn.append(f'{at} face 에 눈 「fully open」 이 없다')
         f = str(c.get('face', '')).strip().lower()

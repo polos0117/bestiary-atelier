@@ -43,6 +43,7 @@
 - 읽히는 글자 · 숫자 · 로고 · 워터마크 · 틀은 그리지 않는다.
 - 피 · 상처 · 시체 같은 끔찍한 것은 그리지 않는다. 실제 민족의 성스러운 의례 복식을 흉내 내지 않는다.
 - 눈 색은 노란 계열(amber · gold · honey · hazel)을 줄인다 — 전승이 꼭 요구할 때만.
+- **실사로 가지 않는다**(2026-12-04 사용자 「너무 실사로 가면 안될거 같은데」 · 「진한색 입술도 피하는게」) — 얼굴 · 체격 칸에 골격 · 근육 말(angular · sculpted · hollow · high-bridged · squared jaw · deep-set · toned · muscular …)과 진한 입술 색(plum · wine · bronze · deep rose · dark …)을 쓰지 않는다. 검사기가 막는다.
 
 ### 5. 고쳤으면 적는다
 파일을 고쳤으면 `docs/PATCH.md` 맨 위에 한 칸 적는다. 커밋 메시지로 갈음하지 않는다.

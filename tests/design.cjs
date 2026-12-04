@@ -22,6 +22,8 @@ const bad = [
   ['열쇠 겹침', t => { t.creatures[1].key = t.creatures[0].key; }, /열쇠가 겹친다/],
   ['세계 열쇠', t => { t.worlds.modern = t.worlds.mecha; }, /세계 열쇠는 정확히/],
   ['근거 주소', t => { t.creatures[0].src = ['ko.wikipedia.org/x']; }, /src 는 https/],
+  ['실사 얼굴 말', t => { t.creatures[0].face = t.creatures[0].face.replace('an oval face', 'an angular face'); }, /실사로 끄는 말: angular/],
+  ['진한 입술', t => { t.creatures[1].face = t.creatures[1].face.replace('pale pink lips', 'deep plum lips'); }, /입술 색이 진하다/],
   ['모르는 칸', t => { t.creatures[0].worlds.cyberpunk.wings = 'x'; }, /모르는 칸/]
 ];
 for (const [name, edit, re] of bad) {
