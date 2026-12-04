@@ -12,7 +12,7 @@
 - tools/api-draw.cjs — brief · check 를 빼고 GPT 설계 검사는 prompt-pack 하나로. 기록 design 도 ours1 · ours2 · gpt1 · gpt2
 - tools/register-images.py — 기록의 고른 안(design)을 data/img.json 에 같이 적는다
 - .github/workflows/register-images.yml — 그림 저장소를 한 시간마다 읽어 data/img.json 되커밋(GPT 세션은 그림 저장소만 올린다)
-- docs/GPT_WORLD.md · IMAGE_RULES.md · AGENTS.md · .gitignore — GPT 세션 차례(묶음 → 설계 둘 → 검사 → 여섯 장 → 시트 → 고른 것만 올리기), 번호 1 · 2 우리 1안 · 3 · 4 우리 2안 · 5 · 6 GPT
+- docs/GPT_WORLD.md · IMAGE_RULES.md · AGENTS.md(자리 · 규칙 7) · .gitignore — GPT 세션 차례(묶음 → 설계 둘 → 검사 → 여섯 장 → 시트 → 고른 것만 올리기), 번호 1 · 2 우리 1안 · 3 · 4 우리 2안 · 5 · 6 GPT
 - tests/prompt-pack.cjs — 열 신수 × 여섯 세계 × 두 안이 틀에 맞는지, 채움 검사 맞음 · 틀림, 가짜 그림으로 stage
 
 ## 2026-12-04 · claude · 외형 · 실루엣 고르게 — 세계마다 1안 · 2안
