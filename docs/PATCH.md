@@ -7,6 +7,14 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-04 · claude · GPT 세션이 그린다 — 세계마다 여섯 장 보고 고르기
+- tools/prompt-pack.cjs — 사용자 「이미지는 gpt쪽에서 만들거야. 다른 공방처럼 몇가지 시안 보고 내가 고르는걸로」. 도시 공방 묶음을 줄였다: 세계마다 우리 1안 · 2안 지시문 · 기록 바탕 · GPT 설계 주문(틀의 [칸] 만 채운다). check 는 틀 밖 글 · 목록 밖 실루엣 · 머리 · 우리 안과 같은 옷 · 장면을 막고, stage 는 고른 한 장을 webp + 기록(design ours1 · ours2 · gpt1 · gpt2)으로 올린다(덮지 않는다)
+- tools/api-draw.cjs — brief · check 를 빼고 GPT 설계 검사는 prompt-pack 하나로. 기록 design 도 ours1 · ours2 · gpt1 · gpt2
+- tools/register-images.py — 기록의 고른 안(design)을 data/img.json 에 같이 적는다
+- .github/workflows/register-images.yml — 그림 저장소를 한 시간마다 읽어 data/img.json 되커밋(GPT 세션은 그림 저장소만 올린다)
+- docs/GPT_WORLD.md · IMAGE_RULES.md · AGENTS.md · .gitignore — GPT 세션 차례(묶음 → 설계 둘 → 검사 → 여섯 장 → 시트 → 고른 것만 올리기), 번호 1 · 2 우리 1안 · 3 · 4 우리 2안 · 5 · 6 GPT
+- tests/prompt-pack.cjs — 열 신수 × 여섯 세계 × 두 안이 틀에 맞는지, 채움 검사 맞음 · 틀림, 가짜 그림으로 stage
+
 ## 2026-12-04 · claude · 외형 · 실루엣 고르게 — 세계마다 1안 · 2안
 - lib/look-bestiary.js — 사용자 「실루엣이랑 외형 고르게 먼저 만들어줘」. 얼굴 다섯 칸(얼굴형 8 · 눈 11 · 눈썹 7 · 코 6 · 입술 7) · 몸 11(곡선 갈래, 실사 말 없음) · 머리 모양 16 · 앞머리 6 · 세계별 실루엣(전승 10 · 판타지 12 · 스팀펑크 11 · 사이버펑크 11 · 메카 10 · 솔라펑크 11, 다섯 세계는 노출 포함). 판타지는 열 명 모두 「거대 어깨판 전투 예복」, 메카는 「얇은 밀착 장갑」, 사이버펑크는 모두 크롭톱이던 것
 - tools/look-spread.py — 빈 칸만 고르게 나눈다(가장 적게 쓰인 것 · 신수 결 mood 태그 · 1안 ≠ 2안). 얼굴형 · 눈썹 · 코 · 입술 최다 2, 눈 · 몸 열 명 모두 다르게, 세계마다 실루엣 최다 2

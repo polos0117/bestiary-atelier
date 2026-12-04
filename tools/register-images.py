@@ -8,6 +8,7 @@
     python3 -I -X utf8 tools/register-images.py [--img ../bestiary-atelier-img] [--check]
 
 added 에 {파일: 등록한 날} — 이번에 새로 적힌 파일만 오늘 날짜를 받는다.
+기록(records/<신수>/<세계>.<화풍>-ui.json)이 있으면 그 design(ours1 · ours2 · gpt1 · gpt2)도 byForm 에 적는다 — 도감이 어느 안이 뽑혔는지 보인다.
 """
 import argparse, datetime, json, os, re, struct, sys
 
@@ -69,11 +70,22 @@ def scan(img_dir, D):
     return err, found
 
 
-def render(found, D, added):
+def design_of(img_root, card, style, world):
+    p = os.path.join(img_root, 'records', card, f'{world}.{style}-ui.json')
+    if not os.path.exists(p):
+        return None
+    return (json.load(open(p, encoding='utf-8')).get('generation') or {}).get('design')
+
+
+def render(found, D, added, img_root=None):
     order = [c['key'] for c in D['creatures']]
     img = {}
     for (card, style, world), f in sorted(found.items(), key=lambda x: (order.index(x[0][0]), x[0][1], D['world_order'].index(x[0][2]))):
-        img.setdefault(card, {'byStyle': {}})['byStyle'].setdefault(style, {'byForm': {}})['byForm'][world] = {'f': f}
+        e = {'f': f}
+        d = design_of(img_root, card, style, world) if img_root else None
+        if d:
+            e['design'] = d
+        img.setdefault(card, {'byStyle': {}})['byStyle'].setdefault(style, {'byForm': {}})['byForm'][world] = e
     lines = ['{', ' "img": {']
     cards = list(img)
     for i, k in enumerate(cards):
@@ -106,7 +118,7 @@ def main():
     new = [f for f in found.values() if f not in added]
     for f in new:
         added[f] = datetime.date.today().isoformat()
-    text = render(found, D, added)
+    text = render(found, D, added, a.img)
     same = os.path.exists(out) and open(out, encoding='utf-8').read() == text
     print(f'그림 {len(found)} · 새 {len(new)}' + (' · 달라진 것 없음' if same else ''))
     if not a.check and not same:

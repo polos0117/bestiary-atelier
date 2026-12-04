@@ -23,9 +23,9 @@
 | 조립기 | `lib/prompt-bestiary.js` — `PromptBestiary.build(D, 신수, 세계, 안)` → `{ text, sections, missing }` · 안은 1(look) · 2(alt) |
 | 화면 | `index.html` · `lib/dex.js` · `lib/bestiary.css` — 도감(신수 카드 → 여섯 세계 · 지시문 복사) |
 | 낱말 | `lib/words.js` — 화면에 나오는 말 |
-| 그림 | `tools/api-draw.cjs`(그리기 · 시트 · 올리기) · `tools/register-images.py` → `data/img.json` · 그림 저장소 `../bestiary-atelier-img` |
+| 그림 | GPT 세션 차례 `docs/GPT_WORLD.md` · `tools/prompt-pack.cjs`(지시문 묶음 · GPT 설계 검사 · 올리기) · `tools/api-draw.cjs`(시트, API 로 그릴 때만) · `tools/register-images.py` → `data/img.json`(워크플로 `register-images.yml`) · 그림 저장소 `../bestiary-atelier-img` |
 | 패치 기록 | `docs/PATCH.md` · `lib/patch.js` |
-| 검사 | `tests/patch.cjs` · `tests/prompt-bestiary.cjs` · `tests/design.cjs` · `tests/screen.cjs` |
+| 검사 | `tests/patch.cjs` · `tests/prompt-bestiary.cjs` · `tests/design.cjs` · `tests/screen.cjs` · `tests/prompt-pack.cjs` |
 
 ## 지켜야 할 것
 

@@ -1,0 +1,52 @@
+name: 그림 등록
+
+# 그림 저장소(bestiary-atelier-img)의 img/ 를 읽어 data/img.json 에 적고 되커밋한다(도시 공방 같은 워크플로를 줄였다, 2026-12-04).
+# GPT 세션은 그림 저장소에만 올린다 — 이 저장소의 data/img.json 은 여기서만 고친다.
+#   schedule          — 한 시간마다(GitHub 시간표는 자주 밀린다).
+#   workflow_dispatch — 기다리기 싫으면 Actions 에서 "Run workflow".
+# 기록(records/<신수>/<세계>.<화풍>-ui.json)의 generation.design(ours1 · ours2 · gpt1 · gpt2)도 img.json 에 같이 적힌다.
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: register-images
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  register:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/checkout@v4
+        with:
+          repository: polos0117/bestiary-atelier-img
+          path: img-repo
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      # 이름 · 크기가 틀린 파일이 있으면 여기서 실패한다(쓰지 않는다)
+      - name: 등록
+        run: |
+          mkdir -p img-repo/img
+          python3 -I -X utf8 tools/register-images.py --img img-repo
+
+      - name: 되커밋
+        run: |
+          if git diff --quiet -- data/img.json; then echo "달라진 것 없음"; exit 0; fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/img.json
+          git commit -m "자동 등록: 그림 저장소의 새 그림을 data/img.json 에 [skip actions]"
+          for i in 1 2 3; do
+            git push && exit 0
+            git pull --rebase origin main || exit 1
+          done
+          exit 1

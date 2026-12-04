@@ -1,0 +1,71 @@
+# GPT 세션 — 세계 그림 여섯 장 → 사람이 고른다
+
+사용자 2026-12-04 「이미지는 gpt쪽에서 만들거야. 다른 공방처럼 몇가지 시안 보고 내가 고르는걸로」. 도시 공방 세계컷 차례를 이 공방 꼴로 줄였다.
+GPT 세션이 그리고, 사람이 번호를 고르고, 고른 한 장만 그림 저장소에 올린다. 등록(`data/img.json`)은 워크플로가 한다.
+그리기 전에 `IMAGE_RULES.md` 를 읽는다. 사람이 신수 · 세계를 말한 것만 그린다.
+
+## 0. 받기
+
+```bash
+git clone https://github.com/polos0117/bestiary-atelier.git
+git clone https://github.com/polos0117/bestiary-atelier-img.git   # 옆에(../bestiary-atelier-img)
+cd bestiary-atelier
+node tools/prompt-pack.cjs build <신수> --out pack/<신수>          # 세계 하나만: --world <세계>
+```
+
+`pack/` 은 커밋하지 않는다(`.gitignore`). 묶음 안 — 세계마다
+`<세계>-prompt.txt`(우리 1안) · `<세계>-prompt2.txt`(우리 2안) · `<세계>-free.txt`(GPT 설계 주문) · `<세계>-ui.json` · `-ui2.json`(기록 바탕) · `INDEX.md`.
+
+## 1. GPT 설계 둘 쓰기
+
+`<세계>-free.txt` 를 읽고 「틀」 의 **[칸] 만** 채운 글 둘 — `pack/<신수>/<세계>-gpt1.txt` · `-gpt2.txt`. 맨 앞 줄 `SUMMARY: <한 문장>`, 빈 줄, 그다음 채운 틀.
+
+- 틀 밖 글(화풍 · 얼굴 · 나이 · 몸 · 머리색 · 성격 · 몸 특징 또는 「몸은 사람」 · 구도 · 금지)은 한 글자도 고치지 않는다 — 같은 사람이다.
+- [SILHOUETTE] · [HAIRSTYLE] · [BANGS] 는 주문의 목록에서 글자 그대로(우리 두 안이 쓴 것은 목록에 없다). 다섯 세계의 [EXPOSURE] 는 고른 실루엣의 노출 글 그대로.
+- 옷([COSTUME] · [DETAILS]) · 장면 · 역할은 우리 두 안과 다르게, gpt1 · gpt2 끼리도 실루엣 · 머리 · 옷 · 장면이 다르게.
+
+그리기 전에 꼭:
+
+```bash
+node tools/prompt-pack.cjs check <신수> <세계> pack/<신수>/<세계>-gpt1.txt --other pack/<신수>/<세계>-gpt2.txt
+node tools/prompt-pack.cjs check <신수> <세계> pack/<신수>/<세계>-gpt2.txt --other pack/<신수>/<세계>-gpt1.txt
+```
+
+「맞음」 이 아니면 그리지 않는다 — 고쳐 쓰고 다시 본다.
+
+## 2. 여섯 장 그리기
+
+| 번호 | 지시문 |
+|---|---|
+| 1 · 2 | `<세계>-prompt.txt` 를 두 번(우리 1안) |
+| 3 · 4 | `<세계>-prompt2.txt` 를 두 번(우리 2안) |
+| 5 · 6 | `<세계>-gpt1.txt` · `<세계>-gpt2.txt` 의 SUMMARY 줄 아래 글 |
+
+- 세로 2:3, **1024×1536**. 참고 그림 없이 글만. 지시문은 고치지 않고 그대로 붙인다.
+- 막히면 같은 글로 한 번 더. 또 막히면 그 자리는 비우고 끝에 알린다(노출을 스스로 낮추지 않는다 — 사람이 정한다).
+- 원본 PNG 는 작업 자리에만 둔다(`pack/<신수>/<세계>-1.png` … `-6.png`).
+
+## 3. 보이고 멈춘다
+
+```bash
+node tools/api-draw.cjs sheet pack/<신수>/<세계>-sheet.jpg pack/<신수>/<세계>-{1,2,3,4,5,6}.png --labels 1,2,3,4,5,6
+```
+
+시트를 보이고 **멈춘다.** 사람이 세계마다 번호 하나를 말한다(예 「판타지 3」). 고르지 않은 세계는 올리지 않는다. 마음에 드는 게 없다면 그 세계는 비운다.
+
+## 4. 고른 한 장 올리기
+
+| 번호 | `--design` |
+|---|---|
+| 1 · 2 | `ours1 --pack pack/<신수>` |
+| 3 · 4 | `ours2 --pack pack/<신수>` |
+| 5 | `gpt1 --free pack/<신수>/<세계>-gpt1.txt` |
+| 6 | `gpt2 --free pack/<신수>/<세계>-gpt2.txt` |
+
+```bash
+node tools/prompt-pack.cjs stage <신수> <세계> pack/<신수>/<세계>-<번호>.png --design <위 표> --img ../bestiary-atelier-img --model <그린 모델> --by gpt-session
+```
+
+- 그림 저장소 `img/<신수>_<세계>_bestiary_paint_gloss_f.webp`(품질 90) + `records/<신수>/<세계>.bestiary_paint_gloss-ui.json`(지시문 · 고른 안 · png_sha256). **같은 이름이 있으면 멈춘다 — 덮지 않는다.**
+- 우리 안은 묶음의 지시문이 지금 설계표와 같은지 본다 — 다르면 `build` 를 다시 돌리고 그 글로 그렸는지 확인한다.
+- 그림 저장소만 커밋 · push(신수 하나 한 커밋, `git pull --rebase` 뒤 일반 push). 코드 저장소는 커밋하지 않는다(stage 가 고친 `data/img.json` 도 `git checkout data/img.json` 으로 되돌린다) — 등록은 워크플로(`.github/workflows/register-images.yml`, 한 시간마다 · Actions 의 Run workflow)가 적는다.
