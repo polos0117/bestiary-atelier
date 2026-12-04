@@ -1,0 +1,16 @@
+# 패치 기록
+
+파일을 고친 쪽이 직접 한 칸 적는다. 규칙은 `AGENTS.md` 의 "5. 고쳤으면 적는다" 에 있다.
+
+모양은 두 줄이 전부다. 한 칸은 `##` 으로 시작하고 `날짜 · 누가 · 무엇을 바꿨나` 를
+가운뎃점으로 나눈다. 그 아래 `-` 줄에 `파일 — 왜/무엇` 을 파일마다 하나씩 적는다.
+날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
+이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
+
+## 2026-12-04 · claude · 신수 공방 뼈대 — 설계표 · 조립기 · 검사기 · 도감 첫 화면
+- data/bestiary-design.json — 새로. 세계 사전 여섯(전승 · 판타지 · 스팀펑크 · 사이버펑크 · 메카 · 솔라펑크)과 구미호 · 유니콘(시험 그림 지시문에서 옮김 — 다섯 세계는 세 표지 head · worn · weapon, 구미호 사이버펑크는 빛 채찍 + 머리 장식에 입는 것 한 줄을 더함)
+- lib/prompt-bestiary.js — 새로. 신수 × 세계 → 다섯 칸 지시문. 화풍 bestiary_paint_gloss(사용자 「이거 바꾼걸로 가자」 — 처음 구미호 화풍 + 포켓몬 얼굴 문구(눈꺼풀 뺌) · 피부 광택 · 몸매 볼륨)
+- tools/bestiary-design.py — 새로. 필수 칸 · 전승 몸 특징 / 다섯 세계 세 표지 · 얼굴 · 머리 겹침 · 금지 낱말 · 근거 주소
+- index.html · lib/dex.js · lib/bestiary.css · lib/words.js — 새로. 도감(신수 카드 → 여섯 세계 탭 · 세 표지 · 지시문 복사, 주소 ?c= &w=)
+- tests/prompt-bestiary.cjs · tests/design.cjs · tests/screen.cjs · tests/patch.cjs · lib/patch.js — 새로(patch 는 도시 공방 것)
+- AGENTS.md · CLAUDE.md · README.md · IMAGE_RULES.md · docs/superpowers/specs · plans — 새로. 설계(정한 것 · 설계표 꼴 · 지키는 것) · 계획(Task 1~7)
