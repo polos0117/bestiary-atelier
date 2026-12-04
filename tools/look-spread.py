@@ -1,0 +1,148 @@
+"""외형 · 실루엣 나누기 — 열 신수에 얼굴 · 몸 · 세계별 실루엣 · 머리 모양 · 앞머리를 고르게(2026-12-04 사용자 「실루엣이랑 외형 고르게 먼저 만들어줘」).
+
+    python3 -I -X utf8 tools/look-spread.py           비어 있는 칸만 채운다(이미 적힌 값은 건드리지 않는다)
+    python3 -I -X utf8 tools/look-spread.py --check   쓰지 않고 몇 번씩 쓰였는지만 본다
+
+낱말은 lib/look-bestiary.js 한 곳. 나누는 법:
+- 얼굴 다섯 칸(face_shape · eyes · brows · nose · lips) · 몸(body)은 신수마다 하나 — 지금까지 가장 적게 쓰인 값, 같으면 열쇠 해시.
+  전설 · 설계가 정한 값은 PINS 에서 먼저 박는다. 한 신수의 얼굴 · 몸은 여섯 세계 모두 같다(AGENTS 규칙 1).
+- 실루엣은 세계마다 1안(worlds.<세계>.look.sil) · 2안(worlds.<세계>.alt.sil) — 그 세계에서 가장 적게 쓰인 것 가운데
+  신수 결(설계표 mood)과 태그가 많이 겹치는 것, 같은 신수의 1안 · 2안은 다르게. 전승 1안은 이미 쓴 옷에 맞춰 LORE_V1 로 박는다.
+- 머리 모양 · 앞머리도 세계마다 1안 · 2안 — 그 세계에서 적게, 그 신수가 다른 세계에서 덜 쓴 것. 긴 머리만 되는 신수는 LONG, 전승엔 요즘 머리(lore: false)를 안 준다.
+"""
+import collections, hashlib, json, os, subprocess, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DESIGN = os.path.join(ROOT, 'data', 'bestiary-design.json')
+
+# 전설 · 설계가 정한 값 — 구미호는 여우 눈, 서큐버스는 처진 눈(지금 얼굴), 키 · 다리가 전설인 신수의 몸
+PINS = {
+    'gumiho': {'eyes': 'fox'},
+    'unicorn': {'body': 'long_legged'},
+    'qinglong': {'body': 'statuesque', 'eyes': 'monolid'},
+    'wendigo': {'body': 'willowy'},
+    'sphinx': {'eyes': 'almond'},
+    'succubus': {'eyes': 'droopy'},
+}
+# 갈기 · 긴 머리가 전설인 신수 — 짧은 머리(len short)는 주지 않는다
+LONG = {'unicorn', 'qinglong', 'sphinx', 'wendigo'}
+# 전승 1안 — 이미 쓴 옷(worlds.lore.costume)의 꼴
+LORE_V1 = {'gumiho': 'long_wrap', 'unicorn': 'fitted_gown', 'medusa': 'draped', 'siren': 'two_piece', 'qinglong': 'layered_robe',
+           'phoenix': 'column', 'sphinx': 'two_piece', 'tengu': 'short_tunic', 'wendigo': 'hunter', 'succubus': 'fitted_gown'}
+# 전승 2안 — 그 땅 옷으로 어색한 것만 손으로(텐구 기둥 드레스 → 겹옷, 스핑크스 겹옷 → 이집트 시스 드레스, 세이렌 겹옷 → 띠 두른 겉옷)
+LORE_V2 = {'tengu': 'layered_robe', 'sphinx': 'column', 'siren': 'sash_robe'}
+
+
+def vocab():
+    js = "process.stdout.write(JSON.stringify(require(%s)))" % json.dumps(os.path.join(ROOT, 'lib', 'look-bestiary.js'))
+    return json.loads(subprocess.run(['node', '-e', js], capture_output=True, text=True, check=True).stdout)
+
+
+def h(*k):
+    return int(hashlib.sha1('|'.join(k).encode()).hexdigest()[:8], 16)
+
+
+def pick(cands, key, *scores):
+    """scores: 값 → 작을수록 좋은 수. 마지막은 해시"""
+    return min(cands, key=lambda v: tuple(s(v) for s in scores) + (h(key, v),))
+
+
+def spread(D, V):
+    cs = D['creatures']
+    order = sorted(cs, key=lambda c: h(c['key']))
+    # 얼굴 · 몸
+    for f in V['FACE_FIELDS'] + ['body']:
+        vals = list(V['BODY'] if f == 'body' else V['FACE'][f])
+        used = collections.Counter(c.get('look', {}).get(f) for c in cs)
+        for c in cs:
+            p = PINS.get(c['key'], {}).get(f)
+            if p and not c.setdefault('look', {}).get(f):
+                c['look'][f] = p
+                used[p] += 1
+        for c in order:
+            L = c.setdefault('look', {})
+            if not L.get(f):
+                L[f] = pick(vals, c['key'] + f, lambda v: used[v])
+                used[L[f]] += 1
+    # 세계 — 실루엣 · 머리 · 앞머리, 1안(look) 다음 2안(alt)
+    hair_by_c = {c['key']: collections.Counter() for c in cs}
+    bang_by_c = {c['key']: collections.Counter() for c in cs}
+    for c in cs:
+        for w in D['world_order']:
+            for slot in ('look', 'alt'):
+                x = c['worlds'][w].get(slot) or {}
+                if x.get('hair'):
+                    hair_by_c[c['key']][x['hair']] += 1
+                if x.get('bangs'):
+                    bang_by_c[c['key']][x['bangs']] += 1
+    for w in D['world_order']:
+        sils = V['SIL'][w]
+        used = collections.Counter()
+        hused, bused = collections.Counter(), collections.Counter()
+        for c in cs:
+            for slot in ('look', 'alt'):
+                x = c['worlds'][w].get(slot) or {}
+                used[x.get('sil')] += 1
+                hused[x.get('hair')] += 1
+                bused[x.get('bangs')] += 1
+        for slot in ('look', 'alt'):
+            for c in order:
+                W = c['worlds'][w]
+                x = W.setdefault(slot, {})
+                other = W.get('alt' if slot == 'look' else 'look') or {}
+                mood = set(c.get('mood') or [])
+                if not x.get('sil'):
+                    if w == 'lore' and slot == 'look':
+                        x['sil'] = LORE_V1[c['key']]
+                    elif w == 'lore' and c['key'] in LORE_V2:
+                        x['sil'] = LORE_V2[c['key']]
+                    else:
+                        cand = [k for k in sils if k != other.get('sil')]
+                        x['sil'] = pick(cand, c['key'] + w + slot, lambda v: used[v], lambda v: -len(mood & set(sils[v]['tags'])))
+                    used[x['sil']] += 1
+                if not x.get('hair'):
+                    cand = [k for k, v in V['HAIR'].items() if k != other.get('hair') and not (c['key'] in LONG and v['len'] == 'short')
+                            and not (w == 'lore' and v.get('lore') is False)]
+                    x['hair'] = pick(cand, c['key'] + w + slot + 'h', lambda v: hused[v], lambda v: hair_by_c[c['key']][v])
+                    hused[x['hair']] += 1
+                    hair_by_c[c['key']][x['hair']] += 1
+                if not x.get('bangs'):
+                    cand = [k for k in V['BANGS'] if k != other.get('bangs')]
+                    x['bangs'] = pick(cand, c['key'] + w + slot + 'b', lambda v: bused[v], lambda v: bang_by_c[c['key']][v])
+                    bused[x['bangs']] += 1
+                    bang_by_c[c['key']][x['bangs']] += 1
+
+
+def report(D, V):
+    cs = D['creatures']
+    out = []
+    for f in V['FACE_FIELDS'] + ['body']:
+        n = collections.Counter(c['look'][f] for c in cs)
+        out.append('%-10s %s' % (f, ' · '.join('%s %d' % kv for kv in n.most_common())))
+    for w in D['world_order']:
+        n = collections.Counter(c['worlds'][w][s]['sil'] for c in cs for s in ('look', 'alt'))
+        hn = collections.Counter(c['worlds'][w][s]['hair'] for c in cs for s in ('look', 'alt'))
+        out.append('%-10s 실루엣 %d/%d 최다 %d · 머리 %d 갈래 최다 %d' % (w, len(n), len(V['SIL'][w]), max(n.values()), len(hn), max(hn.values())))
+    return '\n'.join(out)
+
+
+def write(D):
+    with open(DESIGN, 'w', encoding='utf-8') as f:
+        json.dump(D, f, ensure_ascii=False, indent=1)
+        f.write('\n')
+
+
+def main(argv):
+    D = json.load(open(DESIGN, encoding='utf-8'))
+    V = vocab()
+    if '--check' in argv:
+        print(report(D, V))
+        return 0
+    spread(D, V)
+    write(D)
+    print(report(D, V))
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv))

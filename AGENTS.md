@@ -18,7 +18,9 @@
 |---|---|
 | 설계표 | `data/bestiary-design.json` — 세계 사전 여섯 · 신수(한 사람 × 여섯 세계) |
 | 검사기 | `tools/bestiary-design.py check` |
-| 조립기 | `lib/prompt-bestiary.js` — `PromptBestiary.build(D, 신수, 세계)` → `{ text, sections, missing }` |
+| 외형 · 실루엣 낱말 | `lib/look-bestiary.js` — 얼굴 다섯 칸 · 몸 · 머리 모양 · 앞머리 · 세계별 실루엣(노출 포함) |
+| 나누기 | `tools/look-spread.py` — 빈 칸만 고르게 채운다(`--check` 는 쓰인 수만) |
+| 조립기 | `lib/prompt-bestiary.js` — `PromptBestiary.build(D, 신수, 세계, 안)` → `{ text, sections, missing }` · 안은 1(look) · 2(alt) |
 | 화면 | `index.html` · `lib/dex.js` · `lib/bestiary.css` — 도감(신수 카드 → 여섯 세계 · 지시문 복사) |
 | 낱말 | `lib/words.js` — 화면에 나오는 말 |
 | 그림 | `tools/api-draw.cjs`(그리기 · 시트 · 올리기) · `tools/register-images.py` → `data/img.json` · 그림 저장소 `../bestiary-atelier-img` |
@@ -28,7 +30,13 @@
 ## 지켜야 할 것
 
 ### 1. 한 신수 = 한 사람, 세계는 여섯
-세계 열쇠는 정확히 `lore` · `fantasy` · `steampunk` · `cyberpunk` · `mecha` · `solarpunk`. 같은 신수는 여섯 세계 모두 **같은 얼굴 · 같은 머리색**의 한 사람이다(신수 칸 `face` · `hair`). 세계마다 바뀌는 것은 머리 모양 · 옷 · 장면 · 표지다.
+세계 열쇠는 정확히 `lore` · `fantasy` · `steampunk` · `cyberpunk` · `mecha` · `solarpunk`. 같은 신수는 여섯 세계 모두 **같은 얼굴 · 같은 몸 · 같은 머리색**의 한 사람이다(신수 칸 `look` · `eye_color` · `lip` · `skin` · `mark` · `hair`). 세계마다 바뀌는 것은 실루엣 · 머리 모양 · 앞머리 · 옷 세부 · 장면 · 표지다.
+
+### 1-1. 외형 · 실루엣은 낱말 표에서 고르게(2026-12-04 사용자 「실루엣이랑 외형 고르게 먼저 만들어줘」)
+- 얼굴 다섯 칸(얼굴형 · 눈 · 눈썹 · 코 · 입술)과 몸은 신수마다 `look` 에, 세계마다 두 안 — 1안 `worlds.<세계>.look` · 2안 `worlds.<세계>.alt` 에 실루엣(`sil`) · 머리 모양(`hair`) · 앞머리(`bangs`). 낱말은 `lib/look-bestiary.js` 한 곳, 손으로 문장을 쓰지 않는다.
+- 값은 `tools/look-spread.py` 가 나눈다 — 가장 적게 쓰인 것, 실루엣은 신수 결(`mood`)과 태그가 맞는 것. 전설이 정한 값만 PINS · LORE_V1 · LORE_V2 · LONG 으로 박는다. 새 신수를 더하면 빈 칸만 채운다.
+- 다섯 세계의 노출은 실루엣이 정한다(낱말 표 `exposure`) — 세계 칸 `costume` 은 꼴 없는 세부(재질 · 문양 · 장신구)만. 전승은 그 땅 옷이라 1안 `costume` · `exposure`, 2안 `alt.costume` · `alt.exposure` 를 따로 쓴다.
+- 검사기가 막는 것: 낱말 표에 없는 열쇠, 얼굴 다섯 칸 가운데 셋 넘게 같은 두 신수, 한 세계의 1안 · 2안 같은 실루엣, 한 실루엣 네 번 이상, 다섯 세계의 `exposure` 칸.
 
 ### 2. 전승은 몸, 다섯 세계는 세 표지
 - 전승(`lore`)은 그 신수가 전해진 땅 · 시대의 옷과 장면, 몸에 돋는 특징(`traits`)으로 그린다.

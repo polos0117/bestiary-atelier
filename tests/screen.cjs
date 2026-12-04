@@ -49,7 +49,13 @@ const server = http.createServer((req, res) => {
     await page.locator('.tab[data-w="mecha"]').click();
     assert.match(page.url(), /&w=mecha$/);
     assert.match(await page.locator('.prompt pre').textContent(), /Her weapon carries the third sign/);
-    assert.equal(await page.locator('.signs > div').count(), 3, '세 표지');
+    assert.equal(await page.locator('.signs > div').count(), 5, '실루엣 · 머리 · 세 표지');
+    const v1 = await page.locator('.prompt pre').textContent();
+    await page.locator('.variant[data-v="2"]').click();
+    const v2 = await page.locator('.prompt pre').textContent();
+    assert.notEqual(v1, v2, '2안 지시문이 다르다');
+    assert.match(v2, /Silhouette: /);
+    assert.equal(await page.locator('.variant[aria-pressed="true"]').getAttribute('data-v'), '2');
     assert.equal(await page.locator('.frame img').count(), 0, '그림 없는 세계는 빈 틀');
 
     await page.goBack();
@@ -65,7 +71,7 @@ const server = http.createServer((req, res) => {
     const over = await phone.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
     assert(over <= 0, '좁은 화면에서 가로로 넘친다: ' + over);
     assert.deepEqual(errors, [], '화면 오류');
-    console.log('PASS 화면: 카드 ' + D.creatures.length + ' · 탭 6 · 그림 · 세 표지 · 주소 · 뒤로 · 좁은 화면');
+    console.log('PASS 화면: 카드 ' + D.creatures.length + ' · 탭 6 · 그림 · 1안/2안 · 세 표지 · 주소 · 뒤로 · 좁은 화면');
   } finally {
     await browser.close();
     server.close();

@@ -7,6 +7,16 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-04 · claude · 외형 · 실루엣 고르게 — 세계마다 1안 · 2안
+- lib/look-bestiary.js — 사용자 「실루엣이랑 외형 고르게 먼저 만들어줘」. 얼굴 다섯 칸(얼굴형 8 · 눈 11 · 눈썹 7 · 코 6 · 입술 7) · 몸 11(곡선 갈래, 실사 말 없음) · 머리 모양 16 · 앞머리 6 · 세계별 실루엣(전승 10 · 판타지 12 · 스팀펑크 11 · 사이버펑크 11 · 메카 10 · 솔라펑크 11, 다섯 세계는 노출 포함). 판타지는 열 명 모두 「거대 어깨판 전투 예복」, 메카는 「얇은 밀착 장갑」, 사이버펑크는 모두 크롭톱이던 것
+- tools/look-spread.py — 빈 칸만 고르게 나눈다(가장 적게 쓰인 것 · 신수 결 mood 태그 · 1안 ≠ 2안). 얼굴형 · 눈썹 · 코 · 입술 최다 2, 눈 · 몸 열 명 모두 다르게, 세계마다 실루엣 최다 2
+- data/bestiary-design.json — 신수 face 문장 → look(얼굴 다섯 칸 · 몸) + eye_color · lip · skin · mark. hair 는 머리색만(모양은 세계마다). 다섯 세계 costume 은 꼴 없는 세부로 다시 쓰고 exposure 칸은 지움(실루엣이 정한다). 전승 2안 옷 · 노출 열 벌 새로. 서큐버스 눈 emerald → deep violet, 피부 warm olive → warm, creamy(메두사와 겹침)
+- lib/prompt-bestiary.js — build(D, 신수, 세계, 안). Face 줄은 낱말 조립, Body 줄은 BODY + 끝말, COSTUME 칸에 Silhouette 줄 · 다섯 세계는 Details 줄. FIGURE 상수는 BODY 로. ?v=4
+- tools/bestiary-design.py · tests — 낱말 열쇠 · 얼굴 닮음(다섯 칸 중 셋 넘게 같으면) · 1안=2안 실루엣 · 실루엣 네 번 이상 · 다섯 세계 exposure 칸을 막는다. 조립기 검사는 120장(두 안)
+- lib/dex.js · lib/words.js · lib/bestiary.css · index.html — 1안 · 2안 단추, 실루엣 · 머리 줄, 얼굴 · 몸 한 줄. ?v=
+- tools/api-draw.cjs — --variant 2(우리 2안), Details 줄도 옷 줄로 본다
+- AGENTS.md(규칙 1-1) · IMAGE_RULES.md — 외형 · 실루엣 규칙
+
 ## 2026-12-04 · claude · 허락 없이 그리지 않는다
 - AGENTS.md · IMAGE_RULES.md — 구미호 여섯 세계 24장을 묻지 않고 그렸다(사용자 「이미지 허락없이 왜 계속 만들어? api 크레딧 계속 나가잖아」). 그리기는 사용자가 신수 · 세계 · 장 수를 말했을 때만
 

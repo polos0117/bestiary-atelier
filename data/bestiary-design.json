@@ -40,7 +40,8 @@
    "materials": "a slick reflective sheen on technical fabric, matte panels of synthetic textile, translucent light, and wet asphalt mirroring colour",
    "sharp": "her eyes, her hands and her weapon",
    "constraint": "No readable text on signs or clothing — glyph-like shapes only.",
-   "avoid_body": "animal ears, real tails, horns, wings, scales or any fur growing from her body"
+   "avoid_body": "animal ears, real tails, horns, wings, scales or any fur growing from her body",
+   "hair_note": "thin light-fibre strands glowing at the ends"
   },
   "mecha": {
    "ko": "메카",
@@ -50,7 +51,8 @@
    "materials": "hard specular edges on enamelled armour plates, matte rubberised joints, small glowing sensor lights, and the dull sheen of a hangar floor",
    "sharp": "her eyes, her hands, her ornaments and her weapon",
    "constraint": "Mecha armour only — no fabric robes, gowns or capes.",
-   "avoid_body": "animal ears, real tails, horns, wings or scales growing from her body"
+   "avoid_body": "animal ears, real tails, horns, wings or scales growing from her body",
+   "hair_note": "a slim sensor band at her temple"
   },
   "solarpunk": {
    "ko": "솔라펑크",
@@ -77,6 +79,11 @@
    "ko": "구미호",
    "origin": "한국",
    "region": "east",
+   "mood": [
+    "trick",
+    "elegant",
+    "agile"
+   ],
    "second": "",
    "avoid_face": "a fox face or muzzle",
    "summary": "조선의 산에 사는 아홉 꼬리 여우. 사람의 간을 노린다는 옛이야기와, 천 년을 닦아 사람이 되려는 여우구슬 이야기가 함께 전한다.",
@@ -86,15 +93,25 @@
    ],
    "intro": "gumiho, the nine-tailed fox of Korean folklore",
    "age": "late twenties — a clear adult face.",
-   "face": "an oval face with gently defined cheekbones, slightly upturned amber eyes, fully open with the iris clearly visible, a touch of crimson at the outer eye corners, a small beauty mark beneath her left eye, softly full lips.",
+   "eye_color": "amber",
+   "lip": "soft rose",
+   "skin": "light, warm ivory skin",
+   "mark": "a touch of crimson at the outer eye corners and a small beauty mark beneath her left eye",
+   "look": {
+    "face_shape": "long",
+    "eyes": "fox",
+    "brows": "soft_arch",
+    "nose": "upturned",
+    "lips": "heart",
+    "body": "wasp_waist"
+   },
    "build": "relaxed shoulders",
-   "hair": "long black hair with a single silver forelock",
+   "hair": "black hair with a single silver forelock",
    "personality": "reserved and mischievous — she knows she is being watched.",
    "expression": "a small sly smile",
    "worlds": {
     "lore": {
      "role": "as she appears in the old tales of the Joseon mountains",
-     "hair": "loosely tied at the nape with a long red ribbon, a few loose strands against her cheeks",
      "held": "one hand resting on the jade norigae at her waist",
      "costume": "Joseon-era hanbok — a short ivory silk jeogori tied with a deep red goreum ribbon, a full vermilion silk chima wrapped high on the chest, fine plum blossoms embroidered along the cuffs and the hem, a jade norigae with a red silk tassel hanging at her waist, embroidered beoseon socks and silk kkotsin shoes; silk, ramie, jade and lacquered wood.",
      "colours": "ivory, vermilion, deep red, white fur, with small accents of jade green and gold thread.",
@@ -110,79 +127,132 @@
      "sharp": "her eyes, her hands and the tips of her tails",
      "constraint": "Traditional Korean clothing, architecture and materials only.",
      "avoid": "extra or merged tails, tails growing from anywhere but her lower back, a fox face or muzzle",
-     "anatomy": "the tails are the only extra parts"
+     "anatomy": "the tails are the only extra parts",
+     "look": {
+      "sil": "long_wrap",
+      "hair": "updo",
+      "bangs": "centre"
+     },
+     "alt": {
+      "sil": "short_tunic",
+      "hair": "half_up",
+      "bangs": "curtain",
+      "costume": "a Joseon-era mountain outfit — a short ivory silk jeogori under a knee-length sleeveless vermilion kwaeja vest belted with a deep red sash, plum blossoms embroidered along the hems, fitted white silk baji trousers cut high and wrapped at the calf with red cloth bands, a jade norigae with a red silk tassel at her waist, embroidered silk kkotsin shoes; silk, ramie and jade",
+      "exposure": "the jeogori opened into a deep neckline with natural cleavage and bare shoulders, a band of bare waist below it, the vest split high at both sides and the cut-high baji leaving her upper thighs bare above the wrapped calves"
+     },
+     "hair_note": "a long red ribbon tied in it"
     },
     "fantasy": {
      "role": "a fox-spirited illusionist of a high-fantasy realm",
-     "hair": "worn long and loose behind ornate fox-shaped hair pieces",
      "held": "her fox-bead staff held upright in one hand beside her",
-     "costume": "a fox illusionist's battle regalia in a bold high-fantasy game style — oversized sculpted pauldrons shaped like fox heads, a lacquered breastplate with gilded filigree, layered capes and sashes falling behind her, an armored tasset skirt, tall plated boots, glowing rune-stones set in her bracers.",
+     "costume": "lacquered plates and cloth trimmed with gilded filigree, fox-head reliefs on the shoulder pieces, layered sashes in her colours, glowing azure rune-stones set in her bracers",
      "colours": "lapis blue and burnished gold, ivory cloth, with azure magic light.",
-     "exposure": "a sculpted plate bodice with a deep neckline showing natural cleavage, a bare midriff between bodice and belt, high-cut armored tassets over bare upper thighs.",
      "scene": "a colossal stone citadel of a high-fantasy realm: towering carved gates, banners of blue and gold, floating rune-lights over a sunlit courtyard.",
      "light": "bright daylight from above, with cool azure reflected light from the magic catching the gold trim and the glowing sashes.",
      "materials": "hard specular glints on enamelled plate, a soft sheen on layered cloth, fur lit from within by flowing magic, and rough, sun-warmed stone",
      "frame": "the flowing sashes fully inside the frame",
      "head": "a gilded tiara rising into two tall pointed fox-ear crests",
      "worn": "nine long sashes of azure mana-silk hang from the back of her armoured belt and flow behind her like fox tails, each ending in a soft glowing tip",
-     "weapon": "a tall gilded staff crowned with her fox bead — a glowing blue-white pearl the size of a fist, held in a claw of gold shaped like a fox's paw"
+     "weapon": "a tall gilded staff crowned with her fox bead — a glowing blue-white pearl the size of a fist, held in a claw of gold shaped like a fox's paw",
+     "look": {
+      "sil": "battle_mage",
+      "hair": "wolf_cut",
+      "bangs": "curtain"
+     },
+     "alt": {
+      "sil": "duelist",
+      "hair": "hime",
+      "bangs": "back"
+     }
     },
     "steampunk": {
      "role": "a fox-spirited engineer of a steam-powered age",
-     "hair": "pulled into a high tail under brass work goggles pushed up into her hair",
      "held": "her fox-bead pressure pistol held low in one hand, pointed at the ground",
-     "costume": "a fitted leather work outfit — a laced leather corset over a short shirt with rolled sleeves, a tool belt with a large brass pressure valve at her hip, fingerless leather gloves, a compact riveted boiler worn on her back feeding copper piping to the tails, sturdy laced boots.",
+     "costume": "worn tan leather and riveted brass fittings, a tool belt with a large brass pressure valve at her hip, fingerless leather gloves, a small fox-head brass buckle",
      "colours": "tan leather, copper, brass, soot-grey and vermilion accents.",
-     "exposure": "the corset cut low into a deep neckline with natural cleavage, bare shoulders and arms, short leather shorts over bare upper thighs above the boots.",
      "scene": "a railway maintenance depot of the steam age: a great locomotive under repair, iron girders and riveted catwalks, chains and gauges.",
      "light": "shafts of sunlight through tall dusty windows, cut by drifting steam, warm highlights on copper and leather.",
      "frame": "the curved hoses fully inside the frame",
      "head": "her brass goggles sit on a leather strap with two pointed fox-ear fins of riveted copper",
      "worn": "a compact boiler pack on her back sends out nine large curved hoses of overlapping copper and brass bands that sweep out behind her like fox tails, each ending in a pale fur-tufted nozzle, thin wisps of steam venting from the couplings — equipment strapped to her, not part of her body",
-     "weapon": "a long brass pressure pistol with her fox bead glowing amber inside a glass chamber at its centre, copper coils around the chamber"
+     "weapon": "a long brass pressure pistol with her fox bead glowing amber inside a glass chamber at its centre, copper coils around the chamber",
+     "look": {
+      "sil": "explorer",
+      "hair": "lob",
+      "bangs": "wispy"
+     },
+     "alt": {
+      "sil": "aviator",
+      "hair": "low_pony",
+      "bangs": "blunt"
+     }
     },
     "cyberpunk": {
      "role": "a fox-spirited runner of a neon megacity",
-     "hair": "cut in a sharp layered style, with thin light-fibre strands glowing at the ends",
      "held": "the grip of her nine-tailed light whip held in one hand, its strands curling on the ground beside her",
-     "costume": "urban techwear — a short asymmetric reflective jacket with one long sleeve, a fitted technical crop top, a utility harness with small glowing strips, high-waisted shorts, thigh straps and chunky tech sneakers.",
+     "costume": "reflective technical fabric and matte synthetic panels, small glowing strips along the seams, thigh straps, chunky tech footwear, a tiny fox-face patch on one strap",
      "colours": "black and graphite, iridescent silver, with cyan and magenta light accents.",
-     "exposure": "a crop top with a deep neckline showing natural cleavage, a bare midriff, short shorts over bare upper thighs.",
      "scene": "a dense neon megacity alley at night: stacked signs and billboards without readable text, cables overhead, vending machines, puddles.",
      "light": "neon light from the signs, wet ground reflecting cyan and magenta, the strands of the light whip casting their own glow on her skin.",
      "top": "top of her head and headphones",
      "frame": "the whip strands fully inside the frame",
      "head": "white headphones with small pointed fox-ear shells",
      "worn": "a soft cropped collar of white holographic faux fur on her jacket, shimmering lilac at its tips",
-     "weapon": "a nine-tailed whip of holographic light — a white grip with a small fox-head pommel, from which nine long, fur-soft strands of iridescent lilac, pink and cyan light fall and curl at her side like fox tails, fine scanlines running along them"
+     "weapon": "a nine-tailed whip of holographic light — a white grip with a small fox-head pommel, from which nine long, fur-soft strands of iridescent lilac, pink and cyan light fall and curl at her side like fox tails, fine scanlines running along them",
+     "look": {
+      "sil": "netrunner",
+      "hair": "bob",
+      "bangs": "wispy"
+     },
+     "alt": {
+      "sil": "racer",
+      "hair": "wolf_cut",
+      "bangs": "back"
+     }
     },
     "mecha": {
      "role": "a fox-spirited armoured pilot-frame",
-     "hair": "tied high, with a slim headband sensor at her temple",
      "held": "her fox-bead energy blade held point-down in one hand at her side",
-     "costume": "one layer of thin, close-fitting hard armour — a chest plate, segmented plates down to the hips, fox-eared shoulder guards, gauntlets, thigh plates, knee guards and armoured boots, with exposed actuator joints at elbows and knees; the fitted undersuit shows only in narrow gaps.",
+     "costume": "white-and-vermilion enamelled plates with fox-ear flares on the shoulder pieces, small gold sensor lights along the edges",
      "colours": "white and vermilion armour, black undersuit, with small gold sensor lights.",
-     "exposure": "armour and undersuit open by design at a deep neckline window with cleavage, and bare upper thighs; everywhere else fully covered.",
      "scene": "a mecha maintenance hangar: gantries, cables, a giant fox-themed frame in the background under repair.",
      "light": "a strong side light that reveals each facet of the armour plates, cool fill from the hangar.",
      "frame": "the stabiliser fins fully inside the frame",
      "head": "a slim armoured headpiece with two pointed fox-ear sensor fins",
      "worn": "nine segmented white-and-vermilion stabiliser fins are mounted on the back of her hip armour and fan out behind her like fox tails — armour parts, not part of her body",
-     "weapon": "a curved white energy blade whose hilt holds her fox bead, a glowing vermilion-white sphere behind the guard"
+     "weapon": "a curved white energy blade whose hilt holds her fox bead, a glowing vermilion-white sphere behind the guard",
+     "look": {
+      "sil": "aerial",
+      "hair": "double_buns",
+      "bangs": "curtain"
+     },
+     "alt": {
+      "sil": "deep_sea",
+      "hair": "pixie",
+      "bangs": "side"
+     }
     },
     "solarpunk": {
      "role": "a fox-spirited bio-engineer of a bright near-future solarpunk city",
-     "hair": "worn long and sleek, tied high with a slim white composite clip and a single fresh leaf",
      "held": "her fox-bead staff held upright in one hand beside her",
-     "costume": "near-future solarpunk wear, engineered and precisely tailored — a cropped structured jacket of white photovoltaic fabric with a fine grid of solar cells woven through it, magnetic clasps and clean seams, a fitted crop top of sage-green technical knit, tailored high-waisted shorts of smooth mycelium leather, a slim modular harness with translucent bio-resin panels holding living moss and tiny seedlings, a light exoskeleton brace along one forearm with a small seed-dispenser and a soft green status light, sleek white composite boots; a thin gold earpiece.",
+     "costume": "white photovoltaic fabric with a fine woven grid of solar cells, sage-green technical knit and smooth mycelium leather, a slim harness with bio-resin pods of living moss, a thin gold earpiece",
      "colours": "bright white and sage green, warm gold, with small accents of vermilion.",
-     "exposure": "the jacket worn open over the crop top cut into a deep neckline with natural cleavage, a bare midriff, short shorts over bare upper thighs.",
      "scene": "a bright solarpunk city of the near future: tall towers wrapped in vertical forests, solar-glass canopies and slim wind turbines on the roofs, an elevated light-rail tram gliding between sky gardens, small pollinator drones over flowerbeds, a clean canal below.",
      "light": "warm, clear midday sun filtered through leaves and solar-glass canopies, dappled light on her skin and the glowing leaf-panels of the solar array.",
      "frame": "the solar array fully inside the frame",
      "head": "a slim white headset with two pointed fox-ear antennae of leaf-green glass",
      "worn": "a light solar array is mounted on her back harness — nine broad, translucent amber-gold panels shaped like giant leaves and fanned out behind her like fox tails, veined with a fine grid of solar cells, glowing honey-gold where the sun shines through — equipment, not part of her body",
-     "weapon": "a slim white composite staff tipped with her fox bead — a glowing green-gold sphere cradled in clear leaf-shaped glass"
+     "weapon": "a slim white composite staff tipped with her fox bead — a glowing green-gold sphere cradled in clear leaf-shaped glass",
+     "look": {
+      "sil": "field_suit",
+      "hair": "high_pony",
+      "bangs": "back"
+     },
+     "alt": {
+      "sil": "jumpsuit",
+      "hair": "pixie",
+      "bangs": "blunt"
+     }
     }
    }
   },
@@ -191,6 +261,11 @@
    "ko": "유니콘",
    "origin": "서유럽",
    "region": "west",
+   "mood": [
+    "noble",
+    "elegant",
+    "flowing"
+   ],
    "second": "horse",
    "avoid_face": "a horse face or muzzle",
    "summary": "이마에 나선 뿔 하나를 단 흰 짐승. 중세 동물 우화집과 「귀부인과 일각수」 태피스트리에서, 뿔은 독을 씻는다고 전한다.",
@@ -200,15 +275,25 @@
    ],
    "intro": "unicorn of Western European legend",
    "age": "late twenties — a clear adult face.",
-   "face": "a long, refined oval face with high cheekbones and a delicate chin, large calm violet-blue eyes, fully open with the iris clearly visible, long pale lashes, softly arched silver brows, a straight slim nose, pale pink lips; fair, luminous skin.",
-   "build": "long legs and a graceful neck",
-   "hair": "very long pearl-white hair falling like a flowing mane, with a faint pastel iridescence where the light catches it",
+   "eye_color": "calm violet-blue",
+   "lip": "pale pink",
+   "skin": "fair, luminous skin",
+   "mark": "pale silver brows and long pale lashes",
+   "look": {
+    "face_shape": "diamond",
+    "eyes": "wide_set",
+    "brows": "faint",
+    "nose": "snub",
+    "lips": "wide_smile",
+    "body": "long_legged"
+   },
+   "build": "a graceful, long neck",
+   "hair": "pearl-white hair with a faint pastel iridescence where the light catches it",
    "personality": "proud, gentle and hard to approach — she allows herself to be seen.",
    "expression": "a calm, composed look with the faintest smile",
    "worlds": {
     "lore": {
      "role": "as she appears in the medieval tales and tapestries of the enchanted forest",
-     "hair": "crowned with a thin circlet of silver and white flowers",
      "held": "one hand resting lightly on the rim of the stone well",
      "costume": "a late-medieval noble gown — a fitted white velvet bodice laced with silver cord, long hanging sleeves lined in deep blue silk, a flowing white silk skirt embroidered along the hem with tiny millefleur flowers, a low-slung girdle of silver links with a small pomander, soft slippers; velvet, silk, silver and pearls.",
      "colours": "white and ivory, deep midnight blue, silver, with small accents of rose and spring green.",
@@ -224,45 +309,72 @@
      "sharp": "her eyes, her hands and the spiral of her horn",
      "constraint": "Medieval European clothing, architecture and materials only.",
      "avoid": "a horse face or muzzle, more than one horn, horns anywhere but her forehead, wings, hooves instead of feet",
-     "anatomy": "the horn, ears and tail are the only extra parts"
+     "anatomy": "the horn, ears and tail are the only extra parts",
+     "look": {
+      "sil": "fitted_gown",
+      "hair": "double_buns",
+      "bangs": "back"
+     },
+     "alt": {
+      "sil": "long_wrap",
+      "hair": "side_swept",
+      "bangs": "centre",
+      "costume": "a late-medieval lady's dress — a long white silk kirtle wrapped and laced high under the bust, a short sideless surcoat of blue velvet edged in white fur over it, tiny millefleur flowers embroidered along the hem, a low girdle of silver links, soft slippers; silk, velvet, fur and silver",
+      "exposure": "the kirtle laced low into a deep neckline with natural cleavage and bare shoulders, the surcoat open at the sides, the skirt parted by a high front slit to the thigh"
+     },
+     "hair_note": "crowned with a thin circlet of silver and white flowers"
     },
     "fantasy": {
      "role": "a paladin of light of a high-fantasy realm",
-     "hair": "held back by an ornate winged silver tiara",
      "held": "her spiral-horn lance held upright in one hand beside her, its butt resting on the ground",
-     "costume": "a radiant paladin's regalia in a bold high-fantasy game style — oversized sculpted silver pauldrons with gold trim, a filigreed breastplate, a long white tabard and layered capes falling behind her, armored tassets, tall plated greaves.",
+     "costume": "polished silver plates and white silk trimmed in gold, a spiralled horn emblem on the chest piece, small pearl clasps, soft holy light gathering at the hems",
      "colours": "silver and white, gold trim, with soft sky-blue and warm holy light.",
-     "exposure": "a sculpted plate bodice with a deep neckline showing natural cleavage, a bare midriff between bodice and belt, high-cut armored tassets over bare upper thighs.",
      "scene": "a vast white marble citadel of a high-fantasy realm: soaring arches and stained-glass windows, golden banners, a sunlit courtyard with a fountain.",
      "light": "bright daylight from above, with warm golden holy light rising from the crystal spire of her tiara and catching the edges of the armour.",
      "materials": "hard, bright specular glints on polished plate, a soft sheen on white cloth, the glow of holy light, and pale sun-warmed marble",
      "frame": "her ponytail fully inside the frame",
      "head": "her winged silver tiara rises at the centre of her brow into one small spiral gem of glowing crystal, worn like a jewel",
      "worn": "her hair is gathered high into one very long, full ponytail falling past her knees like a horse's tail, threaded with strands of golden light; a white plume flows from the back of her pauldrons like a mane",
-     "weapon": "a long knightly lance whose head is one great spiral horn of glowing crystal, as thick as her forearm at the base and tapering to a fine point — one straight, unbroken white-and-gold shaft with a single spiral head"
+     "weapon": "a long knightly lance whose head is one great spiral horn of glowing crystal, as thick as her forearm at the base and tapering to a fine point — one straight, unbroken white-and-gold shaft with a single spiral head",
+     "look": {
+      "sil": "priestess",
+      "hair": "updo",
+      "bangs": "side"
+     },
+     "alt": {
+      "sil": "battle_mage",
+      "hair": "high_pony",
+      "bangs": "wispy"
+     }
     },
     "steampunk": {
      "role": "a rider-engineer of a steam-powered age",
-     "hair": "pulled into a long braid with brass rings and a pair of riding goggles pushed up into her hair",
      "held": "her spiral-barrelled rifle held upright in one hand beside her, its butt resting on the floor",
-     "costume": "an equestrian engineer's outfit — a cropped tailored riding jacket with brass buttons, a laced leather corset, fitted riding breeches, tall polished riding boots, leather gloves, a belt of small tools and a brass pocket watch.",
+     "costume": "cream and tan leather with polished brass buttons, a belt of small tools and a brass pocket watch, leather gloves, a little brass horseshoe charm",
      "colours": "cream and tan leather, deep burgundy, brass and copper, with small accents of white.",
-     "exposure": "the corset cut low into a deep neckline with natural cleavage, the cropped jacket open over bare shoulders, the breeches cut high at the hip over bare upper thighs above the tall boots.",
      "scene": "the stable deck of a great steam airship dock: riveted iron girders, brass mechanical horses being serviced, gauges and chains, airships moored beyond tall windows.",
      "light": "shafts of sunlight through tall windows, cut by drifting steam, warm highlights on brass and leather.",
      "materials": "a waxy sheen on worn leather, warm specular glints on brass and copper, cool glass lenses, and haze where steam drifts",
      "frame": "her ponytail fully inside the frame",
      "head": "a brass headband across her brow carries one tall spiral antenna of polished brass and copper bands wound with fine copper wire, a tiny spark at its tip, worn like a horn-shaped instrument",
      "worn": "her hair is gathered high into one very long, full ponytail past her knees like a horse's tail, braided with copper and silver wire and bound with brass rings",
-     "weapon": "a long brass rifle whose barrel is twisted into one spiral of brass and copper bands like a unicorn horn, held upright — one straight, unbroken barrel"
+     "weapon": "a long brass rifle whose barrel is twisted into one spiral of brass and copper bands like a unicorn horn, held upright — one straight, unbroken barrel",
+     "look": {
+      "sil": "officer",
+      "hair": "side_braid",
+      "bangs": "blunt"
+     },
+     "alt": {
+      "sil": "engineer",
+      "hair": "long_loose",
+      "bangs": "back"
+     }
     },
     "cyberpunk": {
      "role": "an idol-runner of a neon megacity",
-     "hair": "cut long and layered, with thin light-fibre strands glowing pastel at the ends",
      "held": "the spiral crystal rapier held point-down in one hand at her side",
-     "costume": "pastel techwear — a short iridescent asymmetric jacket, a fitted technical crop top, a utility harness with small glowing strips, a pleated tech mini skirt, thigh straps and chunky platform sneakers.",
+     "costume": "iridescent pearl-white technical fabric shifting pastel pink and lilac, small glowing strips at the seams, chunky platform footwear, a spiral-horn logo shape without letters",
      "colours": "pearl white and iridescent silver, with pastel pink, lilac and cyan light.",
-     "exposure": "a crop top with a deep neckline showing natural cleavage, a bare midriff, a short skirt over bare upper thighs.",
      "scene": "a dense neon megacity street at night: stacked signs and billboards without readable text, cables overhead, steam from vents, puddles.",
      "light": "neon light from the signs, wet ground reflecting pink and cyan, her crystal rapier and hair extensions casting their own soft glow on her skin.",
      "materials": "a slick reflective sheen on technical fabric, matte synthetic panels, translucent light, and wet asphalt mirroring colour",
@@ -270,36 +382,62 @@
      "frame": "the whole rapier fully inside the frame",
      "head": "a small clear crystal hairpin with a tiny spiral at her brow",
      "worn": "her hair gathered high into one very long ponytail like a horse's tail, threaded with glowing pastel fibre-optic extensions",
-     "weapon": "a slim rapier whose blade is one long clear crystal spiral like a unicorn horn, glowing data lines circling inside it, with a pearl-white guard"
+     "weapon": "a slim rapier whose blade is one long clear crystal spiral like a unicorn horn, glowing data lines circling inside it, with a pearl-white guard",
+     "look": {
+      "sil": "wrap_coat",
+      "hair": "hime",
+      "bangs": "curtain"
+     },
+     "alt": {
+      "sil": "corp_suit",
+      "hair": "back_braid",
+      "bangs": "centre"
+     }
     },
     "mecha": {
      "role": "a armoured pilot-frame",
-     "hair": "tied high, with a slim sensor band at her temples",
      "held": "the spiral drill-lance held upright in one hand beside her, its butt resting on the floor",
-     "costume": "one layer of thin, close-fitting hard armour — a chest plate, segmented plates down to the hips, swept shoulder guards, gauntlets, thigh plates, knee guards and armoured boots with hoof-shaped heels, exposed actuator joints at elbows and knees; the fitted undersuit shows only in narrow gaps.",
+     "costume": "white and silver enamelled plates with lavender accents, hoof-shaped heels on the boots, small pale-blue sensor lights",
      "colours": "white and silver armour, lavender accents, black undersuit, with small pale-blue sensor lights.",
-     "exposure": "armour and undersuit open by design at a deep neckline window with cleavage, and bare upper thighs; everywhere else fully covered.",
      "scene": "a mecha maintenance hangar: gantries, cables, a giant white horned frame in the background under repair.",
      "light": "a strong side light that reveals each facet of the armour plates, cool fill from the hangar.",
      "top": "top of her head or headpiece",
      "frame": "the whole lance fully inside the frame",
      "head": "a sleek white helmet-crown with a small spiral crest",
      "worn": "a long bundle of white cable strands from the back of the helmet falling like a horse's tail",
-     "weapon": "a long spiral drill-lance of white ceramic and silver — one straight shaft with a single great spiral horn-shaped head, a thin line of lavender light along the spiral"
+     "weapon": "a long spiral drill-lance of white ceramic and silver — one straight shaft with a single great spiral horn-shaped head, a thin line of lavender light along the spiral",
+     "look": {
+      "sil": "lamellar",
+      "hair": "low_pony",
+      "bangs": "side"
+     },
+     "alt": {
+      "sil": "idol_unit",
+      "hair": "long_loose",
+      "bangs": "blunt"
+     }
     },
     "solarpunk": {
      "role": "a bio-engineer of a bright near-future solarpunk city",
-     "hair": "worn long and sleek, held back by a slim white composite band with a single small blossom",
      "held": "her spiral staff held upright in one hand beside her",
-     "costume": "near-future solarpunk wear, engineered and precisely tailored — a cropped structured jacket of white photovoltaic fabric with a fine grid of solar cells woven through it, magnetic clasps and clean seams, a fitted crop top of sage-green technical knit, tailored high-waisted shorts of smooth mycelium leather, a slim modular harness with translucent bio-resin panels holding living moss and tiny seedlings, a light exoskeleton brace along one forearm with a small seed-dispenser and a soft green status light, sleek white composite boots; a thin silver earpiece.",
+     "costume": "white photovoltaic fabric with a fine woven grid of solar cells, lavender technical knit and smooth mycelium leather, a slim harness with a bio-resin pod of white flowers, a thin silver earpiece",
      "colours": "bright white and sage green, warm gold, with small accents of lavender.",
-     "exposure": "the jacket worn open over the crop top cut into a deep neckline with natural cleavage, a bare midriff, short shorts over bare upper thighs.",
      "scene": "a bright solarpunk city of the near future: tall towers wrapped in vertical forests, solar-glass canopies and slim wind turbines on the roofs, an elevated light-rail tram gliding between sky gardens, small pollinator drones over flowerbeds, a clean canal below.",
      "light": "warm, clear midday sun filtered through leaves and solar-glass canopies, dappled light on her skin and the strands of her ponytail.",
      "frame": "her ponytail fully inside the frame",
      "head": "a slim white composite headband with one spiral ornament of pale wood and clear crystal rising at her brow, small white blossoms along it, worn like a jewel",
      "worn": "her hair is gathered high into one very long, full ponytail past her knees like a horse's tail, threaded with pale meadow-green fibre-optic strands",
-     "weapon": "a slim staff of pale grown wood and clear crystal twisted together into one long spiral like a unicorn horn, small white blossoms along it — one straight, unbroken staff"
+     "weapon": "a slim staff of pale grown wood and clear crystal twisted together into one long spiral like a unicorn horn, small white blossoms along it — one straight, unbroken staff",
+     "look": {
+      "sil": "wrap_dress",
+      "hair": "chignon",
+      "bangs": "side"
+     },
+     "alt": {
+      "sil": "overcoat",
+      "hair": "twin_tails",
+      "bangs": "wispy"
+     }
     }
    }
   },
@@ -308,6 +446,11 @@
    "ko": "메두사",
    "origin": "그리스",
    "region": "west",
+   "mood": [
+    "fierce",
+    "dark",
+    "regal"
+   ],
    "second": "",
    "avoid_face": "a snake face or reptile eyes",
    "summary": "그리스 신화의 고르곤 세 자매 가운데 하나. 머리카락이 살아 있는 뱀이고 눈을 마주친 이를 돌로 바꾼다고 전하며, 페르세우스는 거울처럼 닦은 방패로 그 눈을 피했다.",
@@ -318,15 +461,24 @@
    ],
    "intro": "medusa, the snake-haired Gorgon of Greek myth",
    "age": "early thirties — a clear adult face.",
-   "face": "an oval face with softly defined cheekbones and a gently tapered chin, large almond-shaped emerald-green eyes, fully open with the iris clearly visible, softly straight dark brows, a small straight nose, full lips of soft rose; warm olive skin.",
-   "build": "squared, straight shoulders and a long neck",
-   "hair": "waist-length dark bronze-brown hair in heavy, loose waves",
+   "eye_color": "emerald-green",
+   "lip": "soft rose",
+   "skin": "warm olive skin",
+   "look": {
+    "face_shape": "v_line",
+    "eyes": "round_large",
+    "brows": "straight_thin",
+    "nose": "slim",
+    "lips": "cat_mouth",
+    "body": "soft_plush"
+   },
+   "build": "straight shoulders and a long neck",
+   "hair": "dark bronze-brown hair in heavy, loose waves",
    "personality": "cool, guarded and fiercely protective — she decides who may meet her gaze.",
    "expression": "a level, unblinking gaze with a faint, knowing curve of the lips",
    "worlds": {
     "lore": {
      "role": "as she appears in the archaic myths of the Greek isles",
-     "hair": "falling loose and heavy past her shoulders, bound at the brow with a thin gold fillet",
      "held": "one hand resting on the rim of a polished round bronze shield leaning against the column beside her",
      "costume": "archaic Greek dress — a chiton of fine pleated ivory linen pinned at each shoulder with gold fibulae, a deep emerald wool himation draped over one arm, a narrow belt of gold-thread meander pattern tied high at the waist, gold snake armlets coiled on her upper arms, laced leather sandals; linen, wool, gold and bronze.",
      "colours": "ivory linen, deep emerald and bronze, with gold and small accents of terracotta red.",
@@ -342,79 +494,132 @@
      "sharp": "her eyes, her hands and the small heads of her hair-snakes",
      "constraint": "Archaic Greek clothing, architecture and materials only.",
      "avoid": "a snake face or reptile eyes, a snake tail instead of legs, snakes growing from anywhere but her scalp, monstrous or open-fanged snakes, stone statues of people",
-     "anatomy": "the hair-snakes and the faint scales are the only additions"
+     "anatomy": "the hair-snakes and the faint scales are the only additions",
+     "look": {
+      "sil": "draped",
+      "hair": "hime",
+      "bangs": "blunt"
+     },
+     "alt": {
+      "sil": "hunter",
+      "hair": "updo",
+      "bangs": "wispy",
+      "costume": "an archaic Greek huntress's dress — a short ivory linen chiton belted at the waist and hip, a deep emerald wool chlamys cloak pinned at one shoulder with a gold serpent fibula, a quiver strap across her chest, gold snake armlets, laced leather hunting boots to the calf; linen, wool, gold and leather",
+      "exposure": "the chiton pinned loosely into a deep neckline with natural cleavage, bare shoulders and arms, the short skirt over bare thighs above the boots"
+     },
+     "hair_note": "bound at the brow with a thin gold fillet"
     },
     "fantasy": {
      "role": "a gorgon battle-sorceress of a high-fantasy realm",
-     "hair": "swept back behind a serpent diadem",
      "held": "her mirror shield borne on one forearm at her side, its bright face catching the sky",
-     "costume": "a gorgon sorceress's battle regalia in a bold high-fantasy game style — sculpted gold pauldrons coiled with serpent reliefs, an emerald-enamelled breastplate with fine gold filigree, a long layered cape of deep green and bronze falling behind her, armoured tassets of overlapping scale-shaped plates, tall plated greaves, slim snake-coil bracers.",
+     "costume": "emerald enamel and burnished gold with serpent reliefs coiling over the shoulders, scale-shaped plates at the waist, slim snake-coil bracers",
      "colours": "deep emerald and burnished gold, bronze, ivory cloth, with cool green magic light.",
-     "exposure": "a sculpted plate bodice with a deep plunging neckline showing natural cleavage, bare shoulders beneath the raised pauldrons, a bare midriff between bodice and belt, high-cut scaled tassets over bare upper thighs.",
      "scene": "a ruined sky-temple of a high-fantasy realm on a cliff above a stormy sea: broken colossal columns wrapped in ivy, a huge carved stone serpent coiled around the grand stair, green rune-fire burning in bronze braziers.",
      "light": "bright sun breaking through storm clouds, with cool green rune-light from the braziers catching the gold filigree and the mirror face of her shield.",
      "materials": "hard specular glints on enamelled plate, a flawless mirror shine on polished silver, a soft sheen on layered cloth, the glow of flowing magic, and rough, weathered stone",
      "frame": "the whole shield fully inside the frame",
      "head": "a gilded serpent diadem whose band rises into five slim golden snakes arching over her brow, tiny emeralds set as their eyes",
      "worn": "her hair is woven into many long, slim braids bound with coiled gold snake cuffs, each ending in a small gold snake-head clasp, falling over her shoulders like a crown of serpents",
-     "weapon": "a great round mirror shield of polished silver-steel rimmed in gold, a stylised relief of coiling snake-hair circling its bright, flawless centre"
+     "weapon": "a great round mirror shield of polished silver-steel rimmed in gold, a stylised relief of coiling snake-hair circling its bright, flawless centre",
+     "look": {
+      "sil": "duelist",
+      "hair": "pixie",
+      "bangs": "centre"
+     },
+     "alt": {
+      "sil": "queen_armour",
+      "hair": "chignon",
+      "bangs": "side"
+     }
     },
     "steampunk": {
      "role": "a gorgon artificer of a steam-powered age",
-     "hair": "pinned up high with brass hairpins, heavy waves spilling down her back",
      "held": "her mirror shield strapped on one forearm at her side, the other hand resting on her hip",
-     "costume": "an artificer's work outfit — an emerald leather underbust corset over a short off-shoulder linen blouse, a high-waisted leather skirt cut short at the front and long at the back, a tool belt with brass spanners and small lenses, leather gauntlets on her forearms, tall laced boots with brass buckles.",
+     "costume": "deep green leather and cream linen with brass buckles, a tool belt of brass spanners and small lenses, leather gauntlets on her forearms",
      "colours": "deep green leather, brass and copper, cream linen, with soot-grey shadows.",
-     "exposure": "the blouse falling off her shoulders into a deep neckline with natural cleavage above the corset, bare shoulders and arms, the short front of the skirt over bare upper thighs above the boots.",
      "scene": "a brass optics workshop of the steam age: great polished lenses and mirrors on iron stands, a vaulted iron-and-glass roof, steam pipes along the brick walls, a lighthouse lamp under assembly.",
      "light": "bright sunlight through the glass roof, split and scattered by the great lenses, drifting steam softening the shafts, warm glints on brass.",
      "frame": "the whole shield fully inside the frame",
      "head": "a brass-and-leather headband from which five slim jointed snakes of riveted copper arch over her brow, tiny green glass eyes in their heads",
      "worn": "a fitted brass gorget around her collarbones with slim copper tubes coiling over her shoulders like snakes, thin wisps of steam venting from their small snake-head valves — equipment strapped to her, not part of her body",
-     "weapon": "a round shield of mirror-polished steel rimmed in riveted brass, a ring of small copper snake reliefs around its bright face and a limelight lens at its centre that can throw a blinding white flash"
+     "weapon": "a round shield of mirror-polished steel rimmed in riveted brass, a ring of small copper snake reliefs around its bright face and a limelight lens at its centre that can throw a blinding white flash",
+     "look": {
+      "sil": "duster",
+      "hair": "high_pony",
+      "bangs": "back"
+     },
+     "alt": {
+      "sil": "bustle_gown",
+      "hair": "wolf_cut",
+      "bangs": "curtain"
+     }
     },
     "cyberpunk": {
      "role": "a gorgon fixer of a neon megacity",
-     "hair": "one side shaved short and the waves swept over the other shoulder",
      "held": "her arm lowered at her side, the hard-light shield hovering beside her forearm",
-     "costume": "glossy techwear — a cropped black vinyl jacket with a high collar, a fitted halter top of iridescent green synthetic, a wrap mini skirt of matte black synthetic with a glowing green seam, a slim chain belt, a shield-emitter gauntlet on one forearm, thigh-high technical boots.",
+     "costume": "glossy black vinyl and iridescent green synthetic with a glowing green seam, a slim chain belt, a shield-emitter cuff on one forearm",
      "colours": "black and gunmetal, acid green and emerald light, with small accents of violet.",
-     "exposure": "a halter top with a deep neckline showing natural cleavage, bare shoulders under the cropped jacket, a bare midriff, a short wrap skirt over bare upper thighs above the boots.",
      "scene": "a rain-slick rooftop helipad of a neon megacity at night: giant holographic billboards without readable text towering on the next buildings, air-traffic lights streaking between the towers, steam rising from vents.",
      "light": "green and violet neon from the billboards, wet ground mirroring colour, the shield casting a cool green glow across her skin.",
      "top": "top of her head and the cable snakes",
      "frame": "the whole shield fully inside the frame",
      "head": "a sleek black visor-band across her brow with a crown of slim jointed cable snakes rising from it, their tiny eyes glowing green",
      "worn": "a cluster of slim glowing fibre-optic locks clipped among her waves, each ending in a tiny snake-head light",
-     "weapon": "a round hard-light shield projected from her gauntlet emitter — a disc of mirror-bright green-silver light with a rippling snake-hair pattern circling its rim and a blinding white flare at its centre"
+     "weapon": "a round hard-light shield projected from her gauntlet emitter — a disc of mirror-bright green-silver light with a rippling snake-hair pattern circling its rim and a blinding white flare at its centre",
+     "look": {
+      "sil": "long_coat",
+      "hair": "side_braid",
+      "bangs": "side"
+     },
+     "alt": {
+      "sil": "tactical",
+      "hair": "low_pony",
+      "bangs": "curtain"
+     }
     },
     "mecha": {
      "role": "a gorgon-class armoured pilot-frame",
-     "hair": "gathered high at the back of her armoured crown, heavy waves falling down her back",
      "held": "her reflector shield braced on one forearm at her side, its rim held low",
-     "costume": "one layer of thin, close-fitting hard armour — a chest plate, a segmented waist of overlapping scale-shaped plates, coiled shoulder guards, gauntlets, thigh plates, knee guards and armoured boots, with exposed actuator joints at elbows and knees; the fitted undersuit shows only in narrow gaps.",
+     "costume": "gunmetal and emerald enamelled plates overlapping like scales, coiled serpent shapes on the shoulder pieces, small green sensor lights",
      "colours": "gunmetal and emerald armour, silver trim, black undersuit, with small green sensor lights.",
-     "exposure": "armour and undersuit open by design at a deep neckline window with cleavage, bare shoulders between collar and shoulder guards, and bare upper thighs; everywhere else fully covered.",
      "scene": "the launch deck of an orbital carrier: a long catapult rail with launch lights in a line, gantries overhead, the dark curve of the planet and the stars beyond a vast open bay.",
      "light": "a strong white floodlight from one side revealing each facet of the plates, cool blue planet-light from the open bay, green glints from the sensors.",
      "frame": "the whole shield and the sensor cables fully inside the frame",
      "head": "a slim armoured crown with five segmented snake-shaped sensors arching over her brow, tiny green optic eyes at their tips",
      "worn": "a cluster of slim segmented sensor cables flows from the back of her crown and over her shoulders like living snakes — armour parts, not part of her body",
-     "weapon": "a large round reflector shield of mirror-polished silver ceramic, a stylised snake-coil relief around a central green lens that can flash a paralysing beam"
+     "weapon": "a large round reflector shield of mirror-polished silver ceramic, a stylised snake-coil relief around a central green lens that can flash a paralysing beam",
+     "look": {
+      "sil": "heavy_frame",
+      "hair": "back_braid",
+      "bangs": "blunt"
+     },
+     "alt": {
+      "sil": "armour_coat",
+      "hair": "lob",
+      "bangs": "back"
+     }
     },
     "solarpunk": {
      "role": "a solar-optics engineer of a bright near-future solarpunk city",
-     "hair": "one side swept back with slim white composite combs",
      "held": "her heliostat shield held at her side on one forearm, its mirror tilted toward the sky",
-     "costume": "near-future solarpunk wear, engineered and cleanly cut — a sculpted halter top of emerald technical knit, a long asymmetric overskirt of photovoltaic fabric with a fine solar-cell grid, open to the hip on one side over fitted shorts of smooth mycelium leather, a slim white composite belt with a bio-resin pod of living moss, a light exoskeleton cuff on one forearm with a soft green status light, white composite sandals strapped up the calf.",
+     "costume": "emerald technical knit and photovoltaic fabric with a fine solar-cell grid, a slim white composite belt with a bio-resin pod of living moss, a light exoskeleton cuff with a soft green status light",
      "colours": "bright white, emerald and sage green, silver mirror glints, with small accents of terracotta.",
-     "exposure": "the halter top cut into a deep neckline with natural cleavage, bare shoulders and back, a bare midriff, the overskirt open at the side over bare upper thighs.",
      "scene": "a solar observatory terrace of a near-future solarpunk city: rings of tracking heliostat mirrors among terraced sky gardens, white towers draped in hanging greenery, a clean canal far below.",
      "light": "bright high sun, flashes reflected from the heliostat mirrors, warm light filtered through leaves dappling her skin.",
      "frame": "the whole shield fully inside the frame",
      "head": "a slim white composite circlet with five fine coiled stems of green bio-resin rising over her brow like small snakes, tiny leaf-buds for heads",
      "worn": "her hair is twisted into several slim coiled locks wound with fine green photovoltaic thread that glints like scales",
-     "weapon": "a round heliostat shield — a disc of bright mirrored solar glass on a white composite frame, fine snake-like tendrils of living vine curling around its rim, focusing sunlight into a dazzling point"
+     "weapon": "a round heliostat shield — a disc of bright mirrored solar glass on a white composite frame, fine snake-like tendrils of living vine curling around its rim, focusing sunlight into a dazzling point",
+     "look": {
+      "sil": "tailored",
+      "hair": "long_loose",
+      "bangs": "wispy"
+     },
+     "alt": {
+      "sil": "halter_skirt",
+      "hair": "bob",
+      "bangs": "centre"
+     }
     }
    }
   },
@@ -423,6 +628,11 @@
    "ko": "세이렌",
    "origin": "그리스·유럽",
    "region": "west",
+   "mood": [
+    "sea",
+    "playful",
+    "flowing"
+   ],
    "second": "",
    "avoid_face": "a fish face or gills",
    "summary": "바닷가 바위에서 노래로 뱃사람을 홀려 배를 난파시킨다는 그리스 신화의 존재. 처음엔 새의 몸을 한 여인으로 그려졌으나, 중세 이후 유럽에서는 바다의 여인으로 전한다.",
@@ -433,15 +643,25 @@
    ],
    "intro": "siren, the sea-singer of Greek myth whose song draws sailors to the rocks",
    "age": "late twenties — a clear adult face.",
-   "face": "a soft heart-shaped face with full cheeks and a small pointed chin, large, round, wide-set pale aquamarine eyes, fully open with the iris clearly visible, long dark lashes, softly rounded brows, a small upturned nose, full lips of soft coral; light, sun-warmed skin with faint freckles across her nose and cheeks.",
+   "eye_color": "pale aquamarine",
+   "lip": "soft coral",
+   "skin": "light, sun-warmed skin",
+   "mark": "long dark lashes and faint freckles across her nose and cheeks",
+   "look": {
+    "face_shape": "oval",
+    "eyes": "phoenix",
+    "brows": "straight_thin",
+    "nose": "snub",
+    "lips": "small_bow",
+    "body": "pear"
+   },
    "build": "soft, rounded shoulders",
-   "hair": "long, loose wavy hair of deep sea-teal fading to pale aqua at the ends",
+   "hair": "wavy sea-teal hair fading to pale aqua at the ends",
    "personality": "warm, playful and dangerously inviting — she enjoys being listened to.",
    "expression": "a soft smile with her lips just parted, as if about to sing",
    "worlds": {
     "lore": {
      "role": "as she appears in the Greek tales of the singing rocks",
-     "hair": "sea-tangled and threaded with tiny shells and a strand of pearls",
      "held": "her conch lyre resting in the crook of one arm, the fingers of her other hand on its strings",
      "costume": "an ancient Greek sea-priestess's dress — a sleeveless chiton of soft sea-blue linen pinned at the shoulders with gold shell brooches, a girdle of braided gold cord crossed beneath the bust and tied at the hips, a short white wool himation knotted at one hip, gold spiral bangles, a fine pearl necklace, bare feet; linen, wool, gold, pearl and shell.",
      "colours": "sea blue and foam white, gold, with pearl and pale coral accents.",
@@ -457,77 +677,130 @@
      "sharp": "her eyes, her hands and the fine ribs of her fins",
      "constraint": "Ancient Greek clothing, architecture and materials only.",
      "avoid": "a fish tail or mermaid tail instead of legs, bird wings or feathers, gills or a fish face, extra fins, webbed fingers",
-     "anatomy": "the fin ears, pearly scales and small wrist and ankle fins are the only additions — she stands on two human legs and bare feet"
+     "anatomy": "the fin ears, pearly scales and small wrist and ankle fins are the only additions — she stands on two human legs and bare feet",
+     "look": {
+      "sil": "two_piece",
+      "hair": "back_braid",
+      "bangs": "curtain"
+     },
+     "alt": {
+      "hair": "hime",
+      "bangs": "blunt",
+      "sil": "sash_robe",
+      "costume": "an ancient Greek shore robe — a long wrapped himation of soft sea-green linen cinched at the waist by a wide sash of gold-embroidered blue wool, gold shell clasps at the shoulders, gold spiral bangles, a fine pearl necklace, bare feet; linen, wool, gold, pearl and shell",
+      "exposure": "the wrapped robe crossed low into a deep neckline with natural cleavage and bare shoulders, the skirt split for walking up to the hip so the pearly scales at her hip show at the opening"
+     },
+     "hair_note": "threaded with tiny shells and a strand of pearls"
     },
     "fantasy": {
      "role": "a tide-singing bard-knight of a high-fantasy realm",
-     "hair": "flowing free, half gathered behind a crown of mother-of-pearl",
      "held": "her conch harp held against her hip in one hand, the other hand resting on its strings",
-     "costume": "a tide-bard's battle regalia in a bold high-fantasy game style — sculpted pearl-white pauldrons shaped like scallop shells, a breastplate of aquamarine enamel with gold wave filigree, layered capes of sea-green silk falling behind her, armoured tassets edged with small pearls, tall plated greaves with fin-shaped flares.",
+     "costume": "pearl-white and aquamarine enamel with gold wave filigree, scallop-shell shapes on the shoulder pieces, small pearls edging every hem, sea-green silk",
      "colours": "pearl white and aquamarine, gold, sea-green cloth, with soft turquoise magic light.",
-     "exposure": "a sculpted shell bodice with a deep neckline showing natural cleavage, bare shoulders, a bare midriff between bodice and belt, high-cut armoured tassets over bare upper thighs.",
      "scene": "a sea-palace of a high-fantasy realm risen above the waves: coral-encrusted white arches, a great curving staircase descending into turquoise water, waterfalls spilling from the terraces, floating bubbles of rune-light.",
      "light": "bright daylight, with rippling turquoise light reflected from the water dancing over the armour and her skin.",
      "frame": "the trailing ribbons and the whole harp fully inside the frame",
      "head": "a mother-of-pearl crown with two sweeping fin-shaped crests rising above her ears, small pearls along their ribs",
      "worn": "long ribbons of sea-blue mana-silk trail from the cuffs at her wrists and ankles like flowing fins, glowing faintly where they ripple",
-     "weapon": "a great conch harp — a spiral seashell of pearl and coral as long as her forearm, a gold frame rising from its mouth strung with glowing strings of water-light"
+     "weapon": "a great conch harp — a spiral seashell of pearl and coral as long as her forearm, a gold frame rising from its mouth strung with glowing strings of water-light",
+     "look": {
+      "sil": "blade_dancer",
+      "hair": "half_up",
+      "bangs": "wispy"
+     },
+     "alt": {
+      "sil": "priestess",
+      "hair": "lob",
+      "bangs": "curtain"
+     }
     },
     "steampunk": {
      "role": "a deep-sea diver and songstress of a steam-powered age",
-     "hair": "pinned up loosely with brass combs, waves falling to her waist",
      "held": "her brass conch harp held against her hip in one hand",
-     "costume": "a diver-songstress's outfit — a fitted teal leather corset with brass buckles over a cropped linen blouse with puffed short sleeves, a high-waisted short skirt of oiled canvas with a long bustled back, a brass diving-weight belt, fingerless leather gloves, laced diving boots with copper toe caps.",
+     "costume": "deep teal leather and oiled canvas with brass buckles, a brass diving-weight belt, fingerless leather gloves, copper toe caps",
      "colours": "deep teal and tan leather, brass and copper, cream linen, with small accents of coral red.",
-     "exposure": "the blouse pulled off the shoulders into a deep neckline with natural cleavage above the corset, bare shoulders and arms, the short front of the skirt over bare upper thighs above the boots.",
      "scene": "a steam-age submarine dock: a riveted brass submersible hanging from chains over green harbour water, iron cranes, copper pipes along the stone quay, a lighthouse beyond the open sea doors.",
      "light": "sunlight slanting through the dock's open sea doors, green light rippling up from the water, drifting steam, warm glints on brass.",
      "frame": "the whole harp fully inside the frame",
      "head": "brass diving goggles on her brow with two riveted copper fin-crests sweeping back over her ears",
      "worn": "slim brass-and-leather cuffs strapped at her wrists and ankles, their webbed copper vanes flaring out like a sea creature's fins — equipment strapped to her, not part of her body",
-     "weapon": "a brass conch harp — a large polished spiral conch shell set in a riveted copper frame, taut steel strings, and a small bellows that sends its notes booming through a flared brass horn"
+     "weapon": "a brass conch harp — a large polished spiral conch shell set in a riveted copper frame, taut steel strings, and a small bellows that sends its notes booming through a flared brass horn",
+     "look": {
+      "sil": "diver",
+      "hair": "double_buns",
+      "bangs": "back"
+     },
+     "alt": {
+      "sil": "explorer",
+      "hair": "pixie",
+      "bangs": "wispy"
+     }
     },
     "cyberpunk": {
      "role": "a siren-voiced singer of a neon megacity's underground clubs",
-     "hair": "given a wet-look sheen and streaked with glowing aqua fibre-optic strands",
      "held": "her sonic conch harp held against her hip in one hand, the fingers of the other on its laser strings",
-     "costume": "club techwear — a cropped translucent iridescent rain jacket, a fitted pearl-white halter crop top, a glossy aqua high-waisted mini skirt, a thin harness with small glowing strips, transparent thigh-high boots with glowing soles.",
+     "costume": "translucent iridescent vinyl and glossy aqua synthetic, small glowing strips along the seams, transparent footwear with glowing soles",
      "colours": "pearl white and aqua, iridescent pink, with black accents and deep blue shadows.",
-     "exposure": "a halter crop top with a deep neckline showing natural cleavage, bare shoulders under the open jacket, a bare midriff, a short skirt over bare upper thighs.",
      "scene": "a flooded district of a neon megacity at night: dark canals between towers, a floating club stage with speaker stacks, hanging signs without readable text reflected in the black water.",
      "light": "aqua and magenta neon shimmering on the water, rippling reflections on her skin, the laser strings casting a cool glow.",
      "frame": "the whole harp fully inside the frame",
      "head": "translucent aqua headphones with fin-shaped earcups flaring back over her ears",
      "worn": "a clear holographic choker and matching bands at her wrists and ankles, each projecting thin translucent fins of aqua light",
-     "weapon": "a sonic harp — a spiral conch-shaped body of pearl-white polymer with strings of laser light rising from its mouth, faint rings of visible sound pulsing from it"
+     "weapon": "a sonic harp — a spiral conch-shaped body of pearl-white polymer with strings of laser light rising from its mouth, faint rings of visible sound pulsing from it",
+     "look": {
+      "sil": "hoodie",
+      "hair": "updo",
+      "bangs": "centre"
+     },
+     "alt": {
+      "sil": "idol",
+      "hair": "low_pony",
+      "bangs": "blunt"
+     }
     },
     "mecha": {
      "role": "a sonar-class armoured pilot-frame",
-     "hair": "tied low at the nape, long waves falling down her back",
      "held": "her conch-harp sonic cannon held against her hip in one hand, its mouth pointed at the floor",
-     "costume": "one layer of thin, close-fitting hard armour — a chest plate, segmented plates down to the hips, smooth rounded shoulder guards, gauntlets, thigh plates, knee guards and armoured boots with fin-shaped heels, with exposed actuator joints at elbows and knees; the fitted undersuit shows only in narrow gaps.",
+     "costume": "pearl-white and deep sea-blue enamelled plates, fin-shaped flares at the heels and forearms, small aqua sensor lights",
      "colours": "pearl white and deep sea-blue armour, black undersuit, with small aqua sensor lights.",
-     "exposure": "armour and undersuit open by design at a deep neckline window with cleavage, a bare midriff window, and bare upper thighs; everywhere else fully covered.",
      "scene": "the flooded launch bay of a submarine carrier: a lit dock pool, a giant sea-blue finned frame half-submerged beside her, cranes overhead, water-light rippling on the steel walls.",
      "light": "cold white work lights from above, turquoise light rippling up from the dock pool across the armour plates.",
      "frame": "the whole sonic cannon fully inside the frame",
      "head": "a slim armoured headpiece with two swept fin-shaped sonar crests over her ears",
      "worn": "small translucent aqua stabiliser fins mounted on her wrist and ankle armour, flaring outward — armour parts, not part of her body",
-     "weapon": "a sonic cannon built like a conch harp — a spiral shell-shaped emitter of white ceramic plating with a row of glowing aqua resonance strings across its mouth"
+     "weapon": "a sonic cannon built like a conch harp — a spiral shell-shaped emitter of white ceramic plating with a row of glowing aqua resonance strings across its mouth",
+     "look": {
+      "sil": "pilot_suit",
+      "hair": "bob",
+      "bangs": "side"
+     },
+     "alt": {
+      "sil": "aerial",
+      "hair": "side_braid",
+      "bangs": "centre"
+     }
     },
     "solarpunk": {
      "role": "a marine bio-engineer of a bright near-future solarpunk seaside city",
-     "hair": "clipped back on one side with a small pearl clip",
      "held": "her conch harp held against her hip in one hand",
-     "costume": "near-future solarpunk wear, engineered and cleanly cut — a structured halter crop top of pearl-white photovoltaic fabric with a fine solar-cell grid, a long sea-blue technical-knit wrap skirt open at the front over fitted shorts of smooth mycelium leather, a slim harness with a translucent bio-resin pod of living seagrass, white composite sandals strapped up the calf.",
+     "costume": "pearl-white photovoltaic fabric with a fine solar-cell grid and sea-blue technical knit, a slim harness with a bio-resin pod of living seagrass",
      "colours": "bright white and sea blue, sand beige, with small accents of coral and silver.",
-     "exposure": "the halter crop top cut into a deep neckline with natural cleavage, bare shoulders, a bare midriff, the wrap skirt open over bare upper thighs.",
      "scene": "a bright solarpunk seaside city of the near future: white terraced towers covered in gardens stepping down to a clear turquoise lagoon, floating solar-glass pavilions, tidal turbines and kelp farms, a sleek electric ferry at the pier.",
      "light": "clear morning sun on the sea, glittering reflections from the water and the solar glass dappling her skin.",
      "frame": "the whole harp fully inside the frame",
      "head": "a slim white composite headset with two fin-shaped antennae of translucent aqua bio-resin sweeping back over her ears",
      "worn": "slim white composite cuffs at her wrists and ankles with small translucent aqua bio-resin fins that catch the light like water — equipment, not part of her body",
-     "weapon": "a conch harp of pearl-white bio-resin grown in a spiral shell shape, a thin solar-glass frame strung with fine glowing strings, a tiny tidal turbine in its base"
+     "weapon": "a conch harp of pearl-white bio-resin grown in a spiral shell shape, a thin solar-glass frame strung with fine glowing strings, a tiny tidal turbine in its base",
+     "look": {
+      "sil": "light_gown",
+      "hair": "twin_tails",
+      "bangs": "side"
+     },
+     "alt": {
+      "sil": "harness_two",
+      "hair": "lob",
+      "bangs": "back"
+     }
     }
    }
   },
@@ -536,6 +809,11 @@
    "ko": "청룡",
    "origin": "중국",
    "region": "east",
+   "mood": [
+    "regal",
+    "noble",
+    "flowing"
+   ],
    "second": "dragon",
    "avoid_face": "a dragon snout or reptile eyes",
    "summary": "동쪽을 지키는 사신(四神)의 하나인 푸른 용. 봄과 나무를 맡으며, 구름과 비를 부르고 여의주를 품는다고 전한다.",
@@ -546,15 +824,24 @@
    ],
    "intro": "qinglong, the Azure Dragon of the East in Chinese myth",
    "age": "late twenties — a clear adult face.",
-   "face": "a long, slender face with a narrow jaw and a softly pointed chin, long narrow cool silver-grey eyes with a level, elegant line, fully open with the iris clearly visible, fine straight dark brows, a slender straight nose, thin composed lips with a cool rose tint; porcelain-fair skin.",
+   "eye_color": "cool silver-grey",
+   "lip": "cool rose",
+   "skin": "porcelain-fair skin",
+   "look": {
+    "face_shape": "soft_square",
+    "eyes": "monolid",
+    "brows": "feathered",
+    "nose": "petite_straight",
+    "lips": "soft_medium",
+    "body": "statuesque"
+   },
    "build": "a tall, upright carriage",
-   "hair": "very long, straight blue-black hair falling past her hips, with a faint azure sheen",
+   "hair": "straight blue-black hair with a faint azure sheen",
    "personality": "serene, dignified and quietly commanding — a guardian who has watched over the east for a thousand years.",
    "expression": "a calm, steady gaze with closed lips and the faintest lift at one corner",
    "worlds": {
     "lore": {
      "role": "as the guardian of the east in the classical myths of China",
-     "hair": "partly gathered into a high knot held with jade hairpins, the rest falling straight down her back",
      "held": "the wish-granting pearl glowing softly in her open palm at chest height",
      "costume": "Tang-dynasty court dress — a high-waisted azure silk ruqun skirt tied above the bust with a long silver sash, a short open jacket of white silk with wide sleeves embroidered with cloud and wave patterns, a long pale-blue silk pibo shawl draped over her arms, jade pendants at her waist, embroidered cloud-toe shoes; silk, jade and silver.",
      "colours": "azure and deep blue, white, silver, with small accents of jade green and plum.",
@@ -570,77 +857,130 @@
      "sharp": "her eyes, her hands, the tips of her horns and the pearl",
      "constraint": "Classical Chinese clothing, architecture and materials only.",
      "avoid": "a dragon snout or reptile eyes, wings, claws instead of hands, extra or merged tails, a tail growing from anywhere but her lower back, a whole dragon beside her",
-     "anatomy": "the horns, the cheek and forearm scales and the tail are the only extra parts"
+     "anatomy": "the horns, the cheek and forearm scales and the tail are the only extra parts",
+     "look": {
+      "sil": "layered_robe",
+      "hair": "low_pony",
+      "bangs": "side"
+     },
+     "alt": {
+      "sil": "cape_gown",
+      "hair": "half_up",
+      "bangs": "wispy",
+      "costume": "Tang-dynasty court dress with a shoulder cape — a long azure silk ruqun gown tied high above the bust with a silver sash, a heavy white brocade cape embroidered with silver clouds and waves falling to her calves, jade pendants at her waist, cloud-toe shoes; silk, brocade, jade and silver",
+      "exposure": "the gown tied high into a deep neckline with natural cleavage, the cape resting low on her upper arms to bare her shoulders, the skirt parted by a high front slit to the thigh"
+     },
+     "hair_note": "held with jade hairpins"
     },
     "fantasy": {
      "role": "a dragon-sworn guardian general of a high-fantasy realm",
-     "hair": "gathered at the crown with silver pins",
      "held": "her dragon glaive held upright in one hand beside her, its butt resting on the ground",
-     "costume": "a dragon guardian's battle regalia in a bold high-fantasy game style — sculpted azure pauldrons shaped like dragon heads with silver manes, a lacquered breastplate of overlapping scale plates with silver cloud filigree, layered capes of white and deep blue falling behind her, armoured tassets, tall plated greaves.",
+     "costume": "azure lacquer and silver with dragon-head shapes and silver manes on the shoulder pieces, overlapping scale plates, cloud filigree, white and deep blue silk",
      "colours": "azure and deep sapphire, silver, white cloth, with jade-green magic light.",
-     "exposure": "a sculpted plate bodice with a deep neckline showing natural cleavage, a bare midriff between bodice and belt, high-cut armoured tassets over bare upper thighs.",
      "scene": "a floating mountain monastery of a high-fantasy realm: tiered pagoda roofs on islands of rock above the clouds, long chain bridges, waterfalls pouring off the edges into the sky, glowing lanterns of rune-light.",
      "light": "bright high daylight, with a cool jade-blue glow from the pearl catching the silver filigree and the scaled sash.",
      "frame": "the whole glaive and the trailing sash fully inside the frame",
      "head": "a jade-and-silver crown rising into two branching antler-shaped crests swept back over her hair",
      "worn": "a long sash of azure mana-silk patterned with fine scales winds from her shoulders around her waist and trails behind her like a dragon's body, a silver fringe like a mane along its edge",
-     "weapon": "a long azure-steel crescent glaive whose blade rises from a coiled silver dragon guard clutching the glowing wish-granting pearl"
+     "weapon": "a long azure-steel crescent glaive whose blade rises from a coiled silver dragon guard clutching the glowing wish-granting pearl",
+     "look": {
+      "sil": "archmage",
+      "hair": "long_loose",
+      "bangs": "blunt"
+     },
+     "alt": {
+      "sil": "ranger",
+      "hair": "double_buns",
+      "bangs": "back"
+     }
     },
     "steampunk": {
      "role": "a storm-engineer of a steam-powered harbour city of the east",
-     "hair": "braided into one long rope down her back with brass rings, a pair of tinted goggles pushed up into her hair",
      "held": "her pearl gauntlet raised slightly at her side, its claws open around the glowing sphere",
-     "costume": "a storm-engineer's outfit — a cropped mandarin-collared jacket of deep blue oiled silk with brass frog buttons, a fitted leather bustier, a short wrap skirt of tan leather, a tool belt with brass spanners, tall laced boots.",
+     "costume": "deep blue oiled silk with brass frog buttons and a mandarin collar line, tan leather, a tool belt with brass spanners",
      "colours": "deep azure, tan leather, brass and copper, with soot-grey and small accents of jade.",
-     "exposure": "the jacket open and cropped short over a leather bustier cut into a deep neckline with natural cleavage, a bare midriff, the short wrap skirt over bare upper thighs above the boots.",
      "scene": "a steam-age eastern harbour: a towering brass weather station with spinning cup-vanes on a stone pier, paddle-steamers and junks with battened sails at anchor, iron cranes, storm clouds gathering over the sea.",
      "light": "a break of sunlight under dark storm clouds, steam drifting in the wind, warm glints on brass and the cool blue glow of the pearl.",
      "frame": "the coiling hose fully inside the frame",
      "head": "her goggles' leather strap carries two branching antler-shaped vanes of riveted brass and copper swept back over her head",
      "worn": "a long segmented hose of azure-enamelled copper bands coils from a small boiler at her back around her waist and trails behind her like a dragon's body — equipment strapped to her, not part of her body",
-     "weapon": "a brass gauntlet on her right forearm whose copper dragon claws close around her pearl — a sphere of glowing blue glass with a tiny storm swirling inside, steam pipes feeding its cuff"
+     "weapon": "a brass gauntlet on her right forearm whose copper dragon claws close around her pearl — a sphere of glowing blue glass with a tiny storm swirling inside, steam pipes feeding its cuff",
+     "look": {
+      "sil": "bustle_gown",
+      "hair": "updo",
+      "bangs": "centre"
+     },
+     "alt": {
+      "sil": "gauntlets",
+      "hair": "twin_tails",
+      "bangs": "curtain"
+     }
     },
     "cyberpunk": {
      "role": "a dragon-crest bodyguard of a neon megacity's night market",
-     "hair": "sleek, tied low with a glowing azure ring",
      "held": "one hand lifted open at her side, the pearl drone hovering just above her palm",
-     "costume": "sleek techwear — a cropped azure satin bomber jacket with a high mandarin collar, a fitted black halter top, a glossy midnight-blue qipao-cut wrap skirt, a utility belt with small glowing strips, thigh-high black technical boots.",
+     "costume": "azure satin and black technical fabric with a high mandarin collar line, qipao-like side seams, small glowing azure strips",
      "colours": "black and midnight blue, chrome, with azure and jade-green light.",
-     "exposure": "a halter top with a deep keyhole neckline showing natural cleavage, a bare midriff, the qipao-cut skirt split to the hip over bare upper thighs.",
      "scene": "a crowded night market beneath an elevated highway of a neon megacity: stacked food stalls, lantern-shaped neon lights, hanging signs without readable text, steam from cooking pots, wet tiles.",
      "light": "red and azure neon, steam catching the light, the hovering pearl casting a cool blue glow on her face and hands.",
      "frame": "the trailing holographic scarf fully inside the frame",
      "head": "a slim chrome hair-band with two branching antler-shaped prongs of translucent azure light rising behind her ears",
      "worn": "a long holographic scarf of azure light winds around her shoulders and waist and trails behind her like a dragon's body, fine scale patterns flickering along it",
-     "weapon": "a pearl drone — a glowing azure sphere hovering over her open hand, trailing a ribbon of holographic light shaped like a dragon's body"
+     "weapon": "a pearl drone — a glowing azure sphere hovering over her open hand, trailing a ribbon of holographic light shaped like a dragon's body",
+     "look": {
+      "sil": "corp_suit",
+      "hair": "chignon",
+      "bangs": "centre"
+     },
+     "alt": {
+      "sil": "racer",
+      "hair": "high_pony",
+      "bangs": "blunt"
+     }
     },
     "mecha": {
      "role": "an azure dragon-type armoured pilot-frame",
-     "hair": "tied high at the back of her armoured crown, falling straight down her back",
      "held": "her beam spear held upright in one hand beside her, its lower blade just above the floor",
-     "costume": "one layer of thin, close-fitting hard armour — a chest plate, segmented plates down to the hips, swept scale-layered shoulder guards, gauntlets, thigh plates, knee guards and armoured boots, with exposed actuator joints at elbows and knees; the fitted undersuit shows only in narrow gaps.",
+     "costume": "azure and white enamelled plates layered like scales, silver trim, small jade-green sensor lights",
      "colours": "azure and white armour, silver trim, black undersuit, with small jade-green sensor lights.",
-     "exposure": "armour and undersuit open by design at a deep neckline window with cleavage, and bare upper thighs; everywhere else fully covered.",
      "scene": "a mountainside launch catapult at dawn: a long steel rail running out of a hangar mouth cut into the cliff, signal lights along it, a sea of clouds below, a giant azure dragon-headed frame being readied behind her.",
      "light": "cool dawn light from the open launch mouth, warm hangar light from behind, sharp highlights on every plate edge.",
      "frame": "the whole spear and the tail-stabiliser fully inside the frame",
      "head": "a slim armoured crown with two swept antler-shaped sensor horns of azure ceramic",
      "worn": "a long segmented stabiliser of azure plates mounted on the back of her hip armour, curving down behind her to the floor like a dragon's tail — armour parts, not part of her body",
-     "weapon": "a long twin-bladed beam spear with a glowing azure pearl reactor at the centre of its shaft, cradled in a coiled dragon-claw mount"
+     "weapon": "a long twin-bladed beam spear with a glowing azure pearl reactor at the centre of its shaft, cradled in a coiled dragon-claw mount",
+     "look": {
+      "sil": "knight_frame",
+      "hair": "side_swept",
+      "bangs": "wispy"
+     },
+     "alt": {
+      "sil": "lamellar",
+      "hair": "side_braid",
+      "bangs": "centre"
+     }
     },
     "solarpunk": {
      "role": "a rain-and-forest engineer of a bright near-future solarpunk city",
-     "hair": "held at the crown with a slim bamboo-composite hairpin",
      "held": "her rain staff held upright in one hand beside her",
-     "costume": "near-future solarpunk wear, engineered and cleanly cut — a high-collared sleeveless qipao-cut top of azure technical knit with a keyhole front, a structured waist cincher of smooth mycelium leather, a long side-split wrap skirt of pale photovoltaic fabric over fitted shorts, a slim bio-resin wrist band with a soft green status light, white composite sandal-boots.",
+     "costume": "azure technical knit and pale photovoltaic fabric, a mandarin-collar line, a structured waist cincher of mycelium leather, a slim bio-resin wrist band with a soft green status light",
      "colours": "azure and jade green, bright white, with small accents of silver.",
-     "exposure": "the keyhole front cut into a deep neckline with natural cleavage, bare shoulders and arms, the wrap skirt split high at the side over bare upper thighs.",
      "scene": "a terraced vertical-forest city of the near future in a spring shower: sky-garden terraces stepping down white towers, solar-glass rain canopies channelling water into clean canals, a light-rail bridge through blossoming trees.",
      "light": "bright sun breaking through a light spring shower, a faint rainbow, fresh droplets sparkling on leaves and solar glass, clean soft light on her skin.",
      "frame": "the flowing scarf fully inside the frame",
      "head": "a slim white composite circlet with two branching antler-shaped stems of translucent jade bio-resin rising behind her ears, tiny new leaves at their tips",
      "worn": "a long flowing scarf of azure photovoltaic silk winds around her arms and trails behind her like a dragon's body, its fine solar-cell grid glinting like scales",
-     "weapon": "a slim staff of grown bamboo composite crowned with her pearl — a sphere of clear solar glass holding swirling water and light, a fine mist of rain drifting from it"
+     "weapon": "a slim staff of grown bamboo composite crowned with her pearl — a sphere of clear solar glass holding swirling water and light, a fine mist of rain drifting from it",
+     "look": {
+      "sil": "overcoat",
+      "hair": "back_braid",
+      "bangs": "curtain"
+     },
+     "alt": {
+      "sil": "dive_suit",
+      "hair": "half_up",
+      "bangs": "wispy"
+     }
     }
    }
   },
@@ -649,6 +989,11 @@
    "ko": "피닉스",
    "origin": "이집트·서양",
    "region": "west",
+   "mood": [
+    "bold",
+    "regal",
+    "playful"
+   ],
    "second": "bird",
    "avoid_face": "a bird beak or bird face",
    "summary": "이집트 헬리오폴리스의 태양 신전과 이어지는 불새. 수백 년을 산 뒤 스스로 불타고, 그 재에서 다시 태어난다고 전한다.",
@@ -659,15 +1004,25 @@
    ],
    "intro": "phoenix, the sacred firebird of Heliopolis that is reborn from its own ashes",
    "age": "around thirty — a clear adult face.",
-   "face": "a round, soft face with full cheeks and a gently rounded chin, large bright garnet-red eyes, fully open with the iris clearly visible, framed by thick dark lashes, bold dark brows, a small softly rounded nose, full lips of soft warm pink; warm deep-brown skin.",
+   "eye_color": "bright garnet-red",
+   "lip": "soft warm pink",
+   "skin": "warm deep-brown skin",
+   "mark": "thick dark lashes",
+   "look": {
+    "face_shape": "heart",
+    "eyes": "cat",
+    "brows": "lifted",
+    "nose": "pointed",
+    "lips": "soft_full",
+    "body": "hourglass"
+   },
    "build": "relaxed, open shoulders",
-   "hair": "thick, voluminous crimson-red hair in loose, airy curls to her mid-back, deepening to near-black at the roots",
+   "hair": "thick crimson-red hair in loose, airy curls, deepening to near-black at the roots",
    "personality": "radiant, bold and warm-hearted — she has burned and risen many times and fears nothing.",
    "expression": "a bright, confident open smile",
    "worlds": {
     "lore": {
      "role": "as the sacred firebird of the sun temple of Heliopolis",
-     "hair": "crowned with a thin gold band, the curls loose around her shoulders",
      "held": "one hand lifted at her side, holding a single glowing flame feather between her fingers",
      "costume": "an ancient Egyptian temple dress — a fitted sheath of fine pleated white linen on two narrow straps, a wide beaded broad collar of gold, carnelian and lapis over her shoulders, a gold girdle with a long red sash hanging at the front, gold armlets and wrist cuffs, gold sandals; linen, gold, carnelian, lapis and faience.",
      "colours": "white linen, gold, crimson and flame orange, with small accents of lapis blue and turquoise.",
@@ -683,77 +1038,130 @@
      "sharp": "her eyes, her hands and the flame-edged tips of her feathers",
      "constraint": "Ancient Egyptian clothing, architecture and materials only.",
      "avoid": "a bird beak or bird face, bird legs or talons instead of feet, feathers growing from her arms or face, more than two wings, wings growing from anywhere but her back",
-     "anatomy": "the wings and tail plumes are the only extra parts"
+     "anatomy": "the wings and tail plumes are the only extra parts",
+     "look": {
+      "sil": "column",
+      "hair": "chignon",
+      "bangs": "wispy"
+     },
+     "alt": {
+      "sil": "draped",
+      "hair": "double_buns",
+      "bangs": "side",
+      "costume": "a New Kingdom Egyptian festival dress — a robe of finely pleated white linen draped around her body and knotted beneath the bust, a long red-and-gold sash, a broad collar of gold and carnelian, gold armlets, gold sandals; linen, gold and carnelian",
+      "exposure": "the draped robe knotted low into a deep neckline with natural cleavage, bare shoulders and arms, the folds opening at the front over bare legs to the thigh"
+     },
+     "hair_note": "crowned with a thin gold band"
     },
     "fantasy": {
      "role": "a flame-winged battle-priestess of a high-fantasy realm",
-     "hair": "swept back from her face by a feathered crown",
      "held": "her flame-feather war-fan held open and lowered at her side in one hand",
-     "costume": "a sun-priestess's battle regalia in a bold high-fantasy game style — sculpted gold pauldrons shaped like folded wings, a crimson-enamelled breastplate with gold sunburst filigree, layered capes of scarlet and orange falling behind her like tail plumes, armoured tassets of feather-shaped plates, tall plated greaves.",
+     "costume": "crimson enamel and burnished gold with sunburst filigree, folded-wing shapes on the shoulder pieces, feather-shaped plates and scarlet-and-orange silk like tail plumes",
      "colours": "crimson and burnished gold, flame orange, ivory cloth, with warm fire-magic light.",
-     "exposure": "a sculpted plate bodice with a deep neckline showing natural cleavage, bare shoulders, a bare midriff between bodice and belt, high-cut feathered tassets over bare upper thighs.",
      "scene": "a volcanic sun-temple of a high-fantasy realm: a vast stepped pyramid of red stone above a glowing river of lava, golden fire-basins along a long stair, a colossal sculpted firebird spreading its stone wings over the gate.",
      "light": "bright sunlight from above, with warm orange light rising from the lava and her fan, a glowing rim of light along the gold.",
      "frame": "the wing mantles and the layered capes fully inside the frame",
      "head": "a gold crown of upswept flame-feather plumes rising from her brow, a carnelian sunstone at its centre",
      "worn": "a pair of great wing-shaped mantles of overlapping gold and crimson feather-plates mounted on the back of her pauldrons and spread out behind her, their edges glowing with flowing flame magic — armour parts, not part of her body",
-     "weapon": "a great flame-feather war-fan — one huge crimson feather of living fire set on a gold handle, its broad vane edged with flame like a blade"
+     "weapon": "a great flame-feather war-fan — one huge crimson feather of living fire set on a gold handle, its broad vane edged with flame like a blade",
+     "look": {
+      "sil": "queen_armour",
+      "hair": "back_braid",
+      "bangs": "back"
+     },
+     "alt": {
+      "sil": "blade_dancer",
+      "hair": "lob",
+      "bangs": "blunt"
+     }
     },
     "steampunk": {
      "role": "an aviatrix of a steam-powered age",
-     "hair": "tied back loosely with a leather band, curls spilling from under her flying goggles",
      "held": "her flame-feather carbine held low in one hand, pointed at the ground",
-     "costume": "an aviatrix's outfit — a cropped brown leather flight jacket with a fleece collar, a crimson laced corset, high-waisted leather flight shorts with buckled straps, a holster belt, leather gloves, tall laced flying boots.",
+     "costume": "brown leather with a fleece trim, a crimson laced panel, buckled straps, a holster belt and leather gloves",
      "colours": "brown and tan leather, crimson, brass and copper, with small accents of flame orange.",
-     "exposure": "the jacket open over the corset cut low into a deep neckline with natural cleavage, the jacket slipping back off her shoulders, short flight shorts over bare upper thighs above the boots.",
      "scene": "a clifftop glider launch ramp of timber and iron above a red canyon at sunset: hot-air balloons drifting in the distance, a workshop with brass chimneys venting steam, wind socks snapping on iron poles.",
      "light": "warm low sunset from the side, the glider vanes glowing crimson where the light passes through, steam and heat haze.",
      "frame": "the spread glider wings fully inside the frame",
      "head": "brass flying goggles on a leather cap-band with a crest of copper-sheet flame feathers sweeping back over her head",
      "worn": "a pair of folding glider wings of riveted copper ribs and crimson oiled-silk vanes strapped to a harness on her back and spread wide behind her, small burner jets glowing at their roots — equipment strapped to her, not part of her body",
-     "weapon": "a short brass flare carbine whose stock and barrel shroud are forged as one great copper flame feather, a glowing ember chamber at its heart"
+     "weapon": "a short brass flare carbine whose stock and barrel shroud are forged as one great copper flame feather, a glowing ember chamber at its heart",
+     "look": {
+      "sil": "aviator",
+      "hair": "pixie",
+      "bangs": "curtain"
+     },
+     "alt": {
+      "sil": "tailcoat",
+      "hair": "bob",
+      "bangs": "centre"
+     }
     },
     "cyberpunk": {
      "role": "a firebird street racer of a neon megacity",
-     "hair": "worn big and voluminous with an undercut on one side, a few glowing orange fibre strands among the curls",
      "held": "her flame-feather blade held point-down in one hand at her side",
-     "costume": "racing techwear — a cropped glossy black-and-red racing jacket, a fitted orange technical bandeau top, high-waisted black shorts with reflective stripes, a utility harness, knee pads and red high-top racing sneakers.",
+     "costume": "glossy black-and-red synthetic with flame-orange panels and reflective stripes, chrome buckles, red high-top footwear",
      "colours": "black and crimson, flame orange, chrome, with hot magenta light accents.",
-     "exposure": "a bandeau top with a deep neckline showing natural cleavage, bare shoulders, a bare midriff, short shorts over bare upper thighs.",
      "scene": "a neon megacity overpass at night: a low-slung motorbike with glowing red lines parked beside her, highway lanes of light trails below, giant signs without readable text, drifting smoke and heat shimmer.",
      "light": "red and orange neon with magenta accents, the plasma blade and the light-wings throwing warm light on her skin, wet asphalt mirroring colour.",
      "frame": "the spread light-wings fully inside the frame",
      "head": "a sleek racing visor pushed up into her hair with a crest of holographic flame feathers flaring back from it",
      "worn": "two folded wing-shaped light panels on the back of her racing jacket flare open into spread wings of orange-red holographic light",
-     "weapon": "a flame-feather blade — one long curved feather-shaped blade of glowing orange plasma with a black grip, sparks trailing from its edge"
+     "weapon": "a flame-feather blade — one long curved feather-shaped blade of glowing orange plasma with a black grip, sparks trailing from its edge",
+     "look": {
+      "sil": "idol",
+      "hair": "half_up",
+      "bangs": "back"
+     },
+     "alt": {
+      "sil": "vinyl_dress",
+      "hair": "twin_tails",
+      "bangs": "side"
+     }
     },
     "mecha": {
      "role": "a firebird-class armoured pilot-frame",
-     "hair": "tied high at the back of her armoured crown, curls spilling down",
      "held": "her feather bow held lowered in one hand at her side, no arrow drawn",
-     "costume": "one layer of thin, close-fitting hard armour — a chest plate, segmented plates down to the hips, flared feather-edged shoulder guards, gauntlets, thigh plates, knee guards and armoured boots, with exposed actuator joints at elbows and knees; the fitted undersuit shows only in narrow gaps.",
+     "costume": "crimson and gold enamelled plates with feather-edged flares at the shoulders, white trim, small orange sensor lights",
      "colours": "crimson and gold armour, white trim, black undersuit, with small orange sensor lights.",
-     "exposure": "armour and undersuit open by design at a deep neckline window with cleavage, bare shoulders between collar and shoulder guards, and bare upper thighs; everywhere else fully covered.",
      "scene": "the open flight deck of a carrier at sunset: lines of launch lights along the deck, a catapult track and raised blast deflectors, a giant crimson firebird-frame standing ready behind her, the sea burning orange to the horizon.",
      "light": "low sunset from the side lighting every plate edge, warm thruster glow from her back.",
      "frame": "the spread wing-thrusters and the whole bow fully inside the frame",
      "head": "a slim armoured crown with a swept crest of flame-feather sensor fins",
      "worn": "a pair of segmented wing-thrusters of crimson and gold plates mounted on her back armour and spread wide, a warm orange glow at their roots — armour parts, not part of her body",
-     "weapon": "a long bow of white and gold ceramic whose two limbs are shaped like great flame feathers, strung with a line of orange light"
+     "weapon": "a long bow of white and gold ceramic whose two limbs are shaped like great flame feathers, strung with a line of orange light",
+     "look": {
+      "sil": "work_frame",
+      "hair": "high_pony",
+      "bangs": "centre"
+     },
+     "alt": {
+      "sil": "pilot_suit",
+      "hair": "wolf_cut",
+      "bangs": "wispy"
+     }
     },
     "solarpunk": {
      "role": "a solar-energy engineer of a bright near-future solarpunk city",
-     "hair": "the curls held back from her face by a slim white composite band",
      "held": "her feather staff held upright in one hand beside her",
-     "costume": "near-future solarpunk wear, engineered and cleanly cut — a sculpted bandeau top of flame-orange technical knit, a cropped sleeveless vest of white photovoltaic fabric with a fine solar-cell grid, a high-waisted asymmetric short skirt of smooth terracotta mycelium leather, a slim bio-resin belt holding small seed pods, white composite sandals laced to the knee.",
+     "costume": "flame-orange technical knit, white photovoltaic fabric with a fine solar-cell grid and terracotta mycelium leather, a slim bio-resin belt holding small seed pods",
      "colours": "bright white and flame orange, terracotta, warm gold, with small accents of leaf green.",
-     "exposure": "the open vest over a bandeau top cut into a deep neckline with natural cleavage, bare shoulders and arms, a bare midriff, the short skirt over bare upper thighs.",
      "scene": "a desert solarpunk city of the near future: white sculpted towers draped in hanging gardens rising from a green oasis, a vast field of solar mirrors around a glowing solar tower on the horizon, shaded canals lined with palms.",
      "light": "bright golden desert sun, warm reflections from the solar mirrors, dappled palm shade on her skin.",
      "frame": "the feather cape fully inside the frame",
      "head": "a slim white composite band with a crest of flame-shaped feathers of translucent orange solar glass rising at her brow",
      "worn": "a long sun-catching cape of red-orange photovoltaic fabric cut into layered feather shapes, fanning out behind her from her shoulders like a firebird's tail plumes",
-     "weapon": "a slim white composite staff crowned with one great feather of clear orange solar glass that gathers sunlight into a bright flame at its tip"
+     "weapon": "a slim white composite staff crowned with one great feather of clear orange solar glass that gathers sunlight into a bright flame at its tip",
+     "look": {
+      "sil": "harness_two",
+      "hair": "hime",
+      "bangs": "centre"
+     },
+     "alt": {
+      "sil": "tailored",
+      "hair": "side_swept",
+      "bangs": "curtain"
+     }
     }
    }
   },
@@ -762,6 +1170,11 @@
    "ko": "스핑크스",
    "origin": "이집트",
    "region": "africa",
+   "mood": [
+    "regal",
+    "trick",
+    "noble"
+   ],
    "second": "lion",
    "avoid_face": "a lion face or muzzle",
    "summary": "사람의 머리에 사자의 몸을 한 고대 이집트의 수호 짐승. 기자의 대스핑크스처럼 신전과 왕의 무덤 길을 지키며, 그리스 전승에서는 지나는 이에게 수수께끼를 내어 답하지 못하면 삼켰다고 전한다.",
@@ -772,15 +1185,25 @@
    ],
    "intro": "sphinx, the riddling lion-guardian of ancient Egyptian legend",
    "age": "around thirty — a clear adult face.",
-   "face": "a heart-shaped face with softly defined cheekbones and a gently rounded chin, long almond-shaped eyes of deep gold, fully open with the iris clearly visible, thick dark lashes, straight dark brows, a small straight nose, full lips of soft rose-beige; warm bronze-brown skin.",
+   "eye_color": "deep gold",
+   "lip": "soft rose-beige",
+   "skin": "warm bronze-brown skin",
+   "mark": "a fine dark line of kohl at the outer eye corners",
+   "look": {
+    "face_shape": "round",
+    "eyes": "almond",
+    "brows": "high_arch",
+    "nose": "petite_straight",
+    "lips": "thin_bow",
+    "body": "petite_curvy"
+   },
    "build": "a long neck and poised, level shoulders",
-   "hair": "long, heavy, glossy blue-black hair parted in the centre and cut blunt at the waist",
+   "hair": "heavy, glossy black hair with a faint lapis-blue sheen",
    "personality": "patient, regal and quietly amused — she already knows the answer.",
    "expression": "a knowing, closed-lip smile with one brow faintly raised",
    "worlds": {
     "lore": {
      "role": "as she appears guarding the desert temples of ancient Egypt",
-     "hair": "falling straight down her back, the ends threaded with gold tubes and lapis beads",
      "held": "a small sandstone riddle tablet held against her hip in one hand, carved only with abstract spirals and stars, no letters or hieroglyphs",
      "costume": "ancient Egyptian royal dress — a broad wesekh collar of gold, carnelian and lapis beads, a fitted band top of finely pleated white linen edged in gold, a long pleated linen wrap skirt hung from a low gold girdle with a front panel of beaded blue faience, gold cuffs on her upper arms, beaded anklets, gilded leather sandals; linen, gold, faience, carnelian and lapis lazuli.",
      "colours": "bleached white linen, burnished gold, lapis blue and carnelian red, with warm tawny accents.",
@@ -796,79 +1219,132 @@
      "sharp": "her eyes, her hands and the carved glyphs of her tablet",
      "constraint": "Ancient Egyptian clothing, architecture and materials only — abstract spiral and star carvings, never readable letters or hieroglyphs.",
      "avoid": "a lion face or muzzle, a lion body or paws, wings, extra or merged tails, a tail growing from anywhere but her lower back",
-     "anatomy": "the ears and tail are the only extra parts"
+     "anatomy": "the ears and tail are the only extra parts",
+     "look": {
+      "sil": "two_piece",
+      "hair": "side_swept",
+      "bangs": "blunt"
+     },
+     "alt": {
+      "sil": "column",
+      "hair": "high_pony",
+      "bangs": "back",
+      "costume": "an Egyptian royal sheath dress — a fitted column of fine white linen on two wide straps under a beaded net of lapis and blue faience, a broad wesekh collar of gold and carnelian, gold cuffs on her upper arms, gilded leather sandals; linen, gold, faience and lapis lazuli",
+      "exposure": "the straps framing a deep neckline with natural cleavage, bare shoulders and arms, a high side slit up the column to the hip"
+     },
+     "hair_note": "the ends threaded with gold tubes and lapis beads"
     },
     "fantasy": {
      "role": "a riddle-keeper sorceress of a high-fantasy realm",
-     "hair": "worn loose behind a gilded crown, the ends bound in gold rings",
      "held": "her glyph-shield raised on her forearm at her side, its carved face turned toward the viewer",
-     "costume": "a sphinx warden's battle regalia in a bold high-fantasy game style — oversized sculpted gold pauldrons fluted like a flowing mane, a lapis-enamelled breastplate with gilded filigree, layered capes of white and lapis falling behind her, an armoured tasset skirt of overlapping gold plates, tall plated greaves, bracers set with glowing carnelian rune-stones.",
+     "costume": "burnished gold and lapis enamel, mane-like fluting on the shoulder pieces, bleached white cloth, bracers set with glowing carnelian rune-stones",
      "colours": "burnished gold and deep lapis blue, bleached white cloth, with carnelian red and warm sun-gold magic light.",
-     "exposure": "a sculpted plate bodice with a deep plunging neckline showing natural cleavage, bare shoulders between the pauldrons, a bare midriff above the jewelled belt, high-cut armoured tassets over bare upper thighs.",
      "scene": "a vast desert sanctum of a high-fantasy realm: a sunken sandstone amphitheatre ringed by colossal hooded guardian statues, great rings of floating glyphs turning in the air, a golden sea of dunes beyond.",
      "light": "bright desert sun from above, with warm gold light rising from the turning glyphs and catching the filigree and the rim of her shield.",
      "materials": "hard specular glints on gilded plate and lapis enamel, a soft sheen on layered cloth, the glow of flowing magic, and rough, sun-warmed sandstone",
      "frame": "the trailing sash and the whole shield fully inside the frame",
      "head": "a gilded crown with two rounded lion-ear crests and a striped veil of lapis and gold falling behind her shoulders",
      "worn": "a heavy tawny mantle with a dark mane-like fur collar is clasped at her pauldrons, and a long tasselled sash ending in a dark tuft trails behind her like a lion's tail",
-     "weapon": "a glyph-shield — a large round tablet of gold-veined sandstone rimmed in gold, carved with glowing spiral and star glyphs and never letters, casting a disc of warm lapis-and-gold light"
+     "weapon": "a glyph-shield — a large round tablet of gold-veined sandstone rimmed in gold, carved with glowing spiral and star glyphs and never letters, casting a disc of warm lapis-and-gold light",
+     "look": {
+      "sil": "full_plate",
+      "hair": "twin_tails",
+      "bangs": "side"
+     },
+     "alt": {
+      "sil": "archmage",
+      "hair": "low_pony",
+      "bangs": "centre"
+     }
     },
     "steampunk": {
      "role": "a cipher-engineer of a steam-age desert expedition",
-     "hair": "pulled back into a long sleek tail bound in brass rings",
      "held": "her glyph projector held low in one hand, its lens throwing rings of warm light onto the sand beside her",
-     "costume": "a desert expedition engineer's outfit — a cropped khaki canvas jacket with brass buttons and rolled sleeves, a laced tan leather corset, a wide tool belt with brass cipher wheels and gauges, short leather shorts, fingerless gloves, tall laced boots with brass buckles.",
+     "costume": "khaki canvas and tan leather with brass buttons, a wide tool belt with brass cipher wheels and gauges, fingerless gloves",
      "colours": "khaki and tan leather, brass and copper, with deep lapis blue and soot-grey accents.",
-     "exposure": "the corset cut low into a deep neckline with natural cleavage, the cropped jacket slipped off her bare shoulders, a bare midriff, short leather shorts over bare upper thighs above the tall boots.",
      "scene": "the excavation hall of a steam-age archaeological expedition: a half-uncovered colossal sandstone gate with blank carved panels, iron scaffolds and a steam crane, brass pumps, crates and lanterns under a canvas roof.",
      "light": "hot desert sun slanting through gaps in the canvas roof, cut by drifting steam and dust, warm highlights on brass and leather.",
      "frame": "the hanging tail-cord fully inside the frame",
      "head": "smoked-glass goggles pushed up on a leather strap fitted with two rounded lion-ear shells of hammered brass",
      "worn": "a long braided cord of leather and brass links hangs from the back of her belt to her calves like a lion's tail, ending in a dark horsehair tuft — equipment strapped to her, not part of her body",
-     "weapon": "a brass glyph projector built like a heavy magic lantern on a riveted pistol grip — etched glass discs turn inside it and throw rings of spiral and star shapes in amber light, never letters, a small chimney venting steam"
+     "weapon": "a brass glyph projector built like a heavy magic lantern on a riveted pistol grip — etched glass discs turn inside it and throw rings of spiral and star shapes in amber light, never letters, a small chimney venting steam",
+     "look": {
+      "sil": "corset_shorts",
+      "hair": "half_up",
+      "bangs": "wispy"
+     },
+     "alt": {
+      "sil": "officer",
+      "hair": "side_braid",
+      "bangs": "side"
+     }
     },
     "cyberpunk": {
      "role": "a cipher-broker of a neon megacity",
-     "hair": "worn sleek and straight, with thin gold light-fibre strands glowing at the ends",
      "held": "her data-slate held up in one hand at her side, its glowing face toward the viewer",
-     "costume": "sleek techwear — a cropped bomber jacket of glossy black technical fabric, a halter crop top of matte black fabric with a gold zip, a slim utility harness with small glowing gold strips, a high-waisted wrap mini skirt with a long asymmetric panel, thigh straps and high-heeled tech boots.",
+     "costume": "glossy black technical fabric with a gold zip and thin glowing gold strips, a slim harness, high-heeled tech footwear",
      "colours": "black and gunmetal, metallic gold, with lapis blue and hot amber light.",
-     "exposure": "a halter crop top with a deep neckline showing natural cleavage, bare shoulders, a bare midriff, a short wrap skirt over bare upper thighs.",
      "scene": "a neon megacity data bazaar at night: a crowded market beneath an elevated railway, stalls of glowing screens and hanging cables, holographic glyph signs without readable text, rain on the stone steps.",
      "light": "gold and lapis-blue neon from the stalls, wet steps mirroring it, the glyphs of her data-slate casting warm moving light on her face and hands.",
      "top": "top of her head and visor-band",
      "frame": "the swinging tail-cable fully inside the frame",
      "head": "a slim gold visor-band across her brow with two small rounded lion-ear shells of smoked glass",
      "worn": "a thick collar of tawny faux fur on her bomber jacket like a lion's mane, and a long braided cable with a glowing dark tuft swinging from her belt like a lion's tail",
-     "weapon": "a data-slate — a thin black glass tablet the size of a small shield, its surface alive with turning gold spiral and star glyphs, never letters, a blade of hard light folding out from one edge"
+     "weapon": "a data-slate — a thin black glass tablet the size of a small shield, its surface alive with turning gold spiral and star glyphs, never letters, a blade of hard light folding out from one edge",
+     "look": {
+      "sil": "bodysuit",
+      "hair": "double_buns",
+      "bangs": "curtain"
+     },
+     "alt": {
+      "sil": "long_coat",
+      "hair": "long_loose",
+      "bangs": "wispy"
+     }
     },
     "mecha": {
      "role": "a sphinx-pattern guardian pilot-frame",
-     "hair": "tied back in a low, tight tail, with a slim sensor band across her brow",
      "held": "her glyph-shield braced on her forearm at her side, its face turned toward the viewer",
-     "costume": "one layer of thin, close-fitting hard armour — a chest plate, segmented plates down to the hips, broad flared shoulder guards with mane-like fins, gauntlets, thigh plates, knee guards and armoured boots with clawed toe-caps, exposed actuator joints at elbows and knees; the fitted undersuit shows only in narrow gaps.",
+     "costume": "sand-white and gold enamelled plates with mane-like fins at the shoulders, lapis-blue accents, clawed toe-caps, small amber sensor lights",
      "colours": "sand-white and gold armour, lapis-blue accents, black undersuit, with small amber sensor lights.",
-     "exposure": "armour and undersuit open by design at a deep neckline window with cleavage, bare shoulders, and bare upper thighs; everywhere else fully covered.",
      "scene": "a desert launch deck: a vast launch platform cut into sandstone cliffs, heat haze shimmering over the rails, a giant sand-white guardian frame kneeling in its gantry behind her.",
      "light": "hard desert sunlight from the side revealing each facet of the armour, warm bounce light from the sand, amber glow from the glyphs of her shield.",
      "frame": "the whole stabiliser tail fully inside the frame",
      "head": "a slim armoured headpiece with two rounded lion-ear sensor housings and a striped, veil-shaped neck guard in gold and lapis",
      "worn": "a long segmented stabiliser tail of gold armour links is mounted on the back of her hip armour, curving behind her to her calves and ending in a dark weighted tip — an armour part, not part of her body",
-     "weapon": "a heavy glyph-shield — a large rounded slab of white ceramic and gold projecting rings of turning spiral and star light-glyphs, never letters, with a short energy blade along its lower edge"
+     "weapon": "a heavy glyph-shield — a large rounded slab of white ceramic and gold projecting rings of turning spiral and star light-glyphs, never letters, with a short energy blade along its lower edge",
+     "look": {
+      "sil": "slim_armour",
+      "hair": "updo",
+      "bangs": "back"
+     },
+     "alt": {
+      "sil": "knight_frame",
+      "hair": "chignon",
+      "bangs": "curtain"
+     }
     },
     "solarpunk": {
      "role": "a solar-archive engineer of a bright near-future desert city",
-     "hair": "worn sleek, the ends bound in slim white composite rings",
      "held": "her projector tablet held up on one forearm, its glass face toward the viewer",
-     "costume": "near-future solarpunk wear, engineered and precisely tailored — a sleeveless halter top of sand-white photovoltaic fabric with a fine grid of solar cells, a slim belt of honey-tinted bio-resin panels holding living succulents, a long asymmetric wrap skirt of smooth terracotta mycelium leather, a light exoskeleton brace on one forearm, white composite sandals with ankle straps; a thin gold earpiece.",
+     "costume": "sand-white photovoltaic fabric with a fine grid of solar cells, terracotta mycelium leather, a slim belt of honey-tinted bio-resin panels holding living succulents, a thin gold earpiece",
      "colours": "sand white and terracotta, warm gold, with small accents of lapis blue and succulent green.",
-     "exposure": "the halter top cut into a deep neckline with natural cleavage, bare shoulders and arms, a bare midriff, the wrap skirt parted by a high slit over one bare upper thigh.",
      "scene": "a bright solarpunk desert city of the near future: terraced sand-coloured towers draped in greenery, heliostat mirror fields and solar-glass domes, a palm-lined canal, misting towers over sky gardens.",
      "light": "clear, warm desert sun softened by solar-glass canopies and palm shade, bright reflections from the canal on her skin and the glass of her tablet.",
      "frame": "the hanging tail-cord fully inside the frame",
      "head": "a slim white composite headset with two rounded lion-ear sensor shells of honey-tinted bio-resin",
      "worn": "a long braided cord of white technical fibre hangs from her belt to her calves like a lion's tail, ending in a soft dark tuft",
-     "weapon": "a projector tablet — a round white composite disc the size of a small shield, its solar-glass face throwing turning rings of spiral and star light-glyphs, never letters"
+     "weapon": "a projector tablet — a round white composite disc the size of a small shield, its solar-glass face throwing turning rings of spiral and star light-glyphs, never letters",
+     "look": {
+      "sil": "cape_dress",
+      "hair": "low_pony",
+      "bangs": "blunt"
+     },
+     "alt": {
+      "sil": "field_suit",
+      "hair": "back_braid",
+      "bangs": "side"
+     }
     }
    }
   },
@@ -877,6 +1353,11 @@
    "ko": "텐구",
    "origin": "일본",
    "region": "east",
+   "mood": [
+    "warrior",
+    "agile",
+    "fierce"
+   ],
    "second": "crow",
    "avoid_face": "a long red nose, a beak or a tengu mask over her face",
    "summary": "일본의 깊은 산에 산다는 요괴. 까마귀 날개를 단 가라스텐구와 붉은 얼굴에 긴 코를 한 다이텐구가 전하며, 깃털 부채로 바람을 일으키고 산의 수행자에게 무술을 가르쳤다고 한다.",
@@ -887,15 +1368,24 @@
    ],
    "intro": "tengu, the crow-winged mountain spirit of Japanese folklore",
    "age": "early thirties — a clear adult face.",
-   "face": "a slim face with a neat pointed chin, long, tapered eyes of cool storm grey, fully open with the iris clearly visible, straight dark brows angled with resolve, a small straight nose, firm lips with a light rose tint; pale porcelain skin.",
+   "eye_color": "cool storm-grey",
+   "lip": "light rose",
+   "skin": "pale porcelain skin",
+   "look": {
+    "face_shape": "petite",
+    "eyes": "doe",
+    "brows": "straight_thick",
+    "nose": "upturned",
+    "lips": "soft_medium",
+    "body": "tall_curvy"
+   },
    "build": "squared shoulders",
-   "hair": "long jet-black hair with sharp, feather-like layered ends and a hidden underlayer of deep crimson",
+   "hair": "jet-black hair with sharp, feather-like layered ends and a hidden underlayer of deep crimson",
    "personality": "stern, proud and quick-tempered — she is deciding whether you are worth teaching.",
    "expression": "a cool, appraising look with one corner of her mouth lifted",
    "worlds": {
     "lore": {
      "role": "as she appears in the old tales of the sacred mountains of Japan",
-     "hair": "tied high with a braided red-and-white cord, the side locks left loose",
      "held": "her hauchiwa fan of glossy black feathers on a red-lacquered handle held open at shoulder height, the other hand at the knot of her sash",
      "costume": "a yamabushi-inspired mountain ascetic's dress of the Edo period — a short white hemp jacket with wide sleeves tied back by red cords, a yuigesa sash with six white-and-red pompoms, a short pleated indigo hakama above the knee, white leg wraps and straw sandals, a small black lacquered tokin cap on her brow, a small red mask hanging at her hip; hemp, silk, lacquer and straw.",
      "colours": "white hemp, deep indigo, black lacquer and feathers, with vermilion accents.",
@@ -911,80 +1401,133 @@
      "sharp": "her eyes, her hands and the feathers of her wings and fan",
      "constraint": "Traditional Japanese clothing, architecture and materials only; the small mask hangs at her hip, never on her face.",
      "avoid": "a long red nose, a beak or a tengu mask over her face, a crow head, talons or bird feet, extra wings, wings growing from anywhere but her back",
-     "anatomy": "the wings are the only extra parts"
+     "anatomy": "the wings are the only extra parts",
+     "look": {
+      "sil": "short_tunic",
+      "hair": "bob",
+      "bangs": "side"
+     },
+     "alt": {
+      "sil": "layered_robe",
+      "hair": "long_loose",
+      "bangs": "centre",
+      "costume": "a mountain ascetic's layered robes of the Edo period — a white hemp outer robe with wide open sleeves tied back by red cords over layered crimson and indigo under-robes, a yuigesa sash with six white-and-red pompoms, a small black lacquered tokin cap on her brow, straw sandals; hemp, silk, lacquer and straw",
+      "exposure": "the robes opened at the collar into a deep neckline with natural cleavage and slipped back off her shoulders, the under-robes parted at the front over bare legs to the thigh"
+     },
+     "hair_note": "tied with a braided red-and-white cord"
     },
     "fantasy": {
      "role": "a storm-blade warden of a high-fantasy realm",
-     "hair": "worn loose, the crimson underlayer catching the wind",
      "held": "her war-fan held open in one hand at her side, its bladed edge turned toward the viewer",
-     "costume": "a storm warden's battle regalia in a bold high-fantasy game style — oversized sculpted black pauldrons layered like folded feathers, a red-lacquered breastplate with gold filigree in cloud patterns, a wide crimson sash with long tasselled cords, armoured tassets of overlapping lacquered plates, tall plated greaves, gauntlets set with glowing sky-blue wind gems.",
+     "costume": "black lacquer and crimson with gold cloud filigree, feather-layered shapes on the shoulder pieces, long tasselled crimson cords, glowing sky-blue wind gems at her wrists",
      "colours": "black lacquer and crimson, burnished gold, with silver-white storm light.",
-     "exposure": "a sculpted plate bodice with a deep neckline showing natural cleavage, bare shoulders beneath the feathered pauldrons, a bare midriff above the sash, high-cut armoured tassets over bare upper thighs.",
      "scene": "a high-fantasy sky temple on a needle-thin mountain peak: tiered pagoda roofs of black and gold, rope bridges strung between cliffs, storm clouds rolling far below, wind lanterns glowing.",
      "light": "bright, broken light through racing storm clouds from above, with silver-white wind magic streaming from the fan and catching the gold filigree.",
      "frame": "the feather cape and the whole fan fully inside the frame",
      "head": "a black-and-gold circlet whose two crow-feather crests sweep back from her temples",
      "worn": "a great cape of layered black feathers falls from her pauldrons and splits behind her into two wide, wing-shaped trains edged in gold — a cloak, not wings growing from her body",
-     "weapon": "a great war-fan — a hauchiwa of black and gold steel feathers as wide as her shoulders on a long lacquered handle, each feather edged like a blade, storm-wind glowing between them"
+     "weapon": "a great war-fan — a hauchiwa of black and gold steel feathers as wide as her shoulders on a long lacquered handle, each feather edged like a blade, storm-wind glowing between them",
+     "look": {
+      "sil": "mail_dress",
+      "hair": "side_braid",
+      "bangs": "curtain"
+     },
+     "alt": {
+      "sil": "huntress",
+      "hair": "chignon",
+      "bangs": "blunt"
+     }
     },
     "steampunk": {
      "role": "a sky-courier of a steam-powered age",
-     "hair": "tied high with a leather cord, a few layered strands loose at her cheeks",
      "held": "her brass war-fan held open in one hand at her side",
-     "costume": "a sky-courier's flight outfit — a cropped black leather flight jacket with a shearling collar and brass buckles, a laced oxblood leather corset, a wide utility belt with a brass compass and messenger tubes, short leather shorts, leather gauntlets, tall laced flight boots.",
+     "costume": "black and oxblood leather with brass buckles and a shearling trim, a wide belt with a brass compass and messenger tubes, leather gauntlets",
      "colours": "black and oxblood leather, brass and copper, with crimson and cream accents.",
-     "exposure": "the corset cut low into a deep neckline with natural cleavage, the jacket worn open off her bare shoulders, a bare midriff, short leather shorts over bare upper thighs above the boots.",
      "scene": "the summit mooring tower of a steam-age mountain town: an iron landing platform above a sea of clouds, brass airships tethered by chains, a pagoda-roofed signal house, smokestacks steaming far below.",
      "light": "crisp high-altitude sunlight, wind tearing the steam into streaks, warm glints on brass and cold reflections from the clouds below.",
      "top": "tips of her glider wings",
      "frame": "both glider wings fully inside the frame",
      "head": "a close leather aviator cap with brass flight goggles and two swept-back fins of black-lacquered brass feathers",
      "worn": "a folding glider rig strapped to her back — two large wings of black oiled canvas stretched over brass ribs, half-spread like crow wings, a small boiler hissing steam between them — equipment, not part of her body",
-     "weapon": "a brass war-fan — a hauchiwa of overlapping blackened-steel feather blades on a riveted brass hub, a small piston that snaps it open"
+     "weapon": "a brass war-fan — a hauchiwa of overlapping blackened-steel feather blades on a riveted brass hub, a small piston that snaps it open",
+     "look": {
+      "sil": "engineer",
+      "hair": "side_swept",
+      "bangs": "blunt"
+     },
+     "alt": {
+      "sil": "ironclad",
+      "hair": "wolf_cut",
+      "bangs": "back"
+     }
     },
     "cyberpunk": {
      "role": "a rooftop courier of a neon megacity",
-     "hair": "cut in sharp, choppy layers with a long side-swept fringe, the crimson underlayer glowing faintly with light-fibre",
      "held": "the handle of her drone fan held up in one hand, the feather drones spread open beside her shoulder",
-     "costume": "black techwear — a cropped high-collared jacket of matte technical fabric, a fitted wrap crop top with a red cross-strap, a utility harness with small glowing red strips, very short cargo shorts with thigh pouches, split-toe tech boots.",
+     "costume": "matte black technical fabric with a glossy crimson cross-strap, small glowing red strips, thigh pouches, split-toe tech boots",
      "colours": "matte black and graphite, glossy crimson, with cold white and red light.",
-     "exposure": "a wrap crop top with a deep neckline showing natural cleavage, a bare midriff, very short shorts over bare upper thighs.",
      "scene": "a neon megacity rooftop at night in the rain: antenna masts and humming vents, a torii-shaped gate of red neon over the roof edge, towers and signs without readable text glowing far below.",
      "light": "red and cold white neon from below and behind, rain catching the light, the red edges of the feather drones casting thin lines of light across her face.",
      "frame": "the jacket panels and the whole drone fan fully inside the frame",
      "head": "a sleek black headset with two swept-back fins of glossy feather-shaped carbon, a thin red light line along each",
      "worn": "long feather-cut black panels flare from the back of her jacket like folded crow wings, and a small red lacquered tengu mask is clipped at her hip",
-     "weapon": "a fan-shaped drone array — a black handle from which seven blade-thin feather drones fan out in a half circle, each edge glowing red, ready to fly apart"
+     "weapon": "a fan-shaped drone array — a black handle from which seven blade-thin feather drones fan out in a half circle, each edge glowing red, ready to fly apart",
+     "look": {
+      "sil": "tactical",
+      "hair": "lob",
+      "bangs": "back"
+     },
+     "alt": {
+      "sil": "cropped_harness",
+      "hair": "pixie",
+      "bangs": "wispy"
+     }
     },
     "mecha": {
      "role": "a high-mobility aerial pilot-frame",
-     "hair": "tied high, with a slim sensor band across her brow",
      "held": "her bladed war-fan held open in one hand at her side, its blades fanned toward the viewer",
-     "costume": "one layer of thin, close-fitting hard armour — a chest plate, segmented plates down to the hips, layered shoulder guards shaped like overlapping feathers, gauntlets, thigh plates, knee guards and armoured boots with split-toe soles, exposed actuator joints at elbows and knees; the fitted undersuit shows only in narrow gaps.",
+     "costume": "gloss black and crimson enamelled plates layered like overlapping feathers, gunmetal joints, split-toe soles, small white sensor lights",
      "colours": "gloss black and crimson armour, gunmetal joints, black undersuit, with small white sensor lights.",
-     "exposure": "armour and undersuit open by design at a deep neckline window with cleavage, and bare upper thighs; everywhere else fully covered.",
      "scene": "a mountain-top launch deck: a catapult runway cut into a cliff above the clouds, red guide lights along the rails, a sleek black winged frame waiting in the gantry behind her.",
      "light": "cold dawn light from the side catching each facet of the armour, red guide lights rimming her from below.",
      "top": "tips of her flight wings",
      "frame": "both flight wings fully inside the frame",
      "head": "a slim black armoured headpiece with two swept-back feather-shaped antenna fins and a thin red light line above her brow",
      "worn": "a flight pack mounted on her back armour with two large folding wings of segmented black armour plates, half-spread like crow wings, small red thruster lights at the tips — armour parts, not part of her body",
-     "weapon": "a bladed war-fan — a hauchiwa of interlocking black alloy feather blades on a short armoured grip, red energy running along every edge"
+     "weapon": "a bladed war-fan — a hauchiwa of interlocking black alloy feather blades on a short armoured grip, red energy running along every edge",
+     "look": {
+      "sil": "deep_sea",
+      "hair": "half_up",
+      "bangs": "curtain"
+     },
+     "alt": {
+      "sil": "work_frame",
+      "hair": "double_buns",
+      "bangs": "wispy"
+     }
     },
     "solarpunk": {
      "role": "a wind engineer of a bright near-future solarpunk mountain city",
-     "hair": "worn loose, the crimson underlayer showing, held back at one temple by a white composite clip",
      "held": "her solar-glass fan held open in one hand at shoulder height",
-     "costume": "near-future solarpunk wear, engineered and precisely tailored — a sleeveless wrap top of crisp white technical knit fastened with a slim crimson belt, a short pleated skort of smooth charcoal mycelium leather, fingerless gloves with a soft green status light, white composite split-toe sneakers; a thin silver earpiece.",
+     "costume": "crisp white technical knit and smooth charcoal mycelium leather, a slim crimson belt, fingerless gloves with a soft green status light, a thin silver earpiece",
      "colours": "crisp white and charcoal, deep crimson, with accents of moss green and silver.",
-     "exposure": "the wrap top crossed low into a deep neckline with natural cleavage, bare shoulders and arms, a bare midriff, the short skort over bare upper thighs.",
      "scene": "a bright solarpunk mountain city of the near future: terraced towers of white composite and cedar on a forested slope, slim wind turbines along the ridges, a cable car gliding over sky gardens, a clear waterfall feeding canals.",
      "light": "clear morning sun in a strong breeze, glinting on her solar wings and dappling through the cedar terraces.",
      "top": "tips of her wing pack",
      "frame": "both wing panels fully inside the frame",
      "head": "a slim white headset with two swept-back fins of dark bio-resin shaped like crow feathers",
      "worn": "a light glider-wing pack on her back — two black photovoltaic wings of long feather-shaped panels, half-spread like crow wings, glinting with solar cells — equipment, not part of her body",
-     "weapon": "a wind fan — a hauchiwa of thin black solar-glass feather blades on a white composite hub, a small turbine at its centre glowing soft green-white"
+     "weapon": "a wind fan — a hauchiwa of thin black solar-glass feather blades on a white composite hub, a small turbine at its centre glowing soft green-white",
+     "look": {
+      "sil": "cropped_jacket",
+      "hair": "updo",
+      "bangs": "centre"
+     },
+     "alt": {
+      "sil": "cape_dress",
+      "hair": "high_pony",
+      "bangs": "side"
+     }
     }
    }
   },
@@ -993,6 +1536,11 @@
    "ko": "웬디고",
    "origin": "북미(알곤킨 전승)",
    "region": "americas",
+   "mood": [
+    "cold",
+    "dark",
+    "fierce"
+   ],
    "second": "deer",
    "avoid_face": "a skull face or deer face",
    "summary": "북미 알곤킨계 여러 부족의 전승에 나오는 겨울 숲의 정령. 혹독한 추위와 굶주림, 끝없는 탐욕이 사람을 웬디고로 바꾼다고 전하며, 욕심을 경계하는 이야기로 이어져 왔다.",
@@ -1003,15 +1551,24 @@
    ],
    "intro": "wendigo, the winter spirit of hunger from Algonquian tradition",
    "age": "early thirties — a clear adult face.",
-   "face": "a slender oval face with a softly pointed chin, large, wide-set pale ice-blue eyes, fully open with the iris clearly visible, thin, softly angled dark brows, a small straight nose, soft lips of pale cool pink; fair, cool-toned skin.",
+   "eye_color": "pale ice-blue",
+   "lip": "pale cool pink",
+   "skin": "fair, cool-toned skin",
+   "look": {
+    "face_shape": "v_line",
+    "eyes": "upturned",
+    "brows": "soft_arch",
+    "nose": "button",
+    "lips": "soft_full",
+    "body": "willowy"
+   },
    "build": "long, lean limbs and a tall, still bearing",
-   "hair": "very long, straight ash-brown hair fading to frost-white at the ends",
+   "hair": "straight ash-brown hair fading to frost-white at the ends",
    "personality": "quiet, patient and unsettling — she watches the way the winter forest watches.",
    "expression": "a faint, still smile that does not reach her eyes",
    "worlds": {
     "lore": {
      "role": "as she appears in the winter tales of the northern woods",
-     "hair": "loose and wind-tossed, with frost crystals caught in the strands",
      "held": "a long spear of pale, polished bone held upright in one hand, its butt planted in the snow",
      "costume": "a frontier-era northern winter outfit — a short fitted coat of smoked hide with a deep collar of grey wolf fur, worn open, a fitted bodice of charcoal wool, a wide leather belt, a short layered skirt of heavy wool and hide, grey fur leg wraps, tall laced hide winter boots, a pair of wooden snowshoes strapped to her back; hide, fur and wool.",
      "colours": "frost white and ash grey, smoked tan hide, charcoal wool, with small accents of deep red and icy blue.",
@@ -1027,15 +1584,26 @@
      "sharp": "her eyes, her hands and the tines of her antlers",
      "constraint": "Frontier-era northern winter clothing and an untouched boreal forest only — no sacred regalia, feather headdresses or ceremonial dress; the menace is cold and stillness, never gore.",
      "avoid": "a skull face or deer face, deer ears, hooves, fur growing from her body, an emaciated or rotting body, blood, wounds, scattered bones, feather headdresses, face paint",
-     "anatomy": "the antlers are the only extra parts"
+     "anatomy": "the antlers are the only extra parts",
+     "look": {
+      "sil": "hunter",
+      "hair": "side_braid",
+      "bangs": "centre"
+     },
+     "alt": {
+      "sil": "cape_gown",
+      "hair": "back_braid",
+      "bangs": "curtain",
+      "costume": "a frontier-era northern winter gown — a long fitted dress of charcoal wool with a laced bodice, a heavy shoulder cape of grey wolf fur and smoked hide reaching her waist, a wide leather belt, tall laced hide winter boots; wool, fur and hide",
+      "exposure": "the laced bodice cut into a deep neckline with natural cleavage, the fur cape resting low off her bare shoulders, the skirt parted by a high front slit over bare legs above the boots"
+     },
+     "hair_note": "frost crystals caught in the strands"
     },
     "fantasy": {
      "role": "a frost-huntress of a high-fantasy realm",
-     "hair": "worn loose beneath an antlered crown, frost crystals threaded through a few thin braids",
      "held": "her frost spear held upright in one hand beside her, its butt resting on the frozen ground",
-     "costume": "a frost-huntress's battle regalia in a bold high-fantasy game style — oversized sculpted silver pauldrons edged with icicle spikes, a frost-enamelled breastplate with silver filigree like ice ferns, layered capes of grey fur and white cloth, an armoured tasset skirt of overlapping silver plates, tall plated greaves, bracers set with glowing pale-blue rune-stones.",
+     "costume": "frost-enamelled silver with ice-fern filigree, small icicle spikes along the shoulder edges, grey fur and white cloth, bracers set with glowing pale-blue rune-stones",
      "colours": "frost white and moonlit silver, ash-grey fur, with deep midnight blue and pale ice-blue magic light.",
-     "exposure": "a sculpted plate bodice with a deep neckline showing natural cleavage, a bare midriff between bodice and belt, high-cut armoured tassets over bare upper thighs.",
      "scene": "a frozen high-fantasy citadel deep in a winter forest: towering ice-glazed walls and gates carved with branching antler shapes, giant snow-laden pines, an aurora rippling across the night sky.",
      "light": "moonlight and green-blue aurora from above, with pale ice-blue light rising from her spear blade and frosting the silver filigree.",
      "materials": "hard specular glints on frosted silver plate, a soft sheen on layered cloth, broken highlights along fur, the cold glow of flowing magic, and glittering ice",
@@ -1043,67 +1611,109 @@
      "frame": "the whole spear and the trailing cape fully inside the frame",
      "head": "a crown of tall, branching antler crests in bone-white silver, rising from a circlet of frost-blue crystal",
      "worn": "clawed gauntlets of dark silver with long tapered fingertips, and a long cape of grey fur and frost-white cloth trailing ice crystals behind her",
-     "weapon": "a long spear of pale carved bone and silver, its leaf-shaped blade of clear blue ice glowing with frost magic, cold mist curling down the shaft"
+     "weapon": "a long spear of pale carved bone and silver, its leaf-shaped blade of clear blue ice glowing with frost magic, cold mist curling down the shaft",
+     "look": {
+      "sil": "huntress",
+      "hair": "side_swept",
+      "bangs": "blunt"
+     },
+     "alt": {
+      "sil": "mail_dress",
+      "hair": "twin_tails",
+      "bangs": "back"
+     }
     },
     "steampunk": {
      "role": "a winter trapper-engineer of a steam-powered age",
-     "hair": "tied back in a long low tail with a leather cord, frost on the loose strands",
      "held": "her harpoon spear held upright in one hand beside her, its butt planted in the snow",
-     "costume": "a northern expedition outfit — a cropped heavy waxed-canvas parka with a fur-lined hood thrown back, a laced grey leather corset, a wide belt with brass thermometers and a small lantern, short leather shorts, wool leg warmers below the knee, tall fur-trimmed laced boots.",
+     "costume": "slate-grey leather and waxed canvas with fur trim, a wide belt with brass thermometers and a small lantern, wool leg warmers below the knee",
      "colours": "frost white and slate grey, tan leather, brass and copper, with small accents of deep red.",
-     "exposure": "the corset cut low into a deep neckline with natural cleavage, the parka worn open off her bare shoulders, a bare midriff, short leather shorts over bare upper thighs above the leg warmers.",
      "scene": "a snowbound steam-age railway outpost in a northern forest: a frost-covered locomotive with a great snowplough, a timber water tower hung with icicles, dark spruce and falling snow.",
      "light": "cold grey snowlight with a warm orange glow from the locomotive's firebox and lanterns, steam freezing into a glittering haze.",
      "top": "tips of her antler antennae",
      "frame": "the whole harpoon spear fully inside the frame",
      "head": "a fur-lined leather cap with snow goggles and two tall branching antler-shaped antennae of pale brass and bone-white enamel",
      "worn": "a compact heater boiler on her back with frost-white copper pipes breathing steam into the cold air, and long, dark, clawed tips on her leather gloves",
-     "weapon": "a long harpoon spear of bone-white enamel and brass, a steam piston in its shaft that drives the pale steel head forward, a coil of chain at its butt"
+     "weapon": "a long harpoon spear of bone-white enamel and brass, a steam piston in its shaft that drives the pale steel head forward, a coil of chain at its butt",
+     "look": {
+      "sil": "ironclad",
+      "hair": "chignon",
+      "bangs": "side"
+     },
+     "alt": {
+      "sil": "gauntlets",
+      "hair": "half_up",
+      "bangs": "wispy"
+     }
     },
     "cyberpunk": {
      "role": "a cryo-tech hunter of a frozen neon megacity",
-     "hair": "worn sleek, with thin light-fibre strands glowing ice-blue at the ends",
      "held": "her ceramic spear held at an angle in one hand, its glowing blade pointed down beside her",
-     "costume": "winter techwear — a cropped white puffer jacket with a high collar, a fitted grey technical crop top, a utility harness with small ice-blue strips, high-waisted black shorts, thigh straps and tall white tech boots.",
+     "costume": "quilted white technical fabric and pale grey synthetic, small glowing ice-blue strips, thigh straps, tall white tech boots",
      "colours": "white and pale grey, black, with ice-blue and violet light.",
-     "exposure": "the cropped jacket open over a crop top with a deep neckline showing natural cleavage, a bare midriff, short shorts over bare upper thighs.",
      "scene": "a frozen neon megacity at night in falling snow: a deserted overpass above stalled traffic, cooling towers venting vapour, glowing signs without readable text blurred by the snow, ice on the railings.",
      "light": "ice-blue and violet neon diffused through falling snow, the spear's pale blade lighting her face from below, vapour glowing around her.",
      "top": "tips of her antler fins",
      "frame": "the whole spear fully inside the frame",
      "head": "a slim white headset with two tall branching antler fins of clear ice-blue acrylic, glowing along their edges",
      "worn": "a thick collar of grey faux fur on her cropped jacket, frosted at its tips, and long glossy black chrome nail-tips",
-     "weapon": "a collapsible spear of white ceramic like polished bone, its long blade of pale blue hard light, cold vapour pouring from small vents along the shaft"
+     "weapon": "a collapsible spear of white ceramic like polished bone, its long blade of pale blue hard light, cold vapour pouring from small vents along the shaft",
+     "look": {
+      "sil": "cropped_harness",
+      "hair": "long_loose",
+      "bangs": "wispy"
+     },
+     "alt": {
+      "sil": "netrunner",
+      "hair": "high_pony",
+      "bangs": "centre"
+     }
     },
     "mecha": {
      "role": "a cold-climate recon pilot-frame",
-     "hair": "tied low at the nape, with a slim sensor band across her brow",
      "held": "her ceramic spear held upright in one hand beside her, its butt resting on the deck",
-     "costume": "one layer of thin, close-fitting hard armour — a chest plate, segmented plates down to the hips, angular shoulder guards, gauntlets with long dark claw-tips, thigh plates, knee guards and armoured boots with snow cleats, exposed actuator joints at elbows and knees; the fitted undersuit shows only in narrow gaps.",
+     "costume": "bone-white and frost-grey enamelled plates, long dark claw-tips on the gauntlets, snow cleats on the boots, small ice-blue sensor lights",
      "colours": "bone-white and frost-grey armour, charcoal undersuit, with small ice-blue sensor lights.",
-     "exposure": "armour and undersuit open by design at a deep neckline window with cleavage, and bare upper thighs; everywhere else fully covered.",
      "scene": "an arctic launch deck at night: an open steel platform dusted with snow, floodlights cutting through a blizzard, a towering white antlered frame being de-iced in its gantry behind her.",
      "light": "hard white floodlight from the side revealing each facet of the armour, blowing snow glittering, cold blue fill from the night.",
      "top": "tips of her antler sensors",
      "frame": "the whole spear fully inside the frame",
      "head": "a slim white armoured headpiece with two tall branching antler-shaped sensor arrays",
      "worn": "a heat-sink pack on her back with two rows of pale, rib-like fins venting cold mist",
-     "weapon": "a long spear of bone-white ceramic plates with a narrow pale-blue energy blade, cryo-vents along the shaft breathing frost"
+     "weapon": "a long spear of bone-white ceramic plates with a narrow pale-blue energy blade, cryo-vents along the shaft breathing frost",
+     "look": {
+      "sil": "armour_coat",
+      "hair": "hime",
+      "bangs": "blunt"
+     },
+     "alt": {
+      "sil": "heavy_frame",
+      "hair": "updo",
+      "bangs": "side"
+     }
     },
     "solarpunk": {
      "role": "a rewilding engineer of a bright near-future northern city",
-     "hair": "worn sleek, tied low with a slim white composite clip",
      "held": "her solar-glass spear held upright in one hand beside her",
-     "costume": "near-future solarpunk winter wear, engineered and precisely tailored — a cropped insulated jacket of quilted white photovoltaic fabric with a high collar, a fitted wrap top of pale grey technical knit, a sleek high-waisted mini skirt of smooth mycelium leather, a forearm brace with a soft green status light, tall white composite boots; a thin silver earpiece.",
+     "costume": "quilted white photovoltaic fabric and pale grey technical knit, smooth mycelium leather, a forearm brace with a soft green status light, a thin silver earpiece",
      "colours": "snow white and pale grey, spruce green, with small accents of ice blue and warm copper.",
-     "exposure": "the jacket worn open over the wrap top cut into a deep neckline with natural cleavage, a bare midriff, a short skirt over bare upper thighs above the tall boots.",
      "scene": "a bright solarpunk city of the far north in early winter: timber-and-glass towers wrapped in evergreen vertical forests, solar-glass domes over greenhouses, a clean canal steaming gently in the cold, a light-rail tram crossing a snowy park.",
      "light": "low, clear winter sun with long golden rays across fresh snow, bright reflections from the solar glass, cool blue in the shadows.",
      "top": "tips of her antler antennae",
      "frame": "the whole spear fully inside the frame",
      "head": "a slim white headset with two branching antler-shaped antennae of pale grown wood and clear bio-resin, tiny lichen-green lights at their tips",
      "worn": "a slim back harness with two upright panels of frosted bio-resin etched like ice ferns, glowing faintly white — equipment, not part of her body",
-     "weapon": "a slim spear of bone-white grown composite, its blade of clear solar glass veined like an ice fern, a soft white glow along the edge"
+     "weapon": "a slim spear of bone-white grown composite, its blade of clear solar glass veined like an ice fern, a soft white glow along the edge",
+     "look": {
+      "sil": "jumpsuit",
+      "hair": "double_buns",
+      "bangs": "back"
+     },
+     "alt": {
+      "sil": "wrap_dress",
+      "hair": "low_pony",
+      "bangs": "curtain"
+     }
     }
    }
   },
@@ -1112,6 +1722,11 @@
    "ko": "서큐버스",
    "origin": "중세 유럽",
    "region": "west",
+   "mood": [
+    "dark",
+    "playful",
+    "elegant"
+   ],
    "second": "",
    "avoid_face": "a demonic face",
    "summary": "중세 유럽의 전설에서 밤에 잠든 사람의 꿈에 찾아온다는 여성 모습의 악마. 꿈과 유혹으로 사람을 홀린다고 하여 수도원 문헌과 민간 이야기에 자주 나온다.",
@@ -1121,15 +1736,25 @@
    ],
    "intro": "succubus, the dream-visiting demon of medieval European legend",
    "age": "around thirty — a clear adult face.",
-   "face": "a softly rounded face with full cheeks and a small, gently pointed chin, large, slightly downturned eyes of deep emerald green, fully open with the iris clearly visible, under heavy dark lashes, softly arched dark brows, a small upturned nose, full lips of soft rose-pink; warm olive skin.",
+   "eye_color": "deep violet",
+   "lip": "soft rose-pink",
+   "skin": "warm, creamy skin",
+   "mark": "heavy dark lashes",
+   "look": {
+    "face_shape": "petite",
+    "eyes": "droopy",
+    "brows": "straight_thick",
+    "nose": "button",
+    "lips": "small_bow",
+    "body": "voluptuous"
+   },
    "build": "soft, rounded shoulders and a languid ease",
-   "hair": "long, voluminous wine-red waves falling past her waist",
+   "hair": "voluminous wine-red hair in soft waves",
    "personality": "warm, teasing and unhurried — she knows exactly what you dream about.",
    "expression": "a slow, knowing smile",
    "worlds": {
     "lore": {
      "role": "as she appears in the night tales of the medieval cathedral towns",
-     "hair": "loose over her shoulders, a thin dark-gold chain with a single garnet resting on her brow",
      "held": "a small dream hourglass of dark gold and glass held up loosely in one hand at shoulder height, faintly glowing violet sand falling inside it",
      "costume": "a gothic noble gown of the late Middle Ages — a fitted black velvet bodice laced with dark-gold cord, long hanging sleeves lined in deep crimson silk, a full skirt of black and crimson silk, a low girdle of dark-gold links set with garnets, soft velvet slippers; velvet, silk, dark gold and garnet.",
      "colours": "black and deep crimson, dark gold, with small accents of violet dream-light.",
@@ -1145,80 +1770,133 @@
      "sharp": "her eyes, her hands and the edges of her wings",
      "constraint": "Late-medieval European clothing, architecture and materials only; alluring but never explicit.",
      "avoid": "a demonic face, red or black skin, goat legs or hooves, large ram horns, more than two horns, a heart-shaped tail tip, lingerie, a bed or a reclining pose",
-     "anatomy": "the horns, wings and tail are the only extra parts"
+     "anatomy": "the horns, wings and tail are the only extra parts",
+     "look": {
+      "sil": "fitted_gown",
+      "hair": "high_pony",
+      "bangs": "curtain"
+     },
+     "alt": {
+      "sil": "sash_robe",
+      "hair": "long_loose",
+      "bangs": "back",
+      "costume": "a late-medieval noblewoman's evening robe — a long black velvet robe with wide crimson-lined sleeves, wrapped and cinched by a wide dark-gold brocade sash set with garnets, soft velvet slippers; velvet, silk, brocade and garnet",
+      "exposure": "the robe wrapped low into a deep neckline with natural cleavage and slipping off both shoulders, the skirt split for walking up to the hip"
+     },
+     "hair_note": "a thin dark-gold chain with a single garnet resting on her brow"
     },
     "fantasy": {
      "role": "a dreamwalker sorceress of a high-fantasy realm",
-     "hair": "worn loose behind an ornate circlet",
      "held": "her hourglass scythe held upright in one hand beside her, its butt resting on the floor",
-     "costume": "a dream sorceress's battle regalia in a bold high-fantasy game style — oversized sculpted black pauldrons with dark-gold filigree, a plum-enamelled breastplate with filigree in thorned rose patterns, layered capes and sashes of black and wine-red velvet, an armoured tasset skirt with long trailing panels, tall plated heeled boots, gauntlets set with glowing violet dream-stones.",
+     "costume": "black lacquer and plum enamel with dark-gold filigree in thorned rose patterns, wine-red velvet, gauntlets set with glowing violet dream-stones",
      "colours": "black and deep wine red, dark gold, with violet and rose-pink dream light.",
-     "exposure": "a sculpted plate bodice with a deep sweetheart neckline showing natural cleavage, bare shoulders beneath the pauldrons, a bare midriff between bodice and belt, high-cut armoured tassets over bare upper thighs.",
      "scene": "a high-fantasy palace of dreams floating in a night sky: black marble terraces and gothic arches drifting among violet clouds, broken staircases rising into the stars, two giant pale moons.",
      "light": "silver light from the great moons above, with violet dream-light spilling from the hourglass and catching the gold filigree and the velvet.",
      "top": "top of her head or the tip of her scythe",
      "frame": "the bat-wing cape and the whole scythe fully inside the frame",
      "head": "a dark-gold circlet with two small curved horn-shaped crests of black enamel sweeping back from her temples",
      "worn": "a great cape of deep wine-red velvet falls from her pauldrons and splits behind her into two scalloped, bat-wing-shaped trains held out by thin dark-gold ribs — a cloak, not wings growing from her body",
-     "weapon": "a tall dark-gold scythe with a large dream hourglass set in its shaft below the blade, glowing violet sand falling inside it, and a crescent blade of smoky violet crystal"
+     "weapon": "a tall dark-gold scythe with a large dream hourglass set in its shaft below the blade, glowing violet sand falling inside it, and a crescent blade of smoky violet crystal",
+     "look": {
+      "sil": "sorceress_gown",
+      "hair": "low_pony",
+      "bangs": "wispy"
+     },
+     "alt": {
+      "sil": "valkyrie",
+      "hair": "bob",
+      "bangs": "centre"
+     }
     },
     "steampunk": {
      "role": "a dream-clock artificer of a steam-powered age",
-     "hair": "piled high in loose waves pinned with brass clockwork combs, a few curls falling at her neck",
      "held": "her hourglass pistol held low in one hand, pointed at the ground",
-     "costume": "an artificer's evening outfit — a cropped black tailcoat with brass buttons, a laced wine-red leather corset, a wide belt of tiny tools and a chain of brass pocket watches, a short bustled skirt of black satin, long fingerless gloves, tall laced heeled boots.",
+     "costume": "black satin and wine-red leather with brass buttons, a belt of tiny tools and a chain of brass pocket watches, long fingerless gloves",
      "colours": "black and wine red, brass and copper, with glowing violet accents.",
-     "exposure": "the corset cut low into a deep neckline with natural cleavage, the tailcoat worn open off her bare shoulders, a bare midriff, a short bustled skirt over bare upper thighs above the boots.",
      "scene": "inside a great steam-age clock tower at night: huge turning brass gears and pendulums, iron catwalks, the back of an enormous glowing clock face with no numbers, moonlit city roofs beyond.",
      "light": "cool moonlight through the clock face, warm lamp glow on brass gears, violet light from the hourglass chamber on her hands, drifting steam.",
      "top": "tips of her fan-wings",
      "frame": "both fan-wings fully inside the frame",
      "head": "a small tilted black velvet top hat with two curved horn-shaped ornaments of blackened brass and a tiny clockwork rose on its band",
      "worn": "a compact clockwork rig on her back unfolds two bat-wing-shaped fans of wine-red leather stretched over brass ribs, half-spread behind her — equipment, not part of her body",
-     "weapon": "a long brass hourglass pistol whose barrel passes through a chamber of thick glass shaped like an hourglass, violet-glowing sand falling inside it, copper coils and a small pressure gauge around the chamber"
+     "weapon": "a long brass hourglass pistol whose barrel passes through a chamber of thick glass shaped like an hourglass, violet-glowing sand falling inside it, copper coils and a small pressure gauge around the chamber",
+     "look": {
+      "sil": "tailcoat",
+      "hair": "hime",
+      "bangs": "side"
+     },
+     "alt": {
+      "sil": "duster",
+      "hair": "back_braid",
+      "bangs": "centre"
+     }
     },
     "cyberpunk": {
      "role": "a dream-hacker of a neon megacity",
-     "hair": "glossy, with thin light-fibre strands glowing violet at the ends",
      "held": "her hourglass gun held loosely in one hand at her side, pointed at the ground",
-     "costume": "night techwear — a cropped glossy black jacket, a fitted corset-cut crop top of wine-red technical fabric with buckled straps, a utility harness with small violet strips, a high-waisted short skirt with an asymmetric hem, thigh straps and heeled black tech boots.",
+     "costume": "glossy black vinyl and wine-red technical fabric with buckled straps, small violet glowing strips, heeled tech boots",
      "colours": "black and deep wine red, chrome, with violet and hot-pink light.",
-     "exposure": "a corset-cut crop top with a deep neckline showing natural cleavage, a bare midriff, a short skirt over bare upper thighs.",
      "scene": "a neon megacity night district seen from a high glass skybridge: walls of tiny capsule-hotel windows, giant holographic moths and crescent moons drifting between the towers, signs without readable text, rain streaks on the glass.",
      "light": "violet and hot-pink neon through rain-streaked glass, cool reflections on her skin, the hourglass core casting a soft violet glow over her hand.",
      "frame": "the jacket panels and the swinging cable fully inside the frame",
      "head": "a sleek black headset with two small curved horn-shaped fins of black chrome, a thin violet light line on each",
      "worn": "two long, scalloped back panels of translucent wine-red film hang from her jacket like folded bat wings, and a slim black cable with a glowing arrow-shaped tip swings from her belt",
-     "weapon": "an hourglass gun — a sleek black pistol with a clear glass hourglass core in its frame, violet light falling through it like sand"
+     "weapon": "an hourglass gun — a sleek black pistol with a clear glass hourglass core in its frame, violet light falling through it like sand",
+     "look": {
+      "sil": "vinyl_dress",
+      "hair": "side_swept",
+      "bangs": "blunt"
+     },
+     "alt": {
+      "sil": "hoodie",
+      "hair": "pixie",
+      "bangs": "side"
+     }
     },
     "mecha": {
      "role": "a night-raid pilot-frame",
-     "hair": "tied high in a long wavy tail, with a slim sensor band at her temple",
      "held": "her hourglass scythe held upright in one hand beside her, its butt resting on the deck",
-     "costume": "one layer of thin, close-fitting hard armour — a chest plate with a sweetheart-shaped edge, segmented plates down to the hips, sharply swept shoulder guards, gauntlets, thigh plates, knee guards and heeled armoured boots, exposed actuator joints at elbows and knees; the fitted undersuit shows only in narrow gaps.",
+     "costume": "gloss black and deep wine-red enamelled plates with dark-gold trim, a sweetheart-shaped chest edge, small violet sensor lights",
      "colours": "gloss black and deep wine-red armour, dark-gold trim, black undersuit, with small violet sensor lights.",
-     "exposure": "armour and undersuit open by design at a deep neckline window with cleavage, bare shoulders, and bare upper thighs; everywhere else fully covered.",
      "scene": "a carrier launch deck at night: wet steel plating, violet guide lights along the catapult rails, a dark winged frame waiting under a gantry, a huge moon over the sea.",
      "light": "cold moonlight from above and violet guide lights from below, rim light tracing the armour edges and the vanes.",
      "top": "top of her head or the tip of her scythe",
      "frame": "the whole scythe and both vanes fully inside the frame",
      "head": "a slim black armoured headpiece with two small curved horn-shaped antenna fins",
      "worn": "a flight pack on her back armour with two scalloped, bat-wing-shaped stealth vanes of segmented black plates, half-spread, and a slim segmented cable with an arrow-shaped tip hanging from her hip armour — armour parts, not part of her body",
-     "weapon": "a long armoured scythe whose shaft holds a sealed hourglass reactor of clear glass with violet light falling inside, its curved blade lined with violet energy"
+     "weapon": "a long armoured scythe whose shaft holds a sealed hourglass reactor of clear glass with violet light falling inside, its curved blade lined with violet energy",
+     "look": {
+      "sil": "idol_unit",
+      "hair": "twin_tails",
+      "bangs": "back"
+     },
+     "alt": {
+      "sil": "slim_armour",
+      "hair": "chignon",
+      "bangs": "wispy"
+     }
     },
     "solarpunk": {
      "role": "a dream researcher of a bright near-future solarpunk city",
-     "hair": "pinned back on one side by a slim white composite clip with a small dark-red rose",
      "held": "her hourglass staff held upright in one hand beside her",
-     "costume": "near-future solarpunk wear, engineered and precisely tailored — a sculpted sleeveless bodice of wine-red photovoltaic fabric with a fine grid of solar cells, a long open-front overskirt of light plum technical fabric over tailored shorts of smooth mycelium leather, a slim belt of translucent bio-resin panels holding tiny night-blooming flowers, white composite heeled sandals; a thin gold earpiece.",
+     "costume": "wine-red photovoltaic fabric with a fine solar-cell grid and light plum technical fabric, a slim belt of bio-resin panels holding tiny night-blooming flowers, a thin gold earpiece",
      "colours": "white and deep wine red, soft plum, with accents of warm gold and leaf green.",
-     "exposure": "the bodice cut into a deep sweetheart neckline with natural cleavage, bare shoulders and arms, a bare midriff above the belt, the open overskirt falling behind short shorts over bare upper thighs.",
      "scene": "a bright solarpunk garden district of the near future: white towers terraced with hanging gardens and flowering vines, a translucent solar-glass greenhouse dome, slow pollinator drones over lily-covered canals, a slender footbridge.",
      "light": "warm late-afternoon sun through the solar-glass dome, rose-gold light on her skin, the wing canopies glowing wine red where the light passes through.",
      "frame": "both wing canopies fully inside the frame",
      "head": "a slim white headband with two small curved horn-shaped ornaments of plum-tinted bio-resin, glowing faintly where the sun shines through",
      "worn": "a light shade-wing pack on her back — two scalloped, bat-wing-shaped canopies of translucent wine-red photovoltaic film on slim white ribs, half-spread — equipment, not part of her body",
-     "weapon": "a slim white composite staff holding a large hourglass of clear solar glass at its head, fine glowing violet-gold sand falling inside, a crescent of hard light curving over it like a scythe blade"
+     "weapon": "a slim white composite staff holding a large hourglass of clear solar glass at its head, fine glowing violet-gold sand falling inside, a crescent of hard light curving over it like a scythe blade",
+     "look": {
+      "sil": "halter_skirt",
+      "hair": "side_braid",
+      "bangs": "blunt"
+     },
+     "alt": {
+      "sil": "light_gown",
+      "hair": "wolf_cut",
+      "bangs": "curtain"
+     }
     }
    }
   }

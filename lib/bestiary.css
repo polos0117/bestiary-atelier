@@ -80,6 +80,10 @@ button { font: inherit; cursor: pointer; }
 .signs div { border-left: 3px solid var(--wc, var(--gold)); padding: 4px 0 4px 12px; }
 .signs dt { font-size: 12px; letter-spacing: .1em; color: var(--muted); }
 .signs dd { margin: 2px 0 0; font-size: 14px; line-height: 1.5; font-family: Georgia, 'Times New Roman', serif; }
+.variants { display: flex; gap: 6px; margin: 0 0 12px; }
+.variant { border: 1px solid var(--rule); background: transparent; color: var(--muted); padding: 4px 12px; border-radius: 3px; font-size: 13px; }
+.variant[aria-pressed="true"] { background: var(--wc, var(--sepia)); border-color: var(--wc, var(--sepia)); color: #fff; font-weight: 700; }
+.plate .face { margin: 8px 0 0; font-size: 13px; color: var(--muted); }
 .prompt { margin-top: 22px; }
 .prompt .bar { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
 .prompt h3 { margin: 0; font-size: 15px; color: var(--sepia); }

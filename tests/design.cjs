@@ -18,12 +18,17 @@ const bad = [
   ['무기 빈 칸', t => { t.creatures[0].worlds.mecha.weapon = ''; }, /mecha\.weapon 비었다/],
   ['어린 말', t => { t.creatures[0].worlds.lore.costume += ' like a schoolgirl'; }, /금지 낱말/],
   ['성인 말 없음', t => { t.creatures[0].age = 'late twenties'; }, /adult/],
-  ['같은 얼굴', t => { t.creatures[1].face = t.creatures[0].face; }, /얼굴이 .+ 와 같다/],
+  ['닮은 얼굴', t => { t.creatures[1].look = { ...t.creatures[0].look }; }, /얼굴이 .+ 와 너무 닮았다/],
+  ['없는 실루엣', t => { t.creatures[0].worlds.mecha.look.sil = 'robe'; }, /mecha\.look\.sil 이 낱말 표에 없다/],
+  ['1안 2안 같은 실루엣', t => { const W = t.creatures[0].worlds.fantasy; W.alt.sil = W.look.sil; }, /1안 · 2안 실루엣이 같다/],
+  ['다섯 세계 노출 칸', t => { t.creatures[0].worlds.cyberpunk.exposure = 'x'; }, /실루엣이 정한다/],
+  ['전승 2안 옷 없음', t => { delete t.creatures[0].worlds.lore.alt.costume; }, /전승 2안은 옷/],
   ['열쇠 겹침', t => { t.creatures[1].key = t.creatures[0].key; }, /열쇠가 겹친다/],
   ['세계 열쇠', t => { t.worlds.modern = t.worlds.mecha; }, /세계 열쇠는 정확히/],
   ['근거 주소', t => { t.creatures[0].src = ['ko.wikipedia.org/x']; }, /src 는 https/],
-  ['실사 얼굴 말', t => { t.creatures[0].face = t.creatures[0].face.replace('an oval face', 'an angular face'); }, /실사로 끄는 말: angular/],
-  ['진한 입술', t => { t.creatures[1].face = t.creatures[1].face.replace('pale pink lips', 'deep plum lips'); }, /입술 색이 진하다/],
+  ['실사 얼굴 말', t => { t.creatures[0].mark = 'an angular jaw'; }, /실사로 끄는 말: angular/],
+  ['진한 입술', t => { t.creatures[1].lip = 'deep plum'; }, /입술 색이 진하다/],
+  ['없는 몸', t => { t.creatures[0].look.body = 'muscular'; }, /look\.body 가 낱말 표에 없다/],
   ['모르는 칸', t => { t.creatures[0].worlds.cyberpunk.wings = 'x'; }, /모르는 칸/]
 ];
 for (const [name, edit, re] of bad) {

@@ -4,7 +4,7 @@
    세계마다 넉 장 — 1 · 2 = 우리 설계(조립기 지시문 두 번), 3 · 4 = GPT 설계(Claude 가 주문을 읽고 쓴 자유 설계 글 둘).
    키는 환경 변수 OPENAI_API_KEY 로만 읽는다(어디에도 적지 않는다). 클라우드 세션은 NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=/root/.ccr/ca-bundle.crt.
 
-   node tools/api-draw.cjs world <신수> <세계> --out <폴더> [--n 2]           우리 설계 → <세계>-ours1.png · -ours2.png
+   node tools/api-draw.cjs world <신수> <세계> --out <폴더> [--n 2] [--variant 2]   우리 설계 → <세계>-ours1.png · -ours2.png(2안은 -oursb1 · b2)
    node tools/api-draw.cjs brief <신수> <세계>                                  GPT 자유 설계 주문(Claude 가 읽고 <세계>-gpt1.txt · gpt2.txt 를 쓴다)
    node tools/api-draw.cjs check <신수> <세계> <글 파일> [--other <글 파일>]      자유 설계 글이 틀을 지켰나(그리지 않는다)
    node tools/api-draw.cjs free  <신수> <세계> --text <글 파일> --tag gpt1 --out <폴더> [--other <글 파일>]
@@ -112,10 +112,11 @@ function freeErrors(card, world, text, other) {
   const body = String(text).replace(/^SUMMARY:.*\n+/, '');
   if (!/^SUMMARY: .{10,}/.test(text)) errs.push('맨 앞 SUMMARY: 한 줄이 없다');
   for (const [name, s] of keep) if (body.indexOf(s) < 0) errs.push('그대로 둘 글이 바뀌었다 — ' + name + ': ' + s.slice(0, 70));
-  for (const h of ['Costume', 'Colours', 'Exposure (bold)', 'World', 'Pose', 'Light', 'Composition']) if (!lineOf(body, h)) errs.push(h + ' 줄이 없다');
+  for (const h of ['Colours', 'Exposure (bold)', 'World', 'Pose', 'Light', 'Composition']) if (!lineOf(body, h)) errs.push(h + ' 줄이 없다');
+  if (!lineOf(body, 'Costume') && !lineOf(body, 'Details')) errs.push('Costume(또는 Details) 줄이 없다');
   if (!/^5\. CONSTRAINTS$/m.test(body)) errs.push('5. CONSTRAINTS 칸이 없다');
   const same = h => lineOf(body, h) && lineOf(body, h) === lineOf(r.text, h);
-  if (same('Costume')) errs.push('Costume 이 우리 설계와 같다 — 새로 짓는다');
+  if (same('Costume') || same('Details')) errs.push('옷 줄이 우리 설계와 같다 — 새로 짓는다');
   if (same('World')) errs.push('World 가 우리 설계와 같다 — 새로 짓는다');
   if (other) {
     const o = String(other);
@@ -152,12 +153,12 @@ function brief(card, world) {
 
 async function cmdWorld(o) {
   const [card, world] = o._; need(card, world); fs.mkdirSync(o.out, { recursive: true });
-  const r = P.build(D, card, world); if (r.missing.length) throw new Error('설계가 비었다: ' + r.missing.join(', '));
+  const v = Number(o.variant || 1), r = P.build(D, card, world, v); if (r.missing.length) throw new Error('설계가 비었다: ' + r.missing.join(', '));
   const blocked = [];
   for (let i = 1; i <= Number(o.n); i++) {
-    const name = world + '-ours' + i, gen = await draw({ model: o.model, quality: o.quality, prompt: r.text, out: o.out, name });
+    const name = world + '-ours' + (v === 2 ? 'b' : '') + i, gen = await draw({ model: o.model, quality: o.quality, prompt: r.text, out: o.out, name });
     if (gen.blocked) { blocked.push(name); continue; }
-    writeRec(o.out, name, record(card, world, r.text, { ...gen, design: 'ours', variant: 'ours' }));
+    writeRec(o.out, name, record(card, world, r.text, { ...gen, design: 'ours', variant: v === 2 ? 'ours2' : 'ours', sil: r.sil }));
   }
   return blocked;
 }
