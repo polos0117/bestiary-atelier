@@ -27,20 +27,30 @@ const server = http.createServer((req, res) => {
     page.on('pageerror', e => errors.push(e.message));
     page.on('console', m => { if (m.type() === 'error' && !/fonts\.g/.test(m.text())) errors.push(m.text()); });
     await page.route(/fonts\.(googleapis|gstatic)\.com/, r => r.fulfill({ status: 200, contentType: 'text/css', body: '' }));
+    // 등록된 그림 하나(구미호 전승)를 흉내 — 그림 저장소 주소는 1×1 그림으로 받는다
+    const k0 = D.creatures[0].key, f0 = k0 + '_lore_bestiary_paint_gloss_f.webp';
+    await page.route(/data\/img\.json/, r => r.fulfill({ status: 200, contentType: 'application/json',
+      body: JSON.stringify({ img: { [k0]: { byStyle: { bestiary_paint_gloss: { byForm: { lore: { f: f0 } } } } } }, added: {} }) }));
+    await page.route(/bestiary-atelier-img/, r => r.fulfill({ status: 200, contentType: 'image/gif',
+      body: Buffer.from('R0lGODlhAQABAAAAACw=', 'base64') }));
     await page.goto(base);
     await page.waitForSelector('.card');
     assert.equal(await page.locator('.card').count(), D.creatures.length, '카드 수');
     assert.equal(await page.title(), '신수 공방');
+    assert.equal(await page.locator('.card .pic').count(), 1, '등록된 그림 하나만 카드에');
+    assert.equal(await page.locator('.card').first().locator('.dots i.got').count(), 1, '그림 있는 세계 점');
 
     await page.locator('.card').first().click();
     await page.waitForSelector('#one.on .tab');
     assert.equal(await page.locator('.tab').count(), 6, '세계 탭 여섯');
     assert.match(page.url(), new RegExp('\\?c=' + D.creatures[0].key + '&w=lore$'));
     assert.match(await page.locator('.prompt pre').textContent(), /part of her own body/);
+    assert.match(await page.locator('.frame img').getAttribute('src'), new RegExp(f0 + '$'), '전승 그림');
     await page.locator('.tab[data-w="mecha"]').click();
     assert.match(page.url(), /&w=mecha$/);
     assert.match(await page.locator('.prompt pre').textContent(), /Her weapon carries the third sign/);
     assert.equal(await page.locator('.signs > div').count(), 3, '세 표지');
+    assert.equal(await page.locator('.frame img').count(), 0, '그림 없는 세계는 빈 틀');
 
     await page.goBack();
     await page.waitForSelector('#list.on .card');
@@ -55,7 +65,7 @@ const server = http.createServer((req, res) => {
     const over = await phone.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
     assert(over <= 0, '좁은 화면에서 가로로 넘친다: ' + over);
     assert.deepEqual(errors, [], '화면 오류');
-    console.log('PASS 화면: 카드 ' + D.creatures.length + ' · 탭 6 · 세 표지 · 주소 · 뒤로 · 좁은 화면');
+    console.log('PASS 화면: 카드 ' + D.creatures.length + ' · 탭 6 · 그림 · 세 표지 · 주소 · 뒤로 · 좁은 화면');
   } finally {
     await browser.close();
     server.close();

@@ -7,6 +7,13 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-04 · claude · 그림 만들기 차례 — 세계마다 우리 설계 둘 · GPT 설계 둘
+- tools/api-draw.cjs — 사용자 「기존 도시공방 같이 각 세계별로 이미지 만들고 설계문 2개 gpt 설계 2개해서 내가 보고 고르는식으로 하자」. 삼국 공방 같은 도구를 줄여 옮김(world · brief · check · free · sheet · stage · usage). GPT 설계 글이 화풍 · 얼굴 · 몸 · 표지 뼈대 · 구도 · 금지를 그대로 두고 옷 · 장면을 새로 지었는지 본다
+- tools/register-images.py · data/img.json — 그림 저장소 img/ 의 파일 이름을 읽어 등록(이름 꼴 · 크기 틀리면 안 쓴다)
+- lib/dex.js · lib/bestiary.css · index.html — 등록된 그림을 카드(전승)와 세계 틀에, 그림 있는 세계 점은 진하게. ?v=2
+- tests/screen.cjs — 그림 하나를 흉내 내 카드 · 틀 · 빈 틀을 본다
+- IMAGE_RULES.md · AGENTS.md — 넉 장 차례 · 번호(1 · 2 우리, 3 · 4 GPT) · 이름 · 올리기. 그림 저장소 bestiary-atelier-img(비공개) 세움
+
 ## 2026-12-04 · claude · 화풍은 지금 그대로 — 몸 줄에 매끈한 배 · 가는 팔
 - lib/prompt-bestiary.js — 글로시 림 · 삼국지 · 포켓몬 화풍으로 옮겨 그려 견준 뒤 사용자 「지금으로 가고 설계를 맞추는게 맞겠다」. 화풍 bestiary_paint_gloss 는 그대로 두고, 몸 줄(FIGURE) 끝에 「with a soft, smooth stomach and slender, softly rounded arms」 — 텐구 우람한 어깨 · 팔, 스핑크스 복근이 남던 것. ?v=3
 

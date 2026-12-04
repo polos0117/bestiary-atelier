@@ -1,0 +1,119 @@
+"""그림 저장소(bestiary-atelier-img)의 img/ 를 읽어 data/img.json 에 적는다. 도시 공방 같은 도구를 이 공방 꼴로 줄였다(2026-12-04).
+
+파일 이름이 곧 등록 정보다 — <신수>_<세계>_<화풍>_f.webp (예 gumiho_lore_bestiary_paint_gloss_f.webp).
+신수 열쇠 · 세계 열쇠는 data/bestiary-design.json, 화풍 열쇠는 아래 STYLES. 뒤에서부터 _f → 화풍 → 세계를 벗기고 남는 것이 신수 열쇠여야 한다.
+이름이 틀렸거나 크기가 1024×1536 이 아니거나 같은 자리에 둘이면 쓰지 않고 실패한다.
+화면(도감)은 data/img.json 에 적힌 것만 그린다.
+
+    python3 -I -X utf8 tools/register-images.py [--img ../bestiary-atelier-img] [--check]
+
+added 에 {파일: 등록한 날} — 이번에 새로 적힌 파일만 오늘 날짜를 받는다.
+"""
+import argparse, datetime, json, os, re, struct, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+STYLES = ['bestiary_paint_gloss']
+SIZE = (1024, 1536)
+PAT = re.compile(r'^([a-z0-9_]+)_f\.webp$')
+
+
+def webp_size(path):
+    b = open(path, 'rb').read(40)
+    if b[:4] != b'RIFF' or b[8:12] != b'WEBP':
+        return None
+    kind = b[12:16]
+    if kind == b'VP8 ':
+        w, h = struct.unpack('<HH', b[26:30])
+        return w & 0x3fff, h & 0x3fff
+    if kind == b'VP8L':
+        n = int.from_bytes(b[21:25], 'little')
+        return (n & 0x3fff) + 1, ((n >> 14) & 0x3fff) + 1
+    if kind == b'VP8X':
+        return int.from_bytes(b[24:27], 'little') + 1, int.from_bytes(b[27:30], 'little') + 1
+    return None
+
+
+def scan(img_dir, D):
+    cards = {c['key'] for c in D['creatures']}
+    worlds = D['world_order']
+    err, found = [], {}
+    for f in sorted(os.listdir(img_dir)):
+        if not f.endswith('.webp'):
+            continue
+        m = PAT.match(f)
+        if not m:
+            err.append(f'이름 꼴이 안 맞는다: {f}')
+            continue
+        stem = m.group(1)
+        style = next((s for s in STYLES if stem.endswith('_' + s)), None)
+        if not style:
+            err.append(f'모르는 화풍: {f}')
+            continue
+        stem = stem[:-len(style) - 1]
+        world = next((w for w in worlds if stem.endswith('_' + w)), None)
+        if not world:
+            err.append(f'모르는 세계: {f}')
+            continue
+        card = stem[:-len(world) - 1]
+        if card not in cards:
+            err.append(f'그런 신수가 없다({card}): {f}')
+            continue
+        size = webp_size(os.path.join(img_dir, f))
+        if size != SIZE:
+            err.append(f'크기가 {size} — 1024×1536 이어야 한다: {f}')
+            continue
+        at = (card, style, world)
+        if at in found:
+            err.append(f'같은 자리에 둘: {found[at]} · {f}')
+        found[at] = f
+    return err, found
+
+
+def render(found, D, added):
+    order = [c['key'] for c in D['creatures']]
+    img = {}
+    for (card, style, world), f in sorted(found.items(), key=lambda x: (order.index(x[0][0]), x[0][1], D['world_order'].index(x[0][2]))):
+        img.setdefault(card, {'byStyle': {}})['byStyle'].setdefault(style, {'byForm': {}})['byForm'][world] = {'f': f}
+    lines = ['{', ' "img": {']
+    cards = list(img)
+    for i, k in enumerate(cards):
+        lines.append('  "%s": %s%s' % (k, json.dumps(img[k], ensure_ascii=False), ',' if i < len(cards) - 1 else ''))
+    lines.append(' },')
+    lines.append(' "added": ' + json.dumps(dict(sorted(added.items())), ensure_ascii=False, indent=None))
+    lines.append('}')
+    return '\n'.join(lines) + '\n'
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--img', default=os.path.join(ROOT, '..', 'bestiary-atelier-img'))
+    ap.add_argument('--check', action='store_true')
+    a = ap.parse_args()
+    D = json.load(open(os.path.join(ROOT, 'data', 'bestiary-design.json'), encoding='utf-8'))
+    img_dir = os.path.join(a.img, 'img')
+    if not os.path.isdir(img_dir):
+        print('그림 자리가 없다:', img_dir)
+        return 1
+    err, found = scan(img_dir, D)
+    for e in err:
+        print('오류', e)
+    if err:
+        print(f'FAIL 오류 {len(err)} — 쓰지 않는다')
+        return 1
+    out = os.path.join(ROOT, 'data', 'img.json')
+    old = json.load(open(out, encoding='utf-8')) if os.path.exists(out) else {}
+    added = {f: d for f, d in (old.get('added') or {}).items() if f in found.values()}
+    new = [f for f in found.values() if f not in added]
+    for f in new:
+        added[f] = datetime.date.today().isoformat()
+    text = render(found, D, added)
+    same = os.path.exists(out) and open(out, encoding='utf-8').read() == text
+    print(f'그림 {len(found)} · 새 {len(new)}' + (' · 달라진 것 없음' if same else ''))
+    if not a.check and not same:
+        open(out, 'w', encoding='utf-8').write(text)
+        print('→ data/img.json')
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

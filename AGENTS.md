@@ -21,6 +21,7 @@
 | 조립기 | `lib/prompt-bestiary.js` — `PromptBestiary.build(D, 신수, 세계)` → `{ text, sections, missing }` |
 | 화면 | `index.html` · `lib/dex.js` · `lib/bestiary.css` — 도감(신수 카드 → 여섯 세계 · 지시문 복사) |
 | 낱말 | `lib/words.js` — 화면에 나오는 말 |
+| 그림 | `tools/api-draw.cjs`(그리기 · 시트 · 올리기) · `tools/register-images.py` → `data/img.json` · 그림 저장소 `../bestiary-atelier-img` |
 | 패치 기록 | `docs/PATCH.md` · `lib/patch.js` |
 | 검사 | `tests/patch.cjs` · `tests/prompt-bestiary.cjs` · `tests/design.cjs` · `tests/screen.cjs` |
 
@@ -59,4 +60,4 @@
 화면에 나오는 말은 `lib/words.js`. 설계표의 글(신수 이름 · 설명 · 세계 설명)은 자료라서 화면이 그대로 읽는다.
 
 ### 7. 그림은 이 저장소에 두지 않는다
-그림 저장소는 아직 없다(계획 Task 4). 시험 그림은 세션 작업 폴더에 두고 보여 주기만 한다. 원본 PNG 는 어디에도 올리지 않는다.
+그림은 옆 저장소 `bestiary-atelier-img`(img/ · records/)에, 등록은 이 저장소 `data/img.json`. 세계마다 넉 장(1 · 2 우리 설계, 3 · 4 GPT 설계)을 그려 사람이 고른다 — 차례는 `IMAGE_RULES.md`. 원본 PNG 는 어디에도 올리지 않는다.
