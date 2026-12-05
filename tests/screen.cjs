@@ -88,7 +88,7 @@ const server = http.createServer((req, res) => {
     assert.equal(await box.locator('.lb-count').textContent(), '2 / 3');
     await box.waitForFunction(() => /신수 장소/.test(document.querySelector('.lb-note').textContent));
     assert.match(await box.locator('.lb-note').textContent(), /빛나는 꽃의 바다/);
-    assert.match(box.url(), new RegExp('&p=' + c1.replace(/\./g, '\\.') + '$'), '주소에 연 그림');
+    assert.match(box.url(), new RegExp('&pic=' + c1.replace(/\./g, '\\.') + '$'), '주소에 연 그림');
     await box.locator('.lb-note .cnote-more').click();
     assert.equal(await box.locator('.lb-note .cnote-list').isVisible(), true, '더 보기');
     await box.keyboard.press('ArrowRight');
@@ -101,12 +101,12 @@ const server = http.createServer((req, res) => {
     assert.equal(await box.locator('.lb-fav').getAttribute('aria-pressed'), 'true');
     const fav = await box.evaluate(() => JSON.parse(localStorage.getItem('atelier_favorites_v1') || '[]'));
     assert.equal(fav.length, 1); assert.equal(fav[0].a, 'bestiary'); assert.equal(fav[0].file, c1);
-    assert.match(fav[0].link, new RegExp('^/bestiary-atelier/\\?c=' + k0 + '&w=lore&p='));
+    assert.match(fav[0].link, new RegExp('^/bestiary-atelier/\\?c=' + k0 + '&w=lore&pic='));
     await box.keyboard.press('Escape');
     assert.equal(await box.locator('.lb').isHidden(), true, 'Esc 로 닫힌다');
-    assert.doesNotMatch(box.url(), /&p=/);
+    assert.doesNotMatch(box.url(), /&pic=/);
     assert.equal(await box.locator('.shot[data-n="1"] .shot-fav').count(), 1, '담은 칸 표시');
-    await box.goto(base + '?c=' + k0 + '&w=lore&p=' + c90);
+    await box.goto(base + '?c=' + k0 + '&w=lore&p=' + c90);   // 옛 p 도 읽는다
     await box.waitForSelector('.lb:not([hidden])');
     assert.equal(await box.locator('.lb-count').textContent(), '3 / 3', '주소로 바로 연다');
     await box.close();
