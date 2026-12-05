@@ -73,6 +73,7 @@ node tools/prompt-pack.cjs stage <신수> <세계> pack/<신수>/<세계>-<번�
 ## 5. 일상컷(사용자가 그 신수 · 세계 일상컷을 그리라고 했을 때만)
 
 고른 세계 그림이 등록된 세계만 된다(그 그림이 참고 그림). 규칙은 `IMAGE_RULES.md` 4.
+방금 4 로 올린 세계라면 워크플로를 기다리지 않는다 — stage 가 고친 `data/img.json` 을 되돌리기 **전에** 아래 계획을 짜고, 일상컷까지 올린 뒤 되돌린다.
 
 ```bash
 node tools/casual-plan.cjs <신수> --world <세계> --out pack/<신수>/casual
