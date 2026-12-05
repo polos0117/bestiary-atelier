@@ -7,6 +7,9 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-05 · gpt · 구미호 솔라펑크 2번 등록
+- data/img.json — 최신 그림 저장소에 등록 스크립트를 실행한 결과, 기존 다섯 세계를 보존하고 솔라펑크 ours1을 추가
+
 ## 2026-12-05 · claude · 일상컷 계획기 — 장면 그대로 지시문만 다시(--rebuild)
 - tools/casual-plan.cjs — --rebuild all|칸들 --plan <폴더>: 짠 장면은 두고 지시문 · 기록을 지금 조립기로(꼬리 장비 줄 고친 뒤 아직 안 그린 칸)
 - docs/GPT_WORLD.md — 5 에 --rebuild 줄
