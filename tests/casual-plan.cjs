@@ -93,6 +93,18 @@ for (const [i, world] of WORLDS.entries()) {
   for (const c of cuts) {
     const r = M.record(card, world, c), t = r.prompt, w = at + ' 칸 ' + c.n;
     cutsSeen++;
+    /* 세계 결(2026-12-05) — 코스프레 · 전승의 지금 · 꿈 장소 말고는 WORLD STYLE 줄, 꾸밈 둘은 종류가 다르게, 데니어 줄의 nylon 은 그 세계 천 */
+    const sk = P.styleKey(world, !c.sfree && c.place ? P.placeRow(BC, c.place) : null), ws = P.styleRow(M.PROPS, sk);
+    if (M.isCosplay(c) || !ws) assert(!/WORLD STYLE/.test(t) && !c.wtouch, w + ': 세계 결이 없어야 할 컷에 붙음');
+    else {
+      assert(new RegExp('^WORLD STYLE' + (c.sfree ? ' \\(required\\)' : '') + ': ', 'm').test(t), w + ': WORLD STYLE 줄이 없다');
+      assert.equal((c.wtouch || []).length, 2, w + ': 꾸밈 둘');
+      const tk = c.wtouch.map(k => ws.touches.find(x => x.key === k)); assert.notEqual(tk[0].kind, tk[1].kind, w + ': 꾸밈 종류가 겹침');
+      for (const x of tk) { assert(t.includes(x.en), w + ': 꾸밈 글'); assert(P.touchOk(x, c), w + ': 꾸밈 ' + x.key + ' 이 이 컷에 안 맞음'); }
+      const g = c.sfree ? (c.gfree && P.famGroup(M.PROPS, c.gfree)) : !c.ofree && P.famGroup(M.PROPS, c.ofam);
+      if (g) assert(t.includes(ws.groups[g].en), w + ': 옷 갈래 세계판 ' + g);
+      if (/-denier/.test(t) && !c.sfree) assert(!/-denier nylon/.test(t) && t.includes('-denier ' + ws.hosiery), w + ': 데니어 천이 그 세계 것');
+    }
     assert.equal(r.ref, `gumiho_${world}_bestiary_paint_gloss_f.webp`, w + ': 참고 그림은 그 세계 그림');
     assert('ref_sha256' in r, w + ': 기록에 ref_sha256 자리');
     assert.equal(r.file, `gumiho_${world}_bestiary_paint_gloss_f_casual${c.n}.webp`, w + ': 파일 이름');
@@ -190,6 +202,30 @@ assert.equal(lo('2=moderate').status, 2, '같은 단계로 다시(올리기)를 
 assert(/fully human/.test(b2.prompt) && /Nothing tail-, wing- or fin-like/.test(b2.prompt) && /her worn equipment \(nine long sashes/.test(b2.prompt), '판타지 일상컷에 사람 몸 · 장비 벗기 줄이 없다');
 assert(/fully human/.test(a90.prompt) && !/Nothing tail-/.test(a90.prompt), '90번 사람 몸 줄');
 assert.equal(lo('2=bold').status, 2, '올리기를 못 막음');
+
+/* 세계 결 표 — 세계마다 바탕 · 묶음 여덟 · 꾸밈(종류 넷 이상) · 무늬 · 데니어 천, 묶음은 있는 옷 갈래만, 그 세계 금지 낱말 없음 */
+{
+  const CL = M.PROPS.clothes, fams = new Set(require('../data/casual-tree.json').outfits.map(f => f.key)), GK = Object.keys(CL.family_groups);
+  assert.equal(GK.length, 8, '묶음 여덟');
+  const seenFam = new Set();
+  for (const [g, list] of Object.entries(CL.family_groups)) for (const f of list) { assert(fams.has(f), '없는 옷 갈래 ' + f); assert(!seenFam.has(f), '두 묶음에 든 갈래 ' + f); seenFam.add(f); assert(CL.group_ko[g], '묶음 한글 ' + g); }
+  for (const f of ['traditional', 'drape', 'retro', 'game_cosplay']) assert(!seenFam.has(f), f + ' 는 묶음에 넣지 않는다(옷 자체가 시대)');
+  for (const sk of ['fantasy', 'steampunk', 'cyberpunk', 'mecha', 'solarpunk', 'lore_old']) {
+    const ws = CL[sk], at = '세계 결 ' + sk;
+    assert(ws && ws.en && ws.ko && ws.prints && ws.hosiery, at + ': 바탕 · 무늬 · 데니어 천');
+    for (const g of GK) assert(ws.groups[g] && ws.groups[g].en && ws.groups[g].ko, at + ': 묶음 ' + g);
+    assert(ws.touches.length >= 8 && new Set(ws.touches.map(x => x.kind)).size >= 4, at + ': 꾸밈 여덟 · 종류 넷 이상');
+    assert.equal(new Set(ws.touches.map(x => x.key)).size, ws.touches.length, at + ': 꾸밈 열쇠 겹침');
+    const all = [ws.en, ws.prints, ws.hosiery, ...Object.values(ws.groups).map(x => x.en), ...ws.touches.map(x => x.en)].join(' ');
+    assert(M.worldOk(sk, all), at + ': 그 세계 금지 낱말 — ' + (all.match(M.BANNED[sk]) || [])[0]);
+  }
+  /* 머리 칸이 있으면 머리 꾸밈 없음 · 가까운 구도엔 신발 없음 */
+  const sp = CL.steampunk.touches, hair = sp.find(x => x.kind === 'hair'), shoe = sp.find(x => x.kind === 'shoes');
+  assert(!P.touchOk(hair, { hair: 'x', frame: 'full_body' }) && P.touchOk(hair, { frame: 'full_body' }), '머리 칸 · 머리 꾸밈');
+  assert(!P.touchOk(shoe, { frame: 'waist_up' }) && P.touchOk(shoe, { frame: 'full_body' }), '구도 · 신발');
+  const st = M.stylize([{ n: 1, place: 'x', ofam: 'everyday', frame: 'waist_up', hair: 'y' }], [], () => 0.3, 'steampunk')[0];
+  assert.equal(st.wtouch.length, 2); assert(st.wtouch.every(k => !['hair', 'shoes'].includes(sp.find(x => x.key === k).kind)), '계획기가 머리 · 신발 꾸밈을 걸렀다');
+}
 
 fs.rmSync(tmp, { recursive: true, force: true });
 console.log(`일상컷 계획 검사 통과 — 여섯 세계 × 열한 장 + 90번(지시문 ${cutsSeen} 장)`);

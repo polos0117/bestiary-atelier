@@ -677,6 +677,24 @@ function check(cuts, card, base = [], others = [], { size = CASUAL_N, noChar = f
 const CHARM_SKIN = ['neck', 'ear', 'wrist'], SKIN_FAMS = ['lingerie', 'swimwear', 'bath'];
 const charmSpots = c => (c.sfree || SKIN_FAMS.includes(c.ofam)) ? CHARM_SKIN : P.CHARM_SPOTS;
 const wornKind = (c, world) => world !== 'lore' && !c.sfree && !c.own && !isCosplay(c) && ['life', 'plain'].includes(kindOf(c)) && !isGear(c) && !c.hide && !SKIN_FAMS.includes(c.ofam);
+/* 세계 결 꾸밈(2026-12-05 「같은 수영복이나 일상복이라도 차이가 나게」) — 컷마다 그 세계 꾸밈 둘(종류가 다르게), 그 세계에서 앞서 쓴 것은 덜.
+   코스프레 · 90번 · 결이 없는 자리(전승 세계의 지금 · 꿈 장소)는 없다 */
+function stylize(cuts, old = [], rr = Math.random, world = '') {
+  const seen = {}; for (const c of old) for (const k of c.wtouch || []) seen[k] = (seen[k] || 0) + 1;
+  for (const c of cuts) {
+    const pr = !c.sfree && c.place ? P.placeRow(BC, c.place) : null, ws = P.styleRow(PROPS, P.styleKey(world, pr));
+    if (!ws || isCosplay(c) || c.own) { delete c.wtouch; continue; }
+    const pick = [];
+    for (let i = 0; i < 2; i++) {
+      const pool = (ws.touches || []).filter(t => P.touchOk(t, c) && !pick.some(p => p.kind === t.kind));
+      if (!pool.length) break;
+      const low = Math.min(...pool.map(t => seen[t.key] || 0)), fresh = pool.filter(t => (seen[t.key] || 0) === low), t = fresh[Math.floor(rr() * fresh.length)];
+      pick.push(t); seen[t.key] = (seen[t.key] || 0) + 1;
+    }
+    if (pick.length) c.wtouch = pick.map(t => t.key); else delete c.wtouch;
+  }
+  return cuts;
+}
 function signize(cuts, old = [], rr = Math.random, world = '') {
   const used = {};
   old.forEach(c => { if (c.charm) used[c.charm] = (used[c.charm] || 0) + 1; });
@@ -1265,6 +1283,7 @@ function plan(card, slots, old, { seed = Date.now(), usage = {}, others = [], re
     ambient(free, [...old, ...cuts], rng((seed ^ mix ^ 0x68e31da4) >>> 0), card.city, usage, '');   /* 자유 설계 칸의 시간대(원소 B) — 자유 칸은 ambient 뒤에 생겨 원소 계획기에선 시간대가 안 붙었다. 장면 컷과 덜 겹치는 시간대 */
     const kindPicked = complete ? eventKinds(free, [...old, ...cuts, ...free], rng((seed ^ mix ^ 0x3a9d1e57) >>> 0), usage, others) : [];
     signize([...cuts, ...free], old, rng((seed ^ mix ^ 0x9e3779b9) >>> 0), card.world || '');   /* 표지 — 장신구 자리 · 입는 장비 디테일(따로 된 난수라 장면은 그대로) */
+    stylize([...cuts, ...free], old, rng((seed ^ mix ^ 0x85ebca6b) >>> 0), card.world || '');   /* 세계 결 꾸밈 둘(따로 된 난수) */
     if (check([...cuts, ...free], card, old, others, opts).length) continue;
     const all = [...old, ...cuts, ...free];
     return { cuts: [...cuts, ...free], events: [...evPicked, ...kindPicked], attempt: phase * 400 + attempt, prune, required: [...all.filter(c => c.lifeMust).map(c => 'life:' + c.place), ...all.filter(c => c.hide).map(c => 'hide:' + c.place), ...all.filter(isGear).map(c => 'gear:' + c.use), ...all.map(requiredType).filter(Boolean), ...all.filter(isCosplay).map(c => 'cosplay:' + (c.cosplay || {}).game + '/' + (c.cosplay || {}).character + '/' + (c.cosplay || {}).cut),
@@ -1487,7 +1506,7 @@ function main(argv) {
   }
   return 0;
 }
-module.exports = { isCosplay, refSha, IMG_REPO, tree2raw, signize, charmSpots, wornKind, missingFor, EVENT_NEED, isGear, EV_GEAR, BC, T2, IMG_FILE, temperText, freeScenes, oftenMotifs, freeOften, OFTEN_N, OFTEN_MIN, OFTEN_MAX, OUTFIT_EVENT_RATE, FAM_EVENT_RATE, OUTFIT_CUT_LEAN, OF_TAGS, isItemEvent, isFamEvent, isTagEvent, tagEventsFit, CLOSE_EVENT_FRAMES, CLOSE_EVENT_MAX, isCloseEvent, eventCosOk, COS_EVENT_PROP_SKIP, momentSituOk, SITU_MOMENT_RATE, MOMENT_RATE, MOMENT_MAX, momentize, isReq, CASUAL_N_OLD, OLD_SIZE_STYLES, casualSize, KINDS_OLD, kindsOf, kindsLeft, isCharEvent, charEventCands, EVENT_N, EVENT_MIN, REQ_EVENT_MAX, TYPE_EVENT_MAX, EVENT_FRAMES, EVENT_KINDS, EV_WEATHER_HEAVY, evRow, evFamily, eventKind, eventSubject, eventFits, eventsAt, eventize, eventAmbience, eventKinds, aspectOf, BPLACES, PROPS, lifeOf, lifePlaces, lifeAmbience, placeRules, BANNED, worldOk, NOT_USES, famsAt, plainFams, placeCands, openPlaces, GEN, KINDS, kindOf, LIFE_FIRST, ownCut, ownRow, OWN_N, OWN_LEVELS, ambient, POSE_WEIGHT, cardOf, plan, colorize, denierize, situate, makeFree, sceneText, freeText, recentScenes, SITUS, DENIERS, outfitEn, COLORS, check, record, recordRel, oldCuts, freeSlots, registered, requiredType, propUsage, sceneUsage, CASUAL_N, STYLE, WEIGHT_UNUSED, EXPOSE_TYPES,
+module.exports = { stylize, isCosplay, refSha, IMG_REPO, tree2raw, signize, charmSpots, wornKind, missingFor, EVENT_NEED, isGear, EV_GEAR, BC, T2, IMG_FILE, temperText, freeScenes, oftenMotifs, freeOften, OFTEN_N, OFTEN_MIN, OFTEN_MAX, OUTFIT_EVENT_RATE, FAM_EVENT_RATE, OUTFIT_CUT_LEAN, OF_TAGS, isItemEvent, isFamEvent, isTagEvent, tagEventsFit, CLOSE_EVENT_FRAMES, CLOSE_EVENT_MAX, isCloseEvent, eventCosOk, COS_EVENT_PROP_SKIP, momentSituOk, SITU_MOMENT_RATE, MOMENT_RATE, MOMENT_MAX, momentize, isReq, CASUAL_N_OLD, OLD_SIZE_STYLES, casualSize, KINDS_OLD, kindsOf, kindsLeft, isCharEvent, charEventCands, EVENT_N, EVENT_MIN, REQ_EVENT_MAX, TYPE_EVENT_MAX, EVENT_FRAMES, EVENT_KINDS, EV_WEATHER_HEAVY, evRow, evFamily, eventKind, eventSubject, eventFits, eventsAt, eventize, eventAmbience, eventKinds, aspectOf, BPLACES, PROPS, lifeOf, lifePlaces, lifeAmbience, placeRules, BANNED, worldOk, NOT_USES, famsAt, plainFams, placeCands, openPlaces, GEN, KINDS, kindOf, LIFE_FIRST, ownCut, ownRow, OWN_N, OWN_LEVELS, ambient, POSE_WEIGHT, cardOf, plan, colorize, denierize, situate, makeFree, sceneText, freeText, recentScenes, SITUS, DENIERS, outfitEn, COLORS, check, record, recordRel, oldCuts, freeSlots, registered, requiredType, propUsage, sceneUsage, CASUAL_N, STYLE, WEIGHT_UNUSED, EXPOSE_TYPES,
   COSPLAY, ANIME, COS_LISTS, COS_SOURCES, COS_FAM, COS_SWIM, COS_COVERED, COS_WATER_ONLY, COS_ADULT_ITEMS, cosCutW, cosSrc, cosList, cosGame, cosChar, cosModest, cutsFor, isAdultItem, isWater, cosPlace, situKind,
   COSPLAY_ROOTS, cosplayReposOk, isCosplay, cosItem, cutOfItem, cosCutOk, cosplayRow, cosplayUsage, cosplayTally, cosplayOpen, cosplayFull, cosplayAgain, cosplayWeight, pickCosplay, cosplaySource, planCosplay, cosplayKo, normName };
 if (require.main === module) process.exit(main(process.argv.slice(2)));

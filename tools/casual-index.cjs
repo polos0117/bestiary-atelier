@@ -6,7 +6,7 @@
        family, familyKo, item, itemKo, shade, shadeKo, cosplay, free, s? }] }
    신수 공방은 묶음 규칙이 컷마다 정해져 있어(장면 칸 lifeMust · hide · 인물 사건 · 노출 갈래 · 상황 · 무기 손질) 계획 파일 없이 장면만으로 필수를 적는다 —
    한 컷이 여럿을 맡으면 「신수 장소 · 사람 사이에 숨기」 처럼 잇는다.
-   s(장면 풀이): pl 장소 · act 하는 일(인물 사건이면 사건 이름) · fr 구도 · 더 보기 ex 표정 · gz 시선 · bd 몸 방향 · cam 카메라 · ln 렌즈 · tm 시간대 · ss 계절 · wt 날씨 · si 상황 노출 · mo 표지 · ar 화면비.
+   s(장면 풀이): pl 장소 · act 하는 일(인물 사건이면 사건 이름) · fr 구도 · 더 보기 ex 표정 · gz 시선 · bd 몸 방향 · cam 카메라 · ln 렌즈 · tm 시간대 · ss 계절 · wt 날씨 · si 상황 노출 · mo 표지 · os 세계 결(옷 꾸밈) · ar 화면비.
    자유 설계 컷은 GPT 가 채운 Place · Activity · Framing 줄을 영어 그대로(en: 1).
 
      node tools/casual-index.cjs [--repos <그림 저장소>] [--out <파일>] [--check]
@@ -94,6 +94,15 @@ function requiredOf(n, s, r) {
   return tags.length ? [tags[0][0], tags.map(t => t[1]).join(' · ')] : null;
 }
 
+/* 세계 결(2026-12-05) — 지시문에 WORLD STYLE 줄이 든 기록만: 「스팀펑크 결 · 수영복 · 카메오 초커 · 짧은 레이스 장갑」 */
+function styleKo(s, r) {
+  if (!/WORLD STYLE/.test(String(r.prompt || ''))) return '';
+  const P = require('../lib/prompt-casual-bestiary.js'), pr = !s.sfree && s.place ? P.placeRow(M.BC, s.place) : null, ws = P.styleRow(M.PROPS, P.styleKey(r.world, pr));
+  if (!ws) return '';
+  const fam = s.sfree ? s.gfree : s.ofree ? '' : s.ofam, g = fam && P.famGroup(M.PROPS, fam), G = M.PROPS.clothes || {};
+  return [str(ws.ko).split(' — ')[0], g && (G.group_ko || {})[g], ...P.touchesOf(ws, s).map(ko)].filter(Boolean).join(' · ');
+}
+
 /* ── 장면 풀이 ── */
 function detail(s, r) {
   const o = {};
@@ -116,6 +125,7 @@ function detail(s, r) {
   put('wt', head(ko(by(M.BC.weather, s.cityWeather))));
   put('si', s.situ ? situKo(s.situ) : '');
   put('mo', [s.charm && CHARM_KO[s.charm] ? '장신구 ' + CHARM_KO[s.charm] : '', s.worn ? '장비 디테일' : '', (r.lowered || []).length ? '노출 낮춤 ' + r.lowered[r.lowered.length - 1].to : ''].filter(Boolean).join(' · '));
+  put('os', styleKo(s, r));
   put('ar', s.aspect || '');
   return Object.keys(o).length ? o : null;
 }

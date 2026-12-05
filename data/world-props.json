@@ -2,29 +2,666 @@
  "version": 1,
  "note": "세계 소품 사전 — city-atelier data/world-props.json 에서 트리 소품(data/casual-tree-v2.json props)만 옮김(2026-12-05). 메카 · 솔라펑크는 사이버펑크 글을 빌린다(솔라펑크는 금지 낱말 — 네온 · 홀로그램 · 녹 … — 이 든 글은 빼서 일반 글). 전승은 일반 글. clothes — 일상컷 옷의 결(lore_old 는 전승 세계의 옛 장소에서만)",
  "clothes": {
+  "note": "세계 결 — 일상컷 옷을 그 세계가 만들면(2026-12-05 사용자 「같은 수영복이나 일상복이라도 차이가 나게」 → 「응 다 해줘」). en 은 천 · 잠금 바탕, groups 는 옷 갈래 묶음(family_groups)마다 그 세계판, touches 는 컷마다 둘(장신구 · 머리 · 화장 · 신발 · 가방), prints 는 무늬 · 색, hosiery 는 데니어 줄의 nylon 자리. 옷 모양 · 가림 · 노출은 그대로. 전통 · 신화 드레이프 · 레트로 · 서브컬처 · 무대 · 할로윈 갈래는 옷 자체가 시대 · 정체라 묶음에 넣지 않는다 — 바탕 · 꾸밈 · 무늬만(한복이 버슬 드레스가 되지 않게).",
+  "family_groups": {
+   "casual": [
+    "everyday",
+    "dongtan",
+    "streetwear",
+    "office",
+    "adventure"
+   ],
+   "outer": [
+    "winter_knit",
+    "outdoor",
+    "workwear"
+   ],
+   "dress": [
+    "evening",
+    "party",
+    "editorial",
+    "bridal",
+    "gothic"
+   ],
+   "swim": [
+    "swimwear",
+    "resort",
+    "bath"
+   ],
+   "home": [
+    "homewear"
+   ],
+   "lingerie": [
+    "lingerie"
+   ],
+   "active": [
+    "active"
+   ],
+   "uniform": [
+    "roleplay"
+   ]
+  },
+  "group_ko": {
+   "casual": "평상복",
+   "outer": "겉옷",
+   "dress": "드레스",
+   "swim": "수영복",
+   "home": "홈웨어",
+   "lingerie": "속옷",
+   "active": "운동복",
+   "uniform": "제복 · 의상"
+  },
   "fantasy": {
-   "ko": "그 세계의 평상복 — 서민 · 귀족의 손으로 짠 옷",
-   "en": "Her clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos."
+   "ko": "판타지 결 — 서민 · 귀족의 손으로 지은 옷",
+   "en": "Her clothes are her world's everyday dress, not regalia — made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.",
+   "hosiery": "fine silk",
+   "prints": "embroidered, woven or block-printed motifs such as vines, runes or heraldic stripes; an animal print becomes a pattern woven in thread",
+   "groups": {
+    "casual": {
+     "ko": "장날 차림 — 끈 리넨 상의 · 스웨이드 바지 · 가죽 띠",
+     "en": "each piece is remade as its storybook counterpart in the same cut — a top becomes a laced linen chemise-top with an embroidered edge, trousers become fitted suede breeches, a jacket becomes a short wool jerkin, with a tooled leather belt and a small pouch"
+    },
+    "outer": {
+     "ko": "두건 망토 · 누빔 재킷 · 손뜨개 스웨터",
+     "en": "outerwear becomes a hooded wool mantle, a quilted jerkin or a hand-knitted cable jumper with horn toggles, over soft laced leather boots"
+    },
+    "dress": {
+     "ko": "실크 · 벨벳 · 브로케이드, 끈 등판 · 덩굴 자수 · 보석 허리띠",
+     "en": "dresses are cut from silk, velvet or brocade, with a laced back, embroidered vines along the hems and a jewelled girdle at the waist"
+    },
+    "swim": {
+     "ko": "봄 샘의 목욕 차림 — 실크 · 고운 털실, 매듭 끈 · 물결 자수 · 조개 구슬",
+     "en": "swimwear is a bathing set for a spring pool — silk or fine-knit wool pieces tied with cords at the hips and neck, edged with embroidered waves and small shell or pearl beads"
+    },
+    "home": {
+     "ko": "리넨 슈미즈 · 짧은 블루머 · 리본 띠 실크 가운",
+     "en": "loungewear is a soft linen chemise with short bloomers, or a silk robe tied with a ribbon sash, lace at the edges"
+    },
+    "lingerie": {
+     "ko": "실크 · 레이스 코르셀렛, 리본 끈 · 꽃 자수 · 진주 단추",
+     "en": "lingerie is a silk-and-lace corselet set with ribbon lacing, embroidered flowers and tiny pearl buttons"
+    },
+    "active": {
+     "ko": "검술장 · 승마장 훈련복 — 가죽 끈 상의 · 니트 바지 · 손목 가죽 감기",
+     "en": "sportswear is a training kit for a sword yard or a riding field — a laced leather bodice or fitted wrap top, close-fitting knitted or suede breeches of the same length, leather wrist wraps and soft boots"
+    },
+    "uniform": {
+     "ko": "길드 · 궁정 차림 — 자수 덧옷 · 브로케이드 띠 · 가죽 끈 · 법랑 배지",
+     "en": "costumes and uniforms are remade as guild or court dress — embroidered tabards, brocade sashes, leather harness straps and enamel badges, no modern insignia"
+    }
+   },
+   "touches": [
+    {
+     "key": "circlet",
+     "kind": "acc",
+     "ko": "은실 서클릿",
+     "en": "a thin circlet of braided silver wire"
+    },
+    {
+     "key": "moonstone",
+     "kind": "acc",
+     "ko": "월장석 목걸이",
+     "en": "a pendant of polished moonstone on a leather cord"
+    },
+    {
+     "key": "rune_cuff",
+     "kind": "acc",
+     "ko": "룬 가죽 팔찌",
+     "en": "a leather wrist cuff stamped with a small rune"
+    },
+    {
+     "key": "gem_ring",
+     "kind": "acc",
+     "ko": "꼰 구리 보석 반지",
+     "en": "a ring of twisted copper set with a small gem"
+    },
+    {
+     "key": "bone_pin",
+     "kind": "hair",
+     "ko": "나무 · 뼈 비녀",
+     "en": "a carved wooden hairpin"
+    },
+    {
+     "key": "braid_ribbon",
+     "kind": "hair",
+     "ko": "땋은 머리 리본",
+     "en": "a ribbon threaded through a braid"
+    },
+    {
+     "key": "dried_flower",
+     "kind": "hair",
+     "ko": "귀 뒤 마른 꽃",
+     "en": "a sprig of dried flowers tucked behind one ear"
+    },
+    {
+     "key": "berry_lips",
+     "kind": "makeup",
+     "ko": "열매 물 입술 · 콜",
+     "en": "faintly berry-stained lips and a touch of kohl"
+    },
+    {
+     "key": "ankle_boots",
+     "kind": "shoes",
+     "ko": "끈 가죽 앵클부츠",
+     "en": "soft lace-up leather ankle boots"
+    },
+    {
+     "key": "belt_pouch",
+     "kind": "bag",
+     "ko": "자수 허리 주머니",
+     "en": "an embroidered belt pouch"
+    },
+    {
+     "key": "satchel",
+     "kind": "bag",
+     "ko": "무늬 가죽 숄더백",
+     "en": "a shoulder satchel of tooled leather"
+    }
+   ]
   },
   "steampunk": {
-   "ko": "그 세계의 평상복 — 가스등 동화 도시의 깔끔한 거리 옷",
-   "en": "Her clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean."
+   "ko": "스팀펑크 결 — 가스등 동화 도시의 깔끔한 거리 옷",
+   "en": "Her clothes are her world's everyday dress of a storybook gaslamp city — made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.",
+   "hosiery": "back-seamed silk",
+   "prints": "pinstripe, gingham, damask, paisley or engraved botanical prints; an animal print becomes a damask woven pattern",
+   "groups": {
+    "casual": {
+     "ko": "가스등 거리 옷 — 레이스 단 블라우스 · 놋쇠 단추 울 바지 · 조끼 · 가죽 코르셋 띠",
+     "en": "each piece is remade as its gaslamp-city counterpart in the same cut — a top becomes a fine cotton blouse-top with a lace edge and tiny pearl buttons, trousers become tailored wool trousers with brass buttons, a jacket becomes a fitted waistcoat or a short frock jacket, with a narrow leather cincher at the waist"
+    },
+    "outer": {
+     "ko": "울 그레이트코트 · 케이프 코트 · 단추 긴 부츠",
+     "en": "outerwear becomes a tailored wool greatcoat or a short cape-coat with brass toggles, knits are fine wool with leather elbow patches, over tall buttoned boots"
+    },
+    "dress": {
+     "ko": "버슬 시대 선 — 뼈대 보디스 · 뒤 드레이프 · 레이스 소매 · 카메오",
+     "en": "dresses follow the bustle-era line — a boned bodice with visible seams, a gathered back drape or bustle bow, lace cuffs and a cameo at the throat or waist"
+    },
+    "swim": {
+     "ko": "가스등 휴양지 수영복 — 줄무늬 면 저지 · 세일러 깃 단 · 작은 단추 줄 · 리본",
+     "en": "swimwear is a gaslamp-resort bathing suit — striped cotton jersey or silk with sailor-collar trim, a row of tiny buttons along the shoulder or hip and a ribbon bow"
+    },
+    "home": {
+     "ko": "레이스 슈미즈 · 리본 드로어즈 · 누빔 실크 가운",
+     "en": "loungewear is a silk or cotton lawn chemise and drawers with lace frills and ribbon ties, or a quilted silk dressing robe with a tasselled cord"
+    },
+    "lingerie": {
+     "ko": "뼈대 코르셋 · 실크 가터 · 레이스 드로어즈",
+     "en": "lingerie is a boned corset with a busk front and laced back, silk garters with brass clips, lace drawers and ribbon trim"
+    },
+    "active": {
+     "ko": "가스등 시대 운동복 — 줄무늬 저지 · 끈 보디스 · 털실 호스 · 가죽 장갑",
+     "en": "sportswear is a gaslamp-era athletic kit — a fitted striped jersey or laced bodice, leg pieces as close-fitting knitted wool hose of the same length, leather gloves and laced ankle boots"
+    },
+    "uniform": {
+     "ko": "가스등 제복 — 땋은 장식끈 · 놋쇠 단추 · 견장 끈 · 회중시계 줄",
+     "en": "costumes and uniforms are remade as gaslamp liveries — frogged braid, brass buttons, epaulette cords and a pocket-watch chain, no real insignia"
+    }
+   },
+   "touches": [
+    {
+     "key": "cameo",
+     "kind": "acc",
+     "ko": "벨벳 카메오 초커",
+     "en": "a cameo choker on a velvet ribbon"
+    },
+    {
+     "key": "lace_gloves",
+     "kind": "acc",
+     "ko": "짧은 레이스 장갑",
+     "en": "short lace gloves"
+    },
+    {
+     "key": "pocket_watch",
+     "kind": "acc",
+     "ko": "허리 회중시계",
+     "en": "a pocket watch on a fine chain clipped at her waist"
+    },
+    {
+     "key": "gear_brooch",
+     "kind": "acc",
+     "ko": "작은 톱니 브로치",
+     "en": "a brooch of tiny brass gears"
+    },
+    {
+     "key": "pin_curls",
+     "kind": "hair",
+     "ko": "관자놀이 핀컬",
+     "en": "soft pin curls at one temple"
+    },
+    {
+     "key": "fascinator",
+     "kind": "hair",
+     "ko": "작은 실크햇 장식",
+     "en": "a tiny tilted top-hat fascinator with a feather"
+    },
+    {
+     "key": "rosebud",
+     "kind": "makeup",
+     "ko": "장미 봉오리 입술 · 볼 홍조",
+     "en": "rosebud lips and a soft blush"
+    },
+    {
+     "key": "button_boots",
+     "kind": "shoes",
+     "ko": "단추 굽 앵클부츠",
+     "en": "buttoned heeled ankle boots"
+    },
+    {
+     "key": "carpet_clutch",
+     "kind": "bag",
+     "ko": "놋쇠 잠금 카펫백 클러치",
+     "en": "a carpet-bag clutch with a brass clasp"
+    },
+    {
+     "key": "reticule",
+     "kind": "bag",
+     "ko": "구슬 레티큘 주머니",
+     "en": "a beaded reticule purse on her wrist"
+    }
+   ]
   },
   "cyberpunk": {
-   "ko": "그 세계의 평상복 — 네온 거대 도시의 테크웨어",
-   "en": "Her clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots."
+   "ko": "사이버펑크 결 — 네온 거대 도시의 테크웨어",
+   "en": "Her clothes are her world's everyday techwear of a neon megacity — made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.",
+   "hosiery": "nano-mesh",
+   "prints": "glitch patterns, circuit lines, holographic gradients or digital camo; an animal print becomes a pixelated or holographic version",
+   "groups": {
+    "casual": {
+     "ko": "네온 거리 옷 — 빛나는 솔기 · 반투명 · 무지개빛 덧조각 · 끈 · 자석 버클",
+     "en": "each piece is remade as its neon-city counterpart in the same cut — matte technical cotton with a thin glowing seam, a translucent or iridescent layer piece, utility straps and a magnetic buckle"
+    },
+    "outer": {
+     "ko": "방수 테크 쉘 · 패딩 — 테이프 솔기 · 빛나는 후드 단 · 두꺼운 밑창",
+     "en": "outerwear becomes a waterproof tech shell or puffer with taped seams, a light-up hood edge and reflective piping, over chunky treaded boots"
+    },
+    "dress": {
+     "ko": "리퀴드 메탈 새틴 · 홀로그램 비닐 · 메시, 광섬유 솔기",
+     "en": "dresses are cut from liquid-metal satin, holographic vinyl or fine mesh, with fibre-optic seams glowing softly along the edges"
+    },
+    "swim": {
+     "ko": "광택 네오프렌 · 젖은 듯한 홀로그램 천 — 빛나는 파이핑 · 자석 잠금 · 컷아웃 끈",
+     "en": "swimwear is glossy neoprene or wet-look holographic fabric with glowing piping along the edges, magnetic clasps and cut-out straps"
+    },
+    "home": {
+     "ko": "큰 테크 니트 티 · 새틴 세트 · 빛나는 작은 패치 · 불 켜지는 실내화",
+     "en": "loungewear is an oversized tech-knit tee or a satin set with a small glowing logo-free patch, and light-up house slippers"
+    },
+    "lingerie": {
+     "ko": "라텍스 느낌 광택 · 고운 메시, LED 실 단 · 크롬 고리 · 하네스 끈",
+     "en": "lingerie is glossy latex-look fabric or fine mesh with thin LED-thread trim, chrome rings and strappy harness details"
+    },
+    "active": {
+     "ko": "압박복 — 열지도 색 패널 · 빛나는 심박 줄 · 손목 화면",
+     "en": "sportswear is a compression set with heat-map colour panels, a glowing heart-rate stripe and a wrist-band display without readable text"
+    },
+    "uniform": {
+     "ko": "기업 · 거리 패거리판 — 성형 어깨 패널 · 바이저 단 · 빛나는 배지",
+     "en": "costumes and uniforms are remade as corp or street-crew versions — moulded shoulder panels, visor-like trims and glowing badges without readable text"
+    }
+   },
+   "touches": [
+    {
+     "key": "led_cuffs",
+     "kind": "acc",
+     "ko": "LED 귀 커프",
+     "en": "LED ear cuffs"
+    },
+    {
+     "key": "glow_choker",
+     "kind": "acc",
+     "ko": "빛나는 초커",
+     "en": "a thin glowing choker"
+    },
+    {
+     "key": "tech_gloves",
+     "kind": "acc",
+     "ko": "손가락 없는 테크 장갑",
+     "en": "fingerless techwear gloves"
+    },
+    {
+     "key": "chrome_nails",
+     "kind": "makeup",
+     "ko": "크롬 손톱",
+     "en": "chrome-tipped nails"
+    },
+    {
+     "key": "graphic_liner",
+     "kind": "makeup",
+     "ko": "그래픽 아이라인 · 눈 밑 빛 점",
+     "en": "sharp graphic eyeliner with a small glowing dot under one eye"
+    },
+    {
+     "key": "iridescent",
+     "kind": "makeup",
+     "ko": "무지개빛 하이라이터",
+     "en": "iridescent highlighter on her cheekbones"
+    },
+    {
+     "key": "visor",
+     "kind": "hair",
+     "ko": "머리에 올린 사이버 바이저",
+     "en": "a slim cyber-visor pushed up into her hair"
+    },
+    {
+     "key": "chrome_clips",
+     "kind": "hair",
+     "ko": "줄지은 크롬 머리핀",
+     "en": "tiny chrome hair clips in a row"
+    },
+    {
+     "key": "light_soles",
+     "kind": "shoes",
+     "ko": "불 켜지는 밑창 플랫폼 운동화",
+     "en": "platform sneakers with light-up soles"
+    },
+    {
+     "key": "clear_sling",
+     "kind": "bag",
+     "ko": "투명 슬링백",
+     "en": "a transparent sling bag"
+    }
+   ]
   },
   "mecha": {
-   "ko": "그 세계의 평상복 — 우주 함선 · 콜로니의 승무원 평상복",
-   "en": "Her clothes are her world's off-duty crew wear of a starship-and-colony future — the chosen outfit keeps its cut, cover and skin, but is made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour."
+   "ko": "메카 결 — 우주 함선 · 콜로니의 승무원 평상복",
+   "en": "Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour.",
+   "hosiery": "compression-knit",
+   "prints": "geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version",
+   "groups": {
+    "casual": {
+     "ko": "비번 승무원 옷 — 이음매 없는 니트 · 소프트쉘 패널 · 색 구분 파이핑 · 자석 잠금",
+     "en": "each piece is remade as off-duty crew wear in the same cut — seamless fitted knit, a soft-shell panel at the shoulder or hip, colour-coded piping and magnetic clasps instead of buttons"
+    },
+    "outer": {
+     "ko": "패딩 비행 재킷 · 갑판 코트 — 자석 깃 · 미끄럼 방지 갑판 부츠",
+     "en": "outerwear becomes a padded flight jacket or a soft-shell deck coat with its magnetic collar folded open, patch-free sleeve panels and grip-soled deck boots"
+    },
+    "dress": {
+     "ko": "정거장 연회복 — 새틴 마감 기능 천 · 기하 패널 솔기 · 금속 어깨 조각 · 단의 빛 줄",
+     "en": "dresses are station-gala wear — satin-finish technical fabric with geometric panel seams, a metallic shoulder piece and a thin light line along the hem"
+    },
+    "swim": {
+     "ko": "콜로니 수영장 — 압박 천 · 패널 솔기 · 색 구분 파이핑 · 자석 잠금",
+     "en": "swimwear is a colony-pool suit of smooth compression fabric with panel seams, colour-coded piping and a small magnetic clasp at the hip or neck"
+    },
+    "home": {
+     "ko": "승무원 숙소 세트 — 이음매 없는 니트 상의 · 반바지 · 파이핑",
+     "en": "loungewear is a soft crew-quarters set — a seamless knit top and shorts with piping and a small ship's-colour tab"
+    },
+    "lingerie": {
+     "ko": "이음매 없는 압박 니트 · 접착 단 · 금속 파이핑 · 기하 패널 무늬",
+     "en": "lingerie is a seamless compression-knit set with bonded edges, thin metallic piping and a geometric panel pattern"
+    },
+    "active": {
+     "ko": "체육 갑판 — 압박복 패널 솔기 · 손목 모니터 · 운동화",
+     "en": "sportswear is a gym-deck kit — a compression layer with panel seams, a wrist-band monitor without readable text and grip-soled trainers"
+    },
+    "uniform": {
+     "ko": "함대 · 콜로니 제복판 — 어깨 파이핑 · 계급 없는 갈매기 무늬 · 깃 탭 · 자석 벨트",
+     "en": "costumes and uniforms are remade as fleet or colony uniforms — shoulder piping, rank-free chevron shapes, a collar tab and a magnetic belt, no real insignia"
+    }
+   },
+   "touches": [
+    {
+     "key": "comm_cuff",
+     "kind": "acc",
+     "ko": "손목 통신 커프",
+     "en": "a slim comm cuff on her wrist"
+    },
+    {
+     "key": "id_tag",
+     "kind": "acc",
+     "ko": "글자 없는 ID 목걸이",
+     "en": "a dog-tag style ID pendant without readable text"
+    },
+    {
+     "key": "planet_pin",
+     "kind": "acc",
+     "ko": "행성 모양 콜로니 배지",
+     "en": "a small colony pin shaped like a ringed planet, no letters"
+    },
+    {
+     "key": "headset",
+     "kind": "acc",
+     "ko": "목에 건 얇은 헤드셋",
+     "en": "a thin headset band resting around her neck"
+    },
+    {
+     "key": "flight_gloves",
+     "kind": "acc",
+     "ko": "손가락 없는 비행 장갑",
+     "en": "fingerless flight gloves"
+    },
+    {
+     "key": "metal_cuff_tail",
+     "kind": "hair",
+     "ko": "금속 커프로 묶은 높은 포니테일",
+     "en": "her hair in a sleek high ponytail held by a metal cuff"
+    },
+    {
+     "key": "mag_clip",
+     "kind": "hair",
+     "ko": "함선 색 자석 머리핀",
+     "en": "a magnetic hair clip in her ship's colour"
+    },
+    {
+     "key": "matte_flick",
+     "kind": "makeup",
+     "ko": "매트 피부 · 가는 색 아이라인",
+     "en": "a clean matte finish and a thin coloured eyeliner flick"
+    },
+    {
+     "key": "deck_boots",
+     "kind": "shoes",
+     "ko": "자석 밑창 갑판 부츠",
+     "en": "magnetic-soled deck boots"
+    },
+    {
+     "key": "shell_pouch",
+     "kind": "bag",
+     "ko": "하드쉘 슬링 파우치",
+     "en": "a compact hard-shell sling pouch"
+    }
+   ]
   },
   "solarpunk": {
-   "ko": "그 세계의 평상복 — 밝은 가까운 미래의 공학 천",
-   "en": "Her clothes are her world's everyday dress of a bright solarpunk city — the chosen outfit keeps its cut, cover and skin, but is made of engineered natural materials: solar-weave fabric, technical knit, mycelium leather and bio-resin trims in clean light colours; nothing rustic, folk or hand-woven."
+   "ko": "솔라펑크 결 — 밝은 가까운 미래의 공학 천",
+   "en": "Her clothes are her world's everyday dress of a bright solarpunk city — made of engineered natural materials: solar-weave fabric, technical knit, mycelium leather and bio-resin trims in clean light colours, always modern and engineered.",
+   "hosiery": "plant-fibre",
+   "prints": "botanical line prints, leaf-vein patterns or soft gradient dyes; an animal print becomes a botanical or gradient version",
+   "groups": {
+    "casual": {
+     "ko": "정원 도시 옷 — 솔라 직물 · 잎 모양 레이저 타공 · 바이오 레진 버클 · 씨앗 구슬 단",
+     "en": "each piece is remade as its solarpunk counterpart in the same cut — clean technical cotton or solar-weave with laser-cut leaf perforations, a bio-resin buckle and a thin seed-bead trim"
+    },
+    "outer": {
+     "ko": "솔라 패널 직물 쉘 · 균사체 가죽 재킷 · 재생 섬유 니트",
+     "en": "outerwear becomes a light solar-panel-weave shell with leaf-vein seams, a mycelium-leather jacket or a recycled-fibre knit with bio-resin toggles"
+    },
+    "dress": {
+     "ko": "조류 실크 · 꽃잎 겹 솔라 직물 · 레진에 넣은 눌린 꽃 · 덩굴 솔기",
+     "en": "dresses are cut from flowing algae-silk or petal-layered solar-weave, with pressed-flower panels sealed in clear bio-resin and vine-like seams"
+    },
+    "swim": {
+     "ko": "재생 섬유 기능 니트 — 밝은 색 · 잎 모양 레이저 컷 · 바이오 레진 고리 · 씨앗 구슬 단",
+     "en": "swimwear is recycled-fibre technical knit in clean bright colours, with laser-cut leaf shapes, bio-resin rings and a seed-bead edge"
+    },
+    "home": {
+     "ko": "대나무 니트 세트 · 조류 실크 가운 · 잎 무늬 단",
+     "en": "loungewear is a soft bamboo-knit set or a light algae-silk robe with leaf-print trim"
+    },
+    "lingerie": {
+     "ko": "조류 실크 · 식물 섬유 레이스 · 식물 자수 · 작은 레진 잠금",
+     "en": "lingerie is algae-silk and fine plant-fibre lace with botanical embroidery and tiny bio-resin clasps"
+    },
+    "active": {
+     "ko": "재생 섬유 압박 니트 — 잎맥 통풍 줄 · 균사체 가죽 단",
+     "en": "sportswear is recycled-fibre compression knit with leaf-vein ventilation lines and mycelium-leather trims"
+    },
+    "uniform": {
+     "ko": "정원 도시판 — 밝은 재단 · 글자 없는 잎 배지 · 레진 단추",
+     "en": "costumes and uniforms are remade as garden-city versions — clean light tailoring, leaf-shaped badges without letters and bio-resin buttons"
+    }
+   },
+   "touches": [
+    {
+     "key": "resin_earrings",
+     "kind": "acc",
+     "ko": "눌린 꽃 레진 귀걸이",
+     "en": "earrings of clear bio-resin with a pressed flower inside"
+    },
+    {
+     "key": "seed_bracelet",
+     "kind": "acc",
+     "ko": "씨앗 구슬 팔찌",
+     "en": "a seed-bead bracelet"
+    },
+    {
+     "key": "lumen_pendant",
+     "kind": "acc",
+     "ko": "은은히 빛나는 생물발광 목걸이",
+     "en": "a small softly glowing bioluminescent pendant"
+    },
+    {
+     "key": "leaf_cuff",
+     "kind": "acc",
+     "ko": "잎 레진 팔찌",
+     "en": "a cuff of pressed leaves set in clear resin"
+    },
+    {
+     "key": "succulent_pin",
+     "kind": "hair",
+     "ko": "살아 있는 다육 머리핀",
+     "en": "a hairpin topped with a tiny live succulent"
+    },
+    {
+     "key": "vine_braid",
+     "kind": "hair",
+     "ko": "머리에 땋은 작은 덩굴",
+     "en": "a small green vine braided into her hair"
+    },
+    {
+     "key": "sun_hat",
+     "kind": "hair",
+     "ko": "솔라 섬유 챙 넓은 모자",
+     "en": "a light wide-brim sun hat of solar fibre"
+    },
+    {
+     "key": "dewy",
+     "kind": "makeup",
+     "ko": "이슬 피부 · 연두 아이라인",
+     "en": "dewy natural makeup with a soft green eyeliner"
+    },
+    {
+     "key": "myco_sandals",
+     "kind": "shoes",
+     "ko": "균사체 가죽 샌들",
+     "en": "mycelium-leather sandals"
+    },
+    {
+     "key": "net_tote",
+     "kind": "bag",
+     "ko": "재생 섬유 그물 토트",
+     "en": "a net tote of recycled fibre"
+    }
+   ]
   },
   "lore_old": {
-   "ko": "그 땅 · 그 시대의 평상복(전승 세계의 옛 장소)",
-   "en": "Her clothes are the everyday dress of that land and age — the chosen outfit keeps its cut, cover and skin, but is made the way that age made clothes: woven silk, linen, cotton, wool and leather, tied, wrapped or hooked closures; nothing synthetic, no zips, no printed logos."
+   "ko": "옛 시대 결 — 그 땅 · 그 시대 옷(전승 세계의 옛 장소)",
+   "en": "Her clothes are the everyday dress of that land and age — made the way that age made clothes: woven silk, linen, cotton, wool and leather, with tied, wrapped or hooked closures; nothing synthetic, no zips, no printed logos.",
+   "hosiery": "fine silk",
+   "prints": "woven, embroidered, resist-dyed or block-printed motifs of that land; an animal print becomes an embroidered pattern",
+   "groups": {
+    "casual": {
+     "ko": "그 시대 평상복 — 단추 대신 끈 · 여밈 · 핀, 허리 띠, 단의 짠 띠",
+     "en": "each piece is remade as that land's everyday dress of that age in the same cut — tied, wrapped or pinned instead of buttoned, with a sash or cord at the waist and simple woven bands at the edges"
+    },
+    "outer": {
+     "ko": "그 시대 솜옷 · 털 조끼 · 두루마기 꼴 겉옷, 끈 · 토글 · 핀",
+     "en": "outerwear becomes that age's padded or wool overcoat, wrap or fur-lined vest, closed with ties, toggles or pins"
+    },
+    "dress": {
+     "ko": "그 땅 그 시대의 잔치옷 — 실크 · 고운 리넨 · 자수 깃 · 단 띠 · 띠 · 옥 장신구",
+     "en": "dresses become that land's festive dress of that age — silk or fine linen with embroidered collar and hem bands, a sash or girdle and metal or jade ornaments"
+    },
+    "swim": {
+     "ko": "그 시대 목욕 여밈 — 리넨 · 면 조각을 어깨 · 엉덩이에서 끈으로",
+     "en": "swimwear is a bathing wrap of that age — fine linen or cotton pieces tied with cords at the shoulder and hip, edged with simple woven bands"
+    },
+    "home": {
+     "ko": "그 시대 속옷 겉옷 · 속치마 — 면 · 실크, 띠로 묶음",
+     "en": "loungewear is that age's inner robe or underdress — soft cotton or silk tied with a sash"
+    },
+    "lingerie": {
+     "ko": "그 시대 속옷 — 실크 가슴띠 · 보디스, 여며 묶고 단에 자수",
+     "en": "lingerie is that age's inner wear — a silk chest band or bodice, wrapped and tied, with embroidered edges"
+    },
+    "active": {
+     "ko": "말타기 · 활쏘기 · 춤옷 — 몸에 맞게 여미고 손목 · 발목을 묶음",
+     "en": "sportswear is that age's practical dress for riding, archery or dance — fitted, wrapped and tied at the wrist and ankle"
+    },
+    "uniform": {
+     "ko": "그 시대 관아 · 궁 시종 차림 — 띠 · 자수 흉배 · 매듭 끈",
+     "en": "costumes and uniforms are remade as that age's livery or court-attendant dress — sashes, embroidered badges and knotted cords, no modern insignia"
+    }
+   },
+   "touches": [
+    {
+     "key": "hair_stick",
+     "kind": "hair",
+     "ko": "나무 · 옥 · 은 비녀",
+     "en": "a hair stick of carved wood, jade or silver"
+    },
+    {
+     "key": "hair_cord",
+     "kind": "hair",
+     "ko": "머리 댕기",
+     "en": "a ribbon tied in her hair"
+    },
+    {
+     "key": "sash_pouch",
+     "kind": "bag",
+     "ko": "띠에 단 수 주머니",
+     "en": "a small embroidered pouch at her sash"
+    },
+    {
+     "key": "jade_bracelet",
+     "kind": "acc",
+     "ko": "옥 · 구슬 팔찌",
+     "en": "a jade or bead bracelet"
+    },
+    {
+     "key": "silver_earrings",
+     "kind": "acc",
+     "ko": "두드린 은 귀걸이",
+     "en": "earrings of beaten silver"
+    },
+    {
+     "key": "fan",
+     "kind": "acc",
+     "ko": "띠에 꽂은 접부채",
+     "en": "a folding fan tucked into her sash"
+    },
+    {
+     "key": "tassel",
+     "kind": "acc",
+     "ko": "띠에 늘어뜨린 매듭 술",
+     "en": "a knotted tassel ornament hanging from her sash"
+    },
+    {
+     "key": "petal_lips",
+     "kind": "makeup",
+     "ko": "꽃잎 물 입술 · 옅은 분",
+     "en": "lips tinted with a petal stain and a light powder"
+    },
+    {
+     "key": "cloth_shoes",
+     "kind": "shoes",
+     "ko": "그 땅의 천 · 가죽 신",
+     "en": "soft cloth or leather shoes of that land"
+    }
+   ]
   }
  },
  "props": {

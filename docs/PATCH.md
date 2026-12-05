@@ -7,6 +7,14 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-05 · claude · 일상컷 세계 결 — 같은 옷도 세계마다 다르게
+- data/world-props.json — clothes 를 세계 결 표로: 바탕 · 옷 갈래 묶음 여덟의 세계판 · 꾸밈(세계마다 아홉 ~ 열하나) · 무늬 · 데니어 천 — 사용자 「같은 수영복이나 일상복이라도 차이가 나게」 → 「응 다 해줘」
+- lib/prompt-casual-bestiary.js · lib/casual-text.js — WORLD STYLE 줄(자유 설계 컷엔 required), 데니어 줄 nylon → 그 세계 천, 계획 wtouch(없으면 장면에서 고정 고르기)
+- tools/casual-plan.cjs — stylize: 컷마다 꾸밈 둘(종류 다르게 · 앞서 쓴 것 덜 · 머리 칸이면 머리 · 가까운 구도면 신발 빼고)
+- tools/casual-index.cjs — 「더 보기」 옷 꾸밈(os)에 세계 결 한글(WORLD STYLE 줄이 든 기록만)
+- tests/casual-plan.cjs — 세계 결 표 · 지시문 검사
+- IMAGE_RULES.md · docs/GPT_WORLD.md — 세계 결 규칙 · 자유 칸은 WORLD STYLE 을 따른다
+
 ## 2026-12-05 · gpt · 세이렌 메카 4번과 일상컷 12장 등록
 - data/img.json — 선택 4번(ours2) 세계컷과 1~11·90번 일상컷을 등록 검사 후 추가. sparse 작업 범위 밖의 기존 등록은 보존.
 - data/casual-index.json — 세이렌 메카 일상컷 12장의 설명과 자유 설계·코스프레 정보를 추가하고 기존 색인을 보존.
