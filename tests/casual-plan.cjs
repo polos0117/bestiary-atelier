@@ -26,6 +26,23 @@ const card0 = M.cardOf('gumiho');
 assert.deepEqual(card0.worlds, WORLDS, '등록부 사본의 여섯 세계가 짤 세계여야 한다');
 assert.deepEqual(M.missingFor(card0, WORLDS), [], '구미호 표에 빈 곳이 없어야 한다');
 
+/* 유니콘 솔라펑크의 프리렌 코스튬은 일반 의상·자세·프롬프트 규칙을 따른다. */
+{
+  const card = { ...M.cardOf('unicorn'), world: 'solarpunk' };
+  const cosplay = { source: 'anime', game: 'frieren', character: 'Frieren', cut: 'sporty', round: 1 };
+  assert.equal(M.cosModest(cosplay), false, '프리렌 코스튬 분류');
+  const res = M.plan(card, Array.from({ length: 11 }, (_, i) => i + 1), [], { seed: 5, size: 11, cosplayUsed: [], cosPick: cosplay });
+  const cut = res.cuts.find(c => c.cosplay);
+  assert.equal(cut.cosplay.character, 'Frieren');
+  assert.equal(cut.item, 'gc_sporty_adult');
+  assert.deepEqual(M.check(res.cuts, card, []), []);
+  assert.equal(cut.axes.skin_exposure, 'bold');
+  const prompt = M.record(card, 'solarpunk', cut).prompt;
+  assert(prompt.includes('a daring adult cosplay of Frieren'));
+  assert(!prompt.includes('no alluring pose'));
+  assert(!prompt.includes('a faithful cosplay of Frieren'));
+}
+
 let cutsSeen = 0;
 for (const [i, world] of WORLDS.entries()) {
   const card = { ...M.cardOf('gumiho'), world };
@@ -155,7 +172,7 @@ assert(/세계 그림이 등록된 세계만/.test(run2.stderr), '멈춘 까닭'
 
 /* 막힌 칸 노출 낮추기(--lower, 2026-12-05) — 노출 줄만 바뀌고 장면은 그대로 · 90번은 의상 줄이 그 단계 글 · 올리기는 안 된다 */
 const lowDir = path.join(tmp, 'low'), tool = path.join(ROOT, 'tools/casual-plan.cjs');
-const pr = cp.spawnSync(process.execPath, [tool, 'gumiho', '--world', 'fantasy', '--usage', 'none', '--cosplay-usage', 'none', '--seed', '5', '--slots', '2', '--out', lowDir], { env: { ...process.env }, encoding: 'utf8' });
+const pr = cp.spawnSync(process.execPath, [tool, 'gumiho', '--world', 'fantasy', '--usage', 'none', '--cosplay-usage', 'none', '--seed', '5', '--slots', '2', '--records', tmp, '--out', lowDir], { env: { ...process.env }, encoding: 'utf8' });
 assert.equal(pr.status, 0, '낮추기 시험 계획: ' + pr.stderr);
 const rd = n => JSON.parse(fs.readFileSync(path.join(lowDir, `fantasy-casual${n}.bestiary_paint_gloss-ui.json`), 'utf8'));
 const b2 = rd(2), b90 = rd(90);
