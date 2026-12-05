@@ -64,6 +64,53 @@ const server = http.createServer((req, res) => {
     await page.goto(base + '?c=' + D.creatures[D.creatures.length - 1].key + '&w=solarpunk');
     await page.waitForSelector('.tab[data-w="solarpunk"][aria-selected="true"]');
 
+    /* 크게 보기(2026-12-05) — 세계 그림 + 일상컷 둘(1 · 90), 넘기기 단추 · 화살표 · 밀기 · 즐겨찾기 · 한글 설명 · 주소 p · Esc */
+    const box = await browser.newPage({ viewport: { width: 1200, height: 900 } });
+    box.on('pageerror', e => errors.push(e.message));
+    await box.route(/fonts\.(googleapis|gstatic)\.com/, r => r.fulfill({ status: 200, contentType: 'text/css', body: '' }));
+    const c1 = k0 + '_lore_bestiary_paint_gloss_f_casual1.webp', c90 = k0 + '_lore_bestiary_paint_gloss_f_casual90.webp';
+    await box.route(/data\/img\.json/, r => r.fulfill({ status: 200, contentType: 'application/json',
+      body: JSON.stringify({ img: { [k0]: { byStyle: { bestiary_paint_gloss: { byForm: { lore: { f: f0, design: 'gpt1', casual: [c1, c90] } } } } } } }) }));
+    await box.route(/data\/casual-index\.json/, r => r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ version: 1, rows: [
+      { card: k0, world: 'lore', n: 1, style: 'bestiary_paint_gloss', required: 'life', requiredKo: '신수 장소', familyKo: '운동복', itemKo: '스키웨어', shadeKo: '파스텔',
+        s: { pl: '빛나는 꽃의 바다', act: '꽃잎을 받는다', fr: '전신', ex: '차분함', ar: '2:3' } }] }) }));
+    await box.route(/bestiary-atelier-img/, r => r.fulfill({ status: 200, contentType: 'image/gif', body: Buffer.from('R0lGODlhAQABAAAAACw=', 'base64') }));
+    await box.goto(base + '?c=' + k0 + '&w=lore');
+    await box.waitForSelector('.shot');
+    assert.equal(await box.locator('.shot').count(), 2, '일상컷 칸 둘');
+    assert.equal(await box.locator('.shots-h').textContent(), '일상컷 2');
+    await box.locator('.frame .zoom').click();
+    await box.waitForSelector('.lb:not([hidden])');
+    assert.equal(await box.locator('.lb-count').textContent(), '1 / 3');
+    assert.match(await box.locator('.lb-note').textContent(), /세계 그림 — GPT 1안/);
+    assert(await box.locator('.lb-nav.prev').isDisabled(), '처음엔 이전 단추가 꺼진다');
+    await box.locator('.lb-nav.next').click();
+    assert.equal(await box.locator('.lb-count').textContent(), '2 / 3');
+    await box.waitForFunction(() => /신수 장소/.test(document.querySelector('.lb-note').textContent));
+    assert.match(await box.locator('.lb-note').textContent(), /빛나는 꽃의 바다/);
+    assert.match(box.url(), new RegExp('&p=' + c1.replace(/\./g, '\\.') + '$'), '주소에 연 그림');
+    await box.locator('.lb-note .cnote-more').click();
+    assert.equal(await box.locator('.lb-note .cnote-list').isVisible(), true, '더 보기');
+    await box.keyboard.press('ArrowRight');
+    assert.equal(await box.locator('.lb-sub').textContent(), '캐릭터만의 컷');
+    assert(await box.locator('.lb-nav.next').isDisabled(), '끝에선 다음 단추가 꺼진다');
+    const sb = await box.locator('.lb-stage').boundingBox();
+    await box.mouse.move(sb.x + sb.width / 2 - 100, sb.y + sb.height / 2); await box.mouse.down(); await box.mouse.move(sb.x + sb.width / 2 + 100, sb.y + sb.height / 2); await box.mouse.up();
+    assert.equal(await box.locator('.lb-count').textContent(), '2 / 3', '오른쪽으로 밀면 이전');
+    await box.locator('.lb-fav').click();
+    assert.equal(await box.locator('.lb-fav').getAttribute('aria-pressed'), 'true');
+    const fav = await box.evaluate(() => JSON.parse(localStorage.getItem('atelier_favorites_v1') || '[]'));
+    assert.equal(fav.length, 1); assert.equal(fav[0].a, 'bestiary'); assert.equal(fav[0].file, c1);
+    assert.match(fav[0].link, new RegExp('^/bestiary-atelier/\\?c=' + k0 + '&w=lore&p='));
+    await box.keyboard.press('Escape');
+    assert.equal(await box.locator('.lb').isHidden(), true, 'Esc 로 닫힌다');
+    assert.doesNotMatch(box.url(), /&p=/);
+    assert.equal(await box.locator('.shot[data-n="1"] .shot-fav').count(), 1, '담은 칸 표시');
+    await box.goto(base + '?c=' + k0 + '&w=lore&p=' + c90);
+    await box.waitForSelector('.lb:not([hidden])');
+    assert.equal(await box.locator('.lb-count').textContent(), '3 / 3', '주소로 바로 연다');
+    await box.close();
+
     const phone = await browser.newPage({ viewport: { width: 375, height: 800 } });
     await phone.route(/fonts\.(googleapis|gstatic)\.com/, r => r.fulfill({ status: 200, contentType: 'text/css', body: '' }));
     await phone.goto(base + '?c=' + D.creatures[0].key + '&w=fantasy');
@@ -71,7 +118,7 @@ const server = http.createServer((req, res) => {
     const over = await phone.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
     assert(over <= 0, '좁은 화면에서 가로로 넘친다: ' + over);
     assert.deepEqual(errors, [], '화면 오류');
-    console.log('PASS 화면: 카드 ' + D.creatures.length + ' · 탭 6 · 그림 · 1안/2안 · 세 표지 · 주소 · 뒤로 · 좁은 화면');
+    console.log('PASS 화면: 카드 ' + D.creatures.length + ' · 탭 6 · 그림 · 1안/2안 · 세 표지 · 주소 · 뒤로 · 크게 보기(넘기기 · 밀기 · 즐겨찾기 · 설명) · 좁은 화면');
   } finally {
     await browser.close();
     server.close();

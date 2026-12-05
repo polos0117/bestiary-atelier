@@ -21,7 +21,8 @@
 | 외형 · 실루엣 낱말 | `lib/look-bestiary.js` — 얼굴 다섯 칸 · 몸 · 머리 모양 · 앞머리 · 세계별 실루엣(노출 포함) |
 | 나누기 | `tools/look-spread.py` — 빈 칸만 고르게 채운다(`--check` 는 쓰인 수만) |
 | 조립기 | `lib/prompt-bestiary.js` — `PromptBestiary.build(D, 신수, 세계, 안)` → `{ text, sections, missing }` · 안은 1(look) · 2(alt) |
-| 화면 | `index.html` · `lib/dex.js` · `lib/bestiary.css` — 도감(신수 카드 → 여섯 세계 · 지시문 복사) |
+| 화면 | `index.html` · `lib/dex.js` · `lib/bestiary.css` — 도감(신수 카드 → 여섯 세계 · 지시문 복사 · 세계 그림 + 일상컷 칸) · 크게 보기(‹ › · 좌우 화살표 · 밀기 · Esc · 주소 `&p=<파일>`) · 즐겨찾기 `lib/favorites.js`(style-atelier `shared/` 사본 — 손으로 고치지 않는다, `a: bestiary`) · 설명 `lib/cnote.js`(공방 모음 `cnote.js` 사본) |
+| 일상컷 색인 | `tools/casual-index.cjs` → `data/casual-index.json`(크게 보기 · 공방 모음 즐겨찾기의 한글 설명 — 등록 워크플로가 매시 쓴다) |
 | 낱말 | `lib/words.js` — 화면에 나오는 말 |
 | 그림 | GPT 세션 차례 `docs/GPT_WORLD.md` · `tools/prompt-pack.cjs`(지시문 묶음 · GPT 설계 검사 · 올리기) · `tools/api-draw.cjs`(시트, API 로 그릴 때만) · `tools/register-images.py` → `data/img.json`(워크플로 `register-images.yml`) · 그림 저장소 `../bestiary-atelier-img` |
 | 일상컷 계획 | `tools/casual-plan.cjs` — 신수 × 세계 열한 장 + 90번(`--check` 검사), 규칙은 `IMAGE_RULES.md` 4 |

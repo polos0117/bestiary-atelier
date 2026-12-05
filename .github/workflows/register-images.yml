@@ -44,13 +44,17 @@ jobs:
           mkdir -p img-repo/img
           python3 -I -X utf8 tools/register-images.py --img img-repo
 
+      # 일상컷 한글 설명 색인(도감 크게 보기 · 공방 모음 즐겨찾기가 읽는다, 2026-12-05)
+      - name: 일상컷 색인
+        run: node tools/casual-index.cjs --repos img-repo
+
       - name: 되커밋
         run: |
-          if git diff --quiet -- data/img.json; then echo "달라진 것 없음"; exit 0; fi
+          if git diff --quiet -- data/img.json data/casual-index.json; then echo "달라진 것 없음"; exit 0; fi
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/img.json
-          git commit -m "자동 등록: 그림 저장소의 새 그림을 data/img.json 에 [skip actions]"
+          git add data/img.json data/casual-index.json
+          git commit -m "자동 등록: 그림 저장소의 새 그림을 data/img.json · 일상컷 색인에 [skip actions]"
           for i in 1 2 3; do
             git push && exit 0
             git pull --rebase origin main || exit 1

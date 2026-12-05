@@ -7,6 +7,16 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-05 · claude · 도감 — 일상컷 칸 · 크게 보기 · 넘기기 · 밀기 · 즐겨찾기 · 한글 설명
+- lib/dex.js — 세계 탭에 일상컷 칸, 크게 보기(세계 그림 → 일상컷 · ‹ › · 화살표 · 밀기 · Esc · 주소 p · 즐겨찾기 · 설명) — 사용자 「크게보기랑 옆으로 넘기기버튼, 옆으로 슬라이드 넘기기, 즐겨찾기, 생성시 쓴 한글 설명」 → 「응 옮겨서 만들어줘」
+- lib/bestiary.css · lib/words.js · index.html — 칸 · 크게 보기 꼴 · 낱말 · ?v= 올림
+- lib/favorites.js — style-atelier shared 사본(공방 모음 내 즐겨찾기에 모인다)
+- lib/cnote.js — 공방 모음 cnote.js 사본(설명 두 줄 · 더 보기)
+- tools/casual-index.cjs · data/casual-index.json — 일상컷 기록 → 한글 설명 색인(도시 색인 꼴)
+- .github/workflows/register-images.yml — 등록 뒤 색인도 쓰고 같이 되커밋
+- tests/screen.cjs — 크게 보기 넘기기 · 밀기 · 즐겨찾기 · 설명 · 주소
+- AGENTS.md — 화면 · 색인 줄
+
 ## 2026-12-05 · gpt · 그림 자동 등록 재실행 충돌 수정
 - .github/workflows/register-images.yml — 재실행해도 최신 main에서 등록하도록 명시하고, 등록 전에 최신 변경을 받는다. 워크플로 파일 변경 시 자동 실행해 일상컷 등록을 완료한다.
 
