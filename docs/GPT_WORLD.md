@@ -2,7 +2,7 @@
 
 사용자 2026-12-04 「이미지는 gpt쪽에서 만들거야. 다른 공방처럼 몇가지 시안 보고 내가 고르는걸로」. 도시 공방 세계컷 차례를 이 공방 꼴로 줄였다.
 GPT 세션이 그리고, 사람이 번호를 고르고, 고른 한 장만 그림 저장소에 올린다. 등록(`data/img.json`)은 워크플로가 한다.
-그리기 전에 `IMAGE_RULES.md` 를 읽는다. 사람이 신수 · 세계를 말한 것만 그린다. 세계 그림을 고르면 그 세계 일상컷까지 이어서 그린다(5, 사용자 2026-12-05 「응 이어서 그리게 바꿔줘」).
+그리기 전에 `IMAGE_RULES.md` 를 읽는다. 사람이 신수 · 세계를 말한 것만 그린다. 세계 그림을 고르면 그 세계 일상컷까지 이어서 그리고, 다 그리면 고르지 않고 전부 올린다(5, 사용자 2026-12-05 「응 이어서 그리게 바꿔줘」 · 「자동으로 다 올리게 바꿔줘」).
 
 ## 0. 받기
 
@@ -89,6 +89,8 @@ node tools/casual-plan.cjs <신수> --world <세계> --out pack/<신수>/casual 
   `node tools/casual-plan.cjs <신수> --world <세계> --lower <칸>=moderate --plan pack/<신수>/casual`(그다음 `=low`). 노출 줄(90번은 의상 줄)만 바뀐다 — 낱말을 손으로 고쳐 필터를 더듬지 않는다.
   ③ 적게에서도 막히면 그 칸만 계획을 바꾼다(갈래는 그대로, 장소 · 옷 · 자세가 바뀐다): `node tools/casual-plan.cjs <신수> --world <세계> --slots <칸> --seed <다른 수> --records pack/<신수>/casual --out pack/<신수>/casual` — 새 글도 ①② 를 밟는다. 계획 바꾸기는 한 번, 그래도 막히면 비우고 끝에 알린다. 90번은 계획을 바꾸지 않고 비운다.
   시트 이름표에 낮춘 단계를 단다(예 `3(보통)`). 올릴 때 `--generation` 에 `retries: [{ "level": "bold", "result": "blocked" }, …]` 를 남긴다(낮춘 단계는 계획 기록 `lowered` 에 벌써 있다).
-- 시트로 보이고 **멈춘다**: 여섯 장씩 두 시트 — `node tools/api-draw.cjs sheet pack/<신수>/casual/<세계>-sheet-a.jpg <png 1~6> --labels 1,2,3,4,5,6` · `-sheet-b.jpg <png 7~11 · 90> --labels 7,8,9,10,11,90`. 사람이 올릴 번호를 말한다(「다」 · 「3 빼고」 · 「없음」).
-- 고른 것만 `node tools/prompt-pack.cjs stage-casual <신수> <세계> <번호> <png> --plan pack/<신수>/casual --img ../bestiary-atelier-img [--generation <json>] --model <모델> --by gpt-session`.
+- **다 그리면 묻지 않고 그린 것 전부 올린다**(사용자 2026-12-05 「gpt 세션에서 일상컷은 이미지 생성 완료 후 자동으로 다 올리게 바꿔줘」). 고르는 차례는 세계 그림(3)에만 있다. 칸마다
+  `node tools/prompt-pack.cjs stage-casual <신수> <세계> <번호> <png> --plan pack/<신수>/casual --img ../bestiary-atelier-img [--generation <json>] --model <모델> --by gpt-session`.
+  비운 칸(끝까지 막힘)은 올리지 않는다. 같은 이름이 있으면 그 칸만 건너뛰고 알린다(덮지 않는다).
 - 그림 저장소만 커밋 · push(신수 하나 한 커밋). 끝나면 코드 저장소 `git checkout data/img.json` — 등록은 워크플로가 적는다.
+- 올린 뒤 보고용으로 여섯 장씩 두 시트를 보인다 — `node tools/api-draw.cjs sheet pack/<신수>/casual/<세계>-sheet-a.jpg <png 1~6> --labels 1,2,3,4,5,6` · `-sheet-b.jpg <png 7~11 · 90> --labels 7,8,9,10,11,90` — 와 비운 칸 · 낮춘 칸. 사람이 빼라는 컷이 있으면 그때 그림 저장소에서 지운다(그 webp · 기록 둘, 한 커밋).
