@@ -69,3 +69,16 @@ node tools/prompt-pack.cjs stage <신수> <세계> pack/<신수>/<세계>-<번�
 - 그림 저장소 `img/<신수>_<세계>_bestiary_paint_gloss_f.webp`(품질 90) + `records/<신수>/<세계>.bestiary_paint_gloss-ui.json`(지시문 · 고른 안 · png_sha256). **같은 이름이 있으면 멈춘다 — 덮지 않는다.**
 - 우리 안은 묶음의 지시문이 지금 설계표와 같은지 본다 — 다르면 `build` 를 다시 돌리고 그 글로 그렸는지 확인한다.
 - 그림 저장소만 커밋 · push(신수 하나 한 커밋, `git pull --rebase` 뒤 일반 push). 코드 저장소는 커밋하지 않는다(stage 가 고친 `data/img.json` 도 `git checkout data/img.json` 으로 되돌린다) — 등록은 워크플로(`.github/workflows/register-images.yml`, 한 시간마다 · Actions 의 Run workflow)가 적는다.
+
+## 5. 일상컷(사용자가 그 신수 · 세계 일상컷을 그리라고 했을 때만)
+
+고른 세계 그림이 등록된 세계만 된다(그 그림이 참고 그림). 규칙은 `IMAGE_RULES.md` 4.
+
+```bash
+node tools/casual-plan.cjs <신수> --world <세계> --out pack/<신수>/casual
+```
+
+- 칸마다 `<세계>-casualN-prompt.txt` — **참고 그림(그 세계 그림 `img/<신수>_<세계>_bestiary_paint_gloss_f.webp`)을 붙여 images/edits 로** 그 글 그대로 그린다. 크기는 지시문 Output 줄(2:3 · 1:1 · 3:2). 90번도 같다.
+- 자유 칸(✦ 10 · 11)은 지시문의 「…」 를 채워 그리고, 채운 글을 `generation.free_prompt` · `free_design` 으로 남긴다. 코스프레 칸은 그린 캐릭터 · 재단을 `generation.cosplay` 로.
+- 시트로 보이고 멈춘다. 사람이 고른 것만 `node tools/prompt-pack.cjs stage-casual <신수> <세계> <번호> <png> --plan pack/<신수>/casual --img ../bestiary-atelier-img [--generation <json>] --model <모델> --by gpt-session`.
+- 그림 저장소만 커밋 · push(코드 저장소 `data/img.json` 은 되돌린다 — 워크플로가 적는다).

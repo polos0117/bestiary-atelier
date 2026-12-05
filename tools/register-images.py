@@ -4,6 +4,8 @@
 신수 열쇠 · 세계 열쇠는 data/bestiary-design.json, 화풍 열쇠는 아래 STYLES. 뒤에서부터 _f → 화풍 → 세계를 벗기고 남는 것이 신수 열쇠여야 한다.
 이름이 틀렸거나 크기가 1024×1536 이 아니거나 같은 자리에 둘이면 쓰지 않고 실패한다.
 화면(도감)은 data/img.json 에 적힌 것만 그린다.
+일상컷(2026-12-05) — <신수>_<세계>_<화풍>_f_casualN.webp(캐릭터만의 컷은 N=90). 크기는 1024×1536 · 1024×1024 · 1536×1024(화면비 2:3 · 1:1 · 3:2).
+그 세계 그림(_f.webp)이 없는 일상컷은 실패한다(세계 그림이 참고 그림). byForm.<세계>.casual 에 파일 이름 목록(번호 차례)으로 적는다 — tools/casual-plan.cjs 가 읽는다.
 
     python3 -I -X utf8 tools/register-images.py [--img ../bestiary-atelier-img] [--check]
 
@@ -15,7 +17,8 @@ import argparse, datetime, json, os, re, struct, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STYLES = ['bestiary_paint_gloss']
 SIZE = (1024, 1536)
-PAT = re.compile(r'^([a-z0-9_]+)_f\.webp$')
+PAT = re.compile(r'^([a-z0-9_]+)_f(?:_casual(\d+))?\.webp$')
+CASUAL_SIZES = [(1024, 1536), (1024, 1024), (1536, 1024)]
 
 
 def webp_size(path):
@@ -37,7 +40,7 @@ def webp_size(path):
 def scan(img_dir, D):
     cards = {c['key'] for c in D['creatures']}
     worlds = D['world_order']
-    err, found = [], {}
+    err, found, casual = [], {}, {}
     for f in sorted(os.listdir(img_dir)):
         if not f.endswith('.webp'):
             continue
@@ -60,14 +63,28 @@ def scan(img_dir, D):
             err.append(f'그런 신수가 없다({card}): {f}')
             continue
         size = webp_size(os.path.join(img_dir, f))
+        at = (card, style, world)
+        if m.group(2):
+            n = int(m.group(2))
+            if size not in CASUAL_SIZES:
+                err.append(f'크기가 {size} — 일상컷은 1024×1536 · 1024×1024 · 1536×1024: {f}')
+            elif n < 1:
+                err.append(f'일상컷 번호는 1 부터: {f}')
+            elif n in casual.setdefault(at, {}):
+                err.append(f'같은 자리에 둘: {casual[at][n]} · {f}')
+            else:
+                casual[at][n] = f
+            continue
         if size != SIZE:
             err.append(f'크기가 {size} — 1024×1536 이어야 한다: {f}')
             continue
-        at = (card, style, world)
         if at in found:
             err.append(f'같은 자리에 둘: {found[at]} · {f}')
         found[at] = f
-    return err, found
+    for at, ns in casual.items():
+        if at not in found:
+            err.append(f'세계 그림이 없는 세계의 일상컷({at[0]} {at[2]}) — 세계 그림(_f.webp)부터: ' + ' · '.join(ns[n] for n in sorted(ns)))
+    return err, found, casual
 
 
 def design_of(img_root, card, style, world):
@@ -77,7 +94,7 @@ def design_of(img_root, card, style, world):
     return (json.load(open(p, encoding='utf-8')).get('generation') or {}).get('design')
 
 
-def render(found, D, added, img_root=None):
+def render(found, D, added, img_root=None, casual=None):
     order = [c['key'] for c in D['creatures']]
     img = {}
     for (card, style, world), f in sorted(found.items(), key=lambda x: (order.index(x[0][0]), x[0][1], D['world_order'].index(x[0][2]))):
@@ -85,6 +102,9 @@ def render(found, D, added, img_root=None):
         d = design_of(img_root, card, style, world) if img_root else None
         if d:
             e['design'] = d
+        ns = (casual or {}).get((card, style, world)) or {}
+        if ns:
+            e['casual'] = [ns[n] for n in sorted(ns)]
         img.setdefault(card, {'byStyle': {}})['byStyle'].setdefault(style, {'byForm': {}})['byForm'][world] = e
     lines = ['{', ' "img": {']
     cards = list(img)
@@ -106,7 +126,7 @@ def main():
     if not os.path.isdir(img_dir):
         print('그림 자리가 없다:', img_dir)
         return 1
-    err, found = scan(img_dir, D)
+    err, found, casual = scan(img_dir, D)
     for e in err:
         print('오류', e)
     if err:
@@ -114,13 +134,14 @@ def main():
         return 1
     out = os.path.join(ROOT, 'data', 'img.json')
     old = json.load(open(out, encoding='utf-8')) if os.path.exists(out) else {}
-    added = {f: d for f, d in (old.get('added') or {}).items() if f in found.values()}
-    new = [f for f in found.values() if f not in added]
+    files = list(found.values()) + [f for ns in casual.values() for f in ns.values()]
+    added = {f: d for f, d in (old.get('added') or {}).items() if f in files}
+    new = [f for f in files if f not in added]
     for f in new:
         added[f] = datetime.date.today().isoformat()
-    text = render(found, D, added, a.img)
+    text = render(found, D, added, a.img, casual)
     same = os.path.exists(out) and open(out, encoding='utf-8').read() == text
-    print(f'그림 {len(found)} · 새 {len(new)}' + (' · 달라진 것 없음' if same else ''))
+    print(f'그림 {len(found)} · 일상컷 {len(files) - len(found)} · 새 {len(new)}' + (' · 달라진 것 없음' if same else ''))
     if not a.check and not same:
         open(out, 'w', encoding='utf-8').write(text)
         print('→ data/img.json')

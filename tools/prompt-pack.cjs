@@ -10,7 +10,13 @@
    node tools/prompt-pack.cjs stage <신수> <세계> <png> --design ours1|ours2|gpt1|gpt2 --pack <폴더> [--free <채운 글>]
                                     [--img ../bestiary-atelier-img] [--model <모델>] [--by <누가>]
                                                                                고른 한 장 → 그림 저장소 img/ webp(품질 90) + records/<신수>/<세계>.<화풍>-ui.json,
-                                                                               그리고 data/img.json 을 다시 쓴다. 같은 이름이 있으면 멈춘다(덮지 않는다) */
+                                                                               그리고 data/img.json 을 다시 쓴다. 같은 이름이 있으면 멈춘다(덮지 않는다)
+   node tools/prompt-pack.cjs stage-casual <신수> <세계> <번호> <png> --plan <계획 폴더> [--generation <json>]
+                                    [--img ../bestiary-atelier-img] [--model <모델>] [--by <누가>]
+                                                                               일상컷 한 장(2026-12-05) — 계획기(tools/casual-plan.cjs --out)의 <세계>-casual<번호>.<화풍>-ui.json 을 받아
+                                                                               img/<신수>_<세계>_<화풍>_f_casual<번호>.webp + records/<신수>/<세계>-casual<번호>.<화풍>-ui.json.
+                                                                               참고 그림(등록된 세계 그림)이 그림 저장소에 있어야 하고 ref_sha256 을 그 파일로 적는다. 크기는 계획의 화면비(2:3 · 1:1 · 3:2).
+                                                                               --generation 은 generation 에 더할 것(자유 칸 free_prompt · free_design, 코스프레 cosplay) */
 'use strict';
 const fs = require('node:fs'), path = require('node:path'), crypto = require('node:crypto'), cp = require('node:child_process');
 const ROOT = path.join(__dirname, '..');
@@ -207,6 +213,48 @@ im.save(sys.argv[2],'WEBP',quality=90,method=6)`, png, dst], { encoding: 'utf8' 
   process.stdout.write(g.stdout || ''); if (g.status) throw new Error(g.stderr || g.stdout || '등록 실패');
 }
 
+/* 일상컷 한 장 올리기(2026-12-05) — 계획 기록 그대로 + generation(모델 · 누가 · png_sha256 · ref_sha256 · webp). 덮지 않는다 */
+const CASUAL_SIZE = { '2:3': [1024, 1536], '1:1': [1024, 1024], '3:2': [1536, 1024] };
+function cmdStageCasual(o) {
+  const [card, world, nStr, png] = o._, n = Number(nStr);
+  if (!P.find(D, card)) throw new Error('없는 신수: ' + card);
+  if (P.WORLDS.indexOf(world) < 0) throw new Error('없는 세계: ' + world);
+  if (!(n >= 1) || !png || !fs.existsSync(png)) throw new Error('stage-casual <신수> <세계> <번호> <png> --plan <계획 폴더>');
+  if (!o.plan) throw new Error('--plan <계획 폴더>(casual-plan --out 의 plan-<세계> 또는 그 폴더)가 필요하다');
+  const img = path.resolve(o.img || path.join(ROOT, '..', 'bestiary-atelier-img'));
+  if (!fs.existsSync(path.join(img, 'img'))) throw new Error('--img <그림 저장소> 가 아니다: ' + img);
+  const name = world + '-casual' + n + '.' + P.STYLE_KEY + '-ui.json';
+  const src = [path.join(o.plan, name), path.join(o.plan, 'plan-' + world, name)].find(f => fs.existsSync(f));
+  if (!src) throw new Error('계획 기록이 없다: ' + path.join(o.plan, name));
+  const rec = JSON.parse(fs.readFileSync(src, 'utf8'));
+  if (rec.card !== card || rec.world !== world) throw new Error('계획 기록의 신수 · 세계가 다르다: ' + rec.card + ' ' + rec.world);
+  const refPath = rec.ref && path.join(img, 'img', rec.ref);
+  if (!refPath || !fs.existsSync(refPath)) throw new Error('참고 그림(세계 그림)이 그림 저장소에 없다 — 세계 그림부터: ' + (rec.ref || '(ref 없음)'));
+  const refSha = crypto.createHash('sha256').update(fs.readFileSync(refPath)).digest('hex');
+  if (rec.ref_sha256 && rec.ref_sha256 !== refSha) throw new Error('계획 때 참고 그림과 지금 세계 그림이 다르다(ref_sha256) — 계획을 다시 짠다');
+  const size = CASUAL_SIZE[(rec.scene || {}).aspect] || CASUAL_SIZE['2:3'];
+  const file = card + '_' + world + '_' + P.STYLE_KEY + '_f_casual' + n + '.webp';
+  if (rec.file && rec.file !== file) throw new Error('계획 기록의 파일 이름이 다르다: ' + rec.file);
+  const dst = path.join(img, 'img', file), recDst = path.join(img, 'records', card, name);
+  const hit = [dst, recDst].find(f => fs.existsSync(f)); if (hit) throw new Error('이미 있다 — 덮지 않는다: ' + hit);
+  const r = cp.spawnSync('python3', ['-c', `import sys
+from PIL import Image
+im=Image.open(sys.argv[1]).convert('RGB')
+want=(int(sys.argv[3]),int(sys.argv[4]))
+assert im.size==want, '크기가 %s — 계획의 화면비는 %s' % (im.size,want)
+im.save(sys.argv[2],'WEBP',quality=90,method=6)`, png, dst, String(size[0]), String(size[1])], { encoding: 'utf8' });
+  if (r.status) throw new Error(r.stderr);
+  const extra = o.generation ? JSON.parse(fs.readFileSync(o.generation, 'utf8')) : {};
+  rec.file = file; rec.ref_sha256 = refSha;
+  rec.generation = Object.assign({ model: o.model || null, by: o.by || null, png_sha256: crypto.createHash('sha256').update(fs.readFileSync(png)).digest('hex'), ref_sha256: refSha, webp: { quality: 90 } }, extra);
+  rec.imported = new Date().toISOString().slice(0, 10);
+  fs.mkdirSync(path.dirname(recDst), { recursive: true });
+  fs.writeFileSync(recDst, JSON.stringify(rec, null, 1) + '\n');
+  console.log('  + img/' + file + ' · ' + path.relative(img, recDst));
+  const g = cp.spawnSync('python3', ['-I', '-X', 'utf8', path.join(ROOT, 'tools', 'register-images.py'), '--img', img], { encoding: 'utf8', cwd: ROOT });
+  process.stdout.write(g.stdout || ''); if (g.status) throw new Error(g.stderr || g.stdout || '등록 실패');
+}
+
 function parse(argv) {
   const o = { _: [] };
   for (let i = 0; i < argv.length; i++) {
@@ -218,13 +266,14 @@ function main() {
   const [cmd, ...rest] = process.argv.slice(2), o = parse(rest);
   if (cmd === 'build') { cmdBuild(o); return 0; }
   if (cmd === 'stage') { cmdStage(o); return 0; }
+  if (cmd === 'stage-casual') { cmdStageCasual(o); return 0; }
   if (cmd === 'check') {
     const [card, world, file] = o._, text = fs.readFileSync(file, 'utf8');
     const errs = fillErrors(card, world, text, o.other ? fs.readFileSync(o.other, 'utf8') : null);
     console.log(errs.length ? '틀림\n  ' + errs.join('\n  ') : '맞음 — ' + P.words(text) + ' 낱말');
     return errs.length ? 1 : 0;
   }
-  console.error(fs.readFileSync(__filename, 'utf8').split('\n').slice(1, 14).join('\n'));
+  console.error(fs.readFileSync(__filename, 'utf8').split('\n').slice(1, 20).join('\n'));
   return 2;
 }
 if (require.main === module) { try { process.exit(main()); } catch (e) { console.error(e.message); process.exit(1); } }

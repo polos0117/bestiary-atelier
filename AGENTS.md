@@ -24,8 +24,12 @@
 | 화면 | `index.html` · `lib/dex.js` · `lib/bestiary.css` — 도감(신수 카드 → 여섯 세계 · 지시문 복사) |
 | 낱말 | `lib/words.js` — 화면에 나오는 말 |
 | 그림 | GPT 세션 차례 `docs/GPT_WORLD.md` · `tools/prompt-pack.cjs`(지시문 묶음 · GPT 설계 검사 · 올리기) · `tools/api-draw.cjs`(시트, API 로 그릴 때만) · `tools/register-images.py` → `data/img.json`(워크플로 `register-images.yml`) · 그림 저장소 `../bestiary-atelier-img` |
+| 일상컷 계획 | `tools/casual-plan.cjs` — 신수 × 세계 열한 장 + 90번(`--check` 검사), 규칙은 `IMAGE_RULES.md` 4 |
+| 일상컷 지시문 | `lib/prompt-casual-bestiary.js`(조립 · 표지 줄 · 신수 장소를 트리에 붙임) · `lib/casual-text.js`(일상컷 글 · SIGN) · 공용 트리 `lib/casual-tree.js` · `lib/casual-tree-v2.js`(화풍공방 shared 사본) |
+| 일상컷 표 | `data/bestiary-casual.json`(장소 묶음 · 숨기 · 금지 낱말 · 신수 칸: 땅 · 표지 · 숨기 · 전승의 땅 · 인물 사건) · `data/casual-own.json`(90번) · `data/casual-tree.json` · `data/casual-tree-v2.json` · `data/world-props.json` · `data/game-cosplay.json` · `data/anime-cosplay.json`(game-atelier 사본) |
+| 일상컷 올리기 | `tools/prompt-pack.cjs stage-casual` → 그림 저장소 `img/…_f_casualN.webp` · `records/<신수>/<세계>-casualN.<화풍>-ui.json` → `data/img.json` `byForm.<세계>.casual` |
 | 패치 기록 | `docs/PATCH.md` · `lib/patch.js` |
-| 검사 | `tests/patch.cjs` · `tests/prompt-bestiary.cjs` · `tests/design.cjs` · `tests/screen.cjs` · `tests/prompt-pack.cjs` |
+| 검사 | `tests/patch.cjs` · `tests/prompt-bestiary.cjs` · `tests/design.cjs` · `tests/screen.cjs` · `tests/prompt-pack.cjs` · `tests/casual-plan.cjs`(일상컷 계획 · 지시문) · `tests/casual-tables.cjs`(일상컷 표) |
 
 ## 지켜야 할 것
 

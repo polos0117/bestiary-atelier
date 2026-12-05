@@ -7,6 +7,21 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-05 · claude · 일상컷 계획 — 도시 공방 일상컷 틀을 옮김(구미호 채움, 아홉 신수는 틀만)
+- tools/casual-plan.cjs — 사용자 2026-12-05 결정(열한 장 + 90번 · 장소 묶음 · 사람 사이에 숨기 · 인물 사건 · 표지). city-atelier 계획기를 옮겨 신수 장소 필수 · 숨기 한 장 · 표지 장신구 자리(charm) · 입는 장비 디테일 반(worn) · 무기 손질 한 장까지를 더했다. 등록된 세계 그림이 있는 세계만, 표가 빈 신수는 빠진 것을 적고 멈춘다. 기록에 ref · ref_sha256
+- lib/prompt-casual-bestiary.js — 일상컷 지시문 조립(참고 그림 줄 · 화풍 · World 줄 · 표지 줄 · 금지 낱말), 신수 장소 · 인물 사건을 공용 트리에 붙인다
+- lib/casual-text.js — 도시 공방 일상컷 글을 신수 꼴로 옮김 + SIGN(머리 장식 · 장신구 · 장비 디테일 · 손질 · 90번 · 코스프레)
+- lib/casual-tree.js · lib/casual-tree-v2.js — 화풍공방 shared 사본(manifest 에 신수 공방을 더했다)
+- data/bestiary-casual.json — 장소 묶음(도시괴담 16 · 꿈 12 · 세계 목록 12~13 × 6) · 숨기 · 금지 낱말 · 신수 칸. 구미호는 땅 · 표지 · 숨기 · 전승의 땅 8 · 인물 사건 10
+- data/casual-own.json — 구미호 90번 여섯 세계(주막 주모 · 환술 무대 마술사 · 오르골 장인 · 홀로그램 타로 점술가 · 시뮬레이터 교관 · 씨앗 도서관 사서)
+- data/casual-tree.json · data/casual-tree-v2.json · data/world-props.json — 도시 공방 표를 옮김(도시 사건은 걷고 무기 손질 own_weapon · weapon_polish · weapon_tune 을 더함)
+- data/game-cosplay.json · data/anime-cosplay.json — game-atelier 원본 사본
+- lib/prompt-bestiary.js · index.html — 화풍 글(STYLE_HEAD · STYLE_HAND · AVOID_TAIL)을 내보내 일상컷이 같은 글을 쓴다, ?v=5
+- tools/register-images.py — 일상컷 파일(_f_casualN.webp, 2:3 · 1:1 · 3:2)을 byForm.<세계>.casual 로 적는다, 세계 그림 없는 일상컷은 실패
+- tools/prompt-pack.cjs — stage-casual(계획 기록 → webp + 기록 + 등록, 참고 그림 sha 확인)
+- tests/casual-plan.cjs · tests/casual-tables.cjs · tests/prompt-pack.cjs — 여섯 세계 묶음 규칙 · 표지 · 전승 몸 특징 · 90번 · 빈 신수 멈춤 · 표 모양 · stage-casual
+- IMAGE_RULES.md(4) · AGENTS.md(자리 · 검사) · docs/GPT_WORLD.md(5) — 일상컷 차례
+
 ## 2026-12-04 · claude · GPT 세션이 그린다 — 세계마다 여섯 장 보고 고르기
 - tools/prompt-pack.cjs — 사용자 「이미지는 gpt쪽에서 만들거야. 다른 공방처럼 몇가지 시안 보고 내가 고르는걸로」. 도시 공방 묶음을 줄였다: 세계마다 우리 1안 · 2안 지시문 · 기록 바탕 · GPT 설계 주문(틀의 [칸] 만 채운다). check 는 틀 밖 글 · 목록 밖 실루엣 · 머리 · 우리 안과 같은 옷 · 장면을 막고, stage 는 고른 한 장을 webp + 기록(design ours1 · ours2 · gpt1 · gpt2)으로 올린다(덮지 않는다)
 - tools/api-draw.cjs — brief · check 를 빼고 GPT 설계 검사는 prompt-pack 하나로. 기록 design 도 ours1 · ours2 · gpt1 · gpt2

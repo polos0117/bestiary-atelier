@@ -29,7 +29,7 @@ API 로 그릴 때(사용자가 말했을 때만): `api-draw.cjs world … [--va
 
 ## 3. 파일 이름 · 올리기
 
-`<신수>_<세계>_<화풍>_f.webp` — 예 `gumiho_lore_bestiary_paint_gloss_f.webp`. 화풍 열쇠는 늘 붙는다(화풍이 바뀌어도 옛 이름의 뜻이 안 바뀐다). 일상컷(뒤의 Task)은 `…_f_casualN.webp`.
+`<신수>_<세계>_<화풍>_f.webp` — 예 `gumiho_lore_bestiary_paint_gloss_f.webp`. 화풍 열쇠는 늘 붙는다(화풍이 바뀌어도 옛 이름의 뜻이 안 바뀐다). 일상컷은 `…_f_casualN.webp`(아래 4).
 
 ```bash
 node tools/prompt-pack.cjs stage <신수> <세계> <고른 png> --design ours1|ours2|gpt1|gpt2 (--pack pack/<신수> | --free <채운 글>) --img ../bestiary-atelier-img
@@ -39,3 +39,26 @@ node tools/prompt-pack.cjs stage <신수> <세계> <고른 png> --design ours1|o
 - 등록: `tools/register-images.py` 가 `data/img.json` 을 쓴다(이름 꼴 · 신수 · 세계 · 화풍 · 크기가 틀리면 쓰지 않는다, 기록의 고른 안 `design` 도 적는다). GPT 세션은 그림 저장소만 커밋하고, 코드 저장소는 워크플로(`register-images.yml`, 한 시간마다)가 되커밋한다.
 - 커밋: 그림 저장소에 신수 하나(또는 세계 몇)씩 한 커밋, `pull --rebase` 뒤 일반 push.
 - 도감은 `data/img.json` 에 적힌 것만 그린다(그림 주소는 그림 저장소 Pages).
+
+## 4. 일상컷 — 신수마다 · 세계마다 열한 장 + 90번
+
+사용자 2026-12-05 결정. 계획은 `tools/casual-plan.cjs`, 지시문은 `lib/prompt-casual-bestiary.js`(일상컷 글 `lib/casual-text.js`), 표는 `data/bestiary-casual.json` · `data/casual-own.json`(트리 `data/casual-tree*.json` · 세계 소품 `data/world-props.json` · 코스프레 목록은 game-atelier 사본).
+
+- **등록된 세계 그림이 있는 세계만** 짠다 — 그 그림이 참고 그림(images/edits)이다. 기록에 `ref` · `ref_sha256`.
+- 묶음 열한 장 = 정해 둔 아홉(신수 장소 하나 · 란제리풍 · 수영복 · 역할극 · 코스프레(게임 · 애니 번갈아) · 상황 노출 · 보통 컷) + 자유 설계 둘(옷 자유 · 갈래 자유). 90번(캐릭터만의 컷)은 세계마다 한 장 더, 노출 bold → moderate → low.
+- 장소 묶음 — 전승의 땅(신수마다 그 땅) · 도시괴담(요즘 도시의 밤) · 꿈의 세계 · 여섯 세계 목록 · 일반 장소(World 줄이 그 세계로 바꾼다). 전승 세계의 옛 장소는 그 시대 옷 · 금지 낱말(`lore_old`).
+- **사람 사이에 숨기** — 묶음에 정확히 한 장, 사람 틈 장소(`hide` 장소 · `hide.general_groups`, `hide.never` 는 빼고). 전승: 몸 특징을 감추고 작은 단서 하나(`creatures.<신수>.hide`). 다른 세계: 군중에 섞이고 작은 표지 장신구만 단서.
+- **인물 사건** — 신수 전설에서 8 개 이상(`creatures.<신수>.events`, 거리 `frames`), 묶음에 정확히 하나.
+- **표지** — 무기는 들지 않는다: 작은 장신구 하나(목 · 귀 · 손목 · 가방 · 허리 — 머리 아님, 맨살 옷은 목 · 귀 · 손목). 예외는 무기 손질 컷(묶음에 한 장까지, `#b_gear` 장소). 머리 장식은 늘 작은 머리 소품 하나. 입는 장비는 보통 옷 컷의 반에 옷 디테일 하나(수영복 · 란제리풍 · 목욕 · 자유 · 코스프레 · 숨기 · 손질엔 없다). 코스프레엔 표지 셋 다 없다. 90번 · 손질 컷은 원래 장비 일부를 보여도 된다. 전승: 몸 특징 + 신수 표지(`sign_en`)를 장신구로.
+- 사람은 모두 성인 여성, 은밀한 부위는 가린다, 읽히는 글자 · 로고 없음 — 노출 규칙은 도시 공방과 같다.
+- 표가 빈 신수(지금 구미호 말고 아홉)는 계획기가 빠진 것을 적고 멈춘다(끝 코드 3) — 표를 채운 뒤 다시.
+
+```bash
+node tools/casual-plan.cjs <신수> --world all|<세계> [--seed N] --out pack/<신수>/casual      # 묶음 + 지시문 · 기록 바탕
+node tools/casual-plan.cjs <신수> --check <기록 폴더> --world <세계>                          # 그린 묶음 검사
+node tools/prompt-pack.cjs stage-casual <신수> <세계> <번호> <png> --plan pack/<신수>/casual [--generation <json>] --img ../bestiary-atelier-img
+```
+
+- 그리기는 세계 그림과 같다 — **사용자가 신수 · 세계 · 장 수를 말했을 때만**, 사람이 본 뒤 올린다. 크기는 계획의 화면비(1024×1536 · 1024×1024 · 1536×1024).
+- 자유 칸은 `generation.free_prompt`(채운 지시문 통째) · `free_design`, 코스프레 칸은 `generation.cosplay = { source, game, character, cut }` 을 `--generation` 으로 남긴다 — `--check` 가 본다.
+- 올리면 `img/…_f_casualN.webp` + `records/<신수>/<세계>-casualN.<화풍>-ui.json`, 등록부 `byForm.<세계>.casual`(파일 목록). 덮지 않는다.

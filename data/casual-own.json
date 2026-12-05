@@ -1,0 +1,110 @@
+{
+ "version": 1,
+ "note": "「캐릭터만의 컷」 90번(2026-12-05 사용자 결정 5 — 신수마다 · 세계마다 한 장, 노출 단계 bold → moderate → low). city-atelier data/casual-own.json 의 꼴을 옮겼다. 세계 씬: job_ko · base(받침 — 트리 장소, 신수 장소 열쇠 ll_* · wd_* 도 된다) · place(Place 줄 글) · activity(Scene note 줄 글) · preset(자세 추천 — 세계마다 다르게) · prop(그 일의 도구 글) · use(sig_hold · sig_raise · sig_both · sig_low 또는 트리 소품 동작 — 없어도 됨) · ofam · outfit(bold · moderate · low). 이 컷은 원래 장비 일부(머리 장식 · 입는 장비 조각)를 보여도 된다(조립기 SIGN.own). 실제 상표 · 작품 · 회사 이름은 쓰지 않는다. 비어 있는 신수는 계획기가 멈춘다(tools/casual-plan.cjs missingFor). 번호는 일상컷 90번(<세계>-casual90) — 일상 묶음 장수에는 안 센다",
+ "number": 90,
+ "levels": [
+  "bold",
+  "moderate",
+  "low"
+ ],
+ "tries_per_level": 3,
+ "cards": {
+  "gumiho": {
+   "root": {
+    "ko": "구미호 — 사람을 홀리는 여우, 고갯길 주막 · 달밤 · 여우구슬 이야기에서",
+    "from": "story"
+   },
+   "mode": "per_world",
+   "worlds": {
+    "lore": {
+     "job_ko": "고갯길 주막 주모",
+     "base": "ll_gumiho_jumak",
+     "place": "a roadside tavern at the foot of a mountain pass in old Joseon — a low thatched house with a wooden porch, earthenware jars of rice wine lined along the wall, a smoking iron pot on the clay stove, paper lanterns under the eaves",
+     "activity": "she runs the tavern, ladling warm rice wine from a big jar for travellers resting on the porch, smiling as if she already knows each one's secret",
+     "preset": "counter_work",
+     "use": "sig_both",
+     "ofam": "workwear",
+     "prop": "a long-handled gourd ladle over a round earthenware jar of rice wine",
+     "outfit": {
+      "bold": "a tavern-keeper look fitted to her body — a short cropped jeogori jacket tied with a single ribbon over a wrapped chest band, a high-waisted wrap skirt slit at one side, an apron tied at the hip and her sleeves tied back",
+      "moderate": "a tavern-keeper look — a fitted short jeogori over a wrapped chest band, a full wrap skirt tied high, a cotton apron and her sleeves tied back",
+      "low": "a tavern-keeper look — a long-sleeved jeogori closed with a ribbon, a full ankle-length wrap skirt, a cotton apron and a cloth band holding back her hair"
+     }
+    },
+    "fantasy": {
+     "job_ko": "환술 무대 마술사",
+     "base": "stage_open_air",
+     "place": "an open-air festival stage in a fantasy market town at dusk — a painted wooden stage hung with silk curtains, lantern strings overhead, a crowd of townsfolk below with their faces turned up",
+     "activity": "she is the illusionist of the evening show, raising her wand as a ring of soft blue fox-fire blooms into nine floating lanterns above the stage",
+     "preset": "stand_raise_3q",
+     "use": "sig_raise",
+     "ofam": "workwear",
+     "prop": "a slim lacquered stage wand tipped with a tuft of white fur",
+     "outfit": {
+      "bold": "a stage-illusionist look fitted to her body — a cropped tailcoat with long split tails over a corset bodice, a short layered skirt, sheer gloves and heeled ankle boots",
+      "moderate": "a stage-illusionist look — a fitted tailcoat over a corset bodice and blouse, a knee-length layered skirt, gloves and heeled ankle boots",
+      "low": "a stage-illusionist look — a long tailcoat over a high-collared blouse and waistcoat, slim trousers, gloves and heeled boots"
+     }
+    },
+    "steampunk": {
+     "job_ko": "오르골 장인",
+     "base": "wd_steampunk_workshop",
+     "place": "a music-box maker's workshop in a steam city — a workbench crowded with brass cylinders, tiny combs and gears under a magnifying lamp, finished music boxes open on the shelves, steam pipes along the brick wall",
+     "activity": "she builds music boxes, setting the last pins into a brass cylinder that will play an old lullaby",
+     "preset": "bench_fix",
+     "use": "sig_both",
+     "ofam": "workwear",
+     "prop": "a brass music-box cylinder and a fine pin tool",
+     "outfit": {
+      "bold": "a craftswoman look fitted to her body — a short leather work corset over a cropped blouse with rolled sleeves, a short bustled skirt, a tool belt and brass magnifier goggles pushed up on her hair",
+      "moderate": "a craftswoman look — a leather work corset over a blouse with rolled sleeves, a knee-length bustled skirt, a tool belt and goggles pushed up on her hair",
+      "low": "a craftswoman look — a long-sleeved blouse under a buttoned waistcoat, a long work apron over an ankle-length skirt, a tool belt and goggles pushed up on her hair"
+     }
+    },
+    "cyberpunk": {
+     "job_ko": "홀로그램 타로 점술가",
+     "base": "street_shop",
+     "place": "a tiny holographic tarot booth tucked into a neon night market — a curtained stall, a round table glowing with projected cards, bead strings and wired lanterns, rain-wet street light spilling in",
+     "activity": "she reads fortunes, leaning over the table as the projected cards turn face up one by one for an unseen customer",
+     "preset": "lean_in_low",
+     "ofam": "workwear",
+     "prop": "a deck of thin glowing tarot cards",
+     "outfit": {
+      "bold": "a fortune-teller look fitted to her body — a cropped high-collar jacket with light-piped seams over a halter top, a short wrap skirt, sheer tights and platform boots",
+      "moderate": "a fortune-teller look — a fitted high-collar jacket with light-piped seams over a top, a knee-length wrap skirt, tights and platform boots",
+      "low": "a fortune-teller look — a long hooded coat with light-piped seams over a high-neck top, slim trousers and platform boots"
+     }
+    },
+    "mecha": {
+     "job_ko": "시뮬레이터 교관",
+     "base": "studio_sound",
+     "place": "a pilot training simulator room aboard a starship — a ring of curved screens showing a starfield run, a control desk with glowing panels, a cockpit seat on its motion rig behind her",
+     "activity": "she instructs trainee pilots, running a training scenario from the control desk with a sly smile as the screens fill with decoy targets",
+     "preset": "desk_work",
+     "use": "sig_both",
+     "ofam": "workwear",
+     "prop": "a slim tablet showing the trainees' flight paths",
+     "outfit": {
+      "bold": "an instructor look fitted to her body — a cropped fitted flight jacket open over a sleek bodysuit top, a short pleated skirt, thigh-high boots and fingerless gloves",
+      "moderate": "an instructor look — a fitted flight jacket over a sleek top, a knee-length pleated skirt, knee boots and fingerless gloves",
+      "low": "an instructor look — a long-sleeved fitted flight jumpsuit with a high collar, a belt and knee boots"
+     }
+    },
+    "solarpunk": {
+     "job_ko": "씨앗 도서관 사서",
+     "base": "greenhouse",
+     "place": "a seed library inside a bright glass greenhouse — wall shelves of small unlabelled seed jars and drawers, hanging ferns, sunlight through solar-glass panes, a long wooden table with seed trays",
+     "activity": "she keeps the seed library, reaching up to put a jar of rare seeds back on a high shelf, a few seeds spilling into her palm",
+     "preset": "reach_shelf",
+     "ofam": "workwear",
+     "prop": "a small glass jar of seeds",
+     "outfit": {
+      "bold": "a librarian-gardener look fitted to her body — a cropped linen-weave wrap top, a short high-waisted skirt in solar-weave fabric, a canvas utility belt and laced sandals",
+      "moderate": "a librarian-gardener look — a fitted linen-weave top, a knee-length high-waisted skirt, a canvas utility belt and laced sandals",
+      "low": "a librarian-gardener look — a long-sleeved linen-weave shirt, wide-leg trousers, a long canvas apron and laced shoes"
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,1895 @@
+{
+ "version": 1,
+ "note": "신수 공방 일상컷 표(2026-12-05 사용자 결정 — city-atelier 일상컷 꼴을 옮김). 장소 갈래 — 전승의 땅(creatures.<신수>.lore_land · 트리 열쇠 ll_<신수>_<k> · 그 신수만) · 도시괴담(urban_legend · ul_<k>) · 꿈의 세계(dream · dr_<k>) · 세계 목록(world.<세계> · wd_<세계>_<k> · 그 세계만, 전승 목록은 regions 의 신수만) + 공용 일반 장소(data/casual-tree.json · extra_places — World 줄이 그 세계로). 장소 줄: key · ko · base(트리 장소 — 받침 · 자세 추천 · 소품을 빌린다) · en(Place 줄) · indoor · times · seasons · weathers(빈 목록이면 날씨 없음) · outfits(받는 의상 계열, 없으면 base 그대로) · hide(사람 사이에 숨기 컷을 받는 곳) · gear(무기 손질 컷을 받는 곳 — 세계 목록만) · regions(전승 목록만). 사람 사이에 숨기(hide)는 장소가 아닌 상황 축 — 묶음에 꼭 한 장, hide 장소 또는 hide.general_groups 갈래의 일반 장소에서. 인물 사건(creatures.<신수>.events)은 그 신수 전설에서 여덟 이상 · 묶음에 꼭 한 장. 비어 있는 신수는 계획기가 무엇이 없는지 적고 멈춘다",
+ "times": [
+  {
+   "key": "dawn",
+   "ko": "새벽",
+   "en": "dawn — the first pale light before the world wakes, the last lamps still lit and the streets quiet"
+  },
+  {
+   "key": "commute_am",
+   "ko": "아침 출근길",
+   "en": "the morning rush hour — low clean sunlight and people hurrying about their morning"
+  },
+  {
+   "key": "midday",
+   "ko": "한낮",
+   "en": "midday — bright, even daylight"
+  },
+  {
+   "key": "commute_pm",
+   "ko": "퇴근길",
+   "en": "early evening — the warm low sun sinking into dusk and lamps coming on"
+  },
+  {
+   "key": "night_out",
+   "ko": "저녁 밤",
+   "en": "evening turning to night — the scene lit by its own lamps and windows under a dark sky"
+  },
+  {
+   "key": "past_midnight",
+   "ko": "한밤",
+   "en": "past midnight — the last lamps still burning and the streets nearly empty"
+  }
+ ],
+ "seasons": [
+  {
+   "key": "spring",
+   "ko": "봄",
+   "en": "spring — soft air, new leaves and blossoms"
+  },
+  {
+   "key": "rainy",
+   "ko": "초여름 장마",
+   "en": "the rainy weeks of early summer — warm, humid air under low grey skies"
+  },
+  {
+   "key": "summer",
+   "ko": "한여름",
+   "en": "high summer — hot air and strong sunlight"
+  },
+  {
+   "key": "autumn",
+   "ko": "가을",
+   "en": "autumn — cool, clear air and turning leaves"
+  },
+  {
+   "key": "winter",
+   "ko": "겨울",
+   "en": "winter — cold, crisp air, breath showing in the cold"
+  }
+ ],
+ "weather": [
+  {
+   "key": "shower",
+   "ko": "지나가는 비",
+   "en": "a passing rain shower — wet ground shining and the air washed clean",
+   "seasons": [
+    "spring",
+    "summer",
+    "autumn"
+   ]
+  },
+  {
+   "key": "downpour",
+   "ko": "장대비",
+   "en": "a heavy downpour — warm rain bouncing off every surface",
+   "seasons": [
+    "rainy",
+    "summer"
+   ]
+  },
+  {
+   "key": "drizzle",
+   "ko": "이슬비",
+   "en": "a fine drizzle — a soft grey veil over everything",
+   "seasons": [
+    "spring",
+    "rainy",
+    "autumn"
+   ]
+  },
+  {
+   "key": "muggy",
+   "ko": "후텁지근함",
+   "en": "muggy heat — thick, damp air and a haze over the distance",
+   "seasons": [
+    "rainy",
+    "summer"
+   ]
+  },
+  {
+   "key": "fog",
+   "ko": "아침 안개",
+   "en": "morning fog after a cold, clear night",
+   "seasons": [
+    "autumn",
+    "winter"
+   ],
+   "times": [
+    "dawn",
+    "commute_am"
+   ]
+  },
+  {
+   "key": "windy",
+   "ko": "센 바람",
+   "en": "a brisk wind — clouds racing and loose things fluttering",
+   "seasons": [
+    "spring",
+    "autumn"
+   ]
+  },
+  {
+   "key": "snowfall",
+   "ko": "눈",
+   "en": "light snow falling through the cold air, frost on every edge",
+   "seasons": [
+    "winter"
+   ]
+  },
+  {
+   "key": "clear_cold",
+   "ko": "맑고 찬 날",
+   "en": "a clear, icy-blue sky and sharp cold light",
+   "seasons": [
+    "winter"
+   ]
+  }
+ ],
+ "groups": {
+  "lore_land": {
+   "ko": "전승의 땅",
+   "en": "the land of her own legend"
+  },
+  "urban_legend": {
+   "ko": "도시괴담",
+   "en": "a modern city at night"
+  },
+  "dream": {
+   "ko": "꿈의 세계",
+   "en": "a dream landscape"
+  },
+  "world": {
+   "ko": "세계 목록",
+   "en": "a place of her own world"
+  },
+  "general": {
+   "ko": "일반 장소",
+   "en": "an ordinary place, carried into her world by the World line"
+  }
+ },
+ "world_lines": {
+  "note": "World 줄 — 장소의 era(old · now · dream)와 세계로 고른다. 전승 세계: 전승의 땅 · 전승 목록 = old(그 전설의 땅과 시대), 도시괴담 · 일반 장소 = now(지금 시대에 사는 그 신수), 꿈 = dream. 다른 다섯 세계: 늘 그 세계의 하루(꿈은 dream 틀에 그 세계 글). guard — 그 다음 줄",
+  "lore": {
+   "old": "World: an ordinary day in the land and age of her own legend — {land}. Every made thing around her — tools, cups, lamps, clothes and houses — is made the way that age made them; nothing modern.",
+   "now": "World: our present day — the creature of the old tales living an ordinary day among people in a modern city; the people around her go about their own lives.",
+   "dream": "World: a dream out of the old tales — the place below is a dreamscape, calm and softly impossible, lit by its own gentle light.",
+   "land": "the land where her legend was first told"
+  },
+  "line": "World: an ordinary day in her own world — {world}. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.",
+  "dream": "World: a dream of her own world — {world} — the place below is a dreamscape, calm and softly impossible, made of her world's materials and lit by its own gentle light.",
+  "worlds": {
+   "fantasy": {
+    "en": "a high-fantasy realm: carved stone and pale wood, enamelled metal, silk, lantern-light and drifting spirit lights",
+    "guard_en": "Let the place itself carry this world through its materials, fittings and objects; do not add castles, dragons or a skyline unless the place below names them."
+   },
+   "steampunk": {
+    "en": "a storybook gaslamp-fantasy age: gleaming brass, polished wood, glass, silk, lace and clockwork details, warm gaslight and soft white steam — clean, warm and bright, never sooty, rusty or grimy",
+    "guard_en": "Let the place itself carry this world through its materials, fittings and objects; do not add airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead."
+   },
+   "cyberpunk": {
+    "en": "a far-future neon megacity: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future",
+    "guard_en": "Let the place itself carry this world through its materials, fittings and objects; do not add towers, giant holograms or a skyline unless the place below names them."
+   },
+   "mecha": {
+    "en": "a starship-and-colony future of armoured frames: clean white and grey hull panels, soft indicator lights, curved bulkheads, colony gardens and quiet machines; even an everyday place is rebuilt in that future",
+    "guard_en": "Let the place itself carry this world through its materials, fittings and objects; do not add giant robots, battles or a starfield unless the place below names them."
+   },
+   "solarpunk": {
+    "en": "a bright, optimistic near-future city grown together with plants: mass timber, clear glass, white composites, solar panels, living walls and clean water",
+    "guard_en": "Let the place itself carry this world through its materials, fittings and objects; keep it clean, sunlit and hopeful — no neon, grime, decay, rustic or medieval things."
+   }
+  }
+ },
+ "banned": {
+  "note": "일상컷 그 세계 금지 낱말 — 판타지 · 스팀펑크는 city-atelier 설계표 banned_en + casual_banned_en 그대로, 솔라펑크는 이 공방 세계 constraint 에서, 전승 세계는 옛 장소(old — 전승의 땅 · 전승 목록)에서만 lore_old",
+  "fantasy": [
+   "smartphone",
+   "mobile phone",
+   "plastic",
+   "LED screen",
+   "neon sign",
+   "neon",
+   "laptop",
+   "headphones",
+   "earbuds",
+   "sneakers",
+   "hoodie",
+   "jeans",
+   "hologram",
+   "billboard",
+   "car",
+   "machinery",
+   "denim",
+   "bomber jacket",
+   "cowboy hat",
+   "sweatpants",
+   "leggings",
+   "baseball cap",
+   "tracksuit",
+   "jogger",
+   "track pants",
+   "windbreaker",
+   "fleece",
+   "bodycon",
+   "broadcast tower",
+   "TV tower",
+   "observation tower",
+   "skyscraper",
+   "Chinese-style palace",
+   "Great Wall",
+   "yellow-glazed roof tiles",
+   "sunglasses",
+   "bucket hat",
+   "beanie",
+   "sun visor",
+   "acetate"
+  ],
+  "steampunk": [
+   "smartphone",
+   "mobile phone",
+   "plastic",
+   "LED screen",
+   "neon sign",
+   "neon",
+   "laptop",
+   "headphones",
+   "earbuds",
+   "sneakers",
+   "hoodie",
+   "hologram",
+   "digital display",
+   "touchscreen",
+   "bomber jacket",
+   "sweatpants",
+   "leggings",
+   "baseball cap",
+   "tracksuit",
+   "jogger",
+   "track pants",
+   "windbreaker",
+   "fleece",
+   "bodycon",
+   "broadcast tower",
+   "TV tower",
+   "observation tower",
+   "skyscraper",
+   "Chinese-style palace",
+   "Great Wall",
+   "yellow-glazed roof tiles",
+   "soot",
+   "grime",
+   "rust",
+   "coal smoke",
+   "sweat stains",
+   "photographic texture",
+   "sunglasses",
+   "bucket hat",
+   "beanie",
+   "sun visor",
+   "acetate"
+  ],
+  "solarpunk": [
+   "neon",
+   "neon sign",
+   "grime",
+   "grimy",
+   "rust",
+   "rusty",
+   "soot",
+   "sooty",
+   "dystopian",
+   "rustic",
+   "peasant",
+   "medieval",
+   "hand-woven"
+  ],
+  "lore_old": [
+   "smartphone",
+   "mobile phone",
+   "plastic",
+   "LED screen",
+   "neon sign",
+   "neon",
+   "laptop",
+   "headphones",
+   "earbuds",
+   "sneakers",
+   "hoodie",
+   "jeans",
+   "hologram",
+   "billboard",
+   "car",
+   "machinery",
+   "denim",
+   "bomber jacket",
+   "cowboy hat",
+   "sweatpants",
+   "leggings",
+   "baseball cap",
+   "tracksuit",
+   "jogger",
+   "track pants",
+   "windbreaker",
+   "fleece",
+   "bodycon",
+   "broadcast tower",
+   "TV tower",
+   "observation tower",
+   "skyscraper",
+   "sunglasses",
+   "bucket hat",
+   "beanie",
+   "sun visor",
+   "acetate"
+  ]
+ },
+ "heritage": {
+  "note": "전통 · 민족 의상 — items 의 옷은 그 문화가 고향인 신수(creatures)만, never 는 어디서도(city-atelier data/city-life.json heritage 를 옮김). 고향 옷이 없는 신수는 traditional 계열을 안 고른다",
+  "items": {
+   "korea": [
+    "hanbok_formal",
+    "hanbok_daily",
+    "hanbok_slip",
+    "hanbok_coverup",
+    "jjimjil_set"
+   ],
+   "japan": [
+    "kimono_formal",
+    "yukata_daily",
+    "yukata_over",
+    "bath_yukata",
+    "juban_inspired"
+   ],
+   "china": [
+    "hanfu_formal",
+    "qipao_daily",
+    "qipao_silk_set",
+    "xinzhongshi_crop_mamian",
+    "xinzhongshi_knot_dress",
+    "xinzhongshi_jacket_mini"
+   ],
+   "turkey": [
+    "kaftan_daily",
+    "caftan_evening",
+    "peshtemal"
+   ],
+   "egypt": [
+    "kaftan_daily",
+    "caftan_evening"
+   ],
+   "south_asia": [
+    "sari_formal",
+    "lehenga_formal",
+    "salwar_daily",
+    "sari_blouse_set"
+   ],
+   "vietnam": [
+    "aodai_daily"
+   ],
+   "gulf": [
+    "thobe_inspired"
+   ],
+   "alpine": [
+    "dirndl_modern"
+   ],
+   "scotland": [
+    "kilt_inspired"
+   ],
+   "eastern_europe": [
+    "folk_embroidery"
+   ],
+   "west_africa": [
+    "kente_modern",
+    "boubou_flow"
+   ],
+   "mexico": [
+    "huipil_modern"
+   ],
+   "andes": [
+    "poncho_andes"
+   ],
+   "indonesia": [
+    "kebaya_daily",
+    "kebaya_lace"
+   ],
+   "philippines": [
+    "barong_inspired"
+   ]
+  },
+  "never": [
+   "abaya_modern",
+   "burkini_modest"
+  ],
+  "creatures": {
+   "gumiho": [
+    "korea"
+   ],
+   "unicorn": [
+    "scotland"
+   ],
+   "medusa": [],
+   "siren": [],
+   "qinglong": [
+    "china"
+   ],
+   "phoenix": [
+    "egypt"
+   ],
+   "sphinx": [
+    "egypt"
+   ],
+   "tengu": [
+    "japan"
+   ],
+   "wendigo": [],
+   "succubus": []
+  }
+ },
+ "hide": {
+  "ko": "사람 사이에 숨기",
+  "note": "장소가 아닌 상황 축(2026-12-05 사용자 결정 3) — 묶음 열한 장에 꼭 한 장, 생활 · 보통 칸, 지금 시대 · 도시에 맞는 곳(장소 hide 또는 general_groups 갈래의 일반 장소). 사건 · 상황 노출 · 무기 손질은 안 얹는다. 전승: 몸 특징은 늘 남는데 이 컷만 모자 · 긴 코트 · 목도리로 가리고 작은 티 하나(creatures.<신수>.hide). 다른 다섯 세계: 평범한 사람들 · 일 속에 섞이고 작은 표지 장신구만 정체를 드러낸다",
+  "general_groups": [
+   "street",
+   "night",
+   "play",
+   "shop",
+   "campus",
+   "stadium",
+   "evening",
+   "amusement"
+  ],
+  "never": [
+   "car_seat",
+   "car_wash",
+   "stair_landing",
+   "playground",
+   "night_taxi",
+   "night_powder",
+   "evening_penthouse",
+   "suite_balcony",
+   "boudoir_set",
+   "fitting_room",
+   "photo_studio",
+   "museum_workshop",
+   "repair_kiosk",
+   "escape_room",
+   "nail_salon",
+   "hair_salon"
+  ],
+  "never_note": "사람 틈이 아닌 곳(혼자 · 둘만 · 작업 자리 · 아이 자리) — general_groups 안이라도 숨기 컷에 안 고른다",
+  "lore": "HIDING AMONG PEOPLE: she is passing as an ordinary woman in the crowd — {conceal}. Her {label} stay tucked away out of sight except one small giveaway: {giveaway}. The people around her notice nothing.",
+  "world": "HIDING AMONG PEOPLE: she blends into an ordinary crowd and everyday work of her world — nothing in her outfit says who she is; only her two small signs (the hair item and the small accessory) give her away. The people around her notice nothing."
+ },
+ "places": {
+  "urban_legend": [
+   {
+    "key": "convenience_store",
+    "ko": "새벽 편의점",
+    "base": "street_shop",
+    "en": "a 24-hour convenience store past midnight — white fridge light, rows of snacks and instant noodles, rain-streaked glass and the empty street outside",
+    "indoor": true,
+    "times": [
+     "night_out",
+     "past_midnight"
+    ],
+    "hide": true
+   },
+   {
+    "key": "last_train",
+    "ko": "막차 지하철 칸",
+    "base": "tram_inside",
+    "en": "the last subway train of the night — an almost empty carriage, swaying hand straps, the black window flashing with tunnel lights",
+    "indoor": true,
+    "times": [
+     "night_out",
+     "past_midnight"
+    ],
+    "hide": true
+   },
+   {
+    "key": "alley_lamp",
+    "ko": "가로등 하나 깜박이는 뒷골목",
+    "base": "street_alley",
+    "en": "a narrow back alley at night under one flickering streetlamp — wet paving, a tangle of overhead wires, a cat's eyes shining from a doorway",
+    "times": [
+     "night_out",
+     "past_midnight"
+    ]
+   },
+   {
+    "key": "underpass",
+    "ko": "밤의 지하 보도",
+    "base": "street_station",
+    "en": "an underground pedestrian passage at night — tiled walls, humming fluorescent tubes, a busker's song echoing and late commuters hurrying past",
+    "indoor": true,
+    "times": [
+     "commute_pm",
+     "night_out",
+     "past_midnight"
+    ],
+    "hide": true
+   },
+   {
+    "key": "rooftop_tank",
+    "ko": "물탱크 옆 한밤의 옥상",
+    "base": "street_rooftop",
+    "en": "a city rooftop at midnight beside a water tank — lit windows of the towers all around, a washing line and a cool wind",
+    "times": [
+     "night_out",
+     "past_midnight"
+    ]
+   },
+   {
+    "key": "night_market",
+    "ko": "붐비는 야시장",
+    "base": "street_market",
+    "en": "a crowded night market — steaming food stalls, strings of bare bulbs, people shoulder to shoulder between the carts",
+    "times": [
+     "commute_pm",
+     "night_out",
+     "past_midnight"
+    ],
+    "hide": true
+   },
+   {
+    "key": "laundromat",
+    "ko": "새벽 코인 빨래방",
+    "base": "street_laundromat",
+    "en": "a coin laundromat past midnight — rows of humming machines, one dryer tumbling, plastic chairs and the dark street beyond the glass",
+    "indoor": true,
+    "times": [
+     "night_out",
+     "past_midnight"
+    ]
+   },
+   {
+    "key": "karaoke_hall",
+    "ko": "노래방 건물 복도",
+    "base": "night_karaoke",
+    "en": "the corridor of a karaoke building late at night — rows of doors with muffled songs behind them, mirrored walls and coloured ceiling lights",
+    "indoor": true,
+    "times": [
+     "night_out",
+     "past_midnight"
+    ],
+    "hide": true
+   },
+   {
+    "key": "bus_stop_rain",
+    "ko": "비 오는 밤 버스 정류장",
+    "base": "street_bus_stop",
+    "en": "a bus stop on a rainy night — a glass shelter, a glowing light box, headlights smearing across the wet road",
+    "times": [
+     "commute_pm",
+     "night_out",
+     "past_midnight"
+    ],
+    "hide": true,
+    "weathers": [
+     "shower",
+     "downpour",
+     "drizzle"
+    ]
+   },
+   {
+    "key": "overpass",
+    "ko": "고가 보도 위의 밤",
+    "base": "street_rooftop",
+    "en": "a pedestrian bridge above a highway at night — streams of red and white lights flowing beneath, the city glow on low clouds",
+    "times": [
+     "night_out",
+     "past_midnight"
+    ]
+   },
+   {
+    "key": "night_diner",
+    "ko": "밤샘 식당 창가 자리",
+    "base": "street_diner",
+    "en": "an all-night diner booth by the window — coloured reflections on the table, a half-finished bowl of noodles, a sleepy cook behind the counter",
+    "indoor": true,
+    "times": [
+     "night_out",
+     "past_midnight"
+    ],
+    "hide": true
+   },
+   {
+    "key": "tiny_shrine",
+    "ko": "빌딩 틈의 작은 사당",
+    "base": "street_alley",
+    "en": "a tiny old shrine squeezed between two office towers at night — a stone lantern, paper offerings and a single red lamp",
+    "times": [
+     "night_out",
+     "past_midnight"
+    ]
+   },
+   {
+    "key": "stairwell",
+    "ko": "한밤의 사무실 계단참",
+    "base": "stair_landing",
+    "en": "a dim office stairwell at night — a green exit glow, echoing steps and a window onto the lit city",
+    "indoor": true,
+    "times": [
+     "night_out",
+     "past_midnight"
+    ]
+   },
+   {
+    "key": "taxi_seat",
+    "ko": "심야 택시 뒷자리",
+    "base": "night_taxi",
+    "en": "the back seat of a night taxi — city lights sliding across the window, the driver's radio murmuring",
+    "indoor": true,
+    "times": [
+     "night_out",
+     "past_midnight"
+    ]
+   },
+   {
+    "key": "crosswalk_crowd",
+    "ko": "밤의 붐비는 건널목",
+    "base": "street_alley",
+    "en": "a busy crosswalk at night — a crowd waiting for the light, umbrellas, glowing shop fronts and steam rising from a street vent",
+    "times": [
+     "commute_pm",
+     "night_out",
+     "past_midnight"
+    ],
+    "hide": true
+   },
+   {
+    "key": "rooftop_bar",
+    "ko": "한밤의 옥상 바",
+    "base": "night_rooftop",
+    "en": "a rooftop bar at midnight — low lounge seats, candle jars, the lit towers of the city all around",
+    "times": [
+     "night_out",
+     "past_midnight"
+    ],
+    "hide": true
+   }
+  ],
+  "dream": [
+   {
+    "key": "cloud_stairs",
+    "ko": "구름 위를 떠도는 돌계단",
+    "base": "isle_edge",
+    "en": "a staircase of pale stone drifting through a sea of clouds at dusk, its steps floating apart with nothing beneath them",
+    "seasons": [],
+    "weathers": []
+   },
+   {
+    "key": "moon_lake",
+    "ko": "달 둘이 비치는 호수",
+    "base": "spirit_spring",
+    "en": "a still, shallow lake that reflects two moons, its water glowing softly, lotus lanterns floating on it",
+    "seasons": [],
+    "weathers": []
+   },
+   {
+    "key": "sky_library",
+    "ko": "하늘로 솟은 서가",
+    "base": "magic_library",
+    "en": "a library whose shelves rise into the sky and curve overhead, books drifting slowly between them like birds",
+    "indoor": true,
+    "seasons": [],
+    "weathers": []
+   },
+   {
+    "key": "season_corridor",
+    "ko": "창마다 다른 계절의 복도",
+    "base": "stair_landing",
+    "en": "an endless corridor of identical doors and windows, each window showing a different season",
+    "indoor": true,
+    "seasons": [],
+    "weathers": []
+   },
+   {
+    "key": "flower_sea",
+    "ko": "빛나는 꽃의 바다",
+    "base": "moon_glade",
+    "en": "a sea of luminous flowers under a violet night sky, petals drifting upward instead of falling",
+    "seasons": [],
+    "weathers": []
+   },
+   {
+    "key": "fishbowl_room",
+    "ko": "물로 찬 침실",
+    "base": "home_bedroom",
+    "en": "her own bedroom filled with clear, glowing air like water, small silver fish swimming slowly past the bed",
+    "indoor": true,
+    "seasons": [],
+    "weathers": []
+   },
+   {
+    "key": "star_train",
+    "ko": "별 사이를 달리는 밤기차",
+    "base": "train_sleeper",
+    "en": "a night train running across a starry sky, the carriage windows full of constellations",
+    "indoor": true,
+    "seasons": [],
+    "weathers": []
+   },
+   {
+    "key": "star_mirrors",
+    "ko": "별만 비추는 거울의 방",
+    "base": "evening_museum",
+    "en": "a hall of tall mirrors that reflect only drifting stars, never the room or the people in it",
+    "indoor": true,
+    "seasons": [],
+    "weathers": []
+   },
+   {
+    "key": "sky_tea",
+    "ko": "하늘에 뜬 풀섬의 찻상",
+    "base": "lodge_terrace",
+    "en": "a tea table set on a small island of grass floating in the sky, the cups steaming, small birds perched on their rims",
+    "seasons": [],
+    "weathers": []
+   },
+   {
+    "key": "indoor_snow",
+    "ko": "천장에서 눈이 내리는 거실",
+    "base": "home_living",
+    "en": "a warm living room where snow is falling softly from the ceiling while the fire still burns",
+    "indoor": true,
+    "seasons": [],
+    "weathers": []
+   },
+   {
+    "key": "lantern_river",
+    "ko": "하늘을 흐르는 등불의 강",
+    "base": "water_river",
+    "en": "a river of drifting paper lanterns that flows through the air above banks of moss and fog",
+    "seasons": [],
+    "weathers": []
+   },
+   {
+    "key": "clock_plain",
+    "ko": "멈춘 거대한 시계의 들판",
+    "base": "gallery_white",
+    "en": "a vast white plain scattered with giant stopped clocks half sunk into pale sand, the sky a soft gradient",
+    "seasons": [],
+    "weathers": []
+   }
+  ],
+  "world": {
+   "lore": [
+    {
+     "key": "mountain_shrine",
+     "ko": "안개 낀 산 사당",
+     "base": "travel_trail",
+     "en": "a small mountain shrine in the mist — a stone lantern, a straw rope hung with paper streamers, tall cedar trees",
+     "regions": [
+      "east"
+     ]
+    },
+    {
+     "key": "village_well",
+     "ko": "해 질 녘 마을 우물",
+     "base": "street_alley",
+     "en": "a village well at dusk — a wooden bucket on a rope, thatched roofs, persimmons drying under the eaves",
+     "regions": [
+      "east"
+     ]
+    },
+    {
+     "key": "bamboo_grove",
+     "ko": "달빛 대숲",
+     "base": "street_park",
+     "en": "a moonlit bamboo grove, a narrow earthen path and fireflies drifting between the stalks",
+     "regions": [
+      "east"
+     ],
+     "times": [
+      "night_out",
+      "past_midnight"
+     ]
+    },
+    {
+     "key": "oak_stones",
+     "ko": "선돌이 둘러선 참나무 숲",
+     "base": "travel_trail",
+     "en": "an ancient oak forest glade with a ring of standing stones in the morning mist",
+     "regions": [
+      "west"
+     ]
+    },
+    {
+     "key": "village_square",
+     "ko": "중세 마을 광장",
+     "base": "street_market",
+     "en": "a medieval village square — timber-framed houses, a stone well and market baskets of apples and bread",
+     "regions": [
+      "west"
+     ]
+    },
+    {
+     "key": "marble_cliff",
+     "ko": "흰 대리석 신전 터의 바닷가 절벽",
+     "base": "travel_coast",
+     "en": "a sea cliff above breaking waves, the ruined columns of a white marble temple on the headland",
+     "regions": [
+      "west"
+     ]
+    },
+    {
+     "key": "nile_bank",
+     "ko": "갈대 우거진 나일 강가",
+     "base": "water_river",
+     "en": "the reed-lined bank of the Nile at sunrise — papyrus skiffs, palm trees and ibises wading in the shallows",
+     "regions": [
+      "africa"
+     ]
+    },
+    {
+     "key": "temple_court",
+     "ko": "채색 기둥의 사암 신전 뜰",
+     "base": "street_park",
+     "en": "a sandstone temple court with painted columns, a shallow pool and lotus flowers",
+     "regions": [
+      "africa"
+     ]
+    },
+    {
+     "key": "winter_lake",
+     "ko": "눈 덮인 북쪽 숲의 언 호수",
+     "base": "travel_lake",
+     "en": "a snow-covered northern pine forest at dusk beside a frozen lake, a lone birchbark canoe drawn up on the shore",
+     "regions": [
+      "americas"
+     ],
+     "seasons": [
+      "winter"
+     ]
+    },
+    {
+     "key": "lakeside_camp",
+     "ko": "자작나무 껍질 집의 호숫가 야영지",
+     "base": "travel_camp",
+     "en": "a lakeside camp of birchbark lodges, smoke curling from the fire and drying racks by the water",
+     "regions": [
+      "americas"
+     ]
+    },
+    {
+     "key": "crossroads",
+     "ko": "해 질 녘 외딴 갈림길",
+     "base": "street_alley",
+     "en": "a lonely crossroads at twilight — an old milestone, a single crooked tree and the road running off into the hills"
+    },
+    {
+     "key": "wild_spring",
+     "ko": "산속 노천 온천",
+     "base": "spa_onsen",
+     "en": "a wild hot spring among mossy rocks in the mountains, steam rising into the cold air"
+    },
+    {
+     "key": "moon_road",
+     "ko": "보름달만 밝힌 산길",
+     "base": "travel_trail",
+     "en": "a mountain road at night lit only by the full moon, the valley below dark and silent",
+     "times": [
+      "night_out",
+      "past_midnight"
+     ]
+    }
+   ],
+   "fantasy": [
+    {
+     "key": "guild_hall",
+     "ko": "모험가 길드 홀",
+     "base": "street_cafe",
+     "en": "an adventurers' guild hall at midday — long oak tables, a wall of pinned parchments with no readable writing, a fire in a stone hearth, travellers comparing maps",
+     "indoor": true,
+     "hide": true
+    },
+    {
+     "key": "market_square",
+     "ko": "하이 판타지 도시 장터",
+     "base": "street_market",
+     "en": "a market square of a high-fantasy city — striped awnings, baskets of softly glowing fruit, a fountain carved with dragons",
+     "hide": true
+    },
+    {
+     "key": "tavern",
+     "ko": "밤의 목조 선술집",
+     "base": "night_bar",
+     "en": "a timber tavern at night — candles on the tables, a bard by the hearth, tankards and hanging lanterns",
+     "indoor": true,
+     "times": [
+      "commute_pm",
+      "night_out",
+      "past_midnight"
+     ],
+     "hide": true
+    },
+    {
+     "key": "armoury",
+     "ko": "마탑의 무기고",
+     "base": "maintenance_shed",
+     "en": "an armoury alcove in a mage-tower — racks of staves and blades, oil cloths, a whetstone wheel and light through a lancet window",
+     "indoor": true,
+     "gear": true
+    },
+    {
+     "key": "herb_garden",
+     "ko": "마법 학원의 약초 정원",
+     "base": "greenhouse",
+     "en": "a walled herb garden of a wizards' academy — raised beds of shimmering herbs, glass bell jars and a sundial"
+    },
+    {
+     "key": "elf_bath",
+     "ko": "엘프의 산 목욕탕",
+     "base": "spa_onsen",
+     "en": "a mountain bathhouse of the elves — a steaming rock pool under carved wooden eaves, glowing moss on the stones"
+    },
+    {
+     "key": "castle_wall",
+     "ko": "해 질 녘 성벽 길",
+     "base": "travel_lookout",
+     "en": "the castle wall walk at sunset — crenellations, plain banners stirring, the kingdom's valley below"
+    },
+    {
+     "key": "royal_library",
+     "ko": "왕립 학원 도서관",
+     "base": "library_reading",
+     "en": "a vaulted library of the royal academy — tall ladders, chained tomes and candle-lit reading desks",
+     "indoor": true
+    },
+    {
+     "key": "inn_room",
+     "ko": "처마 밑 여관 방",
+     "base": "travel_lodge",
+     "en": "an inn room under the eaves — a quilted bed, a washbasin, her boots by the door and a window onto the night town",
+     "indoor": true
+    },
+    {
+     "key": "harbour",
+     "ko": "아침의 판타지 항구",
+     "base": "travel_coast",
+     "en": "a fantasy harbour in the morning — tall ships with painted sails, gulls, crates of spices on the stone quay",
+     "hide": true
+    },
+    {
+     "key": "training_yard",
+     "ko": "기사단 훈련장",
+     "base": "sports_court",
+     "en": "a training yard of the knights' order — sand ground, straw targets, weapon racks and a water trough",
+     "gear": true
+    },
+    {
+     "key": "bakery",
+     "ko": "새벽의 윗마을 빵집",
+     "base": "bakery_kitchen",
+     "en": "a bakery of the high town at dawn — loaves on the stone oven ledge, flour in the air, a cat on the sill",
+     "indoor": true,
+     "times": [
+      "dawn",
+      "commute_am"
+     ],
+     "hide": true
+    },
+    {
+     "key": "midsummer_green",
+     "ko": "한여름 축제의 마을 풀밭",
+     "base": "stage_festival",
+     "en": "a midsummer festival on the town green — ribbon poles, lantern strings, dancers and food stalls",
+     "hide": true,
+     "seasons": [
+      "summer"
+     ]
+    }
+   ],
+   "steampunk": [
+    {
+     "key": "workshop",
+     "ko": "놋쇠 공방",
+     "base": "maintenance_shed",
+     "en": "her own brass-fitted workshop — a long bench of gauges, springs and oil cans, a gaslight lamp and tools hung in neat rows",
+     "indoor": true,
+     "gear": true
+    },
+    {
+     "key": "tea_room",
+     "ko": "유리 지붕 찻집",
+     "base": "street_cafe",
+     "en": "a glass-roofed tea room — wrought-iron chairs, a brass samovar, cakes under glass domes and ladies and gentlemen chatting",
+     "indoor": true,
+     "hide": true
+    },
+    {
+     "key": "grand_station",
+     "ko": "큰 기차역",
+     "base": "street_station",
+     "en": "a grand railway station — a cast-iron and glass roof, a gleaming locomotive breathing white steam, porters with trolleys",
+     "indoor": true,
+     "hide": true
+    },
+    {
+     "key": "mooring_tower",
+     "ko": "비행선 계류탑",
+     "base": "travel_lookout",
+     "en": "a mooring tower for airships at dusk — a brass gangway, mooring ropes and the city's clock towers below"
+    },
+    {
+     "key": "shop_arcade",
+     "ko": "지붕 덮인 상점가",
+     "base": "street_mall",
+     "en": "a covered shopping arcade — polished wood shop fronts, clockwork toys in the windows, gaslight reflected in the tiles",
+     "indoor": true,
+     "hide": true
+    },
+    {
+     "key": "bandstand_park",
+     "ko": "놋쇠 연주대 공원",
+     "base": "street_park",
+     "en": "a city park with a brass bandstand — clipped hedges, a fountain and a clockwork carousel turning slowly"
+    },
+    {
+     "key": "steam_bath",
+     "ko": "타일 증기탕",
+     "base": "spa_hammam",
+     "en": "a tiled steam bath — copper pipes, marble benches, soft white steam and stained-glass skylights",
+     "indoor": true
+    },
+    {
+     "key": "observatory",
+     "ko": "놋쇠 천문대",
+     "base": "museum_workshop",
+     "en": "a brass observatory dome at night — a great telescope, star charts without writing and the dome slit open to the sky",
+     "indoor": true,
+     "times": [
+      "night_out",
+      "past_midnight"
+     ]
+    },
+    {
+     "key": "canal_quay",
+     "ko": "운하 부두",
+     "base": "water_river",
+     "en": "a canal quay — narrow steam launches, iron bridges and flower boxes on the warehouse windows"
+    },
+    {
+     "key": "engine_hangar",
+     "ko": "엔진 격납고",
+     "base": "repair_kiosk",
+     "en": "an engine hangar — a half-built ornithopter, chains and pulleys, a workbench of brass parts",
+     "indoor": true,
+     "gear": true
+    },
+    {
+     "key": "opera_foyer",
+     "ko": "오페라 극장 로비",
+     "base": "evening_opera",
+     "en": "the gilded foyer of the opera house — red velvet, chandeliers and a crowd in evening dress",
+     "indoor": true,
+     "times": [
+      "commute_pm",
+      "night_out",
+      "past_midnight"
+     ],
+     "hide": true
+    },
+    {
+     "key": "clock_rooftops",
+     "ko": "시계탑 도시의 새벽 지붕",
+     "base": "street_rooftop",
+     "en": "the slate rooftops of the clockwork city at dawn — chimneys breathing white steam, a pigeon loft and the great clock tower close by",
+     "times": [
+      "dawn",
+      "commute_am"
+     ]
+    },
+    {
+     "key": "market_hall",
+     "ko": "철골 시장 홀",
+     "base": "street_market",
+     "en": "a covered iron market hall — stalls of fruit, cheese and brass gadgets, shoppers and porters",
+     "hide": true
+    }
+   ],
+   "cyberpunk": [
+    {
+     "key": "noodle_bar",
+     "ko": "고가 밑 서서 먹는 국숫집",
+     "base": "street_diner",
+     "en": "a standing noodle bar under an overpass — steam, glowing menu glyphs and a cook in a white cap",
+     "indoor": true,
+     "times": [
+      "commute_pm",
+      "night_out",
+      "past_midnight"
+     ],
+     "hide": true
+    },
+    {
+     "key": "maglev_car",
+     "ko": "붐비는 자기부상 열차",
+     "base": "tram_inside",
+     "en": "a crowded maglev carriage at night — commuters with glowing implants, advertising light sliding over the windows",
+     "indoor": true,
+     "times": [
+      "commute_pm",
+      "night_out",
+      "past_midnight"
+     ],
+     "hide": true
+    },
+    {
+     "key": "mod_shop",
+     "ko": "사이버 부품 가게",
+     "base": "repair_kiosk",
+     "en": "a cramped mod shop — racks of cybernetic parts, soldering arms and cables hanging like vines",
+     "indoor": true,
+     "gear": true
+    },
+    {
+     "key": "sky_balcony",
+     "ko": "아콜로지 발코니 정원",
+     "base": "home_balcony",
+     "en": "a balcony garden high on an arcology — potted plants under grow lights, the glowing city falling away below"
+    },
+    {
+     "key": "holo_arcade",
+     "ko": "홀로그램 오락실",
+     "base": "arcade_hall",
+     "en": "a retro-future arcade — holographic cabinets, glowing floor tiles and players clustered around a machine",
+     "indoor": true,
+     "hide": true
+    },
+    {
+     "key": "capsule_flat",
+     "ko": "캡슐 아파트",
+     "base": "home_bedroom",
+     "en": "her capsule apartment — a built-in bed, a wall screen glowing softly, rain on the small round window",
+     "indoor": true
+    },
+    {
+     "key": "roof_pool",
+     "ko": "빌딩 사이 옥상 수영장",
+     "base": "water_pool",
+     "en": "a rooftop pool between towers — glowing water, drones drifting past, the skyline in mist"
+    },
+    {
+     "key": "stair_market",
+     "ko": "층층이 쌓인 계단 시장",
+     "base": "street_market",
+     "en": "a vertical street market — stacked stalls, hanging light strips, steam and crowds on the stairways",
+     "hide": true
+    },
+    {
+     "key": "roof_dojo",
+     "ko": "옥상 수련 도장",
+     "base": "sports_studio",
+     "en": "a rooftop training dojo — a padded floor, sparring drones and a rack of practice light-blades",
+     "indoor": true,
+     "gear": true
+    },
+    {
+     "key": "glow_laundromat",
+     "ko": "밤의 빨래방",
+     "base": "street_laundromat",
+     "en": "a night laundromat — machines with glowing dials, a vending robot and rain outside",
+     "indoor": true,
+     "times": [
+      "night_out",
+      "past_midnight"
+     ]
+    },
+    {
+     "key": "lower_club",
+     "ko": "아랫도시 클럽",
+     "base": "night_club",
+     "en": "a club of the lower city — grids of light, haze and a crowd moving to the beat",
+     "indoor": true,
+     "times": [
+      "night_out",
+      "past_midnight"
+     ],
+     "hide": true
+    },
+    {
+     "key": "hover_ferry",
+     "ko": "검은 만의 호버 페리",
+     "base": "travel_ferry",
+     "en": "a hover-ferry crossing the black bay, the arcologies lit up along the shore"
+    },
+    {
+     "key": "late_office",
+     "ko": "야근하는 사무실",
+     "base": "street_office",
+     "en": "an open-plan office at night — glass desks, floating screens and a few colleagues working late",
+     "indoor": true,
+     "hide": true
+    }
+   ],
+   "mecha": [
+    {
+     "key": "frame_hangar",
+     "ko": "모함의 기체 격납고",
+     "base": "maintenance_shed",
+     "en": "a frame hangar aboard a carrier ship — a towering armoured frame in its gantry, tool carts and amber warning lights",
+     "indoor": true,
+     "gear": true
+    },
+    {
+     "key": "mess_deck",
+     "ko": "승무원 식당",
+     "base": "street_diner",
+     "en": "the crew mess deck — long steel tables, food trays and crew members laughing on their break",
+     "indoor": true,
+     "hide": true
+    },
+    {
+     "key": "locker_room",
+     "ko": "조종사 탈의실",
+     "base": "fitting_room",
+     "en": "a pilots' locker room — steel lockers, a long bench and a towel over the door",
+     "indoor": true
+    },
+    {
+     "key": "star_window",
+     "ko": "콜로니 전망 갑판",
+     "base": "travel_lookout",
+     "en": "an observation deck on a space colony — a huge curved window onto the stars and a blue planet",
+     "indoor": true
+    },
+    {
+     "key": "colony_park",
+     "ko": "인공 하늘 아래 콜로니 공원",
+     "base": "street_park",
+     "en": "a colony park under an artificial sky — grass, trees and a river curving up the inside of the great cylinder"
+    },
+    {
+     "key": "sim_room",
+     "ko": "조종 시뮬레이터실",
+     "base": "studio_sound",
+     "en": "a training simulator room — a cockpit pod open on its arms in dim blue light",
+     "indoor": true,
+     "gear": true
+    },
+    {
+     "key": "spaceport",
+     "ko": "붐비는 우주항 홀",
+     "base": "street_station",
+     "en": "a busy spaceport concourse — travellers, cargo bots and departure light boards with no readable text",
+     "indoor": true,
+     "hide": true
+    },
+    {
+     "key": "crew_cabin",
+     "ko": "작은 승무원 선실",
+     "base": "home_bedroom",
+     "en": "her small crew cabin — a fold-down bed, a round porthole full of stars and a few personal things",
+     "indoor": true
+    },
+    {
+     "key": "crew_gym",
+     "ko": "승무원 체력 단련실",
+     "base": "sports_gym",
+     "en": "the crew gym — treadmills, a climbing wall and a hull window with a passing moon",
+     "indoor": true
+    },
+    {
+     "key": "parts_shop",
+     "ko": "격납고 옆 부품 작업장",
+     "base": "repair_kiosk",
+     "en": "a parts workshop beside the hangar — armour plates on racks, welding sparks and a diagnostics tablet",
+     "indoor": true,
+     "gear": true
+    },
+    {
+     "key": "ring_cafe",
+     "ko": "콜로니 상가 링의 카페",
+     "base": "street_cafe",
+     "en": "a cafe in the colony's shopping ring — glass tables, pastries and residents in civilian clothes",
+     "indoor": true,
+     "hide": true
+    },
+    {
+     "key": "launch_deck",
+     "ko": "새벽의 모함 발진 갑판",
+     "base": "street_rooftop",
+     "en": "the open launch deck of a carrier at dawn — launch rails, deck crew and the sea far below",
+     "times": [
+      "dawn",
+      "commute_am"
+     ]
+    }
+   ],
+   "solarpunk": [
+    {
+     "key": "roof_farm",
+     "ko": "탑 사이 옥상 농장",
+     "base": "drying_terrace",
+     "en": "a rooftop farm among towers draped in green — raised beds, solar panels, bees and a clear glass water tank"
+    },
+    {
+     "key": "solar_tram",
+     "ko": "수직 숲 사이 태양광 트램",
+     "base": "tram_inside",
+     "en": "a glass-walled solar tram gliding between vertical forests, commuters with bicycles and potted plants",
+     "indoor": true,
+     "hide": true
+    },
+    {
+     "key": "timber_market",
+     "ko": "목재 · 유리 시장 홀",
+     "base": "street_market",
+     "en": "a bright market hall of mass timber and glass — stalls of fruit, seedlings and repaired gadgets",
+     "hide": true
+    },
+    {
+     "key": "repair_shop",
+     "ko": "마을 수리 공방",
+     "base": "maintenance_shed",
+     "en": "a community repair workshop — bamboo shelves of tools, a printing bench and plants in the windows",
+     "indoor": true,
+     "gear": true
+    },
+    {
+     "key": "bio_lab",
+     "ko": "바이오 연구 온실",
+     "base": "museum_workshop",
+     "en": "a bio-lab greenhouse — algae columns glowing green, seed trays and white composite benches",
+     "indoor": true,
+     "gear": true
+    },
+    {
+     "key": "garden_canal",
+     "ko": "떠 있는 정원의 맑은 운하",
+     "base": "water_river",
+     "en": "a clean canal lined with reeds and floating gardens, wooden boardwalks and people cycling along the bank"
+    },
+    {
+     "key": "forest_cafe",
+     "ko": "수직 숲 탑의 카페",
+     "base": "street_cafe",
+     "en": "a cafe inside a vertical-forest tower — living walls, wooden tables and sunlight through the leaves",
+     "indoor": true,
+     "hide": true
+    },
+    {
+     "key": "wildflower_terrace",
+     "ko": "탑 사이 들꽃 계단 공원",
+     "base": "campus_lawn",
+     "en": "a terraced park of wildflowers between towers, slim wind turbines turning slowly"
+    },
+    {
+     "key": "swim_pond",
+     "ko": "옥상 자연 수영 연못",
+     "base": "water_pool",
+     "en": "a natural swimming pond on a rooftop — reeds, stepping stones and the green city around it"
+    },
+    {
+     "key": "green_flat",
+     "ko": "살아 있는 벽의 아파트",
+     "base": "home_living",
+     "en": "her apartment — a living wall, pale wood and a big window onto the greened towers",
+     "indoor": true
+    },
+    {
+     "key": "harvest_plaza",
+     "ko": "광장의 수확 축제",
+     "base": "stage_festival",
+     "en": "a harvest festival in the plaza — garlands, long shared tables, solar lanterns and music",
+     "hide": true,
+     "seasons": [
+      "autumn"
+     ]
+    },
+    {
+     "key": "sky_bridge",
+     "ko": "숲 탑 사이 하늘 다리",
+     "base": "travel_lookout",
+     "en": "a sky bridge between two forest towers at dusk — wind in the planted railings and the city glowing below"
+    }
+   ]
+  }
+ },
+ "creatures": {
+  "gumiho": {
+   "land_en": "the mountains and villages of Joseon Korea",
+   "sign_en": "her fox bead — a small glowing pearl of fox magic",
+   "hide": {
+    "conceal": "a wide-brimmed hat or a deep hood hides her fox ears and a long coat falls over her nine tails",
+    "giveaway": "the soft white tip of one tail peeking out below the hem of her coat"
+   },
+   "lore_land": [
+    {
+     "key": "pine_path",
+     "ko": "눈 덮인 소나무 길과 정자",
+     "base": "travel_trail",
+     "en": "a snow-dusted pine path beside a Joseon pavilion with curved tiled eaves, plum trees in early bloom and misty ridges beyond",
+     "seasons": [
+      "winter",
+      "spring"
+     ]
+    },
+    {
+     "key": "hanok_yard",
+     "ko": "조선 한옥 마당",
+     "base": "drying_terrace",
+     "en": "the courtyard of a Joseon hanok — paper-screen doors, a polished wooden maru, rows of earthenware crocks on the stone terrace"
+    },
+    {
+     "key": "jumak",
+     "ko": "해 질 녘 주막",
+     "base": "street_cafe",
+     "en": "a Joseon roadside tavern at dusk — a straw-thatched roof, a low wooden platform, earthenware bowls of rice wine and a cauldron steaming over the fire",
+     "times": [
+      "commute_pm",
+      "night_out"
+     ]
+    },
+    {
+     "key": "mountain_temple",
+     "ko": "안개 낀 산사",
+     "base": "travel_lookout",
+     "en": "a Joseon mountain temple in the mist — a stone pagoda, wind bells on the eaves and maple trees"
+    },
+    {
+     "key": "valley_stream",
+     "ko": "폭포 아래 맑은 개울",
+     "base": "water_river",
+     "en": "a clear mountain stream below a small waterfall, flat rocks for washing clothes and azaleas on the banks",
+     "seasons": [
+      "spring",
+      "summer"
+     ]
+    },
+    {
+     "key": "market_town",
+     "ko": "장날의 읍성",
+     "base": "street_market",
+     "en": "a Joseon market day in a walled town — straw mats of goods, peddlers with wooden A-frame carriers and paper lanterns",
+     "times": [
+      "dawn",
+      "commute_am",
+      "midday",
+      "commute_pm"
+     ]
+    },
+    {
+     "key": "moon_ridge",
+     "ko": "보름달 뜬 은빛 억새 능선",
+     "base": "travel_lookout",
+     "en": "a mountain ridge under the full moon — silver grass, a lone pine and the village lights far below, the old fox's watching place",
+     "times": [
+      "night_out",
+      "past_midnight"
+     ],
+     "seasons": [
+      "autumn"
+     ]
+    },
+    {
+     "key": "lantern_bridge",
+     "ko": "연등 밤의 돌다리",
+     "base": "street_park",
+     "en": "a stone arch bridge over a stream on the night of the lotus-lantern festival, lotus lanterns glowing everywhere",
+     "times": [
+      "commute_pm",
+      "night_out",
+      "past_midnight"
+     ],
+     "seasons": [
+      "spring"
+     ]
+    }
+   ],
+   "events": [
+    {
+     "key": "gm_bead_roll",
+     "kind": "mishap",
+     "ko": "목걸이에서 빠진 여우구슬이 굴러간다",
+     "en": "her fox bead has slipped from its charm and is rolling away across the ground, glowing faintly — she lunges after it with one hand outstretched before anyone notices the light",
+     "world": "a passer-by glances down at the strange glow",
+     "exprs": [
+      "flustered",
+      "surprised",
+      "determined"
+     ],
+     "places": [
+      "ul_crosswalk_crowd",
+      "ul_underpass",
+      "ul_night_market",
+      "ul_bus_stop_rain",
+      "ll_gumiho_market_town",
+      "wd_fantasy_market_square",
+      "wd_steampunk_grand_station",
+      "wd_cyberpunk_stair_market",
+      "wd_mecha_spaceport",
+      "wd_solarpunk_timber_market"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "gumiho"
+     ]
+    },
+    {
+     "key": "gm_dog_barks",
+     "kind": "encounter",
+     "ko": "그 정체를 알아본 작은 개가 짖는다",
+     "en": "a small dog has sensed what she really is and is barking up at her furiously — she crouches and hushes it with a finger to her lips, half laughing",
+     "world": "its owner tugs at the leash, baffled",
+     "exprs": [
+      "amused",
+      "mischievous",
+      "playful"
+     ],
+     "places": [
+      "ul_alley_lamp",
+      "ul_crosswalk_crowd",
+      "ul_bus_stop_rain",
+      "ll_gumiho_hanok_yard",
+      "wd_lore_village_well",
+      "wd_steampunk_bandstand_park",
+      "wd_mecha_colony_park",
+      "wd_solarpunk_garden_canal",
+      "wd_fantasy_harbour"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "gumiho"
+     ]
+    },
+    {
+     "key": "gm_moon_pull",
+     "kind": "stillness",
+     "ko": "구름을 뚫은 보름달에 발이 멈춘다",
+     "en": "the full moon has just broken through the clouds and she has stopped mid-step, face tilted up, the moonlight catching her like a call she cannot ignore",
+     "world": "the street around her goes quiet for a heartbeat",
+     "exprs": [
+      "wistful",
+      "pensive",
+      "calm"
+     ],
+     "places": [
+      "ul_rooftop_tank",
+      "ul_overpass",
+      "ul_alley_lamp",
+      "ll_gumiho_moon_ridge",
+      "wd_lore_moon_road",
+      "dr_moon_lake",
+      "wd_fantasy_castle_wall",
+      "wd_solarpunk_sky_bridge"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "times": [
+      "night_out",
+      "past_midnight"
+     ],
+     "types": [
+      "gumiho"
+     ]
+    },
+    {
+     "key": "gm_bead_glow",
+     "kind": "discovery",
+     "ko": "사람들 틈에서 저 혼자 빛나는 여우구슬",
+     "en": "the fox bead charm she wears has started to glow brightly on its own in the middle of the crowd — she cups it in both hands to hide the light, glancing around",
+     "world": "people nearby squint at the sudden glow",
+     "exprs": [
+      "flustered",
+      "surprised"
+     ],
+     "places": [
+      "ul_last_train",
+      "ul_night_market",
+      "ul_karaoke_hall",
+      "wd_steampunk_opera_foyer",
+      "wd_cyberpunk_maglev_car",
+      "wd_mecha_mess_deck",
+      "wd_solarpunk_solar_tram",
+      "wd_fantasy_tavern"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "gumiho"
+     ]
+    },
+    {
+     "key": "gm_lost_traveller",
+     "kind": "encounter",
+     "ko": "달밤 산길에서 길 잃은 나그네",
+     "en": "a lost traveller in a wide black horsehair hat has just asked her the way on the moonlit mountain road — she points down the path with a sly smile, her eyes glinting gold for an instant",
+     "world": "the traveller bows awkwardly, his lantern trembling",
+     "exprs": [
+      "amused",
+      "mischievous"
+     ],
+     "places": [
+      "ll_gumiho_pine_path",
+      "wd_lore_moon_road",
+      "wd_lore_crossroads",
+      "ll_gumiho_moon_ridge"
+     ],
+     "worlds": [
+      "lore"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "gumiho"
+     ]
+    },
+    {
+     "key": "gm_persimmon",
+     "kind": "prank",
+     "ko": "담 너머 홍시를 몰래 딴다",
+     "en": "she has just plucked a ripe persimmon from a branch hanging over a garden wall and is slipping away with it, glancing back over her shoulder",
+     "world": "a dog behind the wall starts barking",
+     "exprs": [
+      "mischievous",
+      "playful"
+     ],
+     "places": [
+      "ll_gumiho_hanok_yard",
+      "wd_lore_village_well",
+      "ll_gumiho_market_town",
+      "wd_fantasy_herb_garden",
+      "wd_solarpunk_roof_farm"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "gumiho"
+     ]
+    },
+    {
+     "key": "gm_puddle_fox",
+     "kind": "discovery",
+     "ko": "물웅덩이에 비친 흰 여우",
+     "en": "the puddle at her feet shows the reflection of a white fox instead of her — she has just noticed and freezes, one foot still raised",
+     "world": "nobody else looks down",
+     "exprs": [
+      "surprised",
+      "curious"
+     ],
+     "places": [
+      "ul_bus_stop_rain",
+      "ul_alley_lamp",
+      "ul_crosswalk_crowd",
+      "ll_gumiho_valley_stream",
+      "wd_steampunk_canal_quay",
+      "wd_cyberpunk_stair_market",
+      "wd_solarpunk_garden_canal"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "gumiho"
+     ]
+    },
+    {
+     "key": "gm_foxfire",
+     "kind": "discovery",
+     "ko": "손끝으로 피운 도깨비불",
+     "en": "she has just flicked her fingers and a few small blue-white foxfire flames bloom in the air to light her way, drifting around her like lanterns",
+     "world": "the dark around her glows softly blue",
+     "exprs": [
+      "playful",
+      "proud",
+      "soft_smile"
+     ],
+     "places": [
+      "ul_alley_lamp",
+      "ul_stairwell",
+      "ll_gumiho_moon_ridge",
+      "ll_gumiho_pine_path",
+      "wd_lore_bamboo_grove",
+      "dr_flower_sea",
+      "dr_lantern_river",
+      "wd_fantasy_castle_wall"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "times": [
+      "night_out",
+      "past_midnight"
+     ],
+     "types": [
+      "gumiho"
+     ]
+    },
+    {
+     "key": "gm_riddle_bet",
+     "kind": "challenge",
+     "ko": "수수께끼 내기에서 이긴 순간",
+     "en": "she has challenged a stranger across the table to a riddle for a wager and has just named the winning answer — a single coin still spinning on the table between them",
+     "world": "the drinkers around the table groan and laugh",
+     "exprs": [
+      "proud",
+      "mischievous",
+      "amused"
+     ],
+     "places": [
+      "ll_gumiho_jumak",
+      "wd_fantasy_tavern",
+      "ul_night_diner",
+      "ul_rooftop_bar",
+      "wd_steampunk_tea_room",
+      "wd_cyberpunk_noodle_bar",
+      "wd_mecha_mess_deck",
+      "wd_solarpunk_forest_cafe"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "gumiho"
+     ]
+    },
+    {
+     "key": "gm_hens_panic",
+     "kind": "rush",
+     "ko": "여우를 알아본 닭들이 난리",
+     "en": "a flock of hens has burst into a panic at the sight of her — she is caught mid-step among flapping wings, both hands raised in innocence",
+     "world": "someone shouts from a doorway",
+     "exprs": [
+      "flustered",
+      "amused"
+     ],
+     "places": [
+      "ll_gumiho_hanok_yard",
+      "wd_lore_village_well",
+      "ll_gumiho_market_town",
+      "wd_solarpunk_roof_farm",
+      "wd_fantasy_market_square"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "gumiho"
+     ]
+    }
+   ]
+  },
+  "unicorn": {
+   "land_en": "",
+   "sign_en": "her spiral horn — a small pearly spiral",
+   "hide": {
+    "conceal": "",
+    "giveaway": "a pearly glint of her horn showing through her bangs"
+   },
+   "lore_land": [],
+   "events": []
+  },
+  "medusa": {
+   "land_en": "",
+   "sign_en": "her mirror shield — a small round silver mirror",
+   "hide": {
+    "conceal": "",
+    "giveaway": "one small emerald snake peeking out at her collar"
+   },
+   "lore_land": [],
+   "events": []
+  },
+  "siren": {
+   "land_en": "",
+   "sign_en": "her conch harp — a small spiral shell strung with silver",
+   "hide": {
+    "conceal": "",
+    "giveaway": "a glimpse of pale aqua fin webbing behind her hair"
+   },
+   "lore_land": [],
+   "events": []
+  },
+  "qinglong": {
+   "land_en": "",
+   "sign_en": "her dragon pearl — a small glowing jade pearl",
+   "hide": {
+    "conceal": "",
+    "giveaway": "a few azure scales glinting at her wrist below the cuff"
+   },
+   "lore_land": [],
+   "events": []
+  },
+  "phoenix": {
+   "land_en": "",
+   "sign_en": "her rebirth flame feather — a small feather tipped with living flame",
+   "hide": {
+    "conceal": "",
+    "giveaway": "one crimson feather tip glowing below the hem of her coat"
+   },
+   "lore_land": [],
+   "events": []
+  },
+  "sphinx": {
+   "land_en": "",
+   "sign_en": "her riddle tablet — a small sandstone tablet carved with plain marks",
+   "hide": {
+    "conceal": "",
+    "giveaway": "the dark tuft of her lion tail flicking out below her coat"
+   },
+   "lore_land": [],
+   "events": []
+  },
+  "tengu": {
+   "land_en": "",
+   "sign_en": "her feather fan — a small black feather fan",
+   "hide": {
+    "conceal": "",
+    "giveaway": "a few glossy black feathers peeking out at her collar"
+   },
+   "lore_land": [],
+   "events": []
+  },
+  "wendigo": {
+   "land_en": "",
+   "sign_en": "her bone spear — a small pale bone spearhead",
+   "hide": {
+    "conceal": "",
+    "giveaway": "a faint frost pattern creeping out from under her sleeve"
+   },
+   "lore_land": [],
+   "events": []
+  },
+  "succubus": {
+   "land_en": "",
+   "sign_en": "her dream hourglass — a small hourglass of dark glass and violet sand",
+   "hide": {
+    "conceal": "",
+    "giveaway": "the slim black tip of her tail curling out below her coat"
+   },
+   "lore_land": [],
+   "events": []
+  }
+ }
+}
