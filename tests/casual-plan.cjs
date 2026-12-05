@@ -169,6 +169,9 @@ assert(d2.length === 1 && /^Outfit:/.test(d2[0]), '칸 2: 노출 말고 다른 �
 assert.equal(a90.scene.outfit, M.ownRow(M.cardOf('gumiho'), 'fantasy').outfit.low, '90번 의상 줄이 low 글');
 assert.equal(a90.own.level, 'low');
 assert.equal(lo('2=moderate').status, 2, '같은 단계로 다시(올리기)를 못 막음');
+/* 다른 세계 — 몸은 사람 · 입는 장비를 이름으로 벗긴다(2026-12-05 「일상컷 꼬리장식 숨기기가 잘 안먹나봐」), 90번은 장비 일부가 되니 「뒤로 끌리는 것 없음」 줄은 뺀다 */
+assert(/fully human/.test(b2.prompt) && /Nothing tail-, wing- or fin-like/.test(b2.prompt) && /her worn equipment \(nine long sashes/.test(b2.prompt), '판타지 일상컷에 사람 몸 · 장비 벗기 줄이 없다');
+assert(/fully human/.test(a90.prompt) && !/Nothing tail-/.test(a90.prompt), '90번 사람 몸 줄');
 assert.equal(lo('2=bold').status, 2, '올리기를 못 막음');
 
 fs.rmSync(tmp, { recursive: true, force: true });

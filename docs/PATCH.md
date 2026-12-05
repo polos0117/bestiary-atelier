@@ -7,6 +7,11 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-05 · claude · 일상컷 — 꼬리 · 날개 꼴 장비를 이름으로 벗기고 몸은 사람
+- lib/casual-text.js — headwearWorn(입는 장비를 그 글로 짚어 벗김) · human · humanTrail · avoidBody(사용자 「일상컷 꼬리장식 숨기기가 잘 안먹나봐」 · 「메카쪽은 생겼다가 없어졌다가 하네」)
+- lib/prompt-casual-bestiary.js — 전승 밖 세계: 장비 벗기 줄에 그 세계 worn 글 · 사람 몸 줄(90번은 뒤로 끌리는 것 줄 빼고) · Avoid 에 동물 귀 · 꼬리
+- tests/casual-plan.cjs — 사람 몸 · 장비 벗기 줄
+
 ## 2026-12-05 · claude · 일상컷 — 막히면 노출 낮춰 가며(다른 공방 꼴)
 - tools/casual-plan.cjs — --lower <칸>=moderate|low --plan <폴더>: 그 칸 노출 줄(90번은 의상 줄)만 낮춰 지시문 · 기록을 다시 쓴다, 기록 lowered(사용자 「일상컷 다른공방처럼 수위 낮춰가며 그리게 바꿔줘」)
 - tests/casual-plan.cjs — 낮추기: 노출 줄 하나만 바뀜 · 90번 단계 글 · 올리기 막음
