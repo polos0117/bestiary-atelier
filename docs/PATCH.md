@@ -7,6 +7,10 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-06 · gpt · 청룡 전승 5번과 일상컷 12장 등록
+- data/img.json — 선택 5번(gpt1) 세계컷과 1~11·90번 일상컷을 등록 검사 후 추가하고 다른 신수·세계의 기존 등록을 보존.
+- data/casual-index.json — 청룡 전승 일상컷의 한글 설명·자유 설계·코스프레 정보를 추가하고 기존 색인 보존.
+
 ## 2026-12-05 · claude · 일상컷 세계 결 — 같은 옷도 세계마다 다르게
 - data/world-props.json — clothes 를 세계 결 표로: 바탕 · 옷 갈래 묶음 여덟의 세계판 · 꾸밈(세계마다 아홉 ~ 열하나) · 무늬 · 데니어 천 — 사용자 「같은 수영복이나 일상복이라도 차이가 나게」 → 「응 다 해줘」
 - lib/prompt-casual-bestiary.js · lib/casual-text.js — WORLD STYLE 줄(자유 설계 컷엔 required), 데니어 줄 nylon → 그 세계 천, 계획 wtouch(없으면 장면에서 고정 고르기)
