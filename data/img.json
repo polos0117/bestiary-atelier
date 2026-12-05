@@ -1,6 +1,6 @@
 {
  "img": {
-  "gumiho": {"byStyle": {"bestiary_paint_gloss": {"byForm": {"lore": {"f": "gumiho_lore_bestiary_paint_gloss_f.webp", "design": "gpt2"}, "fantasy": {"f": "gumiho_fantasy_bestiary_paint_gloss_f.webp", "design": "ours1"}, "steampunk": {"f": "gumiho_steampunk_bestiary_paint_gloss_f.webp", "design": "ours2"}}}}}
+  "gumiho": {"byStyle": {"bestiary_paint_gloss": {"byForm": {"lore": {"f": "gumiho_lore_bestiary_paint_gloss_f.webp", "design": "gpt2"}, "fantasy": {"f": "gumiho_fantasy_bestiary_paint_gloss_f.webp", "design": "ours1"}, "steampunk": {"f": "gumiho_steampunk_bestiary_paint_gloss_f.webp", "design": "ours2"}, "cyberpunk": {"f": "gumiho_cyberpunk_bestiary_paint_gloss_f.webp", "design": "ours1"}}}}}
  },
- "added": {"gumiho_fantasy_bestiary_paint_gloss_f.webp": "2026-12-05", "gumiho_lore_bestiary_paint_gloss_f.webp": "2026-12-05", "gumiho_steampunk_bestiary_paint_gloss_f.webp": "2026-12-05"}
+ "added": {"gumiho_cyberpunk_bestiary_paint_gloss_f.webp": "2026-12-05", "gumiho_fantasy_bestiary_paint_gloss_f.webp": "2026-12-05", "gumiho_lore_bestiary_paint_gloss_f.webp": "2026-12-05", "gumiho_steampunk_bestiary_paint_gloss_f.webp": "2026-12-05"}
 }
