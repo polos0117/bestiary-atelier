@@ -74,6 +74,13 @@ for (const w of WORLDS) {
 }
 assert.equal(new Set(WORLDS.map(w => OG[w].preset)).size, WORLDS.length, '90번 자세는 세계마다 다르다');
 
+/* 때를 말하는 장소는 그때만(2026-12-05 — 「해 질 녘 성벽」 이 한밤으로 짜였다) */
+{
+  const rows = [], TIMED = /\b(at (sunset|dawn|dusk|midnight|night)|past midnight|late at night|in the morning|at night|full moon)\b/;
+  (function walk(x) { if (Array.isArray(x)) x.forEach(walk); else if (x && typeof x === 'object') { if (x.key && x.base && x.en) rows.push(x); Object.values(x).forEach(walk); } })(require('../data/bestiary-casual.json'));
+  for (const r of rows) if (TIMED.test(r.en)) assert(Array.isArray(r.times) && r.times.length, '때를 말하는 장소에 times 가 없다: ' + r.key);
+}
+
 /* 트리 손질 소품 */
 assert(tree2.props.some(p => p.key === 'own_weapon' && p.places.includes('#b_gear')), '무기 손질 소품은 #b_gear 장소만');
 assert.deepEqual(tree2.once_groups.gear_care.uses, ['weapon_polish', 'weapon_tune'], '무기 손질은 묶음에 한 장(once_groups)');

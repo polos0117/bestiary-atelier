@@ -669,7 +669,10 @@
     "base": "isle_edge",
     "en": "a staircase of pale stone drifting through a sea of clouds at dusk, its steps floating apart with nothing beneath them",
     "seasons": [],
-    "weathers": []
+    "weathers": [],
+    "times": [
+     "commute_pm"
+    ]
    },
    {
     "key": "moon_lake",
@@ -784,6 +787,9 @@
      "en": "a village well at dusk — a wooden bucket on a rope, thatched roofs, persimmons drying under the eaves",
      "regions": [
       "east"
+     ],
+     "times": [
+      "commute_pm"
      ]
     },
     {
@@ -806,6 +812,10 @@
      "en": "an ancient oak forest glade with a ring of standing stones in the morning mist",
      "regions": [
       "west"
+     ],
+     "times": [
+      "dawn",
+      "commute_am"
      ]
     },
     {
@@ -854,6 +864,9 @@
      ],
      "seasons": [
       "winter"
+     ],
+     "times": [
+      "commute_pm"
      ]
     },
     {
@@ -941,7 +954,10 @@
      "key": "castle_wall",
      "ko": "해 질 녘 성벽 길",
      "base": "travel_lookout",
-     "en": "the castle wall walk at sunset — crenellations, plain banners stirring, the kingdom's valley below"
+     "en": "the castle wall walk at sunset — crenellations, plain banners stirring, the kingdom's valley below",
+     "times": [
+      "commute_pm"
+     ]
     },
     {
      "key": "royal_library",
@@ -962,7 +978,11 @@
      "ko": "아침의 판타지 항구",
      "base": "travel_coast",
      "en": "a fantasy harbour in the morning — tall ships with painted sails, gulls, crates of spices on the stone quay",
-     "hide": true
+     "hide": true,
+     "times": [
+      "dawn",
+      "commute_am"
+     ]
     },
     {
      "key": "training_yard",
@@ -1023,7 +1043,10 @@
      "key": "mooring_tower",
      "ko": "비행선 계류탑",
      "base": "travel_lookout",
-     "en": "a mooring tower for airships at dusk — a brass gangway, mooring ropes and the city's clock towers below"
+     "en": "a mooring tower for airships at dusk — a brass gangway, mooring ropes and the city's clock towers below",
+     "times": [
+      "commute_pm"
+     ]
     },
     {
      "key": "shop_arcade",
@@ -1214,7 +1237,11 @@
      "base": "street_office",
      "en": "an open-plan office at night — glass desks, floating screens and a few colleagues working late",
      "indoor": true,
-     "hide": true
+     "hide": true,
+     "times": [
+      "night_out",
+      "past_midnight"
+     ]
     }
    ],
    "mecha": [
@@ -1396,7 +1423,10 @@
      "key": "sky_bridge",
      "ko": "숲 탑 사이 하늘 다리",
      "base": "travel_lookout",
-     "en": "a sky bridge between two forest towers at dusk — wind in the planted railings and the city glowing below"
+     "en": "a sky bridge between two forest towers at dusk — wind in the planted railings and the city glowing below",
+     "times": [
+      "commute_pm"
+     ]
     }
    ]
   }
