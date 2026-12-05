@@ -133,10 +133,19 @@ assert(gearPlace, '판타지 세계 목록에 무기 손질 장소가 있어야 
   assert(!M.BPLACES.some(k => k.startsWith('wd_lore_') && (M.T2.v2.places[k] || []).includes('b_gear')), '전승 세계 목록엔 손질 장소가 없다');
 }
 
-/* 표가 빈 신수는 멈춘다 */
+/* 열 신수 모두 표가 찼다(2026-12-05) · 유니콘도 여섯 세계가 짜진다 */
+for (const c of D.creatures) assert.deepEqual(M.missingFor(M.cardOf(c.key), WORLDS), [], c.key + ' 표에 빈 곳');
 const run = cp.spawnSync(process.execPath, [path.join(ROOT, 'tools/casual-plan.cjs'), 'unicorn', '--world', 'all', '--usage', 'none', '--cosplay-usage', 'none'], { env: { ...process.env }, encoding: 'utf8' });
-assert.equal(run.status, 3, '유니콘은 표가 비어 멈춰야 한다: ' + run.stderr);
-for (const s of ['creatures.unicorn.events', 'creatures.unicorn.lore_land', 'creatures.unicorn.land_en', 'creatures.unicorn.hide.conceal', 'cards.unicorn.worlds.lore']) assert(run.stderr.includes(s), '빠진 것 목록에 ' + s);
+assert.equal(run.status, 0, '유니콘 여섯 세계가 짜져야 한다: ' + run.stderr);
+/* 표가 빈 신수는 멈춘다 — 빈 칸을 흉내 낸다 */
+{
+  const keep = M.BC.creatures.unicorn;
+  M.BC.creatures.unicorn = { ...keep, land_en: '', hide: { ...keep.hide, conceal: '' }, lore_land: [], events: [] };
+  try {
+    const miss = M.missingFor(M.cardOf('unicorn'), WORLDS).join(' ');
+    for (const s of ['creatures.unicorn.events', 'creatures.unicorn.lore_land', 'creatures.unicorn.land_en', 'creatures.unicorn.hide.conceal']) assert(miss.includes(s), '빠진 것 목록에 ' + s + ': ' + miss);
+  } finally { M.BC.creatures.unicorn = keep; }
+}
 /* 세계 그림이 없는 세계는 안 짠다 */
 const img2 = JSON.parse(JSON.stringify(img)); delete img2.img.gumiho.byStyle.bestiary_paint_gloss.byForm.mecha;
 fs.writeFileSync(imgFile, JSON.stringify(img2));

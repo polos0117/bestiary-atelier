@@ -45,8 +45,8 @@ for (const k of CARDS) {
   for (const f of ['land_en', 'sign_en', 'hide', 'lore_land', 'events']) assert(f in c, k + ': 칸 ' + f);
   assert(c.sign_en && c.hide.giveaway, k + ': 표지 장신구 · 숨기 단서 글');
 }
-/* 채운 신수(사건이 있는 신수) 모두 — 2026-12-05 열 신수를 채우며 구미호 몫을 모두로 넓혔다. 다 채운 뒤엔 CASUAL_ALL=1 이 빈 신수도 막는다 */
-const FILLED = CARDS.filter(k => BC.creatures[k].events.length || process.env.CASUAL_ALL === '1');
+/* 열 신수 모두 — 땅 · 숨기 · 전승의 땅 · 인물 사건 · 90번 */
+const FILLED = CARDS;   /* 2026-12-05 열 신수 모두 채웠다 — 빈 신수도 막는다 */
 assert(FILLED.includes('gumiho'), '구미호는 채움');
 const evKeys = new Set(), ownPresets = {};
 for (const k of FILLED) {

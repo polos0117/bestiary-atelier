@@ -7,6 +7,12 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-05 · claude · 일상컷 표 — 아홉 신수 채움(열 신수 모두)
+- data/bestiary-casual.json — 구미호 밖 아홉 신수의 전승 땅 장소 여덟 · 인물 사건 열 · 숨김 글 · 표식(사용자 「응 채워줘」)
+- data/casual-own.json — 아홉 신수의 90번 컷(세계 여섯마다 일 · 장소 · 옷 세 단계)
+- tests/casual-tables.cjs — 열 신수 모두 채워져야 한다
+- tests/casual-plan.cjs — 빈 표 검사를 유니콘 실행 대신 가짜 빈 표로 본다
+
 ## 2026-12-05 · claude · 일상컷 계획기 — 시간대 사건 · 표지 글 끊김 · 전승의 땅은 전승 세계만
 - tools/casual-plan.cjs — times 가 붙은 사건이 후보에서 늘 빠지던 것(공용 eventOk 가 시간대 '' 를 떨어뜨림). 장소가 받는 시간대와 겹치면 후보로, 시간대는 eventAmbience 가 맞춘다
 - lib/prompt-casual-bestiary.js — 표지 글을 쉼표에서 바로 잘라 「a crown of tall」 처럼 끊기던 것: 「 — 」 · 「;」 에서 자르고 스물넷 낱말이 넘을 때만 쉼표에서. 전승의 땅(ll_) 장소는 전승 세계에서만(사이버펑크 컷에 「of ancient China」)
