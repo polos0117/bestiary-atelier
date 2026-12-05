@@ -824,7 +824,7 @@ function charEventCands(card) {
   if (!CHAR_CANDS.has(k)) {
     const sub = eventSubject(card), pool = new Set([...placeCands(card, 'life').life, ...placeCands(card, 'plain').life]);
     CHAR_CANDS.set(k, (tree2.events || []).filter(r => r.types && r.types.some(t => sub.types.includes(t)) && eventFits(card, world, r)
-      && C2.expand(T2, r.places || []).some(p => pool.has(p) && eventFits(card, world, r, p) && EVENT_FRAMES.some(f => famsAt(p).some(of => C2.eventOk(T2, { era: ERA, place: p, frame: f, ofam: of, weather: '', time: '' }, r, sub))))).map(r => r.key));
+      && C2.expand(T2, r.places || []).some(p => pool.has(p) && eventFits(card, world, r, p) && EVENT_FRAMES.some(f => famsAt(p).some(of => evOkUntimed({ era: ERA, place: p, frame: f, ofam: of, weather: '', time: '' }, r, sub))))).map(r => r.key));
   }
   return CHAR_CANDS.get(k);
 }
@@ -859,9 +859,16 @@ function freshEventPlaces(card, others = []) {
   const m = cityEventMap(card), used = new Set(others.filter(isCharEvent).map(c => evFamily(c.event))), out = new Set([...m].filter(([, ks]) => ks.some(k => !used.has(k))).map(([p]) => p));
   return out.size ? out : new Set(m.keys());
 }
+/* 시간대를 아직 안 맞춘 칸에서 사건이 되나 — 사건의 times 는 그 장소가 받는 시간대와 겹치기만 하면 된다(eventAmbience 가 뒤에 맞춘다).
+   2026-12-05 — 공용 eventOk 는 time '' 이면 times 가 붙은 사건을 늘 떨어뜨려 구미호 「달」 · 「여우불」 사건이 한 번도 안 뽑혔다 */
+function evOkUntimed(at, r, sub) {
+  if (!r) return false;
+  if (r.times && !r.times.some(k => timesAt(at.place).includes(k))) return false;
+  return C2.eventOk(T2, { ...at, time: '' }, r.times ? { ...r, times: undefined } : r, sub);
+}
 /* 그 컷에 되는 사건 후보 — 손으로 쓴 사건 전부 + 틀마다 하나(그 세계 글이 있는 소품 가운데 ra 로). 시간대 · 날씨는 아직 안 맞춘다(eventAmbience) */
 function eventsAt(c, card, world, ra, sub) {
-  const at = { ...c, weather: '', time: '' }, ok = r => r && C2.eventOk(T2, at, r, sub) && eventFits(card, world, r, c.place) && eventCosOk(c, r);
+  const at = { ...c, weather: '', time: '' }, ok = r => r && evOkUntimed(at, r, sub) && eventFits(card, world, r, c.place) && eventCosOk(c, r);
   const out = (tree2.events || []).filter(ok);
   for (const tp of tree2.event_templates || []) {
     const ps = (tree2.props || []).map(p => p.key).filter(k => P.propWorld(PROPS, k, world));
@@ -884,7 +891,7 @@ const isTagEvent = r => isItemEvent(r) || isFamEvent(r);
 /* 그 컷(옷 · 장소)에 맞는 옷 특징 사건이 있나 — 지금 프레이밍이나 넓은 컷 하나에서 */
 function tagEventsFit(c, card, world, sub) {
   return (tree2.events || []).some(r => isTagEvent(r) && eventFits(card, world, r, c.place) && eventCosOk(c, r)
-    && [c.frame, ...EVENT_FRAMES].some(f => C2.eventOk(T2, { ...c, frame: f, weather: '', time: '' }, r, sub)));
+    && [c.frame, ...EVENT_FRAMES].some(f => evOkUntimed({ ...c, frame: f, weather: '', time: '' }, r, sub)));
 }
 function eventize(cuts, card, old = [], others = [], ra = Math.random, usage = null, { needChar = false, freshOnly = false } = {}) {
   for (const c of cuts) delete c.event;

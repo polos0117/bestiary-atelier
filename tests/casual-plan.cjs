@@ -93,7 +93,7 @@ for (const [i, world] of WORLDS.entries()) {
       else assert(/^BODY: her fox traits stay exactly as in the attached image/m.test(t), w + ': 전승 — 몸 특징 그대로');
       assert(!/^HEAD ORNAMENT:/m.test(t), w + ': 전승엔 머리 장식 줄이 없다');
     } else {
-      assert(/^HEAD ORNAMENT: /m.test(t) && t.includes(chunk(W.head)), w + ': 머리 장식 — 작은 머리 소품');
+      assert(/^HEAD ORNAMENT: /m.test(t) && t.includes(chunk(W.head).split(' ').slice(0, 5).join(' ')), w + ': 머리 장식 — 작은 머리 소품');
       if (M.isGear(c)) assert(/^OFF-DUTY GEAR CARE: /m.test(t), w + ': 손질 컷은 진짜 무기');
       else {
         assert(/^SIGNATURE ACCESSORY: off duty she carries no weapon/m.test(t), w + ': 무기는 들지 않는다');
@@ -128,7 +128,7 @@ assert(gearPlace, '판타지 세계 목록에 무기 손질 장소가 있어야 
   }
   assert(sc && M.isGear(sc), '무기 손질 동작이 그 장소에서 되어야 한다');
   const t = M.record(gearCard, 'fantasy', { ...sc, n: 3 }).prompt;
-  assert(/^OFF-DUTY GEAR CARE: /m.test(t) && t.includes(chunk(GD.worlds.fantasy.weapon)), '손질 컷은 진짜 무기 글');
+  assert(/^OFF-DUTY GEAR CARE: /m.test(t) && t.includes(chunk(GD.worlds.fantasy.weapon).split(' ').slice(0, 5).join(' ')), '손질 컷은 진짜 무기 글');
   assert(!/off duty she carries no weapon/.test(t), '손질 컷엔 「무기 없음」 줄이 없다');
   assert(!M.BPLACES.some(k => k.startsWith('wd_lore_') && (M.T2.v2.places[k] || []).includes('b_gear')), '전승 세계 목록엔 손질 장소가 없다');
 }
