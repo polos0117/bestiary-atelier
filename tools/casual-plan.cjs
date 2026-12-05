@@ -20,6 +20,7 @@
      node tools/casual-plan.cjs <신수> --world <세계>|all [--fresh] [--slots 1,2,3] [--records <그림 저장소>/records/<신수>] [--seed N] [--out <폴더>] [--usage <폴더>|none] [--cosplay-usage <저장소,…>|none]
      node tools/casual-plan.cjs <신수> --world <세계> --check <기록 폴더> [--from N]   # 올리기 전
      node tools/casual-plan.cjs <신수> --world <세계> --lower 3=moderate[,90=low] --plan <계획 폴더>   # 막힌 칸 노출만 한 단계 낮춰 다시 씀
+     node tools/casual-plan.cjs <신수> --world <세계> --rebuild all|3,4 --plan <계획 폴더>   # 장면 그대로 지시문만 지금 조립기로
    검사용: BESTIARY_IMG_FILE(등록부 사본) · BESTIARY_CASUAL_FILE · BESTIARY_OWN_FILE 환경 변수로 표를 바꿔 읽는다(tests/casual-plan.cjs). */
 const fs = require('node:fs'), path = require('node:path'), crypto = require('node:crypto');
 const ROOT = path.join(__dirname, '..');
@@ -1410,6 +1411,19 @@ function main(argv) {
   }
   /* --lower N=moderate|low[,…] --plan <계획 폴더> — 막힌 칸의 노출만 한 단계 낮춰 그 칸 지시문 · 기록을 다시 쓴다(장면 · 옷 · 자세 · 사건은 그대로).
      사용자 2026-12-05 「일상컷 다른공방처럼 수위 낮춰가며 그리게 바꿔줘」 — 원소 · 도시 IMAGE_RULES 꼴. 90번은 의상 줄이 표의 그 단계 글로 바뀐다. 기록에 lowered: [{ from, to }] */
+  /* --rebuild --plan <계획 폴더> — 짠 장면은 그대로 두고 지시문만 지금 조립기로 다시 쓴다(조립기 글이 바뀐 뒤 아직 안 그린 칸, 2026-12-05 꼬리 장비 줄) */
+  if (opt.rebuild) {
+    const world = opt.world, dir = opt.plan; card.world = world;
+    if (!P.WORLDS.includes(world) || !dir) { console.error('--rebuild 는 --world <세계> --plan <계획 폴더> 와 함께'); return 2; }
+    const re = new RegExp('^' + world + '-casual(\\d+)\\.' + STYLE + '-ui\\.json$'), want = String(opt.rebuild) === 'all' ? null : String(opt.rebuild).split(',').map(Number);
+    let k = 0;
+    for (const f of fs.readdirSync(dir).filter(f => re.test(f))) {
+      const n = Number(re.exec(f)[1]); if (want && !want.includes(n)) continue;
+      const rec = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')), out = { ...rec, ...record(card, world, { n, ...rec.scene }) };
+      fs.writeFileSync(path.join(dir, f), JSON.stringify(out, null, 1) + '\n'); fs.writeFileSync(path.join(dir, `${world}-casual${n}-prompt.txt`), out.prompt); k++;
+    }
+    console.log(`${key} ${world} — 지시문 ${k} 장 다시 씀(장면 그대로)`); return 0;
+  }
   if (opt.lower) {
     const world = opt.world, dir = opt.plan; card.world = world;
     if (!P.WORLDS.includes(world) || !dir) { console.error('--lower 는 --world <세계> --plan <계획 폴더> 와 함께'); return 2; }

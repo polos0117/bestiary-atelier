@@ -7,6 +7,10 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-05 · claude · 일상컷 계획기 — 장면 그대로 지시문만 다시(--rebuild)
+- tools/casual-plan.cjs — --rebuild all|칸들 --plan <폴더>: 짠 장면은 두고 지시문 · 기록을 지금 조립기로(꼬리 장비 줄 고친 뒤 아직 안 그린 칸)
+- docs/GPT_WORLD.md — 5 에 --rebuild 줄
+
 ## 2026-12-05 · claude · 일상컷 — 꼬리 · 날개 꼴 장비를 이름으로 벗기고 몸은 사람
 - lib/casual-text.js — headwearWorn(입는 장비를 그 글로 짚어 벗김) · human · humanTrail · avoidBody(사용자 「일상컷 꼬리장식 숨기기가 잘 안먹나봐」 · 「메카쪽은 생겼다가 없어졌다가 하네」)
 - lib/prompt-casual-bestiary.js — 전승 밖 세계: 장비 벗기 줄에 그 세계 worn 글 · 사람 몸 줄(90번은 뒤로 끌리는 것 줄 빼고) · Avoid 에 동물 귀 · 꼬리

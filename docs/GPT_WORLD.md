@@ -81,6 +81,7 @@ node tools/prompt-pack.cjs stage <신수> <세계> pack/<신수>/<세계>-<번�
 node tools/casual-plan.cjs <신수> --world <세계> --out pack/<신수>/casual      # 4 에서 고친 data/img.json 을 그대로 둔 채
 ```
 
+- 계획을 짠 뒤 조립기가 바뀌었으면(`git pull` 로 받은 뒤) 아직 안 그린 칸은 `node tools/casual-plan.cjs <신수> --world <세계> --rebuild <칸들|all> --plan pack/<신수>/casual` — 장면은 그대로, 지시문만 새 글로.
 - 칸마다 `<세계>-casualN-prompt.txt` — **참고 그림(그 세계 그림 `../bestiary-atelier-img/img/<신수>_<세계>_bestiary_paint_gloss_f.webp`)을 붙여 images/edits 로** 그 글 그대로, 칸마다 한 장. 크기는 지시문 Output 줄(2:3 · 1:1 · 3:2). 90번도 같다 — 한 세계 열두 장.
 - 자유 칸(✦ 10 · 11)은 지시문의 「…」 를 채워 그리고, 채운 글을 `generation.free_prompt` · `free_design` 으로 남긴다. 코스프레 칸은 그린 캐릭터 · 재단을 `generation.cosplay` 로.
 - **막히면 — 다시 · 노출 낮추기 · 계획 바꾸기**(다른 공방과 같다, 사용자 2026-12-05 「일상컷 다른공방처럼 수위 낮춰가며 그리게 바꿔줘」):
