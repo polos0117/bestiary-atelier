@@ -45,34 +45,39 @@ for (const k of CARDS) {
   for (const f of ['land_en', 'sign_en', 'hide', 'lore_land', 'events']) assert(f in c, k + ': 칸 ' + f);
   assert(c.sign_en && c.hide.giveaway, k + ': 표지 장신구 · 숨기 단서 글');
 }
-const G = BC.creatures.gumiho;
-assert(G.land_en && G.hide.conceal && G.lore_land.length >= 6, '구미호 — 땅 · 숨기 · 전승의 땅');
-assert(G.events.length >= 8, '구미호 인물 사건 8 개 이상');
-for (const r of G.lore_land) { for (const k of ['key', 'ko', 'base', 'en']) assert(r[k], 'gumiho.lore_land.' + r.key + ': ' + k); assert(treeHas(r.base), 'gumiho.lore_land.' + r.key + ': 받침'); }
-const evKeys = new Set();
-for (const e of G.events) {
-  const at = 'gumiho.events.' + e.key;
-  for (const k of ['key', 'kind', 'ko', 'en', 'places', 'frames']) assert(e[k] && (!Array.isArray(e[k]) || e[k].length), at + ': ' + k);
-  assert(!evKeys.has(e.key), at + ': 열쇠가 겹친다'); evKeys.add(e.key);
-  assert(e.frames.every(f => FRAMES.includes(f)), at + ': frames');
-  assert(e.places.every(p => p.startsWith('#') || p.startsWith('@') || treeHas(p)), at + ': 없는 장소 ' + e.places.filter(p => !treeHas(p)).join(','));
-  assert(!/\b(girl|teen|child|schoolgirl)\b/i.test(e.en), at + ': 미성년 낱말');
-  if (e.worlds) assert(e.worlds.every(w => WORLDS.includes(w)), at + ': worlds');
+/* 채운 신수(사건이 있는 신수) 모두 — 2026-12-05 열 신수를 채우며 구미호 몫을 모두로 넓혔다. 다 채운 뒤엔 CASUAL_ALL=1 이 빈 신수도 막는다 */
+const FILLED = CARDS.filter(k => BC.creatures[k].events.length || process.env.CASUAL_ALL === '1');
+assert(FILLED.includes('gumiho'), '구미호는 채움');
+const evKeys = new Set(), ownPresets = {};
+for (const k of FILLED) {
+  const G = BC.creatures[k];
+  assert(G.land_en && G.hide.conceal && G.lore_land.length >= 6, k + ' — 땅 · 숨기 · 전승의 땅(여섯 곳 이상)');
+  assert(G.events.length >= 8, k + ' 인물 사건 8 개 이상');
+  for (const r of G.lore_land) { for (const f of ['key', 'ko', 'base', 'en']) assert(r[f], k + '.lore_land.' + r.key + ': ' + f); assert(treeHas(r.base), k + '.lore_land.' + r.key + ': 받침'); }
+  for (const e of G.events) {
+    const at = k + '.events.' + e.key;
+    for (const f of ['key', 'kind', 'ko', 'en', 'places', 'frames']) assert(e[f] && (!Array.isArray(e[f]) || e[f].length), at + ': ' + f);
+    assert(!evKeys.has(e.key), at + ': 열쇠가 겹친다'); evKeys.add(e.key);
+    assert(e.frames.every(f => FRAMES.includes(f)), at + ': frames');
+    assert(e.places.every(p => p.startsWith('#') || p.startsWith('@') || treeHas(p)), at + ': 없는 장소 ' + e.places.filter(p => !treeHas(p)).join(','));
+    assert(!/\b(girl|teen|child|children|kid|schoolgirl)\b/i.test(e.en), at + ': 미성년 낱말');
+    if (e.worlds) assert(e.worlds.every(w => WORLDS.includes(w)), at + ': worlds');
+  }
+  assert(T2.v2.events.filter(e => (e.types || []).includes(k)).length === G.events.length, '트리에 ' + k + ' 사건이 types: [' + k + '] 로 붙는다');
+  /* 90번 — 여섯 세계, 단계 셋, 자세는 세계마다 다르게, 받침 · 자세가 트리에서 된다 */
+  const OG = (OWN.cards[k] || {}).worlds || {};
+  assert.deepEqual(Object.keys(OG).sort(), WORLDS.slice().sort(), k + ' 90번 — 여섯 세계');
+  for (const w of WORLDS) {
+    const r = OG[w], at = 'own.' + k + '.' + w;
+    for (const f of ['job_ko', 'base', 'place', 'activity', 'preset', 'outfit']) assert(r[f], at + ': ' + f);
+    for (const lv of OWN.levels) assert(r.outfit[lv], at + ': outfit.' + lv);
+    assert(treeHas(r.base), at + ': 받침');
+    assert(C2.presetOk(T2, { treeV: 2, era: 'now', place: r.base, ofam: r.ofam || 'everyday' }, r.preset, { world: w, land: '' }) || r.use, at + ': 자세 추천이 받침에서 된다');
+  }
+  assert.equal(new Set(WORLDS.map(w => OG[w].preset)).size, WORLDS.length, k + ' 90번 자세는 세계마다 다르다');
 }
-assert(T2.v2.events.filter(e => (e.types || []).includes('gumiho')).length === G.events.length, '트리에 구미호 사건이 types: [gumiho] 로 붙는다');
-
-/* 90번 — 구미호 여섯 세계, 단계 셋, 자세는 세계마다 다르게, 받침 · 자세가 트리에서 된다 */
 assert.equal(OWN.number, 90); assert.deepEqual(OWN.levels, ['bold', 'moderate', 'low']);
-const OG = OWN.cards.gumiho.worlds;
-assert.deepEqual(Object.keys(OG).sort(), WORLDS.slice().sort(), '구미호 90번 — 여섯 세계');
-for (const w of WORLDS) {
-  const r = OG[w], at = 'own.gumiho.' + w;
-  for (const k of ['job_ko', 'base', 'place', 'activity', 'preset', 'outfit']) assert(r[k], at + ': ' + k);
-  for (const lv of OWN.levels) assert(r.outfit[lv], at + ': outfit.' + lv);
-  assert(treeHas(r.base), at + ': 받침');
-  assert(C2.presetOk(T2, { treeV: 2, era: 'now', place: r.base, ofam: r.ofam || 'everyday' }, r.preset, { world: w, land: '' }) || r.use, at + ': 자세 추천이 받침에서 된다');
-}
-assert.equal(new Set(WORLDS.map(w => OG[w].preset)).size, WORLDS.length, '90번 자세는 세계마다 다르다');
+const G = BC.creatures.gumiho;
 
 /* 때를 말하는 장소는 그때만(2026-12-05 — 「해 질 녘 성벽」 이 한밤으로 짜였다) */
 {
@@ -84,4 +89,4 @@ assert.equal(new Set(WORLDS.map(w => OG[w].preset)).size, WORLDS.length, '90번 
 /* 트리 손질 소품 */
 assert(tree2.props.some(p => p.key === 'own_weapon' && p.places.includes('#b_gear')), '무기 손질 소품은 #b_gear 장소만');
 assert.deepEqual(tree2.once_groups.gear_care.uses, ['weapon_polish', 'weapon_tune'], '무기 손질은 묶음에 한 장(once_groups)');
-console.log(`일상컷 표 검사 통과 — 장소 묶음 ${Object.keys(lists).length} · 구미호 사건 ${G.events.length} · 90번 ${WORLDS.length} 세계`);
+console.log(`일상컷 표 검사 통과 — 장소 묶음 ${Object.keys(lists).length} · 채운 신수 ${FILLED.length} · 인물 사건 ${evKeys.size} · 90번 ${FILLED.length}×${WORLDS.length}`);
