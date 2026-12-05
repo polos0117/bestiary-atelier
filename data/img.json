@@ -1,5 +1,6 @@
 {
  "img": {
+  "gumiho": {"byStyle": {"bestiary_paint_gloss": {"byForm": {"lore": {"f": "gumiho_lore_bestiary_paint_gloss_f.webp", "design": "gpt2"}}}}}
  },
- "added": {}
+ "added": {"gumiho_lore_bestiary_paint_gloss_f.webp": "2026-12-05"}
 }
