@@ -19,6 +19,7 @@
 
      node tools/casual-plan.cjs <신수> --world <세계>|all [--fresh] [--slots 1,2,3] [--records <그림 저장소>/records/<신수>] [--seed N] [--out <폴더>] [--usage <폴더>|none] [--cosplay-usage <저장소,…>|none]
      node tools/casual-plan.cjs <신수> --world <세계> --check <기록 폴더> [--from N]   # 올리기 전
+     node tools/casual-plan.cjs <신수> --world <세계> --lower 3=moderate[,90=low] --plan <계획 폴더>   # 막힌 칸 노출만 한 단계 낮춰 다시 씀
    검사용: BESTIARY_IMG_FILE(등록부 사본) · BESTIARY_CASUAL_FILE · BESTIARY_OWN_FILE 환경 변수로 표를 바꿔 읽는다(tests/casual-plan.cjs). */
 const fs = require('node:fs'), path = require('node:path'), crypto = require('node:crypto');
 const ROOT = path.join(__dirname, '..');
@@ -1406,6 +1407,27 @@ function main(argv) {
     for (const e of errs) console.log('  X ' + e);
     console.log(errs.length ? `일상컷 묶음 ${errs.length} 가지 걸림` : `일상컷 묶음 통과 — ${cuts.length} 장(${size} 장 묶음 · ${style})`);
     return errs.length ? 1 : 0;
+  }
+  /* --lower N=moderate|low[,…] --plan <계획 폴더> — 막힌 칸의 노출만 한 단계 낮춰 그 칸 지시문 · 기록을 다시 쓴다(장면 · 옷 · 자세 · 사건은 그대로).
+     사용자 2026-12-05 「일상컷 다른공방처럼 수위 낮춰가며 그리게 바꿔줘」 — 원소 · 도시 IMAGE_RULES 꼴. 90번은 의상 줄이 표의 그 단계 글로 바뀐다. 기록에 lowered: [{ from, to }] */
+  if (opt.lower) {
+    const world = opt.world, dir = opt.plan; card.world = world;
+    if (!P.WORLDS.includes(world) || !dir) { console.error('--lower 는 --world <세계> --plan <계획 폴더> 와 함께'); return 2; }
+    for (const part of String(opt.lower).split(',')) {
+      const [ns, level] = part.split('='), n = Number(ns), f = path.join(dir, `${world}-casual${n}.${STYLE}-ui.json`);
+      if (!n || !OWN_LEVELS.includes(level)) { console.error(`--lower 는 칸=단계(${OWN_LEVELS.slice(1).join(' · ')}) — ${part}`); return 2; }
+      if (!fs.existsSync(f)) { console.error(`계획 기록이 없다 — ${f}`); return 2; }
+      const rec = JSON.parse(fs.readFileSync(f, 'utf8')), from = ((rec.scene || {}).axes || {}).skin_exposure || OWN_LEVELS[0];
+      if (OWN_LEVELS.indexOf(level) <= OWN_LEVELS.indexOf(from)) { console.error(`칸 ${n}: 지금 ${from} — 낮추기만 한다(${from} → ${level} 안 됨)`); return 2; }
+      const scene = { ...rec.scene, axes: { ...rec.scene.axes, skin_exposure: level } };
+      if (n === OWN_N) { const row = ownRow(card, world); if (row) scene.outfit = row.outfit[level] || scene.outfit; }
+      const out = { ...rec, ...record(card, world, { n, ...scene }), lowered: [...(rec.lowered || []), { from, to: level }] };
+      if (rec.own) out.own = { ...rec.own, level };
+      fs.writeFileSync(f, JSON.stringify(out, null, 1) + '\n');
+      fs.writeFileSync(path.join(dir, `${world}-casual${n}-prompt.txt`), out.prompt);
+      console.log(`${key} ${world} 칸 ${n} — 노출 ${from} → ${level}(지시문 · 기록 다시 씀)`);
+    }
+    return 0;
   }
   const worlds = opt.world === 'all' ? card.worlds : [opt.world];
   if (!worlds.length || !worlds.every(w => card.worlds.includes(w))) { console.error(`${key} — 세계 그림이 등록된 세계만 일상컷을 짠다(지금 ${card.worlds.join(' · ') || '없음'}) — 사용자가 고른 세계 그림을 올리고 등록한 뒤(data/img.json) --world 로 하나 또는 all`); return 2; }

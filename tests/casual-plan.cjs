@@ -153,5 +153,23 @@ const run2 = cp.spawnSync(process.execPath, [path.join(ROOT, 'tools/casual-plan.
 assert.equal(run2.status, 2, '세계 그림이 없는 세계는 멈춰야 한다');
 assert(/세계 그림이 등록된 세계만/.test(run2.stderr), '멈춘 까닭');
 
+/* 막힌 칸 노출 낮추기(--lower, 2026-12-05) — 노출 줄만 바뀌고 장면은 그대로 · 90번은 의상 줄이 그 단계 글 · 올리기는 안 된다 */
+const lowDir = path.join(tmp, 'low'), tool = path.join(ROOT, 'tools/casual-plan.cjs');
+const pr = cp.spawnSync(process.execPath, [tool, 'gumiho', '--world', 'fantasy', '--usage', 'none', '--cosplay-usage', 'none', '--seed', '5', '--slots', '2', '--out', lowDir], { env: { ...process.env }, encoding: 'utf8' });
+assert.equal(pr.status, 0, '낮추기 시험 계획: ' + pr.stderr);
+const rd = n => JSON.parse(fs.readFileSync(path.join(lowDir, `fantasy-casual${n}.bestiary_paint_gloss-ui.json`), 'utf8'));
+const b2 = rd(2), b90 = rd(90);
+const lo = a => cp.spawnSync(process.execPath, [tool, 'gumiho', '--world', 'fantasy', '--lower', a, '--plan', lowDir], { env: { ...process.env }, encoding: 'utf8' });
+assert.equal(lo('2=moderate,90=low').status, 0, '낮추기');
+const a2 = rd(2), a90 = rd(90);
+assert.equal(a2.scene.axes.skin_exposure, 'moderate'); assert.deepEqual(a2.lowered, [{ from: 'bold', to: 'moderate' }]);
+assert.notEqual(a2.prompt, b2.prompt, '칸 2 지시문이 그대로');
+const lines = t => t.split('\n'), d2 = lines(a2.prompt).filter((l, i) => l !== lines(b2.prompt)[i]);
+assert(d2.length === 1 && /^Outfit:/.test(d2[0]), '칸 2: 노출 말고 다른 줄이 바뀜 — ' + d2.join(' / '));
+assert.equal(a90.scene.outfit, M.ownRow(M.cardOf('gumiho'), 'fantasy').outfit.low, '90번 의상 줄이 low 글');
+assert.equal(a90.own.level, 'low');
+assert.equal(lo('2=moderate').status, 2, '같은 단계로 다시(올리기)를 못 막음');
+assert.equal(lo('2=bold').status, 2, '올리기를 못 막음');
+
 fs.rmSync(tmp, { recursive: true, force: true });
 console.log(`일상컷 계획 검사 통과 — 여섯 세계 × 열한 장 + 90번(지시문 ${cutsSeen} 장)`);

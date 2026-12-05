@@ -56,9 +56,11 @@ node tools/prompt-pack.cjs stage <신수> <세계> <고른 png> --design ours1|o
 ```bash
 node tools/casual-plan.cjs <신수> --world all|<세계> [--seed N] --out pack/<신수>/casual      # 묶음 + 지시문 · 기록 바탕
 node tools/casual-plan.cjs <신수> --check <기록 폴더> --world <세계>                          # 그린 묶음 검사
+node tools/casual-plan.cjs <신수> --world <세계> --lower 3=moderate[,90=low] --plan <계획 폴더>   # 막힌 칸 노출만 한 단계 낮춤
 node tools/prompt-pack.cjs stage-casual <신수> <세계> <번호> <png> --plan pack/<신수>/casual [--generation <json>] --img ../bestiary-atelier-img
 ```
 
 - 그리기 — GPT 세션은 사용자가 세계 그림을 고른 세계면 이어서 그린다(`docs/GPT_WORLD.md` 5, 사용자 2026-12-05 「응 이어서 그리게 바꿔줘」). **API 로는 사용자가 신수 · 세계 · 장 수를 말했을 때만**(크레딧). 어느 쪽이든 사람이 본 뒤 올린다. 크기는 계획의 화면비(1024×1536 · 1024×1024 · 1536×1024).
+- **막히면 — 다시 · 노출 낮추기 · 계획 바꾸기**(원소 · 도시와 같다, 사용자 2026-12-05 「일상컷 다른공방처럼 수위 낮춰가며 그리게 바꿔줘」): ① 같은 지시문으로 한 번 더(90번은 두 번 더). ② 또 막히면 노출을 한 단계씩(bold → moderate → low) 단계마다 한 번(90번은 세 번) — `casual-plan.cjs <신수> --world <세계> --lower <칸>=moderate|low --plan <계획 폴더>` 가 그 칸의 노출 줄(90번은 표의 그 단계 의상 글)만 바꿔 지시문 · 기록을 다시 쓰고 기록에 `lowered: [{ from, to }]`. 다른 말은 바꾸지 않는다. ③ low 에서도 막히면 그 칸만 계획을 바꾼다 — `--slots <칸> --seed <다른 수> --records <계획 폴더> --out <계획 폴더>`(같은 갈래로 장소 · 옷 · 자세가 바뀐다), 새 글도 ①② 를 밟고, 계획 바꾸기는 한 번. 그래도 막히면 비우고 보고한다(90번은 ③ 없이 비운다). 시도는 `generation.retries`.
 - 자유 칸은 `generation.free_prompt`(채운 지시문 통째) · `free_design`, 코스프레 칸은 `generation.cosplay = { source, game, character, cut }` 을 `--generation` 으로 남긴다 — `--check` 가 본다.
 - 올리면 `img/…_f_casualN.webp` + `records/<신수>/<세계>-casualN.<화풍>-ui.json`, 등록부 `byForm.<세계>.casual`(파일 목록). 덮지 않는다.

@@ -83,7 +83,11 @@ node tools/casual-plan.cjs <신수> --world <세계> --out pack/<신수>/casual 
 
 - 칸마다 `<세계>-casualN-prompt.txt` — **참고 그림(그 세계 그림 `../bestiary-atelier-img/img/<신수>_<세계>_bestiary_paint_gloss_f.webp`)을 붙여 images/edits 로** 그 글 그대로, 칸마다 한 장. 크기는 지시문 Output 줄(2:3 · 1:1 · 3:2). 90번도 같다 — 한 세계 열두 장.
 - 자유 칸(✦ 10 · 11)은 지시문의 「…」 를 채워 그리고, 채운 글을 `generation.free_prompt` · `free_design` 으로 남긴다. 코스프레 칸은 그린 캐릭터 · 재단을 `generation.cosplay` 로.
-- 막히면 같은 글로 한 번 더. 또 막히면 그 칸은 비우고 끝에 알린다(노출을 스스로 낮추지 않는다).
+- **막히면 — 다시 · 노출 낮추기 · 계획 바꾸기**(다른 공방과 같다, 사용자 2026-12-05 「일상컷 다른공방처럼 수위 낮춰가며 그리게 바꿔줘」):
+  ① 같은 글로 한 번 더(90번은 두 번 더). ② 또 막히면 노출을 한 단계 낮춰 다시 쓴 글로 — 과감 → 보통 → 적게, 단계마다 한 번(90번은 세 번):
+  `node tools/casual-plan.cjs <신수> --world <세계> --lower <칸>=moderate --plan pack/<신수>/casual`(그다음 `=low`). 노출 줄(90번은 의상 줄)만 바뀐다 — 낱말을 손으로 고쳐 필터를 더듬지 않는다.
+  ③ 적게에서도 막히면 그 칸만 계획을 바꾼다(갈래는 그대로, 장소 · 옷 · 자세가 바뀐다): `node tools/casual-plan.cjs <신수> --world <세계> --slots <칸> --seed <다른 수> --records pack/<신수>/casual --out pack/<신수>/casual` — 새 글도 ①② 를 밟는다. 계획 바꾸기는 한 번, 그래도 막히면 비우고 끝에 알린다. 90번은 계획을 바꾸지 않고 비운다.
+  시트 이름표에 낮춘 단계를 단다(예 `3(보통)`). 올릴 때 `--generation` 에 `retries: [{ "level": "bold", "result": "blocked" }, …]` 를 남긴다(낮춘 단계는 계획 기록 `lowered` 에 벌써 있다).
 - 시트로 보이고 **멈춘다**: 여섯 장씩 두 시트 — `node tools/api-draw.cjs sheet pack/<신수>/casual/<세계>-sheet-a.jpg <png 1~6> --labels 1,2,3,4,5,6` · `-sheet-b.jpg <png 7~11 · 90> --labels 7,8,9,10,11,90`. 사람이 올릴 번호를 말한다(「다」 · 「3 빼고」 · 「없음」).
 - 고른 것만 `node tools/prompt-pack.cjs stage-casual <신수> <세계> <번호> <png> --plan pack/<신수>/casual --img ../bestiary-atelier-img [--generation <json>] --model <모델> --by gpt-session`.
 - 그림 저장소만 커밋 · push(신수 하나 한 커밋). 끝나면 코드 저장소 `git checkout data/img.json` — 등록은 워크플로가 적는다.
