@@ -6,6 +6,9 @@ name: 그림 등록
 #   workflow_dispatch — 기다리기 싫으면 Actions 에서 "Run workflow".
 # 기록(records/<신수>/<세계>.<화풍>-ui.json)의 generation.design(ours1 · ours2 · gpt1 · gpt2)도 img.json 에 같이 적힌다.
 on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/register-images.yml']
   schedule:
     - cron: '23 * * * *'
   workflow_dispatch:
@@ -22,6 +25,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/checkout@v4
         with:
@@ -35,6 +40,7 @@ jobs:
       # 이름 · 크기가 틀린 파일이 있으면 여기서 실패한다(쓰지 않는다)
       - name: 등록
         run: |
+          git pull --ff-only origin main
           mkdir -p img-repo/img
           python3 -I -X utf8 tools/register-images.py --img img-repo
 
