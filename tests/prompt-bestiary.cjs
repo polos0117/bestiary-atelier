@@ -15,10 +15,11 @@ for (const c of D.creatures) {
     const t = r.text;
     assert.match(t, /^A full-body character image, vertical 2:3 \(1024×1536\): the .+, reimagined as an adult woman — .+\.\n\n1\. STYLE\n/, at + ': 머리 줄');
     for (const h of ['1. STYLE', '2. CHARACTER', '3. COSTUME AND EQUIPMENT — ', '4. SCENE', '5. CONSTRAINTS']) assert(t.includes(h), at + ': 칸 ' + h);
-    for (const s of [P.STYLE_HEAD, P.faceStyle(c.people), P.SKIN, L.BODY[c.look.body].en + L.BODY_TAIL]) assert(t.includes(s), at + ': 화풍 · 몸 글이 빠졌다');
+    for (const s of [P.STYLE_HEAD, P.faceStyle(c.people), P.SKIN, L.BODY[c.worlds[w].person.body].en + L.BODY_TAIL]) assert(t.includes(s), at + ': 화풍 · 몸 글이 빠졌다');
     assert(t.includes('Silhouette: ' + L.SIL[w][X.sil].en), at + ': 그 안의 실루엣');
     assert(t.includes(L.HAIR[X.hair].en + ', ' + L.BANGS[X.bangs].en), at + ': 그 안의 머리 · 앞머리');
-    assert(t.includes(L.FACE.face_shape[c.look.face_shape].en + '; '), at + ': 얼굴형');
+    assert(t.includes(L.FACE.face_shape[c.worlds[w].person.face_shape].en + '; '), at + ': 얼굴형(그 세계의 그 사람)');
+    assert(t.includes(P.hairOf(c, w)), at + ': 그 세계 머리색');
     assert(/fully open with the iris clearly visible/.test(t), at + ': 눈 뜸');
     assert(!/\{c\}/.test(t), at + ': 색 자리가 안 채워졌다');
     assert(!/delicately drawn eyelids/.test(t), at + ': 눈꺼풀 말은 뺐다');

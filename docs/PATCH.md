@@ -7,6 +7,15 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-06 · claude · 신수 그 사람을 세계마다 조금씩 다르게(공통은 여섯 칸)
+- data/bestiary-design.json — 공통은 look.age · hair_feature(「{main} … {accent}」 머리 특징 틀) · personality · expression · people · avoid_face 만(사용자 「나이랑 머리특징(안쪽에 색처럼), 성격, 기본표정,얼굴계통, 얼굴금지 값만 남기고, 나머지 설계는 세계별로 조금씩 다르게」). 얼굴 다섯 칸 · 몸 · 눈색 · 입술 · 피부 · 표 · 체격 · 머리색(겉 · 안쪽)은 worlds.<세계>.person — 전승은 옛 값, 다섯 세계는 얼굴 두 칸(돌아가며) · 몸이 전승과 다르고 안쪽 색도 세계마다(「머리특징 안쪽색도 다르게」)
+- lib/prompt-bestiary.js — personOf · hairOf, 얼굴 · 몸 · 머리 줄을 그 세계 person 에서
+- lib/dex.js · lib/bestiary.css · index.html — 얼굴 칸을 세계 탭 안으로(그 세계의 얼굴 · 몸), ?v 올림
+- tools/look-spread.py — 세계마다 그 사람 나누기(전승 바탕 · 두 칸 바꿈 · 한 세계 안 셋 넘게 닮지 않게 · 홑꺼풀은 동쪽만)
+- tools/bestiary-design.py · tests/design.cjs — person 칸 · 세계 안 닮음 · 머리색 겹침 · 전승과 똑같은 세계 · 옛 꼴 칸 검사
+- tools/prompt-pack.cjs · tests/prompt-bestiary.cjs — hair_feature · 그 세계 얼굴 · 머리색
+- AGENTS.md · IMAGE_RULES.md · docs/GPT_WORLD.md — 같은 사람 규칙을 새 꼴로
+
 ## 2026-12-06 · gpt · 구미호 전승 일상컷 5번 해부학 오류 수정
 - 그림 저장소 img/ · records/gumiho/lore-casual5.bestiary_cine_gloss-ui.json — 사용자 요청으로 다리·구두 세 개를 두 개로 바로잡고 어깨·가슴·골반의 비틀림을 수정했다. 수정 지시문과 이전 PNG 해시를 기록했고 이전 이미지는 Git 이력에 보존했다.
 - 보고용 일상컷 시트 A · 체크포인트 — 5번 수정본으로 갱신했다. 다른 일상컷과 등록 파일명은 유지했다.

@@ -3,7 +3,8 @@
 
 본다: 세계 사전 여섯 · 신수마다 필수 칸 · 전승은 몸 특징 칸만, 다섯 세계는 세 표지(head · worn · weapon)만 ·
 열쇠 꼴 · 근거 주소 · 얼굴 · 머리 겹침 · 금지 낱말(어린 · 알몸) · 글자 그리기 말 · 실사로 끄는 얼굴 말 · 진한 입술 ·
-외형 · 실루엣 열쇠가 lib/look-bestiary.js 에 있나 · 얼굴이 고르게 갈렸나(두 신수는 얼굴 다섯 칸 가운데 셋 이상 달라야) ·
+외형 · 실루엣 열쇠가 lib/look-bestiary.js 에 있나 · 얼굴이 고르게 갈렸나(한 세계 안 두 신수는 얼굴 다섯 칸 가운데 셋 이상 달라야) ·
+세계마다 그 사람(worlds.<세계>.person — 얼굴 · 몸 · 눈색 · 입술 · 피부 · 표 · 체격 · 머리색 둘)이 있나 · 전승 밖 다섯 세계가 전승과 다른가 ·
 세계마다 1안 · 2안 실루엣이 다른가 · 한 실루엣을 세 번 넘게 쓰지 않았나.
 """
 import collections, json, os, re, subprocess, sys
@@ -17,9 +18,12 @@ def look_vocab():
 
 
 WORLDS = ['lore', 'fantasy', 'steampunk', 'cyberpunk', 'mecha', 'solarpunk']
-TOP = ['key', 'ko', 'origin', 'region', 'mood', 'summary', 'sign', 'src', 'intro', 'eye_color', 'lip', 'skin', 'look', 'build', 'hair',
+TOP = ['key', 'ko', 'origin', 'region', 'mood', 'summary', 'sign', 'src', 'intro', 'look', 'hair_feature',
        'personality', 'expression', 'avoid_face', 'worlds']
-ALL = ['role', 'held', 'costume', 'colours', 'scene', 'light', 'look', 'alt']
+ALL = ['role', 'held', 'costume', 'colours', 'scene', 'light', 'look', 'alt', 'person']
+# 세계마다 조금 다른 그 사람(2026-12-06 사용자 「나이랑 머리특징(안쪽에 색처럼), 성격, 기본표정, 얼굴계통, 얼굴금지 값만 남기고, 나머지 설계는 세계별로 조금씩 다르게」)
+PERSON = ['face_shape', 'eyes', 'brows', 'nose', 'lips', 'body', 'eye_color', 'lip', 'skin', 'build', 'hair']
+PERSON_OPT = {'mark'}
 LORE = ['exposure', 'label', 'traits_label', 'traits', 'materials', 'sharp', 'top', 'constraint', 'avoid']
 SIGNS = ['head', 'worn', 'weapon']
 OPTIONAL = {'materials', 'frame', 'top', 'anatomy', 'hair_note', 'makeup', 'hair_care', 'skin_mark', 'aura'}   # 세계마다 조금 다른 그 사람(2026-12-06)
@@ -44,7 +48,9 @@ def check(D, V=None):
         for f in ('ko', 'label', 'materials', 'sharp', 'constraint', 'avoid_body'):
             if not (W.get(k) or {}).get(f):
                 err.append(f'worlds.{k}.{f} 비었다')
-    seen, faces, hairs = set(), {}, {}
+    seen = set()
+    faces, hairs = collections.defaultdict(dict), collections.defaultdict(dict)
+    bodies = collections.defaultdict(collections.Counter)
     sil_use = collections.defaultdict(collections.Counter)
     for c in D.get('creatures') or []:
         key = c.get('key', '?')
@@ -69,32 +75,58 @@ def check(D, V=None):
             err.append(f'{at} look.age 는 ' + ' · '.join(V.get('AGE') or {}) + f' 가운데 하나 — {a!r}')
         elif 'adult' not in V['AGE'][a]['en']:
             err.append(f'{at} 나이 글 {a} 에 adult 말이 있어야 한다')
-        for f in ('mark', 'skin', 'build', 'eye_color'):
-            m = REAL_FACE.search(str(c.get(f, '')))
-            if m:
-                err.append(f'{at} {f} 에 실사로 끄는 말: {m.group(0)}')
-        m = DARK_LIP.search(str(c.get('lip', '')) + ' lips')
-        if m:
-            err.append(f'{at} 입술 색이 진하다: {m.group(0)}')
-        L = c.get('look') or {}
-        for f in V['FACE_FIELDS'] + ['body']:
-            table = V['BODY'] if f == 'body' else V['FACE'][f]
-            if L.get(f) not in table:
-                err.append(f'{at} look.{f} 가 낱말 표에 없다: {L.get(f)}')
-        for other, OL in faces.items():
-            same = [f for f in V['FACE_FIELDS'] if L.get(f) == OL.get(f)]
-            if len(same) > 2:
-                err.append(f'{at} 얼굴이 {other} 와 너무 닮았다(같은 칸 {" · ".join(same)})')
-        faces[key] = L
-        h = str(c.get('hair', '')).strip().lower()
-        if h in hairs:
-            err.append(f'{at} 머리가 {hairs[h]} 와 같다')
-        hairs[h] = key
+        hf = str(c.get('hair_feature', ''))
+        if hf and '{main}' not in hf:
+            err.append(f'{at} hair_feature 에 {{main}} 자리가 없다')
+        for f in ('eye_color', 'lip', 'skin', 'mark', 'build', 'hair', 'body') + tuple(V['FACE_FIELDS']):
+            if f in c:
+                err.append(f'{at} {f} 는 세계마다 다르다 — worlds.<세계>.person 으로(2026-12-06)')
+        if set(c.get('look') or {}) - {'age'}:
+            err.append(f'{at} look 에는 age 하나만 — 얼굴 · 몸은 worlds.<세계>.person')
         ws = c.get('worlds') or {}
         if sorted(ws) != sorted(WORLDS):
             err.append(f'{at} 세계는 여섯 모두 — 빠진 것 ' + ' · '.join(w for w in WORLDS if w not in ws))
         for w, x in ws.items():
             wat = f'{at} {w}'
+            P = x.get('person') or {}
+            pex = set(P) - set(PERSON) - PERSON_OPT
+            if pex:
+                err.append(f'{wat}.person 모르는 칸 ' + ' · '.join(sorted(pex)))
+            for f in PERSON:
+                if f == 'hair':
+                    hh = P.get('hair') or {}
+                    if not hh.get('main'):
+                        err.append(f'{wat}.person.hair.main 비었다')
+                    if '{accent}' in hf and not hh.get('accent'):
+                        err.append(f'{wat}.person.hair.accent 비었다 — hair_feature 에 {{accent}} 자리가 있다')
+                elif not P.get(f):
+                    err.append(f'{wat}.person.{f} 비었다')
+            for f in V['FACE_FIELDS'] + ['body']:
+                table = V['BODY'] if f == 'body' else V['FACE'][f]
+                if P.get(f) and P.get(f) not in table:
+                    err.append(f'{wat}.person.{f} 가 낱말 표에 없다: {P.get(f)}')
+            if P.get('eyes') == 'monolid' and c.get('region') != 'east':
+                err.append(f'{wat}.person.eyes monolid 는 동쪽 신수만')
+            for f in ('mark', 'skin', 'build', 'eye_color'):
+                m = REAL_FACE.search(str(P.get(f, '')))
+                if m:
+                    err.append(f'{wat}.person.{f} 에 실사로 끄는 말: {m.group(0)}')
+            m = DARK_LIP.search(str(P.get('lip', '')) + ' lips')
+            if m:
+                err.append(f'{wat}.person 입술 색이 진하다: {m.group(0)}')
+            for f in ('mark', 'skin', 'build', 'eye_color', 'lip'):
+                if BANNED.search(str(P.get(f, ''))):
+                    err.append(f'{wat}.person.{f} 금지 낱말')
+            for other, OP in faces[w].items():
+                same = [f for f in V['FACE_FIELDS'] if P.get(f) == OP.get(f)]
+                if len(same) > 2:
+                    err.append(f'{wat} 얼굴이 {other} 와 너무 닮았다(같은 칸 {" · ".join(same)})')
+            faces[w][key] = P
+            hk = json.dumps(P.get('hair') or {}, sort_keys=True).lower()
+            if hk in hairs[w]:
+                err.append(f'{wat} 머리색이 {hairs[w][hk]} 와 같다')
+            hairs[w][hk] = key
+            bodies[w][P.get('body')] += 1
             need = ALL + (LORE if w == 'lore' else SIGNS)
             for f in need:
                 if f == 'materials' and w != 'lore':
@@ -104,6 +136,10 @@ def check(D, V=None):
             extra = set(x) - set(ALL) - set(LORE if w == 'lore' else SIGNS) - OPTIONAL
             if extra:
                 err.append(f'{wat} 모르는 칸 ' + ' · '.join(sorted(extra)))
+            if w != 'lore' and x.get('person') and (ws.get('lore') or {}).get('person'):
+                LP = ws['lore']['person']
+                if all(x['person'].get(f) == LP.get(f) for f in V['FACE_FIELDS'] + ['body']):
+                    err.append(f'{wat}.person 얼굴 · 몸이 전승과 똑같다 — 세계마다 조금씩 다르게')
             if w != 'lore' and 'exposure' in x:
                 err.append(f'{wat} 다섯 세계의 노출은 실루엣이 정한다 — exposure 칸을 지운다')
             sils = V['SIL'].get(w) or {}
@@ -140,17 +176,17 @@ def check(D, V=None):
                     err.append(f'{wat}.{f} 금지 낱말: ' + BANNED.search(t).group(0))
                 if TEXTY.search(t):
                     warn.append(f'{wat}.{f} 글자를 그리게 하는 말 같다: ' + TEXTY.search(t).group(0))
-        for f in ('intro', 'mark', 'skin', 'build', 'hair', 'personality', 'expression'):
+        for f in ('intro', 'hair_feature', 'personality', 'expression'):
             if BANNED.search(str(c.get(f, ''))):
                 err.append(f'{at}.{f} 금지 낱말')
     for w, n in sil_use.items():
         for k, v in n.items():
             if v > 3:
                 err.append(f'{w} 실루엣 {k} 를 {v} 번 썼다 — 세 번까지(tools/look-spread.py)')
-    bodies = collections.Counter((c.get('look') or {}).get('body') for c in D.get('creatures') or [])
-    for k, v in bodies.items():
-        if v > 2:
-            warn.append(f'몸 {k} 를 {v} 신수가 쓴다')
+    for w, n in bodies.items():
+        for k, v in n.items():
+            if v > 2:
+                warn.append(f'{w} 몸 {k} 를 {v} 신수가 쓴다')
     return err, warn
 
 

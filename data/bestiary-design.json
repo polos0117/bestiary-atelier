@@ -94,25 +94,31 @@
    ],
    "intro": "gumiho, the nine-tailed fox of Korean folklore",
    "age_note": "2026-12-06 사용자 「신수쪽 구미호,서큐버스는 우선 19세 성인으로 바꿔주고, 나머지는 자동값에 맡길게」",
-   "eye_color": "amber",
-   "lip": "soft rose",
-   "skin": "light, warm ivory skin",
-   "mark": "a touch of crimson at the outer eye corners and a small beauty mark beneath her left eye",
    "look": {
-    "face_shape": "long",
-    "eyes": "fox",
-    "brows": "soft_arch",
-    "nose": "upturned",
-    "lips": "heart",
-    "body": "wasp_waist",
     "age": "nineteen"
    },
-   "build": "relaxed shoulders",
-   "hair": "black hair with a single silver forelock",
+   "hair_feature": "{main} hair with a single {accent} forelock",
    "personality": "reserved and mischievous — she knows she is being watched.",
    "expression": "a small sly smile",
    "worlds": {
     "lore": {
+     "person": {
+      "face_shape": "long",
+      "eyes": "fox",
+      "brows": "soft_arch",
+      "nose": "upturned",
+      "lips": "heart",
+      "body": "wasp_waist",
+      "eye_color": "amber",
+      "lip": "soft rose",
+      "skin": "light, warm ivory skin",
+      "mark": "a touch of crimson at the outer eye corners and a small beauty mark beneath her left eye",
+      "build": "relaxed shoulders",
+      "hair": {
+       "main": "black",
+       "accent": "silver"
+      }
+     },
      "role": "as she appears in the old tales of the Joseon mountains",
      "held": "one hand resting on the jade norigae at her waist",
      "costume": "Joseon-era hanbok — a short ivory silk jeogori tied with a deep red goreum ribbon, a full vermilion silk chima wrapped high on the chest, fine plum blossoms embroidered along the cuffs and the hem, a jade norigae with a red silk tassel hanging at her waist, embroidered beoseon socks and silk kkotsin shoes; silk, ramie, jade and lacquered wood.",
@@ -149,6 +155,23 @@
      "aura": "four small blue-white fox-fire flames float around her waist, glowing on the snow"
     },
     "fantasy": {
+     "person": {
+      "face_shape": "petite",
+      "eyes": "wide_set",
+      "brows": "soft_arch",
+      "nose": "upturned",
+      "lips": "heart",
+      "body": "voluptuous",
+      "eye_color": "warm honey-amber",
+      "lip": "soft peach-rose",
+      "skin": "light ivory skin with a soft pearly glow",
+      "mark": "a small beauty mark beneath her left eye",
+      "build": "light, poised shoulders",
+      "hair": {
+       "main": "blue-black",
+       "accent": "pale silver-blue"
+      }
+     },
      "role": "a fox-spirited illusionist of a high-fantasy realm",
      "held": "her fox-bead staff held upright in one hand beside her",
      "costume": "lacquered plates and cloth trimmed with gilded filigree, fox-head reliefs on the shoulder pieces, layered sashes in her colours, glowing azure rune-stones set in her bracers",
@@ -176,6 +199,23 @@
      "aura": "small azure spirit foxes of flame circle her staff, trailing glowing motes"
     },
     "steampunk": {
+     "person": {
+      "face_shape": "long",
+      "eyes": "double_lid",
+      "brows": "feathered",
+      "nose": "upturned",
+      "lips": "heart",
+      "body": "pear",
+      "eye_color": "warm hazel-amber",
+      "lip": "natural rose",
+      "skin": "light, warm ivory skin with a faint flush",
+      "mark": "a small beauty mark beneath her left eye and a few faint freckles",
+      "build": "relaxed, easy shoulders",
+      "hair": {
+       "main": "deep chestnut-black",
+       "accent": "copper-silver"
+      }
+     },
      "role": "a fox-spirited engineer of a steam-powered age",
      "held": "her fox-bead pressure pistol held low in one hand, pointed at the ground",
      "costume": "worn tan leather and riveted brass fittings, a tool belt with a large brass pressure valve at her hip, fingerless leather gloves, a small fox-head brass buckle",
@@ -202,6 +242,23 @@
      "aura": "her copper hoses vent soft steam lit amber from within, small orange sparks drifting around her"
     },
     "cyberpunk": {
+     "person": {
+      "face_shape": "long",
+      "eyes": "fox",
+      "brows": "faint",
+      "nose": "snub",
+      "lips": "heart",
+      "body": "willowy",
+      "eye_color": "red-ringed bright amber",
+      "lip": "glossy rose",
+      "skin": "cool porcelain-ivory skin",
+      "mark": "a small beauty mark beneath her left eye",
+      "build": "loose, easy shoulders",
+      "hair": {
+       "main": "inky black",
+       "accent": "chrome-silver"
+      }
+     },
      "role": "a fox-spirited runner of a neon megacity",
      "held": "the grip of her nine-tailed light whip held in one hand, its strands curling on the ground beside her",
      "costume": "reflective technical fabric and matte synthetic panels, small glowing strips along the seams, thigh straps, chunky tech footwear, a tiny fox-face patch on one strap",
@@ -229,6 +286,23 @@
      "aura": "translucent holographic flames and glitch-fox silhouettes flicker around her, scattering pixel sparks"
     },
     "mecha": {
+     "person": {
+      "face_shape": "long",
+      "eyes": "fox",
+      "brows": "soft_arch",
+      "nose": "button",
+      "lips": "small_bow",
+      "body": "long_legged",
+      "eye_color": "pale amber",
+      "lip": "pale rose",
+      "skin": "smooth, light ivory skin",
+      "mark": "a small beauty mark beneath her left eye",
+      "build": "straight, disciplined shoulders",
+      "hair": {
+       "main": "black",
+       "accent": "white"
+      }
+     },
      "role": "a fox-spirited armoured pilot-frame",
      "held": "her fox-bead energy blade held point-down in one hand at her side",
      "costume": "white-and-vermilion enamelled plates with fox-ear flares on the shoulder pieces, small gold sensor lights along the edges",
@@ -255,6 +329,23 @@
      "aura": "pale vermilion plasma and heat haze stream from the tips of her stabiliser fins"
     },
     "solarpunk": {
+     "person": {
+      "face_shape": "v_line",
+      "eyes": "fox",
+      "brows": "soft_arch",
+      "nose": "upturned",
+      "lips": "wide_smile",
+      "body": "busty_slender",
+      "eye_color": "warm golden-brown",
+      "lip": "soft coral-rose",
+      "skin": "light, sun-warmed ivory skin",
+      "mark": "a small beauty mark beneath her left eye and faint freckles",
+      "build": "relaxed, open shoulders",
+      "hair": {
+       "main": "soft black-brown",
+       "accent": "honey-silver"
+      }
+     },
      "role": "a fox-spirited bio-engineer of a bright near-future solarpunk city",
      "held": "her fox-bead staff held upright in one hand beside her",
      "costume": "white photovoltaic fabric with a fine woven grid of solar cells, sage-green technical knit and smooth mycelium leather, a slim harness with bio-resin pods of living moss, a thin gold earpiece",
@@ -301,25 +392,31 @@
     "https://ko.wikipedia.org/wiki/유니콘"
    ],
    "intro": "unicorn of Western European legend",
-   "eye_color": "calm violet-blue",
-   "lip": "pale pink",
-   "skin": "fair, luminous skin",
-   "mark": "pale silver brows and long pale lashes",
    "look": {
-    "face_shape": "diamond",
-    "eyes": "wide_set",
-    "brows": "faint",
-    "nose": "snub",
-    "lips": "wide_smile",
-    "body": "long_legged",
     "age": "baby_faced"
    },
-   "build": "a graceful, long neck",
-   "hair": "pearl-white hair with a faint pastel iridescence where the light catches it",
+   "hair_feature": "{main} hair with a faint {accent} iridescence where the light catches it",
    "personality": "proud, gentle and hard to approach — she allows herself to be seen.",
    "expression": "a calm, composed look with the faintest smile",
    "worlds": {
     "lore": {
+     "person": {
+      "face_shape": "diamond",
+      "eyes": "wide_set",
+      "brows": "faint",
+      "nose": "snub",
+      "lips": "wide_smile",
+      "body": "long_legged",
+      "eye_color": "calm violet-blue",
+      "lip": "pale pink",
+      "skin": "fair, luminous skin",
+      "mark": "pale silver brows and long pale lashes",
+      "build": "a graceful, long neck",
+      "hair": {
+       "main": "pearl-white",
+       "accent": "pastel"
+      }
+     },
      "role": "as she appears in the medieval tales and tapestries of the enchanted forest",
      "held": "one hand resting lightly on the rim of the stone well",
      "costume": "a late-medieval noble gown — a fitted white velvet bodice laced with silver cord, long hanging sleeves lined in deep blue silk, a flowing white silk skirt embroidered along the hem with tiny millefleur flowers, a low-slung girdle of silver links with a small pomander, soft slippers; velvet, silk, silver and pearls.",
@@ -356,6 +453,23 @@
      "aura": "tiny motes of silver starlight drift around her horn and settle on the moss"
     },
     "fantasy": {
+     "person": {
+      "face_shape": "oval",
+      "eyes": "round_large",
+      "brows": "faint",
+      "nose": "snub",
+      "lips": "wide_smile",
+      "body": "tall_curvy",
+      "eye_color": "clear sky-violet",
+      "lip": "soft pink",
+      "skin": "fair skin with a warm golden glow",
+      "mark": "pale gold brows and long pale lashes",
+      "build": "a graceful, long neck and squared, knightly shoulders",
+      "hair": {
+       "main": "silver-white",
+       "accent": "warm golden"
+      }
+     },
      "role": "a paladin of light of a high-fantasy realm",
      "held": "her spiral-horn lance held upright in one hand beside her, its butt resting on the ground",
      "costume": "polished silver plates and white silk trimmed in gold, a spiralled horn emblem on the chest piece, small pearl clasps, soft holy light gathering at the hems",
@@ -383,6 +497,23 @@
      "aura": "soft rings of holy gold light ripple outward from her lance tip"
     },
     "steampunk": {
+     "person": {
+      "face_shape": "diamond",
+      "eyes": "phoenix",
+      "brows": "high_arch",
+      "nose": "snub",
+      "lips": "wide_smile",
+      "body": "voluptuous",
+      "eye_color": "soft blue-grey",
+      "lip": "natural peach-pink",
+      "skin": "fair skin with rosy cheeks",
+      "mark": "pale brows and long fair lashes",
+      "build": "a long neck and an upright riding posture",
+      "hair": {
+       "main": "cream-blonde",
+       "accent": "rose-gold"
+      }
+     },
      "role": "a rider-engineer of a steam-powered age",
      "held": "her spiral-barrelled rifle held upright in one hand beside her, its butt resting on the floor",
      "costume": "cream and tan leather with polished brass buttons, a belt of small tools and a brass pocket watch, leather gloves, a little brass horseshoe charm",
@@ -410,6 +541,23 @@
      "aura": "warm steam curls from her rifle vents, edged pale gold by the light"
     },
     "cyberpunk": {
+     "person": {
+      "face_shape": "diamond",
+      "eyes": "wide_set",
+      "brows": "feathered",
+      "nose": "button",
+      "lips": "wide_smile",
+      "body": "hourglass",
+      "eye_color": "lilac-blue",
+      "lip": "glossy pastel pink",
+      "skin": "fair, cool porcelain skin",
+      "mark": "pale silver brows and long lashes tipped in white",
+      "build": "a long neck and light, dancer-like shoulders",
+      "hair": {
+       "main": "platinum-white",
+       "accent": "pink-and-cyan"
+      }
+     },
      "role": "an idol-runner of a neon megacity",
      "held": "the spiral crystal rapier held point-down in one hand at her side",
      "costume": "iridescent pearl-white technical fabric shifting pastel pink and lilac, small glowing strips at the seams, chunky platform footwear, a spiral-horn logo shape without letters",
@@ -438,6 +586,23 @@
      "aura": "prismatic light shards and soft rainbow glitter float around her rapier"
     },
     "mecha": {
+     "person": {
+      "face_shape": "diamond",
+      "eyes": "wide_set",
+      "brows": "faint",
+      "nose": "pointed",
+      "lips": "soft_medium",
+      "body": "statuesque",
+      "eye_color": "pale lavender-blue",
+      "lip": "pale rose",
+      "skin": "fair, smooth skin",
+      "mark": "pale silver brows",
+      "build": "a long neck and straight shoulders",
+      "hair": {
+       "main": "silver-white",
+       "accent": "lavender"
+      }
+     },
      "role": "a armoured pilot-frame",
      "held": "the spiral drill-lance held upright in one hand beside her, its butt resting on the floor",
      "costume": "white and silver enamelled plates with lavender accents, hoof-shaped heels on the boots, small pale-blue sensor lights",
@@ -465,6 +630,23 @@
      "aura": "a faint lavender energy haze spirals along her drill-lance"
     },
     "solarpunk": {
+     "person": {
+      "face_shape": "soft_square",
+      "eyes": "wide_set",
+      "brows": "faint",
+      "nose": "snub",
+      "lips": "cat_mouth",
+      "body": "wasp_waist",
+      "eye_color": "soft violet-grey",
+      "lip": "petal pink",
+      "skin": "fair skin with a light sun-kissed warmth",
+      "mark": "pale brows and long pale lashes",
+      "build": "a graceful neck and relaxed shoulders",
+      "hair": {
+       "main": "pearl-blonde",
+       "accent": "pastel green-gold"
+      }
+     },
      "role": "a bio-engineer of a bright near-future solarpunk city",
      "held": "her spiral staff held upright in one hand beside her",
      "costume": "white photovoltaic fabric with a fine woven grid of solar cells, lavender technical knit and smooth mycelium leather, a slim harness with a bio-resin pod of white flowers, a thin silver earpiece",
@@ -512,24 +694,29 @@
     "https://en.wikipedia.org/wiki/Medusa"
    ],
    "intro": "medusa, the snake-haired Gorgon of Greek myth",
-   "eye_color": "emerald-green",
-   "lip": "soft rose",
-   "skin": "warm olive skin",
    "look": {
-    "face_shape": "v_line",
-    "eyes": "round_large",
-    "brows": "straight_thin",
-    "nose": "slim",
-    "lips": "cat_mouth",
-    "body": "soft_plush",
     "age": "early_20s"
    },
-   "build": "straight shoulders and a long neck",
-   "hair": "dark bronze-brown hair in heavy, loose waves",
+   "hair_feature": "{main} hair in heavy, loose waves",
    "personality": "cool, guarded and fiercely protective — she decides who may meet her gaze.",
    "expression": "a level, unblinking gaze with a faint, knowing curve of the lips",
    "worlds": {
     "lore": {
+     "person": {
+      "face_shape": "v_line",
+      "eyes": "round_large",
+      "brows": "straight_thin",
+      "nose": "slim",
+      "lips": "cat_mouth",
+      "body": "soft_plush",
+      "eye_color": "emerald-green",
+      "lip": "soft rose",
+      "skin": "warm olive skin",
+      "build": "straight shoulders and a long neck",
+      "hair": {
+       "main": "dark bronze-brown"
+      }
+     },
      "role": "as she appears in the archaic myths of the Greek isles",
      "held": "one hand resting on the rim of a polished round bronze shield leaning against the column beside her",
      "costume": "archaic Greek dress — a chiton of fine pleated ivory linen pinned at each shoulder with gold fibulae, a deep emerald wool himation draped over one arm, a narrow belt of gold-thread meander pattern tied high at the waist, gold snake armlets coiled on her upper arms, laced leather sandals; linen, wool, gold and bronze.",
@@ -566,6 +753,21 @@
      "aura": "a cool green glint flickers in her eyes, faint stone-dust drifting at her feet"
     },
     "fantasy": {
+     "person": {
+      "face_shape": "soft_square",
+      "eyes": "upturned",
+      "brows": "straight_thin",
+      "nose": "slim",
+      "lips": "cat_mouth",
+      "body": "long_legged",
+      "eye_color": "deep jade-green",
+      "lip": "soft rose-gold",
+      "skin": "warm olive skin with a golden sheen",
+      "build": "straight shoulders and a proud, long neck",
+      "hair": {
+       "main": "deep auburn-bronze"
+      }
+     },
      "role": "a gorgon battle-sorceress of a high-fantasy realm",
      "held": "her mirror shield borne on one forearm at her side, its bright face catching the sky",
      "costume": "emerald enamel and burnished gold with serpent reliefs coiling over the shoulders, scale-shaped plates at the waist, slim snake-coil bracers",
@@ -593,6 +795,22 @@
      "aura": "emerald runes and small green light-serpents circle the rim of her shield"
     },
     "steampunk": {
+     "person": {
+      "face_shape": "v_line",
+      "eyes": "almond",
+      "brows": "faint",
+      "nose": "slim",
+      "lips": "cat_mouth",
+      "body": "petite_curvy",
+      "eye_color": "moss-green",
+      "lip": "natural rose-beige",
+      "skin": "warm olive skin with a light flush",
+      "mark": "a few faint freckles across her nose",
+      "build": "straight, capable shoulders",
+      "hair": {
+       "main": "dark chestnut"
+      }
+     },
      "role": "a gorgon artificer of a steam-powered age",
      "held": "her mirror shield strapped on one forearm at her side, the other hand resting on her hip",
      "costume": "deep green leather and cream linen with brass buckles, a tool belt of brass spanners and small lenses, leather gauntlets on her forearms",
@@ -619,6 +837,21 @@
      "aura": "thin steam curls from her gauntlet vents, lit green from within"
     },
     "cyberpunk": {
+     "person": {
+      "face_shape": "v_line",
+      "eyes": "round_large",
+      "brows": "straight_thick",
+      "nose": "pointed",
+      "lips": "cat_mouth",
+      "body": "wasp_waist",
+      "eye_color": "pale-ringed bright emerald",
+      "lip": "soft dusty rose",
+      "skin": "cool olive skin",
+      "build": "sharp, straight shoulders and a long neck",
+      "hair": {
+       "main": "green-black"
+      }
+     },
      "role": "a gorgon fixer of a neon megacity",
      "held": "her arm lowered at her side, the hard-light shield hovering beside her forearm",
      "costume": "glossy black vinyl and iridescent green synthetic with a glowing green seam, a slim chain belt, a shield-emitter cuff on one forearm",
@@ -646,6 +879,21 @@
      "aura": "green hex-scale glitches and serpent-shaped light trails flicker around her shield"
     },
     "mecha": {
+     "person": {
+      "face_shape": "v_line",
+      "eyes": "round_large",
+      "brows": "straight_thin",
+      "nose": "button",
+      "lips": "soft_full",
+      "body": "willowy",
+      "eye_color": "pale green-grey",
+      "lip": "pale rose",
+      "skin": "smooth olive skin",
+      "build": "squared, steady shoulders",
+      "hair": {
+       "main": "dark bronze"
+      }
+     },
      "role": "a gorgon-class armoured pilot-frame",
      "held": "her reflector shield braced on one forearm at her side, its rim held low",
      "costume": "gunmetal and emerald enamelled plates overlapping like scales, coiled serpent shapes on the shoulder pieces, small green sensor lights",
@@ -672,6 +920,21 @@
      "aura": "a pale green optic glow pulses from her shield, a soft heat haze around it"
     },
     "solarpunk": {
+     "person": {
+      "face_shape": "long",
+      "eyes": "round_large",
+      "brows": "straight_thin",
+      "nose": "slim",
+      "lips": "heart",
+      "body": "voluptuous",
+      "eye_color": "bright sage-green",
+      "lip": "soft coral",
+      "skin": "sun-warmed olive skin with light freckles",
+      "build": "straight, relaxed shoulders",
+      "hair": {
+       "main": "sun-streaked bronze-brown"
+      }
+     },
      "role": "a solar-optics engineer of a bright near-future solarpunk city",
      "held": "her heliostat shield held at her side on one forearm, its mirror tilted toward the sky",
      "costume": "emerald technical knit and photovoltaic fabric with a fine solar-cell grid, a slim white composite belt with a bio-resin pod of living moss, a light exoskeleton cuff with a soft green status light",
@@ -719,25 +982,31 @@
     "https://en.wikipedia.org/wiki/Siren_(mythology)"
    ],
    "intro": "siren, the sea-singer of Greek myth whose song draws sailors to the rocks",
-   "eye_color": "pale aquamarine",
-   "lip": "soft coral",
-   "skin": "light, sun-warmed skin",
-   "mark": "long dark lashes and faint freckles across her nose and cheeks",
    "look": {
-    "face_shape": "oval",
-    "eyes": "phoenix",
-    "brows": "straight_thin",
-    "nose": "snub",
-    "lips": "small_bow",
-    "body": "pear",
     "age": "early_20s"
    },
-   "build": "soft, rounded shoulders",
-   "hair": "wavy sea-teal hair fading to pale aqua at the ends",
+   "hair_feature": "wavy {main} hair fading to {accent} at the ends",
    "personality": "warm, playful and dangerously inviting — she enjoys being listened to.",
    "expression": "a soft smile with her lips just parted, as if about to sing",
    "worlds": {
     "lore": {
+     "person": {
+      "face_shape": "oval",
+      "eyes": "phoenix",
+      "brows": "straight_thin",
+      "nose": "snub",
+      "lips": "small_bow",
+      "body": "pear",
+      "eye_color": "pale aquamarine",
+      "lip": "soft coral",
+      "skin": "light, sun-warmed skin",
+      "mark": "long dark lashes and faint freckles across her nose and cheeks",
+      "build": "soft, rounded shoulders",
+      "hair": {
+       "main": "sea-teal",
+       "accent": "pale aqua"
+      }
+     },
      "role": "as she appears in the Greek tales of the singing rocks",
      "held": "her conch lyre resting in the crook of one arm, the fingers of her other hand on its strings",
      "costume": "an ancient Greek sea-priestess's dress — a sleeveless chiton of soft sea-blue linen pinned at the shoulders with gold shell brooches, a girdle of braided gold cord crossed beneath the bust and tied at the hips, a short white wool himation knotted at one hip, gold spiral bangles, a fine pearl necklace, bare feet; linen, wool, gold, pearl and shell.",
@@ -774,6 +1043,23 @@
      "aura": "a soft ring of sea mist and foam drifts around her, catching the light"
     },
     "fantasy": {
+     "person": {
+      "face_shape": "round",
+      "eyes": "droopy",
+      "brows": "straight_thin",
+      "nose": "snub",
+      "lips": "small_bow",
+      "body": "busty_slender",
+      "eye_color": "clear turquoise",
+      "lip": "soft pearl-pink",
+      "skin": "light skin with a pearly sheen",
+      "mark": "long dark lashes",
+      "build": "soft, rounded shoulders and a graceful neck",
+      "hair": {
+       "main": "deep sea-green",
+       "accent": "pale gold"
+      }
+     },
      "role": "a tide-singing bard-knight of a high-fantasy realm",
      "held": "her conch harp held against her hip in one hand, the other hand resting on its strings",
      "costume": "pearl-white and aquamarine enamel with gold wave filigree, scallop-shell shapes on the shoulder pieces, small pearls edging every hem, sea-green silk",
@@ -800,6 +1086,23 @@
      "aura": "shimmering turquoise music notes of light and foam rise from her harp strings"
     },
     "steampunk": {
+     "person": {
+      "face_shape": "oval",
+      "eyes": "doe",
+      "brows": "faint",
+      "nose": "snub",
+      "lips": "small_bow",
+      "body": "long_legged",
+      "eye_color": "sea-grey-green",
+      "lip": "natural coral",
+      "skin": "light, sun-warmed skin",
+      "mark": "long dark lashes and faint freckles across her nose",
+      "build": "soft but sturdy shoulders",
+      "hair": {
+       "main": "deep teal-brown",
+       "accent": "copper"
+      }
+     },
      "role": "a deep-sea diver and songstress of a steam-powered age",
      "held": "her brass conch harp held against her hip in one hand",
      "costume": "deep teal leather and oiled canvas with brass buckles, a brass diving-weight belt, fingerless leather gloves, copper toe caps",
@@ -826,6 +1129,23 @@
      "aura": "warm steam rises from her diving gear, beaded with sea spray"
     },
     "cyberpunk": {
+     "person": {
+      "face_shape": "oval",
+      "eyes": "phoenix",
+      "brows": "soft_arch",
+      "nose": "button",
+      "lips": "small_bow",
+      "body": "tall_curvy",
+      "eye_color": "bright aqua",
+      "lip": "glossy coral-pink",
+      "skin": "light, cool skin",
+      "mark": "long lashes tipped in aqua",
+      "build": "soft, rounded shoulders",
+      "hair": {
+       "main": "pearl-white",
+       "accent": "aqua-pink"
+      }
+     },
      "role": "a siren-voiced singer of a neon megacity's underground clubs",
      "held": "her sonic conch harp held against her hip in one hand, the fingers of the other on its laser strings",
      "costume": "translucent iridescent vinyl and glossy aqua synthetic, small glowing strips along the seams, transparent footwear with glowing soles",
@@ -852,6 +1172,23 @@
      "aura": "visible aqua sound-wave rings and bubbles of light pulse out from her harp"
     },
     "mecha": {
+     "person": {
+      "face_shape": "oval",
+      "eyes": "phoenix",
+      "brows": "straight_thin",
+      "nose": "petite_straight",
+      "lips": "soft_medium",
+      "body": "hourglass",
+      "eye_color": "pale sea-blue",
+      "lip": "pale coral",
+      "skin": "light, smooth skin",
+      "mark": "long dark lashes",
+      "build": "soft, level shoulders",
+      "hair": {
+       "main": "deep navy",
+       "accent": "pale aqua"
+      }
+     },
      "role": "a sonar-class armoured pilot-frame",
      "held": "her conch-harp sonic cannon held against her hip in one hand, its mouth pointed at the floor",
      "costume": "pearl-white and deep sea-blue enamelled plates, fin-shaped flares at the heels and forearms, small aqua sensor lights",
@@ -878,6 +1215,23 @@
      "aura": "pale aqua sonar rings ripple outward from her cannon through the air"
     },
     "solarpunk": {
+     "person": {
+      "face_shape": "heart",
+      "eyes": "phoenix",
+      "brows": "straight_thin",
+      "nose": "snub",
+      "lips": "thin_bow",
+      "body": "soft_plush",
+      "eye_color": "soft aquamarine-green",
+      "lip": "soft coral",
+      "skin": "light, sun-kissed skin",
+      "mark": "faint freckles across her nose and cheeks",
+      "build": "soft, relaxed shoulders",
+      "hair": {
+       "main": "sea-blue",
+       "accent": "sandy blonde"
+      }
+     },
      "role": "a marine bio-engineer of a bright near-future solarpunk seaside city",
      "held": "her conch harp held against her hip in one hand",
      "costume": "pearl-white photovoltaic fabric with a fine solar-cell grid and sea-blue technical knit, a slim harness with a bio-resin pod of living seagrass",
@@ -925,24 +1279,30 @@
     "https://en.wikipedia.org/wiki/Azure_Dragon"
    ],
    "intro": "qinglong, the Azure Dragon of the East in Chinese myth",
-   "eye_color": "cool silver-grey",
-   "lip": "cool rose",
-   "skin": "porcelain-fair skin",
    "look": {
-    "face_shape": "soft_square",
-    "eyes": "monolid",
-    "brows": "feathered",
-    "nose": "petite_straight",
-    "lips": "soft_medium",
-    "body": "statuesque",
     "age": "baby_faced"
    },
-   "build": "a tall, upright carriage",
-   "hair": "straight blue-black hair with a faint azure sheen",
+   "hair_feature": "straight {main} hair with a faint {accent} sheen",
    "personality": "serene, dignified and quietly commanding — a guardian who has watched over the east for a thousand years.",
    "expression": "a calm, steady gaze with closed lips and the faintest lift at one corner",
    "worlds": {
     "lore": {
+     "person": {
+      "face_shape": "soft_square",
+      "eyes": "monolid",
+      "brows": "feathered",
+      "nose": "petite_straight",
+      "lips": "soft_medium",
+      "body": "statuesque",
+      "eye_color": "cool silver-grey",
+      "lip": "cool rose",
+      "skin": "porcelain-fair skin",
+      "build": "a tall, upright carriage",
+      "hair": {
+       "main": "blue-black",
+       "accent": "azure"
+      }
+     },
      "role": "as the guardian of the east in the classical myths of China",
      "held": "the wish-granting pearl glowing softly in her open palm at chest height",
      "costume": "Tang-dynasty court dress — a high-waisted azure silk ruqun skirt tied above the bust with a long silver sash, a short open jacket of white silk with wide sleeves embroidered with cloud and wave patterns, a long pale-blue silk pibo shawl draped over her arms, jade pendants at her waist, embroidered cloud-toe shoes; silk, jade and silver.",
@@ -979,6 +1339,22 @@
      "aura": "soft clouds and drifting rain mist coil around her like a small dragon"
     },
     "fantasy": {
+     "person": {
+      "face_shape": "diamond",
+      "eyes": "almond",
+      "brows": "feathered",
+      "nose": "petite_straight",
+      "lips": "soft_medium",
+      "body": "soft_plush",
+      "eye_color": "pale jade-grey",
+      "lip": "soft rose",
+      "skin": "porcelain-fair skin with a cool glow",
+      "build": "a tall, upright carriage",
+      "hair": {
+       "main": "deep sapphire-black",
+       "accent": "jade"
+      }
+     },
      "role": "a dragon-sworn guardian general of a high-fantasy realm",
      "held": "her dragon glaive held upright in one hand beside her, its butt resting on the ground",
      "costume": "azure lacquer and silver with dragon-head shapes and silver manes on the shoulder pieces, overlapping scale plates, cloud filigree, white and deep blue silk",
@@ -1005,6 +1381,22 @@
      "aura": "a glowing azure water-dragon of mist coils around her glaive"
     },
     "steampunk": {
+     "person": {
+      "face_shape": "soft_square",
+      "eyes": "fox",
+      "brows": "soft_arch",
+      "nose": "petite_straight",
+      "lips": "soft_medium",
+      "body": "tall_curvy",
+      "eye_color": "steel-grey",
+      "lip": "natural rose",
+      "skin": "fair skin with a light flush",
+      "build": "a tall carriage and squared shoulders",
+      "hair": {
+       "main": "black",
+       "accent": "brass-brown"
+      }
+     },
      "role": "a storm-engineer of a steam-powered harbour city of the east",
      "held": "her pearl gauntlet raised slightly at her side, its claws open around the glowing sphere",
      "costume": "deep blue oiled silk with brass frog buttons and a mandarin collar line, tan leather, a tool belt with brass spanners",
@@ -1031,6 +1423,22 @@
      "aura": "small crackling blue sparks and storm steam wreathe her brass gauntlet"
     },
     "cyberpunk": {
+     "person": {
+      "face_shape": "soft_square",
+      "eyes": "monolid",
+      "brows": "lifted",
+      "nose": "upturned",
+      "lips": "soft_medium",
+      "body": "busty_slender",
+      "eye_color": "azure-ringed silver",
+      "lip": "glossy cool rose",
+      "skin": "cool porcelain skin",
+      "build": "a tall, still carriage",
+      "hair": {
+       "main": "midnight-blue",
+       "accent": "electric azure"
+      }
+     },
      "role": "a dragon-crest bodyguard of a neon megacity's night market",
      "held": "one hand lifted open at her side, the pearl drone hovering just above her palm",
      "costume": "azure satin and black technical fabric with a high mandarin collar line, qipao-like side seams, small glowing azure strips",
@@ -1057,6 +1465,22 @@
      "aura": "azure holo-clouds and a dragon-shaped light trail circle her pearl drone"
     },
     "mecha": {
+     "person": {
+      "face_shape": "soft_square",
+      "eyes": "monolid",
+      "brows": "feathered",
+      "nose": "snub",
+      "lips": "heart",
+      "body": "wasp_waist",
+      "eye_color": "pale blue-grey",
+      "lip": "pale rose",
+      "skin": "smooth porcelain-fair skin",
+      "build": "a tall, upright carriage and straight shoulders",
+      "hair": {
+       "main": "blue-black",
+       "accent": "white-silver"
+      }
+     },
      "role": "an azure dragon-type armoured pilot-frame",
      "held": "her beam spear held upright in one hand beside her, its lower blade just above the floor",
      "costume": "azure and white enamelled plates layered like scales, silver trim, small jade-green sensor lights",
@@ -1083,6 +1507,22 @@
      "aura": "a pale azure energy spiral streams from the pearl reactor of her spear"
     },
     "solarpunk": {
+     "person": {
+      "face_shape": "oval",
+      "eyes": "monolid",
+      "brows": "feathered",
+      "nose": "petite_straight",
+      "lips": "small_bow",
+      "body": "hourglass",
+      "eye_color": "soft grey-green",
+      "lip": "soft pink",
+      "skin": "fair skin with a light warm glow",
+      "build": "a tall, relaxed carriage",
+      "hair": {
+       "main": "dark teal-black",
+       "accent": "jade-green"
+      }
+     },
      "role": "a rain-and-forest engineer of a bright near-future solarpunk city",
      "held": "her rain staff held upright in one hand beside her",
      "costume": "azure technical knit and pale photovoltaic fabric, a mandarin-collar line, a structured waist cincher of mycelium leather, a slim bio-resin wrist band with a soft green status light",
@@ -1130,25 +1570,31 @@
     "https://en.wikipedia.org/wiki/Bennu"
    ],
    "intro": "phoenix, the sacred firebird of Heliopolis that is reborn from its own ashes",
-   "eye_color": "bright garnet-red",
-   "lip": "soft warm pink",
-   "skin": "warm deep-brown skin",
-   "mark": "thick dark lashes",
    "look": {
-    "face_shape": "heart",
-    "eyes": "cat",
-    "brows": "lifted",
-    "nose": "pointed",
-    "lips": "soft_full",
-    "body": "hourglass",
     "age": "late_20s"
    },
-   "build": "relaxed, open shoulders",
-   "hair": "thick crimson-red hair in loose, airy curls, deepening to near-black at the roots",
+   "hair_feature": "thick {main} hair in loose, airy curls, deepening to {accent} at the roots",
    "personality": "radiant, bold and warm-hearted — she has burned and risen many times and fears nothing.",
    "expression": "a bright, confident open smile",
    "worlds": {
     "lore": {
+     "person": {
+      "face_shape": "heart",
+      "eyes": "cat",
+      "brows": "lifted",
+      "nose": "pointed",
+      "lips": "soft_full",
+      "body": "hourglass",
+      "eye_color": "bright garnet-red",
+      "lip": "soft warm pink",
+      "skin": "warm deep-brown skin",
+      "mark": "thick dark lashes",
+      "build": "relaxed, open shoulders",
+      "hair": {
+       "main": "crimson-red",
+       "accent": "near-black"
+      }
+     },
      "role": "as the sacred firebird of the sun temple of Heliopolis",
      "held": "one hand lifted at her side, holding a single glowing flame feather between her fingers",
      "costume": "an ancient Egyptian temple dress — a fitted sheath of fine pleated white linen on two narrow straps, a wide beaded broad collar of gold, carnelian and lapis over her shoulders, a gold girdle with a long red sash hanging at the front, gold armlets and wrist cuffs, gold sandals; linen, gold, carnelian, lapis and faience.",
@@ -1185,6 +1631,23 @@
      "aura": "small embers and sparks of living flame drift up from her wingtips"
     },
     "fantasy": {
+     "person": {
+      "face_shape": "long",
+      "eyes": "double_lid",
+      "brows": "lifted",
+      "nose": "pointed",
+      "lips": "soft_full",
+      "body": "willowy",
+      "eye_color": "warm garnet-gold",
+      "lip": "soft warm coral",
+      "skin": "warm deep-brown skin with a golden glow",
+      "mark": "thick dark lashes",
+      "build": "open, proud shoulders",
+      "hair": {
+       "main": "flame-orange",
+       "accent": "deep crimson"
+      }
+     },
      "role": "a flame-winged battle-priestess of a high-fantasy realm",
      "held": "her flame-feather war-fan held open and lowered at her side in one hand",
      "costume": "crimson enamel and burnished gold with sunburst filigree, folded-wing shapes on the shoulder pieces, feather-shaped plates and scarlet-and-orange silk like tail plumes",
@@ -1211,6 +1674,23 @@
      "aura": "a halo of warm sparks and drifting flame-feathers rises around her fan"
     },
     "steampunk": {
+     "person": {
+      "face_shape": "heart",
+      "eyes": "upturned",
+      "brows": "straight_thin",
+      "nose": "pointed",
+      "lips": "soft_full",
+      "body": "busty_slender",
+      "eye_color": "warm copper-brown",
+      "lip": "natural warm pink",
+      "skin": "warm deep-brown skin with a light sheen",
+      "mark": "thick dark lashes and a few faint freckles",
+      "build": "relaxed, open shoulders",
+      "hair": {
+       "main": "auburn-red",
+       "accent": "dark brown"
+      }
+     },
      "role": "an aviatrix of a steam-powered age",
      "held": "her flame-feather carbine held low in one hand, pointed at the ground",
      "costume": "brown leather with a fleece trim, a crimson laced panel, buckled straps, a holster belt and leather gloves",
@@ -1237,6 +1717,23 @@
      "aura": "warm exhaust shimmer and orange sparks trail from her glider vanes"
     },
     "cyberpunk": {
+     "person": {
+      "face_shape": "heart",
+      "eyes": "cat",
+      "brows": "soft_arch",
+      "nose": "petite_straight",
+      "lips": "soft_full",
+      "body": "long_legged",
+      "eye_color": "hot magenta-red",
+      "lip": "glossy coral",
+      "skin": "deep-brown skin with a cool sheen",
+      "mark": "thick lashes",
+      "build": "loose, open shoulders",
+      "hair": {
+       "main": "crimson-to-magenta",
+       "accent": "black"
+      }
+     },
      "role": "a firebird street racer of a neon megacity",
      "held": "her flame-feather blade held point-down in one hand at her side",
      "costume": "glossy black-and-red synthetic with flame-orange panels and reflective stripes, chrome buckles, red high-top footwear",
@@ -1263,6 +1760,23 @@
      "aura": "plasma embers and flame-shaped light trails streak around her blade"
     },
     "mecha": {
+     "person": {
+      "face_shape": "heart",
+      "eyes": "cat",
+      "brows": "lifted",
+      "nose": "slim",
+      "lips": "thin_bow",
+      "body": "petite_curvy",
+      "eye_color": "bright red-orange",
+      "lip": "soft warm pink",
+      "skin": "smooth deep-brown skin",
+      "mark": "thick dark lashes",
+      "build": "squared, open shoulders",
+      "hair": {
+       "main": "deep scarlet",
+       "accent": "near-black"
+      }
+     },
      "role": "a firebird-class armoured pilot-frame",
      "held": "her feather bow held lowered in one hand at her side, no arrow drawn",
      "costume": "crimson and gold enamelled plates with feather-edged flares at the shoulders, white trim, small orange sensor lights",
@@ -1289,6 +1803,23 @@
      "aura": "heat shimmer and small orange flare particles stream from her bow limbs"
     },
     "solarpunk": {
+     "person": {
+      "face_shape": "petite",
+      "eyes": "cat",
+      "brows": "lifted",
+      "nose": "pointed",
+      "lips": "soft_medium",
+      "body": "statuesque",
+      "eye_color": "warm amber-brown",
+      "lip": "soft terracotta-pink",
+      "skin": "warm deep-brown skin with a sunlit glow",
+      "mark": "thick dark lashes and light freckles on her cheekbones",
+      "build": "relaxed, open shoulders",
+      "hair": {
+       "main": "sunset-orange",
+       "accent": "deep auburn"
+      }
+     },
      "role": "a solar-energy engineer of a bright near-future solarpunk city",
      "held": "her feather staff held upright in one hand beside her",
      "costume": "flame-orange technical knit, white photovoltaic fabric with a fine solar-cell grid and terracotta mycelium leather, a slim bio-resin belt holding small seed pods",
@@ -1336,25 +1867,31 @@
     "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza"
    ],
    "intro": "sphinx, the riddling lion-guardian of ancient Egyptian legend",
-   "eye_color": "deep gold",
-   "lip": "soft rose-beige",
-   "skin": "warm bronze-brown skin",
-   "mark": "a fine dark line of kohl at the outer eye corners",
    "look": {
-    "face_shape": "round",
-    "eyes": "almond",
-    "brows": "high_arch",
-    "nose": "petite_straight",
-    "lips": "thin_bow",
-    "body": "petite_curvy",
     "age": "mid_20s"
    },
-   "build": "a long neck and poised, level shoulders",
-   "hair": "heavy, glossy black hair with a faint lapis-blue sheen",
+   "hair_feature": "heavy, glossy {main} hair with a faint {accent} sheen",
    "personality": "patient, regal and quietly amused — she already knows the answer.",
    "expression": "a knowing, closed-lip smile with one brow faintly raised",
    "worlds": {
     "lore": {
+     "person": {
+      "face_shape": "round",
+      "eyes": "almond",
+      "brows": "high_arch",
+      "nose": "petite_straight",
+      "lips": "thin_bow",
+      "body": "petite_curvy",
+      "eye_color": "deep gold",
+      "lip": "soft rose-beige",
+      "skin": "warm bronze-brown skin",
+      "mark": "a fine dark line of kohl at the outer eye corners",
+      "build": "a long neck and poised, level shoulders",
+      "hair": {
+       "main": "black",
+       "accent": "lapis-blue"
+      }
+     },
      "role": "as she appears guarding the desert temples of ancient Egypt",
      "held": "a small sandstone riddle tablet held against her hip in one hand, carved only with abstract spirals and stars, no letters or hieroglyphs",
      "costume": "ancient Egyptian royal dress — a broad wesekh collar of gold, carnelian and lapis beads, a fitted band top of finely pleated white linen edged in gold, a long pleated linen wrap skirt hung from a low gold girdle with a front panel of beaded blue faience, gold cuffs on her upper arms, beaded anklets, gilded leather sandals; linen, gold, faience, carnelian and lapis lazuli.",
@@ -1391,6 +1928,23 @@
      "aura": "fine golden sand swirls slowly around her feet like a breath of the desert"
     },
     "fantasy": {
+     "person": {
+      "face_shape": "v_line",
+      "eyes": "cat",
+      "brows": "high_arch",
+      "nose": "petite_straight",
+      "lips": "thin_bow",
+      "body": "hourglass",
+      "eye_color": "deep amber-gold",
+      "lip": "soft rose",
+      "skin": "warm bronze-brown skin with a golden sheen",
+      "mark": "a fine dark line of kohl at the outer eye corners",
+      "build": "a long neck and poised shoulders",
+      "hair": {
+       "main": "black",
+       "accent": "gold"
+      }
+     },
      "role": "a riddle-keeper sorceress of a high-fantasy realm",
      "held": "her glyph-shield raised on her forearm at her side, its carved face turned toward the viewer",
      "costume": "burnished gold and lapis enamel, mane-like fluting on the shoulder pieces, bleached white cloth, bracers set with glowing carnelian rune-stones",
@@ -1418,6 +1972,23 @@
      "aura": "floating glyph-shapes of gold light circle her tablet, abstract and unreadable"
     },
     "steampunk": {
+     "person": {
+      "face_shape": "round",
+      "eyes": "droopy",
+      "brows": "straight_thick",
+      "nose": "petite_straight",
+      "lips": "thin_bow",
+      "body": "statuesque",
+      "eye_color": "warm hazel-brown",
+      "lip": "natural rose-beige",
+      "skin": "warm bronze-brown skin, lightly sun-touched",
+      "mark": "a faint line of kohl at the outer eye corners",
+      "build": "a long neck and level, capable shoulders",
+      "hair": {
+       "main": "dark brown",
+       "accent": "copper"
+      }
+     },
      "role": "a cipher-engineer of a steam-age desert expedition",
      "held": "her glyph projector held low in one hand, its lens throwing rings of warm light onto the sand beside her",
      "costume": "khaki canvas and tan leather with brass buttons, a wide tool belt with brass cipher wheels and gauges, fingerless gloves",
@@ -1444,6 +2015,23 @@
      "aura": "warm lantern light and drifting sand motes glow around her projector"
     },
     "cyberpunk": {
+     "person": {
+      "face_shape": "round",
+      "eyes": "almond",
+      "brows": "straight_thin",
+      "nose": "slim",
+      "lips": "thin_bow",
+      "body": "soft_plush",
+      "eye_color": "dark-ringed bright gold",
+      "lip": "glossy rose-beige",
+      "skin": "cool-toned bronze-brown skin",
+      "mark": "a sharp line of kohl at the outer eye corners",
+      "build": "a long neck and still, level shoulders",
+      "hair": {
+       "main": "blue-black",
+       "accent": "lapis-blue"
+      }
+     },
      "role": "a cipher-broker of a neon megacity",
      "held": "her data-slate held up in one hand at her side, its glowing face toward the viewer",
      "costume": "glossy black technical fabric with a gold zip and thin glowing gold strips, a slim harness, high-heeled tech footwear",
@@ -1471,6 +2059,22 @@
      "aura": "amber holo-glyphs and scrolling light patterns orbit her slate, abstract and unreadable"
     },
     "mecha": {
+     "person": {
+      "face_shape": "round",
+      "eyes": "almond",
+      "brows": "high_arch",
+      "nose": "upturned",
+      "lips": "wide_smile",
+      "body": "voluptuous",
+      "eye_color": "pale gold",
+      "lip": "soft rose",
+      "skin": "smooth bronze-brown skin",
+      "build": "a long neck and straight, level shoulders",
+      "hair": {
+       "main": "black",
+       "accent": "amber"
+      }
+     },
      "role": "a sphinx-pattern guardian pilot-frame",
      "held": "her glyph-shield braced on her forearm at her side, its face turned toward the viewer",
      "costume": "sand-white and gold enamelled plates with mane-like fins at the shoulders, lapis-blue accents, clawed toe-caps, small amber sensor lights",
@@ -1497,6 +2101,23 @@
      "aura": "a faint amber shield-field hums in hexagons in front of her glyph-shield"
     },
     "solarpunk": {
+     "person": {
+      "face_shape": "heart",
+      "eyes": "almond",
+      "brows": "high_arch",
+      "nose": "petite_straight",
+      "lips": "cat_mouth",
+      "body": "willowy",
+      "eye_color": "warm honey-brown",
+      "lip": "soft terracotta-rose",
+      "skin": "warm bronze-brown skin with a sunlit glow",
+      "mark": "a soft line of kohl at the outer eye corners",
+      "build": "a long neck and relaxed shoulders",
+      "hair": {
+       "main": "deep brown-black",
+       "accent": "warm copper"
+      }
+     },
      "role": "a solar-archive engineer of a bright near-future desert city",
      "held": "her projector tablet held up on one forearm, its glass face toward the viewer",
      "costume": "sand-white photovoltaic fabric with a fine grid of solar cells, terracotta mycelium leather, a slim belt of honey-tinted bio-resin panels holding living succulents, a thin gold earpiece",
@@ -1544,24 +2165,30 @@
     "https://en.wikipedia.org/wiki/Tengu"
    ],
    "intro": "tengu, the crow-winged mountain spirit of Japanese folklore",
-   "eye_color": "cool storm-grey",
-   "lip": "light rose",
-   "skin": "pale porcelain skin",
    "look": {
-    "face_shape": "petite",
-    "eyes": "doe",
-    "brows": "straight_thick",
-    "nose": "upturned",
-    "lips": "soft_medium",
-    "body": "tall_curvy",
     "age": "early_20s"
    },
-   "build": "squared shoulders",
-   "hair": "jet-black hair with sharp, feather-like layered ends and a hidden underlayer of deep crimson",
+   "hair_feature": "{main} hair with sharp, feather-like layered ends and a hidden underlayer of {accent}",
    "personality": "stern, proud and quick-tempered — she is deciding whether you are worth teaching.",
    "expression": "a cool, appraising look with one corner of her mouth lifted",
    "worlds": {
     "lore": {
+     "person": {
+      "face_shape": "petite",
+      "eyes": "doe",
+      "brows": "straight_thick",
+      "nose": "upturned",
+      "lips": "soft_medium",
+      "body": "tall_curvy",
+      "eye_color": "cool storm-grey",
+      "lip": "light rose",
+      "skin": "pale porcelain skin",
+      "build": "squared shoulders",
+      "hair": {
+       "main": "jet-black",
+       "accent": "deep crimson"
+      }
+     },
      "role": "as she appears in the old tales of the sacred mountains of Japan",
      "held": "her hauchiwa fan of glossy black feathers on a red-lacquered handle held open at shoulder height, the other hand at the knot of her sash",
      "costume": "a yamabushi-inspired mountain ascetic's dress of the Edo period — a short white hemp jacket with wide sleeves tied back by red cords, a yuigesa sash with six white-and-red pompoms, a short pleated indigo hakama above the knee, white leg wraps and straw sandals, a small black lacquered tokin cap on her brow, a small red mask hanging at her hip; hemp, silk, lacquer and straw.",
@@ -1598,6 +2225,22 @@
      "aura": "mountain wind lifts loose black feathers and mist in a spiral around her"
     },
     "fantasy": {
+     "person": {
+      "face_shape": "heart",
+      "eyes": "monolid",
+      "brows": "straight_thick",
+      "nose": "upturned",
+      "lips": "soft_medium",
+      "body": "pear",
+      "eye_color": "silver storm-grey",
+      "lip": "soft rose",
+      "skin": "pale porcelain skin with a cool glow",
+      "build": "poised, ready shoulders",
+      "hair": {
+       "main": "jet-black",
+       "accent": "gold"
+      }
+     },
      "role": "a storm-blade warden of a high-fantasy realm",
      "held": "her war-fan held open in one hand at her side, its bladed edge turned toward the viewer",
      "costume": "black lacquer and crimson with gold cloud filigree, feather-layered shapes on the shoulder pieces, long tasselled crimson cords, glowing sky-blue wind gems at her wrists",
@@ -1624,6 +2267,22 @@
      "aura": "crackling silver-white wind streaks and storm sparks whirl around her war-fan"
     },
     "steampunk": {
+     "person": {
+      "face_shape": "petite",
+      "eyes": "round_large",
+      "brows": "high_arch",
+      "nose": "upturned",
+      "lips": "soft_medium",
+      "body": "hourglass",
+      "eye_color": "slate-grey",
+      "lip": "natural rose",
+      "skin": "pale skin with wind-flushed cheeks",
+      "build": "squared, sturdy shoulders",
+      "hair": {
+       "main": "dark brown-black",
+       "accent": "oxblood red"
+      }
+     },
      "role": "a sky-courier of a steam-powered age",
      "held": "her brass war-fan held open in one hand at her side",
      "costume": "black and oxblood leather with brass buckles and a shearling trim, a wide belt with a brass compass and messenger tubes, leather gauntlets",
@@ -1651,6 +2310,22 @@
      "aura": "gusts of steam and loose black feathers swirl in the wind of her fan"
     },
     "cyberpunk": {
+     "person": {
+      "face_shape": "petite",
+      "eyes": "doe",
+      "brows": "faint",
+      "nose": "pointed",
+      "lips": "soft_medium",
+      "body": "statuesque",
+      "eye_color": "red-ringed cold grey",
+      "lip": "glossy light rose",
+      "skin": "cool, pale porcelain skin",
+      "build": "level, poised shoulders",
+      "hair": {
+       "main": "jet-black",
+       "accent": "neon red"
+      }
+     },
      "role": "a rooftop courier of a neon megacity",
      "held": "the handle of her drone fan held up in one hand, the feather drones spread open beside her shoulder",
      "costume": "matte black technical fabric with a glossy crimson cross-strap, small glowing red strips, thigh pouches, split-toe tech boots",
@@ -1672,11 +2347,27 @@
       "bangs": "wispy"
      },
      "makeup": "graphic crimson liner wings, a glossy rose lip, tiny white light dots at her temples",
-     "hair_care": "the hidden crimson underlayer flashing at the sides",
+     "hair_care": "the hidden neon-red underlayer flashing at the sides",
      "skin_mark": "thin glowing red feather-circuit lines across her shoulders",
      "aura": "red light streaks and spinning wind-blades of light trail her drone array"
     },
     "mecha": {
+     "person": {
+      "face_shape": "petite",
+      "eyes": "doe",
+      "brows": "straight_thick",
+      "nose": "slim",
+      "lips": "small_bow",
+      "body": "busty_slender",
+      "eye_color": "pale steel-grey",
+      "lip": "pale rose",
+      "skin": "smooth pale skin",
+      "build": "squared, braced shoulders",
+      "hair": {
+       "main": "black",
+       "accent": "steel-blue"
+      }
+     },
      "role": "a high-mobility aerial pilot-frame",
      "held": "her bladed war-fan held open in one hand at her side, its blades fanned toward the viewer",
      "costume": "gloss black and crimson enamelled plates layered like overlapping feathers, gunmetal joints, split-toe soles, small white sensor lights",
@@ -1704,6 +2395,22 @@
      "aura": "sharp white wind-shear contrails stream from her thrusters and blades"
     },
     "solarpunk": {
+     "person": {
+      "face_shape": "round",
+      "eyes": "doe",
+      "brows": "straight_thick",
+      "nose": "upturned",
+      "lips": "wide_smile",
+      "body": "petite_curvy",
+      "eye_color": "soft grey-green",
+      "lip": "light rose",
+      "skin": "fair skin with a light sun-kissed warmth",
+      "build": "squared, relaxed shoulders",
+      "hair": {
+       "main": "charcoal-black",
+       "accent": "moss green"
+      }
+     },
      "role": "a wind engineer of a bright near-future solarpunk mountain city",
      "held": "her solar-glass fan held open in one hand at shoulder height",
      "costume": "crisp white technical knit and smooth charcoal mycelium leather, a slim crimson belt, fingerless gloves with a soft green status light, a thin silver earpiece",
@@ -1752,24 +2459,30 @@
     "https://en.wikipedia.org/wiki/Wendigo"
    ],
    "intro": "wendigo, the winter spirit of hunger from Algonquian tradition",
-   "eye_color": "pale ice-blue",
-   "lip": "pale cool pink",
-   "skin": "fair, cool-toned skin",
    "look": {
-    "face_shape": "v_line",
-    "eyes": "upturned",
-    "brows": "soft_arch",
-    "nose": "button",
-    "lips": "soft_full",
-    "body": "willowy",
     "age": "mid_20s"
    },
-   "build": "long, lean limbs and a tall, still bearing",
-   "hair": "straight ash-brown hair fading to frost-white at the ends",
+   "hair_feature": "straight {main} hair fading to {accent} at the ends",
    "personality": "quiet, patient and unsettling — she watches the way the winter forest watches.",
    "expression": "a faint, still smile that does not reach her eyes",
    "worlds": {
     "lore": {
+     "person": {
+      "face_shape": "v_line",
+      "eyes": "upturned",
+      "brows": "soft_arch",
+      "nose": "button",
+      "lips": "soft_full",
+      "body": "willowy",
+      "eye_color": "pale ice-blue",
+      "lip": "pale cool pink",
+      "skin": "fair, cool-toned skin",
+      "build": "long, lean limbs and a tall, still bearing",
+      "hair": {
+       "main": "ash-brown",
+       "accent": "frost-white"
+      }
+     },
      "role": "as she appears in the winter tales of the northern woods",
      "held": "a long spear of pale, polished bone held upright in one hand, its butt planted in the snow",
      "costume": "a frontier-era northern winter outfit — a short fitted coat of smoked hide with a deep collar of grey wolf fur, worn open, a fitted bodice of charcoal wool, a wide leather belt, a short layered skirt of heavy wool and hide, grey fur leg wraps, tall laced hide winter boots, a pair of wooden snowshoes strapped to her back; hide, fur and wool.",
@@ -1806,6 +2519,22 @@
      "aura": "a cold mist of drifting snowflakes and frost crystals circles her"
     },
     "fantasy": {
+     "person": {
+      "face_shape": "diamond",
+      "eyes": "doe",
+      "brows": "soft_arch",
+      "nose": "button",
+      "lips": "soft_full",
+      "body": "wasp_waist",
+      "eye_color": "pale silver-blue",
+      "lip": "cool pink",
+      "skin": "fair, cool skin with a moonlit glow",
+      "build": "long limbs and a tall, still bearing",
+      "hair": {
+       "main": "silver-ash",
+       "accent": "white"
+      }
+     },
      "role": "a frost-huntress of a high-fantasy realm",
      "held": "her frost spear held upright in one hand beside her, its butt resting on the frozen ground",
      "costume": "frost-enamelled silver with ice-fern filigree, small icicle spikes along the shoulder edges, grey fur and white cloth, bracers set with glowing pale-blue rune-stones",
@@ -1834,6 +2563,22 @@
      "aura": "glittering ice crystals and pale aurora wisps curl around her spear"
     },
     "steampunk": {
+     "person": {
+      "face_shape": "v_line",
+      "eyes": "wide_set",
+      "brows": "straight_thin",
+      "nose": "button",
+      "lips": "soft_full",
+      "body": "soft_plush",
+      "eye_color": "grey-blue",
+      "lip": "natural rose",
+      "skin": "fair skin with cold-flushed cheeks",
+      "build": "long limbs and a steady, upright bearing",
+      "hair": {
+       "main": "ash-brown",
+       "accent": "pale blonde"
+      }
+     },
      "role": "a winter trapper-engineer of a steam-powered age",
      "held": "her harpoon spear held upright in one hand beside her, its butt planted in the snow",
      "costume": "slate-grey leather and waxed canvas with fur trim, a wide belt with brass thermometers and a small lantern, wool leg warmers below the knee",
@@ -1861,6 +2606,22 @@
      "aura": "her breath and the spear piston release plumes of white steam into the cold"
     },
     "cyberpunk": {
+     "person": {
+      "face_shape": "v_line",
+      "eyes": "upturned",
+      "brows": "feathered",
+      "nose": "petite_straight",
+      "lips": "soft_full",
+      "body": "voluptuous",
+      "eye_color": "icy violet-blue",
+      "lip": "glossy cool pink",
+      "skin": "cool, pale skin",
+      "build": "long, slender limbs and a still bearing",
+      "hair": {
+       "main": "white",
+       "accent": "violet"
+      }
+     },
      "role": "a cryo-tech hunter of a frozen neon megacity",
      "held": "her ceramic spear held at an angle in one hand, its glowing blade pointed down beside her",
      "costume": "quilted white technical fabric and pale grey synthetic, small glowing ice-blue strips, thigh straps, tall white tech boots",
@@ -1888,6 +2649,22 @@
      "aura": "swirls of glowing snow and violet frost glitches drift around her"
     },
     "mecha": {
+     "person": {
+      "face_shape": "v_line",
+      "eyes": "upturned",
+      "brows": "soft_arch",
+      "nose": "snub",
+      "lips": "wide_smile",
+      "body": "tall_curvy",
+      "eye_color": "pale ice-grey",
+      "lip": "pale pink",
+      "skin": "smooth, cool fair skin",
+      "build": "long limbs and a straight, still bearing",
+      "hair": {
+       "main": "light ash-grey",
+       "accent": "white"
+      }
+     },
      "role": "a cold-climate recon pilot-frame",
      "held": "her ceramic spear held upright in one hand beside her, its butt resting on the deck",
      "costume": "bone-white and frost-grey enamelled plates, long dark claw-tips on the gauntlets, snow cleats on the boots, small ice-blue sensor lights",
@@ -1915,6 +2692,22 @@
      "aura": "cold vapour and pale blue frost particles pour from her spear blade"
     },
     "solarpunk": {
+     "person": {
+      "face_shape": "round",
+      "eyes": "upturned",
+      "brows": "soft_arch",
+      "nose": "button",
+      "lips": "small_bow",
+      "body": "pear",
+      "eye_color": "pale blue-green",
+      "lip": "soft rosy pink",
+      "skin": "fair skin with rosy, cold-kissed cheeks",
+      "build": "long limbs and a calm, upright bearing",
+      "hair": {
+       "main": "light ash-brown",
+       "accent": "honey-blonde"
+      }
+     },
      "role": "a rewilding engineer of a bright near-future northern city",
      "held": "her solar-glass spear held upright in one hand beside her",
      "costume": "quilted white photovoltaic fabric and pale grey technical knit, smooth mycelium leather, a forearm brace with a soft green status light, a thin silver earpiece",
@@ -1963,25 +2756,30 @@
    ],
    "intro": "succubus, the dream-visiting demon of medieval European legend",
    "age_note": "2026-12-06 사용자 「신수쪽 구미호,서큐버스는 우선 19세 성인으로 바꿔주고, 나머지는 자동값에 맡길게」",
-   "eye_color": "deep violet",
-   "lip": "soft rose-pink",
-   "skin": "warm, creamy skin",
-   "mark": "heavy dark lashes",
    "look": {
-    "face_shape": "petite",
-    "eyes": "droopy",
-    "brows": "straight_thick",
-    "nose": "button",
-    "lips": "small_bow",
-    "body": "voluptuous",
     "age": "nineteen"
    },
-   "build": "soft, rounded shoulders and a languid ease",
-   "hair": "voluminous wine-red hair in soft waves",
+   "hair_feature": "voluminous {main} hair in soft waves",
    "personality": "warm, teasing and unhurried — she knows exactly what you dream about.",
    "expression": "a slow, knowing smile",
    "worlds": {
     "lore": {
+     "person": {
+      "face_shape": "petite",
+      "eyes": "droopy",
+      "brows": "straight_thick",
+      "nose": "button",
+      "lips": "small_bow",
+      "body": "voluptuous",
+      "eye_color": "deep violet",
+      "lip": "soft rose-pink",
+      "skin": "warm, creamy skin",
+      "mark": "heavy dark lashes",
+      "build": "soft, rounded shoulders and a languid ease",
+      "hair": {
+       "main": "wine-red"
+      }
+     },
      "role": "as she appears in the night tales of the medieval cathedral towns",
      "held": "a small dream hourglass of dark gold and glass held up loosely in one hand at shoulder height, faintly glowing violet sand falling inside it",
      "costume": "a gothic noble gown of the late Middle Ages — a fitted black velvet bodice laced with dark-gold cord, long hanging sleeves lined in deep crimson silk, a full skirt of black and crimson silk, a low girdle of dark-gold links set with garnets, soft velvet slippers; velvet, silk, dark gold and garnet.",
@@ -2018,6 +2816,22 @@
      "aura": "soft violet dream-mist and drifting rose petals curl around her"
     },
     "fantasy": {
+     "person": {
+      "face_shape": "heart",
+      "eyes": "fox",
+      "brows": "straight_thick",
+      "nose": "button",
+      "lips": "small_bow",
+      "body": "statuesque",
+      "eye_color": "violet-rose",
+      "lip": "soft rose",
+      "skin": "warm, creamy skin with a pearly glow",
+      "mark": "heavy dark lashes",
+      "build": "soft, rounded shoulders and a languid ease",
+      "hair": {
+       "main": "deep wine-red"
+      }
+     },
      "role": "a dreamwalker sorceress of a high-fantasy realm",
      "held": "her hourglass scythe held upright in one hand beside her, its butt resting on the floor",
      "costume": "black lacquer and plum enamel with dark-gold filigree in thorned rose patterns, wine-red velvet, gauntlets set with glowing violet dream-stones",
@@ -2045,6 +2859,22 @@
      "aura": "drifting violet dream-motes and sand from her hourglass circle her scythe"
     },
     "steampunk": {
+     "person": {
+      "face_shape": "petite",
+      "eyes": "cat",
+      "brows": "lifted",
+      "nose": "button",
+      "lips": "small_bow",
+      "body": "willowy",
+      "eye_color": "soft plum-brown",
+      "lip": "natural rose",
+      "skin": "warm, creamy skin with flushed cheeks",
+      "mark": "heavy dark lashes and a small beauty mark above her lip",
+      "build": "soft shoulders and a languid ease",
+      "hair": {
+       "main": "dark auburn"
+      }
+     },
      "role": "a dream-clock artificer of a steam-powered age",
      "held": "her hourglass pistol held low in one hand, pointed at the ground",
      "costume": "black satin and wine-red leather with brass buttons, a belt of tiny tools and a chain of brass pocket watches, long fingerless gloves",
@@ -2072,6 +2902,22 @@
      "aura": "faint violet steam and glowing sand particles curl from her pistol"
     },
     "cyberpunk": {
+     "person": {
+      "face_shape": "petite",
+      "eyes": "droopy",
+      "brows": "high_arch",
+      "nose": "slim",
+      "lips": "small_bow",
+      "body": "petite_curvy",
+      "eye_color": "electric violet",
+      "lip": "glossy pink",
+      "skin": "cool, creamy skin",
+      "mark": "heavy lashes",
+      "build": "soft, sloping shoulders and a lazy ease",
+      "hair": {
+       "main": "black-cherry"
+      }
+     },
      "role": "a dream-hacker of a neon megacity",
      "held": "her hourglass gun held loosely in one hand at her side, pointed at the ground",
      "costume": "glossy black vinyl and wine-red technical fabric with buckled straps, small violet glowing strips, heeled tech boots",
@@ -2098,6 +2944,22 @@
      "aura": "violet holo-butterflies and dream-glitches flutter around her"
     },
     "mecha": {
+     "person": {
+      "face_shape": "petite",
+      "eyes": "droopy",
+      "brows": "straight_thick",
+      "nose": "petite_straight",
+      "lips": "cat_mouth",
+      "body": "soft_plush",
+      "eye_color": "pale violet",
+      "lip": "soft rose-pink",
+      "skin": "smooth, creamy skin",
+      "mark": "dark lashes",
+      "build": "soft but level shoulders",
+      "hair": {
+       "main": "deep burgundy"
+      }
+     },
      "role": "a night-raid pilot-frame",
      "held": "her hourglass scythe held upright in one hand beside her, its butt resting on the deck",
      "costume": "gloss black and deep wine-red enamelled plates with dark-gold trim, a sweetheart-shaped chest edge, small violet sensor lights",
@@ -2125,6 +2987,22 @@
      "aura": "a slow violet glow of sand-like particles streams from her scythe reactor"
     },
     "solarpunk": {
+     "person": {
+      "face_shape": "diamond",
+      "eyes": "droopy",
+      "brows": "straight_thick",
+      "nose": "button",
+      "lips": "soft_full",
+      "body": "long_legged",
+      "eye_color": "soft lilac-grey",
+      "lip": "soft mauve-pink",
+      "skin": "warm, creamy skin with a light sun-kissed glow",
+      "mark": "heavy dark lashes",
+      "build": "soft, relaxed shoulders and an easy grace",
+      "hair": {
+       "main": "rose-wine"
+      }
+     },
      "role": "a dream researcher of a bright near-future solarpunk city",
      "held": "her hourglass staff held upright in one hand beside her",
      "costume": "wine-red photovoltaic fabric with a fine solar-cell grid and light plum technical fabric, a slim belt of bio-resin panels holding tiny night-blooming flowers, a thin gold earpiece",

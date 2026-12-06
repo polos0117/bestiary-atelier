@@ -19,7 +19,13 @@ const bad = [
   ['어린 말', t => { t.creatures[0].worlds.lore.costume += ' like a schoolgirl'; }, /금지 낱말/],
   ['나이 글 칸(옛 꼴)', t => { t.creatures[0].age = 'late twenties'; }, /look\.age 열쇠 하나/],
   ['없는 나이 열쇠', t => { t.creatures[0].look.age = 'teen'; }, /look\.age 는/],
-  ['닮은 얼굴', t => { t.creatures[1].look = { ...t.creatures[0].look }; }, /얼굴이 .+ 와 너무 닮았다/],
+  ['닮은 얼굴', t => { t.creatures[1].worlds.mecha.person = { ...t.creatures[0].worlds.mecha.person, hair: { main: 'teal' } }; }, /mecha 얼굴이 .+ 와 너무 닮았다/],
+  ['전승과 똑같은 세계', t => { const W = t.creatures[0].worlds; W.fantasy.person = { ...W.lore.person, hair: { main: 'teal', accent: 'gold' } }; }, /fantasy\.person 얼굴 · 몸이 전승과 똑같다/],
+  ['같은 머리색', t => { const W = t.creatures; W[1].worlds.steampunk.person.hair = { ...W[0].worlds.steampunk.person.hair }; }, /steampunk 머리색이 .+ 와 같다/],
+  ['옛 꼴 공통 칸', t => { t.creatures[0].eye_color = 'amber'; }, /세계마다 다르다/],
+  ['그 사람 빈 칸', t => { delete t.creatures[0].worlds.solarpunk.person.skin; }, /solarpunk\.person\.skin 비었다/],
+  ['안쪽 색 빈 칸', t => { delete t.creatures[0].worlds.mecha.person.hair.accent; }, /hair\.accent 비었다/],
+  ['서쪽 홑꺼풀', t => { const c = t.creatures.find(c => c.region !== 'east'); c.worlds.lore.person.eyes = 'monolid'; }, /monolid 는 동쪽/],
   ['없는 실루엣', t => { t.creatures[0].worlds.mecha.look.sil = 'robe'; }, /mecha\.look\.sil 이 낱말 표에 없다/],
   ['1안 2안 같은 실루엣', t => { const W = t.creatures[0].worlds.fantasy; W.alt.sil = W.look.sil; }, /1안 · 2안 실루엣이 같다/],
   ['다섯 세계 노출 칸', t => { t.creatures[0].worlds.cyberpunk.exposure = 'x'; }, /실루엣이 정한다/],
@@ -27,9 +33,9 @@ const bad = [
   ['열쇠 겹침', t => { t.creatures[1].key = t.creatures[0].key; }, /열쇠가 겹친다/],
   ['세계 열쇠', t => { t.worlds.modern = t.worlds.mecha; }, /세계 열쇠는 정확히/],
   ['근거 주소', t => { t.creatures[0].src = ['ko.wikipedia.org/x']; }, /src 는 https/],
-  ['실사 얼굴 말', t => { t.creatures[0].mark = 'an angular jaw'; }, /실사로 끄는 말: angular/],
-  ['진한 입술', t => { t.creatures[1].lip = 'deep plum'; }, /입술 색이 진하다/],
-  ['없는 몸', t => { t.creatures[0].look.body = 'muscular'; }, /look\.body 가 낱말 표에 없다/],
+  ['실사 얼굴 말', t => { t.creatures[0].worlds.fantasy.person.mark = 'an angular jaw'; }, /실사로 끄는 말: angular/],
+  ['진한 입술', t => { t.creatures[1].worlds.cyberpunk.person.lip = 'deep plum'; }, /입술 색이 진하다/],
+  ['없는 몸', t => { t.creatures[0].worlds.lore.person.body = 'muscular'; }, /person\.body 가 낱말 표에 없다/],
   ['모르는 칸', t => { t.creatures[0].worlds.cyberpunk.wings = 'x'; }, /모르는 칸/]
 ];
 for (const [name, edit, re] of bad) {

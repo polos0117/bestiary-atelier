@@ -4,8 +4,10 @@
     python3 -I -X utf8 tools/look-spread.py --check   쓰지 않고 몇 번씩 쓰였는지만 본다
 
 낱말은 lib/look-bestiary.js 한 곳. 나누는 법:
-- 얼굴 다섯 칸(face_shape · eyes · brows · nose · lips) · 몸(body)은 신수마다 하나 — 지금까지 가장 적게 쓰인 값, 같으면 열쇠 해시.
-  전설 · 설계가 정한 값은 PINS 에서 먼저 박는다. 한 신수의 얼굴 · 몸은 여섯 세계 모두 같다(AGENTS 규칙 1).
+- 얼굴 다섯 칸(face_shape · eyes · brows · nose · lips) · 몸(body)은 세계마다(worlds.<세계>.person — 2026-12-06 사용자 「나이랑 머리특징,
+  성격, 기본표정, 얼굴계통, 얼굴금지 값만 남기고, 나머지 설계는 세계별로 조금씩 다르게」). 전승이 바탕(전설 · 설계가 정한 값은 PINS),
+  다른 다섯 세계는 전승에서 얼굴 두 칸만 바꾼다(세계 차례로 돌려 다섯 칸이 두 번씩) — 그 신수가 덜 쓴 값 · 그 세계에서 덜 쓴 값, 같은 세계의
+  다른 신수와 얼굴 다섯 칸 가운데 셋 이상 같지 않게. 몸은 세계마다 그 신수가 아직 안 쓴 갈래 · 그 세계에서 덜 쓴 것.
 - 실루엣은 세계마다 1안(worlds.<세계>.look.sil) · 2안(worlds.<세계>.alt.sil) — 그 세계에서 가장 적게 쓰인 것 가운데
   신수 결(설계표 mood)과 태그가 많이 겹치는 것, 같은 신수의 1안 · 2안은 다르게. 전승 1안은 이미 쓴 옷에 맞춰 LORE_V1 로 박는다.
 - 머리 모양 · 앞머리도 세계마다 1안 · 2안 — 그 세계에서 적게, 그 신수가 다른 세계에서 덜 쓴 것. 긴 머리만 되는 신수는 LONG, 전승엔 요즘 머리(lore: false)를 안 준다.
@@ -50,20 +52,45 @@ def pick(cands, key, *scores):
 def spread(D, V):
     cs = D['creatures']
     order = sorted(cs, key=lambda c: h(c['key']))
-    # 얼굴 · 몸
-    for f in V['FACE_FIELDS'] + ['body']:
+    # 얼굴 · 몸 — 전승(바탕)은 PINS → 덜 쓴 값, 다른 세계는 전승에서 두 칸만(person)
+    F = V['FACE_FIELDS']
+    lore = lambda c: c['worlds']['lore'].setdefault('person', {})
+    for f in F + ['body']:
         vals = list(V['BODY'] if f == 'body' else V['FACE'][f])
-        used = collections.Counter(c.get('look', {}).get(f) for c in cs)
+        used = collections.Counter(lore(c).get(f) for c in cs)
         for c in cs:
             p = PINS.get(c['key'], {}).get(f)
-            if p and not c.setdefault('look', {}).get(f):
-                c['look'][f] = p
+            if p and not lore(c).get(f):
+                lore(c)[f] = p
                 used[p] += 1
         for c in order:
-            L = c.setdefault('look', {})
-            if not L.get(f):
-                L[f] = pick(vals, c['key'] + f, lambda v: used[v])
-                used[L[f]] += 1
+            if not lore(c).get(f):
+                lore(c)[f] = pick(vals, c['key'] + f, lambda v: used[v])
+                used[lore(c)[f]] += 1
+    others = [w for w in D['world_order'] if w != 'lore']
+    for i, w in enumerate(others):
+        change = {F[i % len(F)], F[(i + 1) % len(F)]}
+        wused = {f: collections.Counter(c['worlds'][w].get('person', {}).get(f) for c in cs) for f in F + ['body']}
+        for c in order:
+            base, per = lore(c), c['worlds'][w].setdefault('person', {})
+            mine = {f: collections.Counter(c['worlds'][x].get('person', {}).get(f) for x in D['world_order']) for f in F + ['body']}
+            for f in F:
+                if per.get(f):
+                    continue
+                if f not in change:
+                    per[f] = base[f]
+                    continue
+                def clash(v, f=f):
+                    trial = dict((g, per.get(g) or base[g]) for g in F)
+                    trial[f] = v
+                    return max([sum(trial[g] == (o['worlds'][w].get('person') or {}).get(g) for g in F) for o in cs if o is not c] + [0]) > 2
+                cand = [v for v in V['FACE'][f] if v != base[f] and not (v == 'monolid' and c.get('region') != 'east')]   # 홑꺼풀은 동아시아 신수만(얼굴 계통 people)
+                per[f] = pick(cand, c['key'] + w + f, clash, lambda v: mine[f][v], lambda v: wused[f][v])
+                wused[f][per[f]] += 1
+            if not per.get('body'):
+                cand = [v for v in V['BODY'] if v != base['body']]
+                per['body'] = pick(cand, c['key'] + w + 'body', lambda v: mine['body'][v], lambda v: wused['body'][v])
+                wused['body'][per['body']] += 1
     # 세계 — 실루엣 · 머리 · 앞머리, 1안(look) 다음 2안(alt)
     hair_by_c = {c['key']: collections.Counter() for c in cs}
     bang_by_c = {c['key']: collections.Counter() for c in cs}
@@ -117,7 +144,7 @@ def report(D, V):
     cs = D['creatures']
     out = []
     for f in V['FACE_FIELDS'] + ['body']:
-        n = collections.Counter(c['look'][f] for c in cs)
+        n = collections.Counter(c['worlds'][w]['person'][f] for c in cs for w in D['world_order'])
         out.append('%-10s %s' % (f, ' · '.join('%s %d' % kv for kv in n.most_common())))
     for w in D['world_order']:
         n = collections.Counter(c['worlds'][w][s]['sil'] for c in cs for s in ('look', 'alt'))

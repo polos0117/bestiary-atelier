@@ -65,7 +65,7 @@ function oursFill(card, world, v) { return readFill(card, world, P.build(D, card
 function choices(card, world) {
   const c = P.find(D, card), W = c.worlds[world], lore = world === 'lore';
   const taken = [W.look.sil, W.alt.sil], htaken = [W.look.hair, W.alt.hair];
-  const long = ['unicorn', 'qinglong', 'sphinx', 'wendigo'].indexOf(card) >= 0 || /very long|mane/.test(c.hair);
+  const long = ['unicorn', 'qinglong', 'sphinx', 'wendigo'].indexOf(card) >= 0 || /very long|mane/.test(c.hair_feature);
   return {
     sils: Object.entries(L.SIL[world]).filter(([k]) => taken.indexOf(k) < 0),
     hairs: Object.entries(L.HAIR).filter(([k, v]) => htaken.indexOf(k) < 0 && !(lore && v.lore === false) && !(long && v.len === 'short')),
