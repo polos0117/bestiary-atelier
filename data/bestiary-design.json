@@ -168,8 +168,8 @@
       "mark": "a small beauty mark beneath her left eye",
       "build": "light, poised shoulders",
       "hair": {
-       "main": "blue-black",
-       "accent": "pale silver-blue"
+       "main": "pale honey-gold",
+       "accent": "ivory-white"
       }
      },
      "role": "a fox-spirited illusionist of a high-fantasy realm",
@@ -212,8 +212,8 @@
       "mark": "a small beauty mark beneath her left eye and a few faint freckles",
       "build": "relaxed, easy shoulders",
       "hair": {
-       "main": "deep chestnut-black",
-       "accent": "copper-silver"
+       "main": "copper-orange",
+       "accent": "cream-white"
       }
      },
      "role": "a fox-spirited engineer of a steam-powered age",
@@ -255,8 +255,8 @@
       "mark": "a small beauty mark beneath her left eye",
       "build": "loose, easy shoulders",
       "hair": {
-       "main": "inky black",
-       "accent": "chrome-silver"
+       "main": "silver-lilac",
+       "accent": "magenta"
       }
      },
      "role": "a fox-spirited runner of a neon megacity",
@@ -299,8 +299,8 @@
       "mark": "a small beauty mark beneath her left eye",
       "build": "straight, disciplined shoulders",
       "hair": {
-       "main": "black",
-       "accent": "white"
+       "main": "snow-white",
+       "accent": "vermilion"
       }
      },
      "role": "a fox-spirited armoured pilot-frame",
@@ -342,8 +342,8 @@
       "mark": "a small beauty mark beneath her left eye and faint freckles",
       "build": "relaxed, open shoulders",
       "hair": {
-       "main": "soft black-brown",
-       "accent": "honey-silver"
+       "main": "warm chestnut-brown",
+       "accent": "honey-gold"
       }
      },
      "role": "a fox-spirited bio-engineer of a bright near-future solarpunk city",
@@ -1351,8 +1351,8 @@
       "skin": "porcelain-fair skin with a cool glow",
       "build": "a tall, upright carriage",
       "hair": {
-       "main": "deep sapphire-black",
-       "accent": "jade"
+       "main": "jade-green",
+       "accent": "silver"
       }
      },
      "role": "a dragon-sworn guardian general of a high-fantasy realm",
@@ -1393,8 +1393,8 @@
       "skin": "fair skin with a light flush",
       "build": "a tall carriage and squared shoulders",
       "hair": {
-       "main": "black",
-       "accent": "brass-brown"
+       "main": "steel-blue",
+       "accent": "brass"
       }
      },
      "role": "a storm-engineer of a steam-powered harbour city of the east",
@@ -1435,8 +1435,8 @@
       "skin": "cool porcelain skin",
       "build": "a tall, still carriage",
       "hair": {
-       "main": "midnight-blue",
-       "accent": "electric azure"
+       "main": "electric azure-blue",
+       "accent": "silver"
       }
      },
      "role": "a dragon-crest bodyguard of a neon megacity's night market",
@@ -1477,8 +1477,8 @@
       "skin": "smooth porcelain-fair skin",
       "build": "a tall, upright carriage and straight shoulders",
       "hair": {
-       "main": "blue-black",
-       "accent": "white-silver"
+       "main": "bright azure",
+       "accent": "white"
       }
      },
      "role": "an azure dragon-type armoured pilot-frame",
@@ -1519,7 +1519,7 @@
       "skin": "fair skin with a light warm glow",
       "build": "a tall, relaxed carriage",
       "hair": {
-       "main": "dark teal-black",
+       "main": "deep teal",
        "accent": "jade-green"
       }
      },
@@ -1941,7 +1941,7 @@
       "mark": "a fine dark line of kohl at the outer eye corners",
       "build": "a long neck and poised shoulders",
       "hair": {
-       "main": "black",
+       "main": "deep lapis-blue",
        "accent": "gold"
       }
      },
@@ -1985,7 +1985,7 @@
       "mark": "a faint line of kohl at the outer eye corners",
       "build": "a long neck and level, capable shoulders",
       "hair": {
-       "main": "dark brown",
+       "main": "golden-brown",
        "accent": "copper"
       }
      },
@@ -2028,7 +2028,7 @@
       "mark": "a sharp line of kohl at the outer eye corners",
       "build": "a long neck and still, level shoulders",
       "hair": {
-       "main": "blue-black",
+       "main": "metallic gold",
        "accent": "lapis-blue"
       }
      },
@@ -2071,7 +2071,7 @@
       "skin": "smooth bronze-brown skin",
       "build": "a long neck and straight, level shoulders",
       "hair": {
-       "main": "black",
+       "main": "desert-sand beige",
        "accent": "amber"
       }
      },
@@ -2114,8 +2114,8 @@
       "mark": "a soft line of kohl at the outer eye corners",
       "build": "a long neck and relaxed shoulders",
       "hair": {
-       "main": "deep brown-black",
-       "accent": "warm copper"
+       "main": "terracotta-red",
+       "accent": "gold"
       }
      },
      "role": "a solar-archive engineer of a bright near-future desert city",
@@ -2237,8 +2237,8 @@
       "skin": "pale porcelain skin with a cool glow",
       "build": "poised, ready shoulders",
       "hair": {
-       "main": "jet-black",
-       "accent": "gold"
+       "main": "deep crimson",
+       "accent": "black"
       }
      },
      "role": "a storm-blade warden of a high-fantasy realm",
@@ -2279,7 +2279,7 @@
       "skin": "pale skin with wind-flushed cheeks",
       "build": "squared, sturdy shoulders",
       "hair": {
-       "main": "dark brown-black",
+       "main": "smoke-grey",
        "accent": "oxblood red"
       }
      },
@@ -2364,8 +2364,8 @@
       "skin": "smooth pale skin",
       "build": "squared, braced shoulders",
       "hair": {
-       "main": "black",
-       "accent": "steel-blue"
+       "main": "steel-blue",
+       "accent": "crimson"
       }
      },
      "role": "a high-mobility aerial pilot-frame",
@@ -2407,7 +2407,7 @@
       "skin": "fair skin with a light sun-kissed warmth",
       "build": "squared, relaxed shoulders",
       "hair": {
-       "main": "charcoal-black",
+       "main": "silver-white",
        "accent": "moss green"
       }
      },
