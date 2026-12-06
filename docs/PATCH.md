@@ -7,6 +7,10 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-06 · gpt · 구미호 전승 새 화풍 3번과 일상컷 12장 추가
+- 그림 저장소 img/ · records/gumiho/ — bestiary_cine_gloss 세계컷 3번(ours2)과 일상컷 1~11·90번을 추가했다. 기존 bestiary_paint_gloss 파일과 다른 작업은 보존했다.
+- 도감 등록 — 그림 등록 워크플로로 data/img.json · data/casual-index.json을 갱신한다. 자유 설계 두 장·엘리스 코스프레·참고 이미지 해시와 규격을 검사했고 생성 후 재생성은 없었다.
+
 ## 2026-12-06 · claude · 아홉 신수 세계마다 머리 손질 · 낱말 한도 1050 확정
 - data/bestiary-design.json — 아홉 신수 × 여섯 세계 hair_care(사용자 「머리 손질 칸도 넣어줘. 빼먹었네」). 머리 장식 표지(head)가 있는 이마 · 정수리는 비우고 옆머리 · 목덜미 · 끝 쪽으로, 전승은 hair_note 와 겹치지 않게
 - tests/prompt-bestiary.cjs · tools/prompt-pack.cjs — 한도 1050 그대로(사용자 「지시문 한도는 올려줘」), 가장 긴 것 992
