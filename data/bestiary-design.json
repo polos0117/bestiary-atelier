@@ -351,6 +351,7 @@
      },
      "hair_note": "crowned with a thin circlet of silver and white flowers",
      "makeup": "sheer pearl powder, a soft rose tint on her lips, silver-white lashes",
+     "hair_care": "a single fine braid of silver thread hanging at one side",
      "skin_mark": "a faint pearly opal shimmer along her cheekbones and collarbones",
      "aura": "tiny motes of silver starlight drift around her horn and settle on the moss"
     },
@@ -377,6 +378,7 @@
       "bangs": "wispy"
      },
      "makeup": "a fine line of gold leaf along her upper lids, a warm rose lip",
+     "hair_care": "fine silver chains with tiny white crystals woven through the lengths",
      "skin_mark": "a small glowing gold sunburst sigil on her left collarbone",
      "aura": "soft rings of holy gold light ripple outward from her lance tip"
     },
@@ -403,6 +405,7 @@
       "bangs": "back"
      },
      "makeup": "rosy rouge high on her cheeks, a natural peach lip, brushed brows",
+     "hair_care": "tied low at the nape with a burgundy riding ribbon",
      "skin_mark": "a small brass-ink horse-and-spiral rider tattoo on her right forearm",
      "aura": "warm steam curls from her rifle vents, edged pale gold by the light"
     },
@@ -430,6 +433,7 @@
       "bangs": "centre"
      },
      "makeup": "iridescent pearl highlighter, a glossy pastel-pink lip, tiny crystal gems at her eye corners",
+     "hair_care": "a scatter of tiny pearl gems clipped along one side",
      "skin_mark": "thin pearlescent holo-lines tracing a spiral up her right arm",
      "aura": "prismatic light shards and soft rainbow glitter float around her rapier"
     },
@@ -456,6 +460,7 @@
       "bangs": "blunt"
      },
      "makeup": "almost bare, a thin lavender stripe decal under her left eye",
+     "hair_care": "gathered at the nape in a slim white ceramic clasp",
      "skin_mark": "a slim silver interface seam running from behind her ear down her neck",
      "aura": "a faint lavender energy haze spirals along her drill-lance"
     },
@@ -481,6 +486,7 @@
       "bangs": "wispy"
      },
      "makeup": "dewy skin, a soft petal-pink flush on her cheeks and lips",
+     "hair_care": "a few small white blossoms tucked behind one ear",
      "skin_mark": "a delicate pale-gold vine-and-blossom line along her left collarbone",
      "aura": "tiny white blossoms and glittering pollen drift in a spiral around her staff"
     }
@@ -555,6 +561,7 @@
      },
      "hair_note": "bound at the brow with a thin gold fillet",
      "makeup": "a fine bronze line along her lids, a soft terracotta tint on her lips",
+     "hair_care": "a few thin bronze rings threaded on loose strands",
      "skin_mark": "a faint scatter of emerald scale-like shimmer at her temples and wrists",
      "aura": "a cool green glint flickers in her eyes, faint stone-dust drifting at her feet"
     },
@@ -581,6 +588,7 @@
       "bangs": "side"
      },
      "makeup": "emerald shimmer on her lids, a fine gold wing at each eye corner",
+     "hair_care": "thin gold cuffs shaped like tiny coiled snakes on two locks",
      "skin_mark": "thin glowing green serpent-rune lines coiling around her left forearm",
      "aura": "emerald runes and small green light-serpents circle the rim of her shield"
     },
@@ -606,6 +614,7 @@
       "bangs": "curtain"
      },
      "makeup": "smoky bronze lids, a soft warm-rose lip, rosy cheeks",
+     "hair_care": "pinned back on one side with a copper snake-shaped comb",
      "skin_mark": "a fine green-ink serpent-and-gear tattoo coiling around her right upper arm",
      "aura": "thin steam curls from her gauntlet vents, lit green from within"
     },
@@ -632,6 +641,7 @@
       "bangs": "curtain"
      },
      "makeup": "graphic acid-green liner flicked into a sharp wing, a soft dusty-rose lip",
+     "hair_care": "two emerald-tinted chrome cuffs on a side lock",
      "skin_mark": "thin emerald glowing circuit lines in a scale pattern across her shoulder",
      "aura": "green hex-scale glitches and serpent-shaped light trails flicker around her shield"
     },
@@ -657,6 +667,7 @@
       "bangs": "back"
      },
      "makeup": "matte and almost bare, a thin emerald stripe decal across one cheekbone",
+     "hair_care": "gathered at the nape in a gunmetal clasp with a green indicator light",
      "skin_mark": "glowing green neural-link seams in a fine scale pattern at her nape",
      "aura": "a pale green optic glow pulses from her shield, a soft heat haze around it"
     },
@@ -682,6 +693,7 @@
       "bangs": "centre"
      },
      "makeup": "dewy skin, a sun-warmed glow on her cheeks, a soft coral lip",
+     "hair_care": "a slim green vine braided through one side",
      "skin_mark": "a delicate emerald leaf-and-serpent vine line around her left wrist and ankle",
      "aura": "small bright mirror-glints and sun flecks dance in a ring around her"
     }
@@ -757,6 +769,7 @@
      },
      "hair_note": "threaded with tiny shells and a strand of pearls",
      "makeup": "pearly sheen on her lids and cheekbones, a soft coral lip",
+     "hair_care": "damp-looking wavy ends glistening like sea spray",
      "skin_mark": "a faint nacre shimmer like wet pearl along her shoulders",
      "aura": "a soft ring of sea mist and foam drifts around her, catching the light"
     },
@@ -782,6 +795,7 @@
       "bangs": "curtain"
      },
      "makeup": "aquamarine shimmer on her lids, tiny pearls set at her eye corners",
+     "hair_care": "a fine net of tiny pearls draped over the back of her hair",
      "skin_mark": "thin glowing turquoise wave-rune lines down her right arm",
      "aura": "shimmering turquoise music notes of light and foam rise from her harp strings"
     },
@@ -807,6 +821,7 @@
       "bangs": "wispy"
      },
      "makeup": "rosy cheeks, a soft coral lip, warm brown liner",
+     "hair_care": "a braid at one side tied with a coral-red ribbon",
      "skin_mark": "a small teal-ink anchor-and-shell tattoo on her left shoulder",
      "aura": "warm steam rises from her diving gear, beaded with sea spray"
     },
@@ -832,6 +847,7 @@
       "bangs": "blunt"
      },
      "makeup": "iridescent aqua liner, holographic pearl highlight, a glossy coral-pink lip",
+     "hair_care": "iridescent aqua-pink tips glossed like wet vinyl",
      "skin_mark": "thin aqua glowing sound-wave lines across her collarbones",
      "aura": "visible aqua sound-wave rings and bubbles of light pulse out from her harp"
     },
@@ -857,6 +873,7 @@
       "bangs": "centre"
      },
      "makeup": "almost bare, a thin aqua sonar-stripe decal along one cheekbone",
+     "hair_care": "gathered at the nape in a pearl-white clasp",
      "skin_mark": "thin glowing aqua interface seams behind her ears down to her nape",
      "aura": "pale aqua sonar rings ripple outward from her cannon through the air"
     },
@@ -882,6 +899,7 @@
       "bangs": "back"
      },
      "makeup": "dewy skin, a light sea-salt glow, coral-tinted cheeks and lips",
+     "hair_care": "small polished sea-glass beads threaded on a few strands",
      "skin_mark": "a delicate bioluminescent shell-and-wave line along her left forearm",
      "aura": "glittering droplets and tiny bioluminescent bubbles spiral around her"
     }
@@ -956,6 +974,7 @@
      },
      "hair_note": "held with jade hairpins",
      "makeup": "sheer pale powder, a soft plum-rose centre on her lips, a fine azure line at the outer eye corners",
+     "hair_care": "a long silk tassel of azure hanging from the hairpins",
      "skin_mark": "a faint azure cloud-pattern shimmer along her collarbones",
      "aura": "soft clouds and drifting rain mist coil around her like a small dragon"
     },
@@ -981,6 +1000,7 @@
       "bangs": "back"
      },
      "makeup": "a fine jade-green line at the outer eye corners, a soft rose lip",
+     "hair_care": "thin silver cuffs shaped like dragon scales on two long locks",
      "skin_mark": "thin glowing jade dragon-scale lines along her left forearm",
      "aura": "a glowing azure water-dragon of mist coils around her glaive"
     },
@@ -1006,6 +1026,7 @@
       "bangs": "curtain"
      },
      "makeup": "rosy rouge, soft brown liner, a natural rose lip",
+     "hair_care": "tied high with a deep-azure cord and a small brass ring",
      "skin_mark": "a fine blue-ink cloud-and-dragon tattoo across her right shoulder blade",
      "aura": "small crackling blue sparks and storm steam wreathe her brass gauntlet"
     },
@@ -1031,6 +1052,7 @@
       "bangs": "blunt"
      },
      "makeup": "graphic jade-green liner, a glossy rose lip, tiny azure gems at her temples",
+     "hair_care": "two azure-lit chrome rings on a long side lock",
      "skin_mark": "thin azure glowing scale-circuit lines along her neck and right arm",
      "aura": "azure holo-clouds and a dragon-shaped light trail circle her pearl drone"
     },
@@ -1056,6 +1078,7 @@
       "bangs": "centre"
      },
      "makeup": "almost bare and matte, a thin jade stripe decal under one eye",
+     "hair_care": "gathered at the nape in a white clasp with a small jade light",
      "skin_mark": "glowing azure neural-link seams from her ears down to her nape",
      "aura": "a pale azure energy spiral streams from the pearl reactor of her spear"
     },
@@ -1081,6 +1104,7 @@
       "bangs": "wispy"
      },
      "makeup": "dewy skin, a soft rain-fresh flush on her cheeks and lips",
+     "hair_care": "a few slim bamboo-composite pins along one side",
      "skin_mark": "a delicate jade vine-and-cloud line around her left upper arm",
      "aura": "fine rain droplets and a faint rainbow mist swirl around her pearl"
     }
@@ -1156,6 +1180,7 @@
      },
      "hair_note": "crowned with a thin gold band",
      "makeup": "a fine kohl line with a gold wing, gold shimmer on her lids, a soft coral lip",
+     "hair_care": "a few small gold beads threaded on loose curls",
      "skin_mark": "faint gold feather-pattern lines on her shoulders, glowing warmly",
      "aura": "small embers and sparks of living flame drift up from her wingtips"
     },
@@ -1181,6 +1206,7 @@
       "bangs": "blunt"
      },
      "makeup": "flame-gold shimmer on her lids, a fine crimson wing liner, a soft rose lip",
+     "hair_care": "tiny gold flame-shaped clips scattered through the curls",
      "skin_mark": "thin glowing gold flame-rune lines along her left collarbone and arm",
      "aura": "a halo of warm sparks and drifting flame-feathers rises around her fan"
     },
@@ -1206,6 +1232,7 @@
       "bangs": "centre"
      },
      "makeup": "soot-smudged goggle lines at her temples, rosy cheeks, a natural coral lip",
+     "hair_care": "tied back with a crimson silk scarf knotted at the nape",
      "skin_mark": "a small copper-ink feather-and-propeller tattoo on her right forearm",
      "aura": "warm exhaust shimmer and orange sparks trail from her glider vanes"
     },
@@ -1231,6 +1258,7 @@
       "bangs": "side"
      },
      "makeup": "graphic flame-orange liner, a glossy coral lip, tiny magenta gems at her eye corners",
+     "hair_care": "two flame-orange glossy streaks running through the curls",
      "skin_mark": "thin glowing orange circuit lines shaped like feathers down her left arm",
      "aura": "plasma embers and flame-shaped light trails streak around her blade"
     },
@@ -1256,6 +1284,7 @@
       "bangs": "wispy"
      },
      "makeup": "almost bare, a thin orange flight-stripe decal across one cheekbone",
+     "hair_care": "gathered at the nape in a gold ceramic clasp",
      "skin_mark": "glowing orange neural-link seams down her neck to her nape port",
      "aura": "heat shimmer and small orange flare particles stream from her bow limbs"
     },
@@ -1281,6 +1310,7 @@
       "bangs": "curtain"
      },
      "makeup": "dewy sun-warmed skin, a coral flush on her cheeks and lips, light freckles",
+     "hair_care": "a single small orange feather clipped behind one ear",
      "skin_mark": "a delicate gold feather-and-sun line around her right upper arm",
      "aura": "warm golden sunmotes and glowing feather-shaped sparks spiral around her staff"
     }
@@ -1356,6 +1386,7 @@
      },
      "hair_note": "the ends threaded with gold tubes and lapis beads",
      "makeup": "a bold kohl wing with a fine lapis line, gold powder on her lids, a soft terracotta lip",
+     "hair_care": "cut in a sharp blunt line just below her jaw at the front",
      "skin_mark": "faint gold-dust shimmer across her shoulders and collarbones",
      "aura": "fine golden sand swirls slowly around her feet like a breath of the desert"
     },
@@ -1382,6 +1413,7 @@
       "bangs": "centre"
      },
      "makeup": "a sharp gold kohl wing, lapis shimmer only on her upper lids, a soft rose lip",
+     "hair_care": "thin gold coils wrapped around two front locks",
      "skin_mark": "thin glowing gold glyph-like lines along her left forearm, no readable signs",
      "aura": "floating glyph-shapes of gold light circle her tablet, abstract and unreadable"
     },
@@ -1407,6 +1439,7 @@
       "bangs": "side"
      },
      "makeup": "a kohl wing, warm bronze lids, a natural rose lip",
+     "hair_care": "a long braid at one side tied with a brass bead",
      "skin_mark": "a fine brass-ink compass-and-lion tattoo on her right shoulder",
      "aura": "warm lantern light and drifting sand motes glow around her projector"
     },
@@ -1433,6 +1466,7 @@
       "bangs": "wispy"
      },
      "makeup": "a graphic gold liner wing, a glossy amber-rose lip, tiny gold dots at her temples",
+     "hair_care": "one narrow metallic gold streak at the front",
      "skin_mark": "thin gold glowing data-lines in geometric bands around her upper arms",
      "aura": "amber holo-glyphs and scrolling light patterns orbit her slate, abstract and unreadable"
     },
@@ -1458,6 +1492,7 @@
       "bangs": "curtain"
      },
      "makeup": "almost bare, a thin gold stripe decal beneath one eye",
+     "hair_care": "the ends tucked into a slim gold ceramic sleeve at the nape",
      "skin_mark": "glowing amber neural-link seams from her ears down to her nape",
      "aura": "a faint amber shield-field hums in hexagons in front of her glyph-shield"
     },
@@ -1483,6 +1518,7 @@
       "bangs": "side"
      },
      "makeup": "dewy sun-kissed skin, a soft terracotta flush on her cheeks and lips",
+     "hair_care": "small terracotta beads on a few fine braids",
      "skin_mark": "a delicate gold sun-and-leaf line around her left wrist",
      "aura": "warm motes of golden light and fine sand sparkle around her disc"
     }
@@ -1557,6 +1593,7 @@
      },
      "hair_note": "tied with a braided red-and-white cord",
      "makeup": "a fine vermilion line at the outer eye corners, a soft red tint at the centre of her lips",
+     "hair_care": "a small white paper charm-tassel at the end of the cord",
      "skin_mark": "faint grey-black feather-shadow markings along her upper arms",
      "aura": "mountain wind lifts loose black feathers and mist in a spiral around her"
     },
@@ -1582,6 +1619,7 @@
       "bangs": "blunt"
      },
      "makeup": "a fine crimson wing liner, silver shimmer on her lids, a soft rose lip",
+     "hair_care": "thin gold rings on two sharp side locks",
      "skin_mark": "thin glowing silver wind-rune lines along her left forearm",
      "aura": "crackling silver-white wind streaks and storm sparks whirl around her war-fan"
     },
@@ -1608,6 +1646,7 @@
       "bangs": "back"
      },
      "makeup": "wind-flushed cheeks, a natural rose lip, goggle marks at her temples",
+     "hair_care": "a brass-buckled leather tie at the nape",
      "skin_mark": "a small oxblood-ink crow-and-compass tattoo on her right forearm",
      "aura": "gusts of steam and loose black feathers swirl in the wind of her fan"
     },
@@ -1633,6 +1672,7 @@
       "bangs": "wispy"
      },
      "makeup": "graphic crimson liner wings, a glossy rose lip, tiny white light dots at her temples",
+     "hair_care": "the hidden crimson underlayer flashing at the sides",
      "skin_mark": "thin glowing red feather-circuit lines across her shoulders",
      "aura": "red light streaks and spinning wind-blades of light trail her drone array"
     },
@@ -1659,6 +1699,7 @@
       "bangs": "wispy"
      },
      "makeup": "almost bare and matte, a thin crimson stripe decal across one cheekbone",
+     "hair_care": "gathered at the nape in a gloss-black clasp",
      "skin_mark": "glowing white neural-link seams down her neck to her nape",
      "aura": "sharp white wind-shear contrails stream from her thrusters and blades"
     },
@@ -1685,6 +1726,7 @@
       "bangs": "side"
      },
      "makeup": "dewy skin, a wind-flushed rose on her cheeks and lips",
+     "hair_care": "a slim moss-green cord braided through one side",
      "skin_mark": "a delicate charcoal feather-and-leaf line around her left forearm",
      "aura": "swirling leaves and bright air-ribbons spiral around her wind fan"
     }
@@ -1759,6 +1801,7 @@
      },
      "hair_note": "frost crystals caught in the strands",
      "makeup": "frost-pale powder, a cool rose tint on her lips, frosted pale lashes",
+     "hair_care": "a thin braid wrapped with red wool thread at one side",
      "skin_mark": "faint silver-white frost-fern shimmer at her temples and wrists",
      "aura": "a cold mist of drifting snowflakes and frost crystals circles her"
     },
@@ -1786,6 +1829,7 @@
       "bangs": "back"
      },
      "makeup": "silver frost shimmer on her lids, a soft cool-rose lip",
+     "hair_care": "fine silver chains with tiny ice-blue crystals at the ends",
      "skin_mark": "thin glowing ice-blue rune lines like frost along her right arm",
      "aura": "glittering ice crystals and pale aurora wisps curl around her spear"
     },
@@ -1812,6 +1856,7 @@
       "bangs": "wispy"
      },
      "makeup": "cold-flushed cheeks, a natural rose lip, frost on her lashes",
+     "hair_care": "tied low with a strip of tan leather and a brass bead",
      "skin_mark": "a small slate-ink antler-and-gear tattoo on her left shoulder",
      "aura": "her breath and the spear piston release plumes of white steam into the cold"
     },
@@ -1838,6 +1883,7 @@
       "bangs": "centre"
      },
      "makeup": "graphic violet liner, frosted silver highlight, a glossy cool-pink lip",
+     "hair_care": "frosted white tips with a faint violet shimmer",
      "skin_mark": "thin ice-blue glowing frost-circuit lines down her neck and one arm",
      "aura": "swirls of glowing snow and violet frost glitches drift around her"
     },
@@ -1864,6 +1910,7 @@
       "bangs": "side"
      },
      "makeup": "almost bare, a thin ice-blue stripe decal under one eye",
+     "hair_care": "gathered at the nape in a bone-white clasp",
      "skin_mark": "glowing ice-blue neural-link seams from her ears to her nape",
      "aura": "cold vapour and pale blue frost particles pour from her spear blade"
     },
@@ -1890,6 +1937,7 @@
       "bangs": "curtain"
      },
      "makeup": "dewy cold-rosy cheeks, a soft berry-pink lip, light freckles",
+     "hair_care": "a small sprig of spruce tucked behind one ear",
      "skin_mark": "a delicate spruce-green twig-and-snowflake line along her left forearm",
      "aura": "sparkling snow crystals and warm golden light motes swirl around her spear"
     }
@@ -1965,6 +2013,7 @@
      },
      "hair_note": "a thin dark-gold chain with a single garnet resting on her brow",
      "makeup": "a smoky wine-rose shadow on her lids, a soft rose lip, long dark lashes",
+     "hair_care": "a few long waves pinned up with dark-gold pins",
      "skin_mark": "a faint violet heart-and-thorn mark low on her left hip",
      "aura": "soft violet dream-mist and drifting rose petals curl around her"
     },
@@ -1991,6 +2040,7 @@
       "bangs": "centre"
      },
      "makeup": "violet shimmer on her lids, a fine gold wing liner, a soft rose-pink lip",
+     "hair_care": "thin dark-gold chains with small garnet drops woven through the waves",
      "skin_mark": "thin glowing violet sigil lines curling over her right shoulder",
      "aura": "drifting violet dream-motes and sand from her hourglass circle her scythe"
     },
@@ -2017,6 +2067,7 @@
       "bangs": "centre"
      },
      "makeup": "smoky lids, rosy rouge, a natural rose lip",
+     "hair_care": "pinned on one side with a black lace ribbon",
      "skin_mark": "a fine wine-ink clock-and-rose tattoo on her right shoulder blade",
      "aura": "faint violet steam and glowing sand particles curl from her pistol"
     },
@@ -2042,6 +2093,7 @@
       "bangs": "side"
      },
      "makeup": "graphic violet liner, a glossy pink lip, tiny glowing gems at her temples",
+     "hair_care": "violet-glossed ends and a small chrome clip at one side",
      "skin_mark": "thin glowing hot-pink circuit lines tracing a heart-and-thorn pattern on her hip",
      "aura": "violet holo-butterflies and dream-glitches flutter around her"
     },
@@ -2068,6 +2120,7 @@
       "bangs": "wispy"
      },
      "makeup": "almost bare, a thin violet stripe decal beneath one eye",
+     "hair_care": "gathered at the nape in a wine-red clasp",
      "skin_mark": "glowing violet neural-link seams from her ears down her neck",
      "aura": "a slow violet glow of sand-like particles streams from her scythe reactor"
     },
@@ -2093,6 +2146,7 @@
       "bangs": "curtain"
      },
      "makeup": "dewy skin, a soft plum flush on her cheeks and lips",
+     "hair_care": "a small plum-tinted flower clip at one side",
      "skin_mark": "a delicate gold vine-and-hourglass line around her left upper arm",
      "aura": "drifting golden light motes and tiny luminous petals spiral around her staff"
     }
