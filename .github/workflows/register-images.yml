@@ -1,5 +1,7 @@
 name: 그림 등록
 
+# 등록 확인: unicorn lore bestiary_cine_gloss — 세계컷 5번 · 일상컷 1~11·90 (2026-12-07)
+
 # 그림 저장소(bestiary-atelier-img)의 img/ 를 읽어 data/img.json 에 적고 되커밋한다(도시 공방 같은 워크플로를 줄였다, 2026-12-04).
 # GPT 세션은 그림 저장소에만 올린다 — 이 저장소의 data/img.json 은 여기서만 고친다.
 #   schedule          — 한 시간마다(GitHub 시간표는 자주 밀린다).
