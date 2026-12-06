@@ -1,6 +1,6 @@
 """그림 저장소(bestiary-atelier-img)의 img/ 를 읽어 data/img.json 에 적는다. 도시 공방 같은 도구를 이 공방 꼴로 줄였다(2026-12-04).
 
-파일 이름이 곧 등록 정보다 — <신수>_<세계>_<화풍>_f.webp (예 gumiho_lore_bestiary_paint_gloss_f.webp).
+파일 이름이 곧 등록 정보다 — <신수>_<세계>_<화풍>_f.webp (예 gumiho_lore_bestiary_cine_gloss_f.webp).
 신수 열쇠 · 세계 열쇠는 data/bestiary-design.json, 화풍 열쇠는 아래 STYLES. 뒤에서부터 _f → 화풍 → 세계를 벗기고 남는 것이 신수 열쇠여야 한다.
 이름이 틀렸거나 크기가 1024×1536 이 아니거나 같은 자리에 둘이면 쓰지 않고 실패한다.
 화면(도감)은 data/img.json 에 적힌 것만 그린다.
@@ -15,7 +15,7 @@ added 에 {파일: 등록한 날} — 이번에 새로 적힌 파일만 오늘 �
 import argparse, datetime, json, os, re, struct, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-STYLES = ['bestiary_paint_gloss']
+STYLES = ['bestiary_cine_gloss', 'bestiary_paint_gloss']   # 새 기본 화풍(2026-12-06)부터 — 옛 화풍 그림도 그대로 등록
 SIZE = (1024, 1536)
 PAT = re.compile(r'^([a-z0-9_]+)_f(?:_casual(\d+))?\.webp$')
 CASUAL_SIZES = [(1024, 1536), (1024, 1024), (1536, 1024)]

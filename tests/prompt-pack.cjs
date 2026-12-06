@@ -62,11 +62,11 @@ try {
   ok(r.status !== 0 && /1024/.test(r.stderr), '작은 그림을 못 막음');
   r = run('stage', 'gumiho', 'fantasy', png, '--design', 'gpt2', '--free', path.join(tmp, 'g.txt'), '--img', img, '--model', 'test');
   ok(r.status === 0, 'stage gpt2: ' + r.stderr);
-  const rec = JSON.parse(fs.readFileSync(path.join(img, 'records', 'gumiho', 'fantasy.bestiary_paint_gloss-ui.json'), 'utf8'));
+  const rec = JSON.parse(fs.readFileSync(path.join(img, 'records', 'gumiho', 'fantasy.bestiary_cine_gloss-ui.json'), 'utf8'));
   ok(rec.design === 'gpt2' && rec.generation.design === 'gpt2' && rec.sil && rec.summary && /^[0-9a-f]{64}$/.test(rec.generation.png_sha256), '기록');
   const got = JSON.parse(fs.readFileSync(dataImg, 'utf8'));
-  ok(got.img.gumiho && got.img.gumiho.byStyle.bestiary_paint_gloss.byForm.fantasy.f === 'gumiho_fantasy_bestiary_paint_gloss_f.webp', 'img.json 등록');
-  ok(got.img.gumiho.byStyle.bestiary_paint_gloss.byForm.fantasy.design === 'gpt2', 'img.json 에 설계 갈래');
+  ok(got.img.gumiho && got.img.gumiho.byStyle.bestiary_cine_gloss.byForm.fantasy.f === 'gumiho_fantasy_bestiary_cine_gloss_f.webp', 'img.json 등록');
+  ok(got.img.gumiho.byStyle.bestiary_cine_gloss.byForm.fantasy.design === 'gpt2', 'img.json 에 설계 갈래');
   r = run('stage', 'gumiho', 'fantasy', png, '--design', 'ours1', '--pack', pack, '--img', img);
   ok(r.status !== 0 && /덮지 않는다/.test(r.stderr), '덮어쓰기를 못 막음');
   fs.writeFileSync(path.join(pack, 'lore-ui.json'), JSON.stringify({ prompt: 'old' }));
@@ -77,7 +77,7 @@ try {
   r = cp.spawnSync('node', [path.join(ROOT, 'tools', 'casual-plan.cjs'), 'gumiho', '--world', 'fantasy', '--usage', 'none', '--cosplay-usage', 'none', '--seed', '7', '--slots', '1', '--out', cplan],
     { encoding: 'utf8', cwd: ROOT, env: { ...process.env, BESTIARY_IMG_REPO: img } });
   ok(r.status === 0, '일상컷 계획: ' + r.stderr);
-  const crec = JSON.parse(fs.readFileSync(path.join(cplan, 'fantasy-casual1.bestiary_paint_gloss-ui.json'), 'utf8'));
+  const crec = JSON.parse(fs.readFileSync(path.join(cplan, 'fantasy-casual1.bestiary_cine_gloss-ui.json'), 'utf8'));
   ok(/^[0-9a-f]{64}$/.test(crec.ref_sha256 || ''), '계획 기록의 ref_sha256');
   const [cw, chh] = { '2:3': [1024, 1536], '1:1': [1024, 1024], '3:2': [1536, 1024] }[crec.scene.aspect];
   const cpng = path.join(tmp, 'c.png');
@@ -86,10 +86,10 @@ try {
   ok(r.status !== 0 && /화면비/.test(r.stderr), '일상컷 크기를 못 막음');
   r = run('stage-casual', 'gumiho', 'fantasy', '1', cpng, '--plan', cplan, '--img', img, '--model', 'test');
   ok(r.status === 0, 'stage-casual: ' + r.stderr);
-  const srec = JSON.parse(fs.readFileSync(path.join(img, 'records', 'gumiho', 'fantasy-casual1.bestiary_paint_gloss-ui.json'), 'utf8'));
-  ok(srec.generation.ref_sha256 === crec.ref_sha256 && srec.file === 'gumiho_fantasy_bestiary_paint_gloss_f_casual1.webp', '일상컷 기록');
-  const got2 = JSON.parse(fs.readFileSync(dataImg, 'utf8')).img.gumiho.byStyle.bestiary_paint_gloss.byForm.fantasy;
-  ok(JSON.stringify(got2.casual) === JSON.stringify(['gumiho_fantasy_bestiary_paint_gloss_f_casual1.webp']), 'img.json 일상컷 목록');
+  const srec = JSON.parse(fs.readFileSync(path.join(img, 'records', 'gumiho', 'fantasy-casual1.bestiary_cine_gloss-ui.json'), 'utf8'));
+  ok(srec.generation.ref_sha256 === crec.ref_sha256 && srec.file === 'gumiho_fantasy_bestiary_cine_gloss_f_casual1.webp', '일상컷 기록');
+  const got2 = JSON.parse(fs.readFileSync(dataImg, 'utf8')).img.gumiho.byStyle.bestiary_cine_gloss.byForm.fantasy;
+  ok(JSON.stringify(got2.casual) === JSON.stringify(['gumiho_fantasy_bestiary_cine_gloss_f_casual1.webp']), 'img.json 일상컷 목록');
   r = run('stage-casual', 'gumiho', 'fantasy', '1', cpng, '--plan', cplan, '--img', img);
   ok(r.status !== 0 && /덮지 않는다/.test(r.stderr), '일상컷 덮어쓰기를 못 막음');
   r = run('stage-casual', 'gumiho', 'lore', '1', cpng, '--plan', cplan, '--img', img);

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "note": "신수 도감 설계표 — 신수 하나 = 같은 한 사람이 여섯 세계에. 전승은 몸의 특징(귀 · 꼬리 · 뿔 · 날개), 나머지 다섯 세계는 세 표지(머리 장식 · 입는 장비나 머리 · 전설의 무기)로만. 조립은 lib/prompt-bestiary.js, 검사는 tools/bestiary-design.py check.",
+ "note": "신수 도감 설계표 — 신수 하나 = 같은 한 사람이 여섯 세계에. 전승은 몸의 특징(귀 · 꼬리 · 뿔 · 날개), 나머지 다섯 세계는 세 표지(머리 장식 · 입는 장비나 머리 · 전설의 무기)로만. 조립은 lib/prompt-bestiary.js, 검사는 tools/bestiary-design.py check. people — 세계 그림 화풍 얼굴 줄의 「A refined <people> adult woman's face」(2026-12-06 시네마 화풍).",
  "worlds": {
   "lore": {
    "ko": "전승",
@@ -79,6 +79,7 @@
    "ko": "구미호",
    "origin": "한국",
    "region": "east",
+   "people": "Korean",
    "mood": [
     "trick",
     "elegant",
@@ -285,6 +286,7 @@
    "ko": "유니콘",
    "origin": "서유럽",
    "region": "west",
+   "people": "Western European",
    "mood": [
     "noble",
     "elegant",
@@ -470,6 +472,7 @@
    "ko": "메두사",
    "origin": "그리스",
    "region": "west",
+   "people": "Greek",
    "mood": [
     "fierce",
     "dark",
@@ -652,6 +655,7 @@
    "ko": "세이렌",
    "origin": "그리스·유럽",
    "region": "west",
+   "people": "Mediterranean",
    "mood": [
     "sea",
     "playful",
@@ -833,6 +837,7 @@
    "ko": "청룡",
    "origin": "중국",
    "region": "east",
+   "people": "Chinese",
    "mood": [
     "regal",
     "noble",
@@ -1013,6 +1018,7 @@
    "ko": "피닉스",
    "origin": "이집트·서양",
    "region": "west",
+   "people": "North African",
    "mood": [
     "bold",
     "regal",
@@ -1194,6 +1200,7 @@
    "ko": "스핑크스",
    "origin": "이집트",
    "region": "africa",
+   "people": "Egyptian",
    "mood": [
     "regal",
     "trick",
@@ -1377,6 +1384,7 @@
    "ko": "텐구",
    "origin": "일본",
    "region": "east",
+   "people": "Japanese",
    "mood": [
     "warrior",
     "agile",
@@ -1560,6 +1568,7 @@
    "ko": "웬디고",
    "origin": "북미(알곤킨 전승)",
    "region": "americas",
+   "people": "North American",
    "mood": [
     "cold",
     "dark",
@@ -1746,6 +1755,7 @@
    "ko": "서큐버스",
    "origin": "중세 유럽",
    "region": "west",
+   "people": "European",
    "mood": [
     "dark",
     "playful",

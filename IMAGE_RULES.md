@@ -30,7 +30,7 @@ API 로 그릴 때(사용자가 말했을 때만): `api-draw.cjs world … [--va
 
 ## 3. 파일 이름 · 올리기
 
-`<신수>_<세계>_<화풍>_f.webp` — 예 `gumiho_lore_bestiary_paint_gloss_f.webp`. 화풍 열쇠는 늘 붙는다(화풍이 바뀌어도 옛 이름의 뜻이 안 바뀐다). 일상컷은 `…_f_casualN.webp`(아래 4).
+`<신수>_<세계>_<화풍>_f.webp` — 예 `gumiho_lore_bestiary_cine_gloss_f.webp`. 화풍 열쇠는 늘 붙는다(화풍이 바뀌어도 옛 이름의 뜻이 안 바뀐다). 기본 화풍은 `bestiary_cine_gloss`(2026-12-06), 그 전 그림은 `bestiary_paint_gloss` 그대로. 일상컷은 `…_f_casualN.webp`(아래 4).
 
 ```bash
 node tools/prompt-pack.cjs stage <신수> <세계> <고른 png> --design ours1|ours2|gpt1|gpt2 (--pack pack/<신수> | --free <채운 글>) --img ../bestiary-atelier-img

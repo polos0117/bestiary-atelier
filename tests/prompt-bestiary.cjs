@@ -3,7 +3,7 @@ const assert = require('node:assert/strict');
 const P = require('../lib/prompt-bestiary.js');
 const D = require('../data/bestiary-design.json');
 
-const MAX_WORDS = 900;
+const MAX_WORDS = 950;   /* 2026-12-06 시네마 화풍 글이 길다 — 사용자가 붙인 구미호 전승 글이 930 낱말(GPT 설계 검사 prompt-pack 한도와 같게) */
 let n = 0, most = 0;
 assert.deepEqual(P.WORLDS, D.world_order, '조립기와 설계표의 세계 차례가 다르다');
 for (const c of D.creatures) {
@@ -15,7 +15,7 @@ for (const c of D.creatures) {
     const t = r.text;
     assert.match(t, /^A full-body character image, vertical 2:3 \(1024×1536\): the .+, reimagined as an adult woman — .+\.\n\n1\. STYLE\n/, at + ': 머리 줄');
     for (const h of ['1. STYLE', '2. CHARACTER', '3. COSTUME AND EQUIPMENT — ', '4. SCENE', '5. CONSTRAINTS']) assert(t.includes(h), at + ': 칸 ' + h);
-    for (const s of [P.FACE, P.SKIN, L.BODY[c.look.body].en + L.BODY_TAIL]) assert(t.includes(s), at + ': 화풍 · 몸 글이 빠졌다');
+    for (const s of [P.STYLE_HEAD, P.faceStyle(c.people), P.SKIN, L.BODY[c.look.body].en + L.BODY_TAIL]) assert(t.includes(s), at + ': 화풍 · 몸 글이 빠졌다');
     assert(t.includes('Silhouette: ' + L.SIL[w][X.sil].en), at + ': 그 안의 실루엣');
     assert(t.includes(L.HAIR[X.hair].en + ', ' + L.BANGS[X.bangs].en), at + ': 그 안의 머리 · 앞머리');
     assert(t.includes(L.FACE.face_shape[c.look.face_shape].en + '; '), at + ': 얼굴형');

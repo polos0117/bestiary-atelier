@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* 일상컷 묶음 계획 — 한 신수의 한 세계 일상컷 열한 장을 서로 겹치지 않게 한 번에 짠다(city-atelier tools/casual-plan.cjs 를 신수 꼴로 옮김, 2026-12-05 사용자 결정).
-   짤 수 있는 세계 = 사용자가 고른 세계 그림이 등록된 세계(data/img.json byStyle.bestiary_paint_gloss.byForm.<세계>.f) — 그 그림이 참고 그림(images/edits)이다. 등록 그림이 없는 세계는 일상컷이 없다.
+   짤 수 있는 세계 = 사용자가 고른 세계 그림이 등록된 세계(data/img.json byStyle.<기본 화풍 P.STYLE_KEY>.byForm.<세계>.f — 옛 화풍 세계 그림으로는 새 일상컷을 짜지 않는다) — 그 그림이 참고 그림(images/edits)이다. 등록 그림이 없는 세계는 일상컷이 없다.
    장소는 섞은 풀 — 이 공방 장소(data/bestiary-casual.json: 전승의 땅 ll_<신수>_* · 도시괴담 ul_* · 꿈 dr_* · 세계 목록 wd_<세계>_* — lib/prompt-casual-bestiary.js bestiaryTree)
    ∪ 일반 장소(버전1 트리 places · 버전2 extra_places — World 줄이 그 세계로 입힌다). 시간 · 계절 · 날씨는 data/bestiary-casual.json times · seasons · weather(장소 줄이 받는 것만).
    세계마다 열한 장(도시 꼴 그대로):

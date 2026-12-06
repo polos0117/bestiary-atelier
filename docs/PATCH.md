@@ -7,6 +7,15 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-06 · claude · 기본 화풍 bestiary_cine_gloss — 시네마 반실사 판타지 키 아트 + 피부 광택
+- lib/prompt-bestiary.js — 새 화풍 열쇠 · 글(사용자가 붙인 구미호 전승 글의 STYLE · Avoid 끝), 얼굴 줄에 신수 people, STYLES(새 것부터 · 옛 bestiary_paint_gloss) — 사용자 「4 5 6에 화풍도 붙인 내용 바탕으로 바꿔줘. 키값 새로 등록해서 기본 화풍으로 바꿔주고」
+- data/bestiary-design.json — 신수마다 people(Korean · Greek …)
+- lib/prompt-casual-bestiary.js — 일상컷 Style 줄을 새 화풍(얼굴 · 「글만으로」 줄 없이)
+- lib/dex.js · index.html — 도감은 세계마다 새 화풍 그림, 없으면 옛 화풍 그림 · ?v= 올림
+- tools/register-images.py — 두 화풍 열쇠 모두 등록
+- tests/prompt-bestiary.cjs · prompt-pack.cjs · casual-plan.cjs — 새 열쇠 · 화풍 글, 낱말 한도 950(사용자 글이 930)
+- AGENTS.md · IMAGE_RULES.md · docs/GPT_WORLD.md — 기본 화풍 · 파일 이름
+
 ## 2026-12-06 · claude · 세계마다 조금 다른 그 사람 — 화장 · 머리 손질 · 피부 표시 · 기운(구미호 시험)
 - data/bestiary-design.json — 구미호 여섯 세계에 makeup · hair_care · skin_mark · aura — 사용자 「4 5 6 넣은 지시문 구미호로 각 세계별로 부탁해」 · 「각 세계별로 케릭터 설계도 조금씩 바꾸는게 좋을거 같아. 일상컷때는 거의 다 비슷해져서」
 - lib/prompt-bestiary.js — Makeup · Skin marks · Power 줄(칸이 있을 때만), 머리 손질은 Body and hair 끝
