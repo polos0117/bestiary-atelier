@@ -22,7 +22,7 @@ const fs = require('node:fs'), path = require('node:path'), crypto = require('no
 const ROOT = path.join(__dirname, '..');
 const P = require('../lib/prompt-bestiary.js'), L = require('../lib/look-bestiary.js');
 const D = JSON.parse(fs.readFileSync(process.env.PACK_DESIGN || path.join(ROOT, 'data', 'bestiary-design.json'), 'utf8'));
-const MAX_WORDS = 950;
+const MAX_WORDS = 1050;   /* 2026-12-06 세계마다 화장 · 피부 표시 · 기운 줄(열 신수) — 가장 긴 우리 글 983 */
 const TOK = /\[([A-Z_]+)\]/g;
 
 function need(card, world) {

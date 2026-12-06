@@ -349,7 +349,10 @@
       "costume": "a late-medieval lady's dress — a long white silk kirtle wrapped and laced high under the bust, a short sideless surcoat of blue velvet edged in white fur over it, tiny millefleur flowers embroidered along the hem, a low girdle of silver links, soft slippers; silk, velvet, fur and silver",
       "exposure": "the kirtle laced low into a deep neckline with natural cleavage and bare shoulders, the surcoat open at the sides, the skirt parted by a high front slit to the thigh"
      },
-     "hair_note": "crowned with a thin circlet of silver and white flowers"
+     "hair_note": "crowned with a thin circlet of silver and white flowers",
+     "makeup": "sheer pearl powder, a soft rose tint on her lips, silver-white lashes",
+     "skin_mark": "a faint pearly opal shimmer along her cheekbones and collarbones",
+     "aura": "tiny motes of silver starlight drift around her horn and settle on the moss"
     },
     "fantasy": {
      "role": "a paladin of light of a high-fantasy realm",
@@ -372,7 +375,10 @@
       "sil": "battle_mage",
       "hair": "high_pony",
       "bangs": "wispy"
-     }
+     },
+     "makeup": "a fine line of gold leaf along her upper lids, a warm rose lip",
+     "skin_mark": "a small glowing gold sunburst sigil on her left collarbone",
+     "aura": "soft rings of holy gold light ripple outward from her lance tip"
     },
     "steampunk": {
      "role": "a rider-engineer of a steam-powered age",
@@ -395,7 +401,10 @@
       "sil": "engineer",
       "hair": "long_loose",
       "bangs": "back"
-     }
+     },
+     "makeup": "rosy rouge high on her cheeks, a natural peach lip, brushed brows",
+     "skin_mark": "a small brass-ink horse-and-spiral rider tattoo on her right forearm",
+     "aura": "warm steam curls from her rifle vents, edged pale gold by the light"
     },
     "cyberpunk": {
      "role": "an idol-runner of a neon megacity",
@@ -419,7 +428,10 @@
       "sil": "corp_suit",
       "hair": "back_braid",
       "bangs": "centre"
-     }
+     },
+     "makeup": "iridescent pearl highlighter, a glossy pastel-pink lip, tiny crystal gems at her eye corners",
+     "skin_mark": "thin pearlescent holo-lines tracing a spiral up her right arm",
+     "aura": "prismatic light shards and soft rainbow glitter float around her rapier"
     },
     "mecha": {
      "role": "a armoured pilot-frame",
@@ -442,7 +454,10 @@
       "sil": "idol_unit",
       "hair": "long_loose",
       "bangs": "blunt"
-     }
+     },
+     "makeup": "almost bare, a thin lavender stripe decal under her left eye",
+     "skin_mark": "a slim silver interface seam running from behind her ear down her neck",
+     "aura": "a faint lavender energy haze spirals along her drill-lance"
     },
     "solarpunk": {
      "role": "a bio-engineer of a bright near-future solarpunk city",
@@ -464,7 +479,10 @@
       "sil": "overcoat",
       "hair": "twin_tails",
       "bangs": "wispy"
-     }
+     },
+     "makeup": "dewy skin, a soft petal-pink flush on her cheeks and lips",
+     "skin_mark": "a delicate pale-gold vine-and-blossom line along her left collarbone",
+     "aura": "tiny white blossoms and glittering pollen drift in a spiral around her staff"
     }
    }
   },
@@ -535,7 +553,10 @@
       "costume": "an archaic Greek huntress's dress — a short ivory linen chiton belted at the waist and hip, a deep emerald wool chlamys cloak pinned at one shoulder with a gold serpent fibula, a quiver strap across her chest, gold snake armlets, laced leather hunting boots to the calf; linen, wool, gold and leather",
       "exposure": "the chiton pinned loosely into a deep neckline with natural cleavage, bare shoulders and arms, the short skirt over bare thighs above the boots"
      },
-     "hair_note": "bound at the brow with a thin gold fillet"
+     "hair_note": "bound at the brow with a thin gold fillet",
+     "makeup": "a fine bronze line along her lids, a soft terracotta tint on her lips",
+     "skin_mark": "a faint scatter of emerald scale-like shimmer at her temples and wrists",
+     "aura": "a cool green glint flickers in her eyes, faint stone-dust drifting at her feet"
     },
     "fantasy": {
      "role": "a gorgon battle-sorceress of a high-fantasy realm",
@@ -558,7 +579,10 @@
       "sil": "queen_armour",
       "hair": "chignon",
       "bangs": "side"
-     }
+     },
+     "makeup": "emerald shimmer on her lids, a fine gold wing at each eye corner",
+     "skin_mark": "thin glowing green serpent-rune lines coiling around her left forearm",
+     "aura": "emerald runes and small green light-serpents circle the rim of her shield"
     },
     "steampunk": {
      "role": "a gorgon artificer of a steam-powered age",
@@ -580,7 +604,10 @@
       "sil": "bustle_gown",
       "hair": "wolf_cut",
       "bangs": "curtain"
-     }
+     },
+     "makeup": "smoky bronze lids, a soft warm-rose lip, rosy cheeks",
+     "skin_mark": "a fine green-ink serpent-and-gear tattoo coiling around her right upper arm",
+     "aura": "thin steam curls from her gauntlet vents, lit green from within"
     },
     "cyberpunk": {
      "role": "a gorgon fixer of a neon megacity",
@@ -603,7 +630,10 @@
       "sil": "tactical",
       "hair": "low_pony",
       "bangs": "curtain"
-     }
+     },
+     "makeup": "graphic acid-green liner flicked into a sharp wing, a soft dusty-rose lip",
+     "skin_mark": "thin emerald glowing circuit lines in a scale pattern across her shoulder",
+     "aura": "green hex-scale glitches and serpent-shaped light trails flicker around her shield"
     },
     "mecha": {
      "role": "a gorgon-class armoured pilot-frame",
@@ -625,7 +655,10 @@
       "sil": "armour_coat",
       "hair": "lob",
       "bangs": "back"
-     }
+     },
+     "makeup": "matte and almost bare, a thin emerald stripe decal across one cheekbone",
+     "skin_mark": "glowing green neural-link seams in a fine scale pattern at her nape",
+     "aura": "a pale green optic glow pulses from her shield, a soft heat haze around it"
     },
     "solarpunk": {
      "role": "a solar-optics engineer of a bright near-future solarpunk city",
@@ -647,7 +680,10 @@
       "sil": "halter_skirt",
       "hair": "bob",
       "bangs": "centre"
-     }
+     },
+     "makeup": "dewy skin, a sun-warmed glow on her cheeks, a soft coral lip",
+     "skin_mark": "a delicate emerald leaf-and-serpent vine line around her left wrist and ankle",
+     "aura": "small bright mirror-glints and sun flecks dance in a ring around her"
     }
    }
   },
@@ -719,7 +755,10 @@
       "costume": "an ancient Greek shore robe — a long wrapped himation of soft sea-green linen cinched at the waist by a wide sash of gold-embroidered blue wool, gold shell clasps at the shoulders, gold spiral bangles, a fine pearl necklace, bare feet; linen, wool, gold, pearl and shell",
       "exposure": "the wrapped robe crossed low into a deep neckline with natural cleavage and bare shoulders, the skirt split for walking up to the hip so the pearly scales at her hip show at the opening"
      },
-     "hair_note": "threaded with tiny shells and a strand of pearls"
+     "hair_note": "threaded with tiny shells and a strand of pearls",
+     "makeup": "pearly sheen on her lids and cheekbones, a soft coral lip",
+     "skin_mark": "a faint nacre shimmer like wet pearl along her shoulders",
+     "aura": "a soft ring of sea mist and foam drifts around her, catching the light"
     },
     "fantasy": {
      "role": "a tide-singing bard-knight of a high-fantasy realm",
@@ -741,7 +780,10 @@
       "sil": "priestess",
       "hair": "lob",
       "bangs": "curtain"
-     }
+     },
+     "makeup": "aquamarine shimmer on her lids, tiny pearls set at her eye corners",
+     "skin_mark": "thin glowing turquoise wave-rune lines down her right arm",
+     "aura": "shimmering turquoise music notes of light and foam rise from her harp strings"
     },
     "steampunk": {
      "role": "a deep-sea diver and songstress of a steam-powered age",
@@ -763,7 +805,10 @@
       "sil": "explorer",
       "hair": "pixie",
       "bangs": "wispy"
-     }
+     },
+     "makeup": "rosy cheeks, a soft coral lip, warm brown liner",
+     "skin_mark": "a small teal-ink anchor-and-shell tattoo on her left shoulder",
+     "aura": "warm steam rises from her diving gear, beaded with sea spray"
     },
     "cyberpunk": {
      "role": "a siren-voiced singer of a neon megacity's underground clubs",
@@ -785,7 +830,10 @@
       "sil": "idol",
       "hair": "low_pony",
       "bangs": "blunt"
-     }
+     },
+     "makeup": "iridescent aqua liner, holographic pearl highlight, a glossy coral-pink lip",
+     "skin_mark": "thin aqua glowing sound-wave lines across her collarbones",
+     "aura": "visible aqua sound-wave rings and bubbles of light pulse out from her harp"
     },
     "mecha": {
      "role": "a sonar-class armoured pilot-frame",
@@ -807,7 +855,10 @@
       "sil": "aerial",
       "hair": "side_braid",
       "bangs": "centre"
-     }
+     },
+     "makeup": "almost bare, a thin aqua sonar-stripe decal along one cheekbone",
+     "skin_mark": "thin glowing aqua interface seams behind her ears down to her nape",
+     "aura": "pale aqua sonar rings ripple outward from her cannon through the air"
     },
     "solarpunk": {
      "role": "a marine bio-engineer of a bright near-future solarpunk seaside city",
@@ -829,7 +880,10 @@
       "sil": "harness_two",
       "hair": "lob",
       "bangs": "back"
-     }
+     },
+     "makeup": "dewy skin, a light sea-salt glow, coral-tinted cheeks and lips",
+     "skin_mark": "a delicate bioluminescent shell-and-wave line along her left forearm",
+     "aura": "glittering droplets and tiny bioluminescent bubbles spiral around her"
     }
    }
   },
@@ -900,7 +954,10 @@
       "costume": "Tang-dynasty court dress with a shoulder cape — a long azure silk ruqun gown tied high above the bust with a silver sash, a heavy white brocade cape embroidered with silver clouds and waves falling to her calves, jade pendants at her waist, cloud-toe shoes; silk, brocade, jade and silver",
       "exposure": "the gown tied high into a deep neckline with natural cleavage, the cape resting low on her upper arms to bare her shoulders, the skirt parted by a high front slit to the thigh"
      },
-     "hair_note": "held with jade hairpins"
+     "hair_note": "held with jade hairpins",
+     "makeup": "sheer pale powder, a soft plum-rose centre on her lips, a fine azure line at the outer eye corners",
+     "skin_mark": "a faint azure cloud-pattern shimmer along her collarbones",
+     "aura": "soft clouds and drifting rain mist coil around her like a small dragon"
     },
     "fantasy": {
      "role": "a dragon-sworn guardian general of a high-fantasy realm",
@@ -922,7 +979,10 @@
       "sil": "ranger",
       "hair": "double_buns",
       "bangs": "back"
-     }
+     },
+     "makeup": "a fine jade-green line at the outer eye corners, a soft rose lip",
+     "skin_mark": "thin glowing jade dragon-scale lines along her left forearm",
+     "aura": "a glowing azure water-dragon of mist coils around her glaive"
     },
     "steampunk": {
      "role": "a storm-engineer of a steam-powered harbour city of the east",
@@ -944,7 +1004,10 @@
       "sil": "gauntlets",
       "hair": "twin_tails",
       "bangs": "curtain"
-     }
+     },
+     "makeup": "rosy rouge, soft brown liner, a natural rose lip",
+     "skin_mark": "a fine blue-ink cloud-and-dragon tattoo across her right shoulder blade",
+     "aura": "small crackling blue sparks and storm steam wreathe her brass gauntlet"
     },
     "cyberpunk": {
      "role": "a dragon-crest bodyguard of a neon megacity's night market",
@@ -966,7 +1029,10 @@
       "sil": "racer",
       "hair": "high_pony",
       "bangs": "blunt"
-     }
+     },
+     "makeup": "graphic jade-green liner, a glossy rose lip, tiny azure gems at her temples",
+     "skin_mark": "thin azure glowing scale-circuit lines along her neck and right arm",
+     "aura": "azure holo-clouds and a dragon-shaped light trail circle her pearl drone"
     },
     "mecha": {
      "role": "an azure dragon-type armoured pilot-frame",
@@ -988,7 +1054,10 @@
       "sil": "lamellar",
       "hair": "side_braid",
       "bangs": "centre"
-     }
+     },
+     "makeup": "almost bare and matte, a thin jade stripe decal under one eye",
+     "skin_mark": "glowing azure neural-link seams from her ears down to her nape",
+     "aura": "a pale azure energy spiral streams from the pearl reactor of her spear"
     },
     "solarpunk": {
      "role": "a rain-and-forest engineer of a bright near-future solarpunk city",
@@ -1010,7 +1079,10 @@
       "sil": "dive_suit",
       "hair": "half_up",
       "bangs": "wispy"
-     }
+     },
+     "makeup": "dewy skin, a soft rain-fresh flush on her cheeks and lips",
+     "skin_mark": "a delicate jade vine-and-cloud line around her left upper arm",
+     "aura": "fine rain droplets and a faint rainbow mist swirl around her pearl"
     }
    }
   },
@@ -1082,7 +1154,10 @@
       "costume": "a New Kingdom Egyptian festival dress — a robe of finely pleated white linen draped around her body and knotted beneath the bust, a long red-and-gold sash, a broad collar of gold and carnelian, gold armlets, gold sandals; linen, gold and carnelian",
       "exposure": "the draped robe knotted low into a deep neckline with natural cleavage, bare shoulders and arms, the folds opening at the front over bare legs to the thigh"
      },
-     "hair_note": "crowned with a thin gold band"
+     "hair_note": "crowned with a thin gold band",
+     "makeup": "a fine kohl line with a gold wing, gold shimmer on her lids, a soft coral lip",
+     "skin_mark": "faint gold feather-pattern lines on her shoulders, glowing warmly",
+     "aura": "small embers and sparks of living flame drift up from her wingtips"
     },
     "fantasy": {
      "role": "a flame-winged battle-priestess of a high-fantasy realm",
@@ -1104,7 +1179,10 @@
       "sil": "blade_dancer",
       "hair": "lob",
       "bangs": "blunt"
-     }
+     },
+     "makeup": "flame-gold shimmer on her lids, a fine crimson wing liner, a soft rose lip",
+     "skin_mark": "thin glowing gold flame-rune lines along her left collarbone and arm",
+     "aura": "a halo of warm sparks and drifting flame-feathers rises around her fan"
     },
     "steampunk": {
      "role": "an aviatrix of a steam-powered age",
@@ -1126,7 +1204,10 @@
       "sil": "tailcoat",
       "hair": "bob",
       "bangs": "centre"
-     }
+     },
+     "makeup": "soot-smudged goggle lines at her temples, rosy cheeks, a natural coral lip",
+     "skin_mark": "a small copper-ink feather-and-propeller tattoo on her right forearm",
+     "aura": "warm exhaust shimmer and orange sparks trail from her glider vanes"
     },
     "cyberpunk": {
      "role": "a firebird street racer of a neon megacity",
@@ -1148,7 +1229,10 @@
       "sil": "vinyl_dress",
       "hair": "twin_tails",
       "bangs": "side"
-     }
+     },
+     "makeup": "graphic flame-orange liner, a glossy coral lip, tiny magenta gems at her eye corners",
+     "skin_mark": "thin glowing orange circuit lines shaped like feathers down her left arm",
+     "aura": "plasma embers and flame-shaped light trails streak around her blade"
     },
     "mecha": {
      "role": "a firebird-class armoured pilot-frame",
@@ -1170,7 +1254,10 @@
       "sil": "pilot_suit",
       "hair": "wolf_cut",
       "bangs": "wispy"
-     }
+     },
+     "makeup": "almost bare, a thin orange flight-stripe decal across one cheekbone",
+     "skin_mark": "glowing orange neural-link seams down her neck to her nape port",
+     "aura": "heat shimmer and small orange flare particles stream from her bow limbs"
     },
     "solarpunk": {
      "role": "a solar-energy engineer of a bright near-future solarpunk city",
@@ -1192,7 +1279,10 @@
       "sil": "tailored",
       "hair": "side_swept",
       "bangs": "curtain"
-     }
+     },
+     "makeup": "dewy sun-warmed skin, a coral flush on her cheeks and lips, light freckles",
+     "skin_mark": "a delicate gold feather-and-sun line around her right upper arm",
+     "aura": "warm golden sunmotes and glowing feather-shaped sparks spiral around her staff"
     }
    }
   },
@@ -1264,7 +1354,10 @@
       "costume": "an Egyptian royal sheath dress — a fitted column of fine white linen on two wide straps under a beaded net of lapis and blue faience, a broad wesekh collar of gold and carnelian, gold cuffs on her upper arms, gilded leather sandals; linen, gold, faience and lapis lazuli",
       "exposure": "the straps framing a deep neckline with natural cleavage, bare shoulders and arms, a high side slit up the column to the hip"
      },
-     "hair_note": "the ends threaded with gold tubes and lapis beads"
+     "hair_note": "the ends threaded with gold tubes and lapis beads",
+     "makeup": "a bold kohl wing with a fine lapis line, gold powder on her lids, a soft terracotta lip",
+     "skin_mark": "faint gold-dust shimmer across her shoulders and collarbones",
+     "aura": "fine golden sand swirls slowly around her feet like a breath of the desert"
     },
     "fantasy": {
      "role": "a riddle-keeper sorceress of a high-fantasy realm",
@@ -1287,7 +1380,10 @@
       "sil": "archmage",
       "hair": "low_pony",
       "bangs": "centre"
-     }
+     },
+     "makeup": "a sharp gold kohl wing, lapis shimmer only on her upper lids, a soft rose lip",
+     "skin_mark": "thin glowing gold glyph-like lines along her left forearm, no readable signs",
+     "aura": "floating glyph-shapes of gold light circle her tablet, abstract and unreadable"
     },
     "steampunk": {
      "role": "a cipher-engineer of a steam-age desert expedition",
@@ -1309,7 +1405,10 @@
       "sil": "officer",
       "hair": "side_braid",
       "bangs": "side"
-     }
+     },
+     "makeup": "a kohl wing, warm bronze lids, a natural rose lip",
+     "skin_mark": "a fine brass-ink compass-and-lion tattoo on her right shoulder",
+     "aura": "warm lantern light and drifting sand motes glow around her projector"
     },
     "cyberpunk": {
      "role": "a cipher-broker of a neon megacity",
@@ -1332,7 +1431,10 @@
       "sil": "long_coat",
       "hair": "long_loose",
       "bangs": "wispy"
-     }
+     },
+     "makeup": "a graphic gold liner wing, a glossy amber-rose lip, tiny gold dots at her temples",
+     "skin_mark": "thin gold glowing data-lines in geometric bands around her upper arms",
+     "aura": "amber holo-glyphs and scrolling light patterns orbit her slate, abstract and unreadable"
     },
     "mecha": {
      "role": "a sphinx-pattern guardian pilot-frame",
@@ -1354,7 +1456,10 @@
       "sil": "knight_frame",
       "hair": "chignon",
       "bangs": "curtain"
-     }
+     },
+     "makeup": "almost bare, a thin gold stripe decal beneath one eye",
+     "skin_mark": "glowing amber neural-link seams from her ears down to her nape",
+     "aura": "a faint amber shield-field hums in hexagons in front of her glyph-shield"
     },
     "solarpunk": {
      "role": "a solar-archive engineer of a bright near-future desert city",
@@ -1376,7 +1481,10 @@
       "sil": "field_suit",
       "hair": "back_braid",
       "bangs": "side"
-     }
+     },
+     "makeup": "dewy sun-kissed skin, a soft terracotta flush on her cheeks and lips",
+     "skin_mark": "a delicate gold sun-and-leaf line around her left wrist",
+     "aura": "warm motes of golden light and fine sand sparkle around her disc"
     }
    }
   },
@@ -1447,7 +1555,10 @@
       "costume": "a mountain ascetic's layered robes of the Edo period — a white hemp outer robe with wide open sleeves tied back by red cords over layered crimson and indigo under-robes, a yuigesa sash with six white-and-red pompoms, a small black lacquered tokin cap on her brow, straw sandals; hemp, silk, lacquer and straw",
       "exposure": "the robes opened at the collar into a deep neckline with natural cleavage and slipped back off her shoulders, the under-robes parted at the front over bare legs to the thigh"
      },
-     "hair_note": "tied with a braided red-and-white cord"
+     "hair_note": "tied with a braided red-and-white cord",
+     "makeup": "a fine vermilion line at the outer eye corners, a soft red tint at the centre of her lips",
+     "skin_mark": "faint grey-black feather-shadow markings along her upper arms",
+     "aura": "mountain wind lifts loose black feathers and mist in a spiral around her"
     },
     "fantasy": {
      "role": "a storm-blade warden of a high-fantasy realm",
@@ -1469,7 +1580,10 @@
       "sil": "huntress",
       "hair": "chignon",
       "bangs": "blunt"
-     }
+     },
+     "makeup": "a fine crimson wing liner, silver shimmer on her lids, a soft rose lip",
+     "skin_mark": "thin glowing silver wind-rune lines along her left forearm",
+     "aura": "crackling silver-white wind streaks and storm sparks whirl around her war-fan"
     },
     "steampunk": {
      "role": "a sky-courier of a steam-powered age",
@@ -1492,7 +1606,10 @@
       "sil": "ironclad",
       "hair": "wolf_cut",
       "bangs": "back"
-     }
+     },
+     "makeup": "wind-flushed cheeks, a natural rose lip, goggle marks at her temples",
+     "skin_mark": "a small oxblood-ink crow-and-compass tattoo on her right forearm",
+     "aura": "gusts of steam and loose black feathers swirl in the wind of her fan"
     },
     "cyberpunk": {
      "role": "a rooftop courier of a neon megacity",
@@ -1514,7 +1631,10 @@
       "sil": "cropped_harness",
       "hair": "pixie",
       "bangs": "wispy"
-     }
+     },
+     "makeup": "graphic crimson liner wings, a glossy rose lip, tiny white light dots at her temples",
+     "skin_mark": "thin glowing red feather-circuit lines across her shoulders",
+     "aura": "red light streaks and spinning wind-blades of light trail her drone array"
     },
     "mecha": {
      "role": "a high-mobility aerial pilot-frame",
@@ -1537,7 +1657,10 @@
       "sil": "work_frame",
       "hair": "double_buns",
       "bangs": "wispy"
-     }
+     },
+     "makeup": "almost bare and matte, a thin crimson stripe decal across one cheekbone",
+     "skin_mark": "glowing white neural-link seams down her neck to her nape",
+     "aura": "sharp white wind-shear contrails stream from her thrusters and blades"
     },
     "solarpunk": {
      "role": "a wind engineer of a bright near-future solarpunk mountain city",
@@ -1560,7 +1683,10 @@
       "sil": "cape_dress",
       "hair": "high_pony",
       "bangs": "side"
-     }
+     },
+     "makeup": "dewy skin, a wind-flushed rose on her cheeks and lips",
+     "skin_mark": "a delicate charcoal feather-and-leaf line around her left forearm",
+     "aura": "swirling leaves and bright air-ribbons spiral around her wind fan"
     }
    }
   },
@@ -1631,7 +1757,10 @@
       "costume": "a frontier-era northern winter gown — a long fitted dress of charcoal wool with a laced bodice, a heavy shoulder cape of grey wolf fur and smoked hide reaching her waist, a wide leather belt, tall laced hide winter boots; wool, fur and hide",
       "exposure": "the laced bodice cut into a deep neckline with natural cleavage, the fur cape resting low off her bare shoulders, the skirt parted by a high front slit over bare legs above the boots"
      },
-     "hair_note": "frost crystals caught in the strands"
+     "hair_note": "frost crystals caught in the strands",
+     "makeup": "frost-pale powder, a cool rose tint on her lips, frosted pale lashes",
+     "skin_mark": "faint silver-white frost-fern shimmer at her temples and wrists",
+     "aura": "a cold mist of drifting snowflakes and frost crystals circles her"
     },
     "fantasy": {
      "role": "a frost-huntress of a high-fantasy realm",
@@ -1655,7 +1784,10 @@
       "sil": "mail_dress",
       "hair": "twin_tails",
       "bangs": "back"
-     }
+     },
+     "makeup": "silver frost shimmer on her lids, a soft cool-rose lip",
+     "skin_mark": "thin glowing ice-blue rune lines like frost along her right arm",
+     "aura": "glittering ice crystals and pale aurora wisps curl around her spear"
     },
     "steampunk": {
      "role": "a winter trapper-engineer of a steam-powered age",
@@ -1678,7 +1810,10 @@
       "sil": "gauntlets",
       "hair": "half_up",
       "bangs": "wispy"
-     }
+     },
+     "makeup": "cold-flushed cheeks, a natural rose lip, frost on her lashes",
+     "skin_mark": "a small slate-ink antler-and-gear tattoo on her left shoulder",
+     "aura": "her breath and the spear piston release plumes of white steam into the cold"
     },
     "cyberpunk": {
      "role": "a cryo-tech hunter of a frozen neon megacity",
@@ -1701,7 +1836,10 @@
       "sil": "netrunner",
       "hair": "high_pony",
       "bangs": "centre"
-     }
+     },
+     "makeup": "graphic violet liner, frosted silver highlight, a glossy cool-pink lip",
+     "skin_mark": "thin ice-blue glowing frost-circuit lines down her neck and one arm",
+     "aura": "swirls of glowing snow and violet frost glitches drift around her"
     },
     "mecha": {
      "role": "a cold-climate recon pilot-frame",
@@ -1724,7 +1862,10 @@
       "sil": "heavy_frame",
       "hair": "updo",
       "bangs": "side"
-     }
+     },
+     "makeup": "almost bare, a thin ice-blue stripe decal under one eye",
+     "skin_mark": "glowing ice-blue neural-link seams from her ears to her nape",
+     "aura": "cold vapour and pale blue frost particles pour from her spear blade"
     },
     "solarpunk": {
      "role": "a rewilding engineer of a bright near-future northern city",
@@ -1747,7 +1888,10 @@
       "sil": "wrap_dress",
       "hair": "low_pony",
       "bangs": "curtain"
-     }
+     },
+     "makeup": "dewy cold-rosy cheeks, a soft berry-pink lip, light freckles",
+     "skin_mark": "a delicate spruce-green twig-and-snowflake line along her left forearm",
+     "aura": "sparkling snow crystals and warm golden light motes swirl around her spear"
     }
    }
   },
@@ -1819,7 +1963,10 @@
       "costume": "a late-medieval noblewoman's evening robe — a long black velvet robe with wide crimson-lined sleeves, wrapped and cinched by a wide dark-gold brocade sash set with garnets, soft velvet slippers; velvet, silk, brocade and garnet",
       "exposure": "the robe wrapped low into a deep neckline with natural cleavage and slipping off both shoulders, the skirt split for walking up to the hip"
      },
-     "hair_note": "a thin dark-gold chain with a single garnet resting on her brow"
+     "hair_note": "a thin dark-gold chain with a single garnet resting on her brow",
+     "makeup": "a smoky wine-rose shadow on her lids, a soft rose lip, long dark lashes",
+     "skin_mark": "a faint violet heart-and-thorn mark low on her left hip",
+     "aura": "soft violet dream-mist and drifting rose petals curl around her"
     },
     "fantasy": {
      "role": "a dreamwalker sorceress of a high-fantasy realm",
@@ -1842,7 +1989,10 @@
       "sil": "valkyrie",
       "hair": "bob",
       "bangs": "centre"
-     }
+     },
+     "makeup": "violet shimmer on her lids, a fine gold wing liner, a soft rose-pink lip",
+     "skin_mark": "thin glowing violet sigil lines curling over her right shoulder",
+     "aura": "drifting violet dream-motes and sand from her hourglass circle her scythe"
     },
     "steampunk": {
      "role": "a dream-clock artificer of a steam-powered age",
@@ -1865,7 +2015,10 @@
       "sil": "duster",
       "hair": "back_braid",
       "bangs": "centre"
-     }
+     },
+     "makeup": "smoky lids, rosy rouge, a natural rose lip",
+     "skin_mark": "a fine wine-ink clock-and-rose tattoo on her right shoulder blade",
+     "aura": "faint violet steam and glowing sand particles curl from her pistol"
     },
     "cyberpunk": {
      "role": "a dream-hacker of a neon megacity",
@@ -1887,7 +2040,10 @@
       "sil": "hoodie",
       "hair": "pixie",
       "bangs": "side"
-     }
+     },
+     "makeup": "graphic violet liner, a glossy pink lip, tiny glowing gems at her temples",
+     "skin_mark": "thin glowing hot-pink circuit lines tracing a heart-and-thorn pattern on her hip",
+     "aura": "violet holo-butterflies and dream-glitches flutter around her"
     },
     "mecha": {
      "role": "a night-raid pilot-frame",
@@ -1910,7 +2066,10 @@
       "sil": "slim_armour",
       "hair": "chignon",
       "bangs": "wispy"
-     }
+     },
+     "makeup": "almost bare, a thin violet stripe decal beneath one eye",
+     "skin_mark": "glowing violet neural-link seams from her ears down her neck",
+     "aura": "a slow violet glow of sand-like particles streams from her scythe reactor"
     },
     "solarpunk": {
      "role": "a dream researcher of a bright near-future solarpunk city",
@@ -1932,7 +2091,10 @@
       "sil": "light_gown",
       "hair": "wolf_cut",
       "bangs": "curtain"
-     }
+     },
+     "makeup": "dewy skin, a soft plum flush on her cheeks and lips",
+     "skin_mark": "a delicate gold vine-and-hourglass line around her left upper arm",
+     "aura": "drifting golden light motes and tiny luminous petals spiral around her staff"
     }
    }
   }

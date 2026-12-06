@@ -3,7 +3,7 @@ const assert = require('node:assert/strict');
 const P = require('../lib/prompt-bestiary.js');
 const D = require('../data/bestiary-design.json');
 
-const MAX_WORDS = 950;   /* 2026-12-06 시네마 화풍 글이 길다 — 사용자가 붙인 구미호 전승 글이 930 낱말(GPT 설계 검사 prompt-pack 한도와 같게) */
+const MAX_WORDS = 1050;   /* 2026-12-06 화장 · 피부 표시 · 기운 줄이 열 신수에(가장 긴 것 983). 앞서 950 — 시네마 화풍 글이 길다 — 사용자가 붙인 구미호 전승 글이 930 낱말(GPT 설계 검사 prompt-pack 한도와 같게) */
 let n = 0, most = 0;
 assert.deepEqual(P.WORLDS, D.world_order, '조립기와 설계표의 세계 차례가 다르다');
 for (const c of D.creatures) {

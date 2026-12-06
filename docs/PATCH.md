@@ -7,6 +7,11 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-06 · claude · 아홉 신수 세계마다 화장 · 피부 표시 · 기운
+- data/bestiary-design.json — 유니콘 · 메두사 · 세이렌 · 청룡 · 피닉스 · 스핑크스 · 텐구 · 웬디고 · 서큐버스 × 여섯 세계 makeup · skin_mark · aura(사용자 「이물공방쪽 나머지 아홉 이물들도 화장,피부표시, 기운칸도 넣어줘」). 화장은 연한 입술 · 눈가 푸른 기 없음, 피부 표시는 피부 위 선 · 문신, 기운은 그 세계판(전승 — 별빛 · 안개 · 모래, 판타지 — 룬 빛, 스팀펑크 — 김 · 불티, 사이버펑크 — 홀로 빛, 메카 — 에너지 · 열기, 솔라펑크 — 꽃가루 · 빛 알갱이)
+- tests/prompt-bestiary.cjs · tools/prompt-pack.cjs — 낱말 한도 950 → 1050(가장 긴 우리 글 피닉스 전승 983)
+- IMAGE_RULES.md — 「세계마다 조금 다른 그 사람」 줄을 열 신수로
+
 ## 2026-12-06 · claude · 나이 열쇠 look.age — 삼국 · 원소 · 도시와 같은 저장, 구미호 · 서큐버스 열아홉
 - data/bestiary-design.json — 글 age 칸을 없애고 look.age 열쇠로(사용자 「공방마다 나이저장방식도 통일해줘. 삼국,원소,도시 쪽에 맞추면 돼」). 구미호 · 서큐버스 nineteen(age_note — 「신수쪽 구미호,서큐버스는 우선 19세 성인으로」), 나머지는 ages 로 — 유니콘 · 청룡 동안, 메두사 · 세이렌 · 텐구 20대 초반, 스핑크스 · 웬디고 20대 중반, 피닉스 20대 후반
 - lib/look-bestiary.js — AGE 표(core v15 FACE_DESIGN.age 글, early_20s 만 삼국 · 도시처럼 「early twenties — an adult face」)
