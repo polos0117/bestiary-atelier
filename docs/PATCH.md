@@ -7,6 +7,9 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-06 · claude · 머리 손질 글에서 머리색 말 빼기
+- data/bestiary-design.json — 사이버펑크 일곱(구미호 · 세이렌 · 피닉스 · 스핑크스 · 텐구 · 웬디고 · 서큐버스) hair_care 의 색 말(silver forelock · violet tips · gold streak …)을 뺐다 — 머리색은 이제 세계마다 person.hair 가 정해서, 손질 글의 색이 겉 · 안쪽 색과 어긋났다
+
 ## 2026-12-06 · claude · 신수 그 사람을 세계마다 조금씩 다르게(공통은 여섯 칸)
 - data/bestiary-design.json — 공통은 look.age · hair_feature(「{main} … {accent}」 머리 특징 틀) · personality · expression · people · avoid_face 만(사용자 「나이랑 머리특징(안쪽에 색처럼), 성격, 기본표정,얼굴계통, 얼굴금지 값만 남기고, 나머지 설계는 세계별로 조금씩 다르게」). 얼굴 다섯 칸 · 몸 · 눈색 · 입술 · 피부 · 표 · 체격 · 머리색(겉 · 안쪽)은 worlds.<세계>.person — 전승은 옛 값, 다섯 세계는 얼굴 두 칸(돌아가며) · 몸이 전승과 다르고 안쪽 색도 세계마다(「머리특징 안쪽색도 다르게」)
 - lib/prompt-bestiary.js — personOf · hairOf, 얼굴 · 몸 · 머리 줄을 그 세계 person 에서
