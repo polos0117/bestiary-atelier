@@ -140,7 +140,11 @@
       "costume": "a Joseon-era mountain outfit — a short ivory silk jeogori under a knee-length sleeveless vermilion kwaeja vest belted with a deep red sash, plum blossoms embroidered along the hems, fitted white silk baji trousers cut high and wrapped at the calf with red cloth bands, a jade norigae with a red silk tassel at her waist, embroidered silk kkotsin shoes; silk, ramie and jade",
       "exposure": "the jeogori opened into a deep neckline with natural cleavage and bare shoulders, a band of bare waist below it, the vest split high at both sides and the cut-high baji leaving her upper thighs bare above the wrapped calves"
      },
-     "hair_note": "a long red ribbon tied in it"
+     "hair_note": "a long red ribbon tied in it",
+     "makeup": "sheer pale powder, a rose-red tint only at the centre of her lips, her crimson eye corners drawn longer",
+     "hair_care": "a pearl-tipped silver hairpin",
+     "skin_mark": "faint pale-gold fox-fire lines along one collarbone and her left forearm",
+     "aura": "four small blue-white fox-fire flames float around her waist, glowing on the snow"
     },
     "fantasy": {
      "role": "a fox-spirited illusionist of a high-fantasy realm",
@@ -163,7 +167,11 @@
       "sil": "duelist",
       "hair": "hime",
       "bangs": "back"
-     }
+     },
+     "makeup": "a tiny azure crystal tear beneath each eye, gold shimmer on her lids",
+     "hair_care": "fine gold chains and azure beads woven through it",
+     "skin_mark": "thin glowing azure fox-rune lines down her left arm and one collarbone",
+     "aura": "small azure spirit foxes of flame circle her staff, trailing glowing motes"
     },
     "steampunk": {
      "role": "a fox-spirited engineer of a steam-powered age",
@@ -185,7 +193,11 @@
       "sil": "aviator",
       "hair": "low_pony",
       "bangs": "blunt"
-     }
+     },
+     "makeup": "smoky kohl eyes, rosy rouge high on her cheeks, a soft rose lip",
+     "hair_care": "tiny brass gear hairpins",
+     "skin_mark": "a fine copper-ink fox-and-gauge guild tattoo on her upper right arm, warm freckles across her nose",
+     "aura": "her copper hoses vent soft steam lit amber from within, small orange sparks drifting around her"
     },
     "cyberpunk": {
      "role": "a fox-spirited runner of a neon megacity",
@@ -208,7 +220,11 @@
       "sil": "racer",
       "hair": "wolf_cut",
       "bangs": "back"
-     }
+     },
+     "makeup": "graphic eyeliner extending her crimson eye corners into a neon-red wing, three tiny glowing dots on her left cheekbone",
+     "hair_care": "two chrome cuffs on her silver forelock",
+     "skin_mark": "thin red-white glowing circuit lines from her neck down one arm, chrome-tipped nails",
+     "aura": "translucent holographic flames and glitch-fox silhouettes flicker around her, scattering pixel sparks"
     },
     "mecha": {
      "role": "a fox-spirited armoured pilot-frame",
@@ -230,7 +246,11 @@
       "sil": "deep_sea",
       "hair": "pixie",
       "bangs": "side"
-     }
+     },
+     "makeup": "almost bare and matte, a thin vermilion flight-stripe decal on her right cheekbone",
+     "hair_care": "passed through a slim white interface band at the nape",
+     "skin_mark": "thin glowing vermilion neural-link seams from behind her ears down her neck to a small port at her nape",
+     "aura": "pale vermilion plasma and heat haze stream from the tips of her stabiliser fins"
     },
     "solarpunk": {
      "role": "a fox-spirited bio-engineer of a bright near-future solarpunk city",
@@ -252,7 +272,11 @@
       "sil": "jumpsuit",
       "hair": "pixie",
       "bangs": "blunt"
-     }
+     },
+     "makeup": "dewy skin, a flower-pigment flush on her cheeks and lips, light freckles",
+     "hair_care": "small living white flowers woven in",
+     "skin_mark": "slim bioluminescent leaf-and-vine lines around her left arm and right ankle",
+     "aura": "golden pollen and seed-lights swirl around her in a fox-tail spiral"
     }
    }
   },

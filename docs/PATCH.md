@@ -7,6 +7,13 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-06 · claude · 세계마다 조금 다른 그 사람 — 화장 · 머리 손질 · 피부 표시 · 기운(구미호 시험)
+- data/bestiary-design.json — 구미호 여섯 세계에 makeup · hair_care · skin_mark · aura — 사용자 「4 5 6 넣은 지시문 구미호로 각 세계별로 부탁해」 · 「각 세계별로 케릭터 설계도 조금씩 바꾸는게 좋을거 같아. 일상컷때는 거의 다 비슷해져서」
+- lib/prompt-bestiary.js — Makeup · Skin marks · Power 줄(칸이 있을 때만), 머리 손질은 Body and hair 끝
+- lib/prompt-casual-bestiary.js · lib/casual-text.js — 그 세계 화장 · 피부 표시가 일상컷에 따라간다(코스프레 컷은 피부 표시만)
+- tools/bestiary-design.py — 네 칸을 골라 쓰는 칸으로
+- IMAGE_RULES.md — 규칙 한 줄
+
 ## 2026-12-06 · gpt · 청룡 솔라펑크 6번과 일상컷 12장 등록
 - data/img.json — 선택 6번(gpt2) 세계컷과 일상컷 1~11·90번을 등록 검사 후 추가하고 다른 신수·세계의 등록을 보존했다.
 - data/casual-index.json — 자유 설계·시드 하이윈드 코스프레를 포함한 일상컷 12장의 설명을 추가하고 기존 색인을 보존했다.
