@@ -7,6 +7,14 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-06 · claude · 밤 컷의 빛 — 세계 분위기는 그대로, 실제 빛은 시간대 · 날씨
+- data/bestiary-casual.json — 솔라펑크 guard 에서 「sunlit」 을 빼고 「clean, green and hopeful」 + 빛은 시간대 · 날씨를 따른다, 밤에만 붙는 night_en, times 의 night(저녁 밤 · 한밤), 한여름 · 맑고 찬 날 en_night, 장소 글 시간 표 place_times — GPT 세션 보고(12/6 청룡 · 세이렌 솔라펑크 밤 컷에 해 낱말) · 사용자 「밝고 희망적인 세계 분위기는 유지하면서 실제 햇빛과 조명은 선택된 시간대·날씨를 따르도록」
+- lib/prompt-casual-bestiary.js — worldLine 이 시간대를 받아 밤이면 night_en, 계절 · 날씨 밤 글, touchOk 가 꾸밈 not_times 를 본다
+- tools/casual-plan.cjs — placeRules 가 장소 글(세계별 글 포함)의 시간 낱말로 시간대를 좁힌다(sunny 해변 · 비둘기 광장 · 숲 카페 → 낮만, 길드 홀 → 한낮, 해 질 녘 만 → 퇴근길)
+- data/world-props.json — 솔라 챙 모자 not_times(밤)
+- tests/casual-plan.cjs — 밤 솔라펑크 지시문에 해 낱말 없음 · 밝은 분위기 낱말 있음 · 낮 글 장소는 밤 시간대 없음
+- IMAGE_RULES.md — 「밤 컷의 빛」 줄. 이미 올린 그림 · 기록은 그대로
+
 ## 2026-12-06 · claude · 기본 화풍 bestiary_cine_gloss — 시네마 반실사 판타지 키 아트 + 피부 광택
 - lib/prompt-bestiary.js — 새 화풍 열쇠 · 글(사용자가 붙인 구미호 전승 글의 STYLE · Avoid 끝), 얼굴 줄에 신수 people, STYLES(새 것부터 · 옛 bestiary_paint_gloss) — 사용자 「4 5 6에 화풍도 붙인 내용 바탕으로 바꿔줘. 키값 새로 등록해서 기본 화풍으로 바꿔주고」
 - data/bestiary-design.json — 신수마다 people(Korean · Greek …)

@@ -545,7 +545,11 @@
      "key": "sun_hat",
      "kind": "hair",
      "ko": "솔라 섬유 챙 넓은 모자",
-     "en": "a light wide-brim sun hat of solar fibre"
+     "en": "a light wide-brim sun hat of solar fibre",
+     "not_times": [
+      "night_out",
+      "past_midnight"
+     ]
     },
     {
      "key": "dewy",

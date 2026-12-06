@@ -227,5 +227,29 @@ assert.equal(lo('2=bold').status, 2, '올리기를 못 막음');
   assert.equal(st.wtouch.length, 2); assert(st.wtouch.every(k => !['hair', 'shoes'].includes(sp.find(x => x.key === k).kind)), '계획기가 머리 · 신발 꾸밈을 걸렀다');
 }
 
+/* 밤 컷의 빛(2026-12-06 — 솔라펑크 밤 컷에 「sunlit」 · 「strong sunlight」 · 「a sunny square」 가 붙던 것). 세계 밝은 분위기는 그대로, 실제 빛은 시간대 · 날씨 */
+{
+  const NIGHT = ['night_out', 'past_midnight'];
+  assert.deepEqual(BC.times.filter(x => x.night).map(x => x.key), NIGHT, '밤 시간대 표시');
+  for (const k of ['water_beach', 'pet_dove_square', 'wd_solarpunk_forest_cafe', 'wd_fantasy_guild_hall', 'll_siren_sunset_cove'])
+    assert(M.placeRules(k).times && !M.placeRules(k).times.some(t => NIGHT.includes(t)), k + ': 낮 글 장소는 밤 시간대를 안 받는다');
+  assert.deepEqual(M.placeRules('wd_fantasy_guild_hall').times, ['midday']); assert.equal(M.placeRules('cafe').times, null, '시간 글 없는 장소는 그대로');
+  const o = { world: 'solarpunk', tree: require('../data/casual-tree.json'), tree2: M.tree2raw, bc: BC, props: M.PROPS };
+  const at = (time, x = {}) => P.buildCasual(D, 'qinglong', { place: 'park_pond', frame: 'full_body', season: 'summer', time, ...x }, o);
+  const day = at('midday'), night = at('night_out'), cold = at('past_midnight', { season: 'winter', cityWeather: 'clear_cold' });
+  const W = BC.world_lines.worlds.solarpunk;
+  assert(!/sunlit/.test(W.guard_en) && /hopeful/.test(W.guard_en), '솔라펑크 guard — 시간 없는 밝은 분위기');
+  assert(day.includes(trimS(W.guard_en)) && !day.includes(trimS(W.night_en)), '낮 — night_en 없음');
+  for (const t of [night, cold]) {
+    assert(t.includes(trimS(W.night_en)) && /\bhopeful\b/.test(t), '밤 — 밝은 분위기 + 밤 빛');
+    assert(!/\b(?:sunlit|sunlight|sunny|sunshine|daylight)\b/i.test(t.replace(/^(?:Style|Light): .*$/gm, '')), '밤 지시문에 해 낱말 — ' + (t.match(/^.*\b(?:sunlit|sunlight|sunny|sunshine|daylight)\b.*$/im) || [])[0]);
+  }
+  assert(/a hot, close night/.test(night) && /strong sunlight/.test(day), '한여름 — 밤 글 · 낮 글');
+  assert(/frozen night sky/.test(cold), '맑고 찬 날 — 밤 글');
+  const hat = M.PROPS.clothes.solarpunk.touches.find(x => x.key === 'sun_hat');
+  assert(!P.touchOk(hat, { frame: 'full_body', time: 'night_out' }) && P.touchOk(hat, { frame: 'full_body', time: 'midday' }), '밤엔 해 가리개 모자 없음');
+}
+function trimS(s) { return String(s).replace(/\s+/g, ' ').trim(); }
+
 fs.rmSync(tmp, { recursive: true, force: true });
 console.log(`일상컷 계획 검사 통과 — 여섯 세계 × 열한 장 + 90번(지시문 ${cutsSeen} 장)`);
