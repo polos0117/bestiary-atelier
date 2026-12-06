@@ -7,6 +7,13 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-06 · claude · 나이 열쇠 look.age — 삼국 · 원소 · 도시와 같은 저장, 구미호 · 서큐버스 열아홉
+- data/bestiary-design.json — 글 age 칸을 없애고 look.age 열쇠로(사용자 「공방마다 나이저장방식도 통일해줘. 삼국,원소,도시 쪽에 맞추면 돼」). 구미호 · 서큐버스 nineteen(age_note — 「신수쪽 구미호,서큐버스는 우선 19세 성인으로」), 나머지는 ages 로 — 유니콘 · 청룡 동안, 메두사 · 세이렌 · 텐구 20대 초반, 스핑크스 · 웬디고 20대 중반, 피닉스 20대 후반
+- lib/look-bestiary.js — AGE 표(core v15 FACE_DESIGN.age 글, early_20s 만 삼국 · 도시처럼 「early twenties — an adult face」)
+- lib/prompt-bestiary.js — Age 줄이 AGE[look.age], 빠진 칸 검사에 look.age
+- tools/bestiary-design.py — 새 명령 ages(몫 20 · 20 · 25 · 20 · 15%, age_note 는 그대로, 지금 나이 차례 · 해시, 다시 돌리면 0), check 가 look.age 열쇠 · adult 글을 본다
+- tests/design.cjs · tests/prompt-pack.cjs — 나이 열쇠 꼴로. AGENTS.md 나이 줄. index.html ?v
+
 ## 2026-12-06 · claude · 밤 컷의 빛 — 세계 분위기는 그대로, 실제 빛은 시간대 · 날씨
 - data/bestiary-casual.json — 솔라펑크 guard 에서 「sunlit」 을 빼고 「clean, green and hopeful」 + 빛은 시간대 · 날씨를 따른다, 밤에만 붙는 night_en, times 의 night(저녁 밤 · 한밤), 한여름 · 맑고 찬 날 en_night, 장소 글 시간 표 place_times — GPT 세션 보고(12/6 청룡 · 세이렌 솔라펑크 밤 컷에 해 낱말) · 사용자 「밝고 희망적인 세계 분위기는 유지하면서 실제 햇빛과 조명은 선택된 시간대·날씨를 따르도록」
 - lib/prompt-casual-bestiary.js — worldLine 이 시간대를 받아 밤이면 night_en, 계절 · 날씨 밤 글, touchOk 가 꾸밈 not_times 를 본다

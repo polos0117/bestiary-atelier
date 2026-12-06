@@ -93,7 +93,7 @@
     "https://ko.wikipedia.org/wiki/구미호"
    ],
    "intro": "gumiho, the nine-tailed fox of Korean folklore",
-   "age": "late twenties — a clear adult face.",
+   "age_note": "2026-12-06 사용자 「신수쪽 구미호,서큐버스는 우선 19세 성인으로 바꿔주고, 나머지는 자동값에 맡길게」",
    "eye_color": "amber",
    "lip": "soft rose",
    "skin": "light, warm ivory skin",
@@ -104,7 +104,8 @@
     "brows": "soft_arch",
     "nose": "upturned",
     "lips": "heart",
-    "body": "wasp_waist"
+    "body": "wasp_waist",
+    "age": "nineteen"
    },
    "build": "relaxed shoulders",
    "hair": "black hair with a single silver forelock",
@@ -300,7 +301,6 @@
     "https://ko.wikipedia.org/wiki/유니콘"
    ],
    "intro": "unicorn of Western European legend",
-   "age": "late twenties — a clear adult face.",
    "eye_color": "calm violet-blue",
    "lip": "pale pink",
    "skin": "fair, luminous skin",
@@ -311,7 +311,8 @@
     "brows": "faint",
     "nose": "snub",
     "lips": "wide_smile",
-    "body": "long_legged"
+    "body": "long_legged",
+    "age": "baby_faced"
    },
    "build": "a graceful, long neck",
    "hair": "pearl-white hair with a faint pastel iridescence where the light catches it",
@@ -487,7 +488,6 @@
     "https://en.wikipedia.org/wiki/Medusa"
    ],
    "intro": "medusa, the snake-haired Gorgon of Greek myth",
-   "age": "early thirties — a clear adult face.",
    "eye_color": "emerald-green",
    "lip": "soft rose",
    "skin": "warm olive skin",
@@ -497,7 +497,8 @@
     "brows": "straight_thin",
     "nose": "slim",
     "lips": "cat_mouth",
-    "body": "soft_plush"
+    "body": "soft_plush",
+    "age": "early_20s"
    },
    "build": "straight shoulders and a long neck",
    "hair": "dark bronze-brown hair in heavy, loose waves",
@@ -670,7 +671,6 @@
     "https://en.wikipedia.org/wiki/Siren_(mythology)"
    ],
    "intro": "siren, the sea-singer of Greek myth whose song draws sailors to the rocks",
-   "age": "late twenties — a clear adult face.",
    "eye_color": "pale aquamarine",
    "lip": "soft coral",
    "skin": "light, sun-warmed skin",
@@ -681,7 +681,8 @@
     "brows": "straight_thin",
     "nose": "snub",
     "lips": "small_bow",
-    "body": "pear"
+    "body": "pear",
+    "age": "early_20s"
    },
    "build": "soft, rounded shoulders",
    "hair": "wavy sea-teal hair fading to pale aqua at the ends",
@@ -852,7 +853,6 @@
     "https://en.wikipedia.org/wiki/Azure_Dragon"
    ],
    "intro": "qinglong, the Azure Dragon of the East in Chinese myth",
-   "age": "late twenties — a clear adult face.",
    "eye_color": "cool silver-grey",
    "lip": "cool rose",
    "skin": "porcelain-fair skin",
@@ -862,7 +862,8 @@
     "brows": "feathered",
     "nose": "petite_straight",
     "lips": "soft_medium",
-    "body": "statuesque"
+    "body": "statuesque",
+    "age": "baby_faced"
    },
    "build": "a tall, upright carriage",
    "hair": "straight blue-black hair with a faint azure sheen",
@@ -1033,7 +1034,6 @@
     "https://en.wikipedia.org/wiki/Bennu"
    ],
    "intro": "phoenix, the sacred firebird of Heliopolis that is reborn from its own ashes",
-   "age": "around thirty — a clear adult face.",
    "eye_color": "bright garnet-red",
    "lip": "soft warm pink",
    "skin": "warm deep-brown skin",
@@ -1044,7 +1044,8 @@
     "brows": "lifted",
     "nose": "pointed",
     "lips": "soft_full",
-    "body": "hourglass"
+    "body": "hourglass",
+    "age": "late_20s"
    },
    "build": "relaxed, open shoulders",
    "hair": "thick crimson-red hair in loose, airy curls, deepening to near-black at the roots",
@@ -1215,7 +1216,6 @@
     "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza"
    ],
    "intro": "sphinx, the riddling lion-guardian of ancient Egyptian legend",
-   "age": "around thirty — a clear adult face.",
    "eye_color": "deep gold",
    "lip": "soft rose-beige",
    "skin": "warm bronze-brown skin",
@@ -1226,7 +1226,8 @@
     "brows": "high_arch",
     "nose": "petite_straight",
     "lips": "thin_bow",
-    "body": "petite_curvy"
+    "body": "petite_curvy",
+    "age": "mid_20s"
    },
    "build": "a long neck and poised, level shoulders",
    "hair": "heavy, glossy black hair with a faint lapis-blue sheen",
@@ -1399,7 +1400,6 @@
     "https://en.wikipedia.org/wiki/Tengu"
    ],
    "intro": "tengu, the crow-winged mountain spirit of Japanese folklore",
-   "age": "early thirties — a clear adult face.",
    "eye_color": "cool storm-grey",
    "lip": "light rose",
    "skin": "pale porcelain skin",
@@ -1409,7 +1409,8 @@
     "brows": "straight_thick",
     "nose": "upturned",
     "lips": "soft_medium",
-    "body": "tall_curvy"
+    "body": "tall_curvy",
+    "age": "early_20s"
    },
    "build": "squared shoulders",
    "hair": "jet-black hair with sharp, feather-like layered ends and a hidden underlayer of deep crimson",
@@ -1583,7 +1584,6 @@
     "https://en.wikipedia.org/wiki/Wendigo"
    ],
    "intro": "wendigo, the winter spirit of hunger from Algonquian tradition",
-   "age": "early thirties — a clear adult face.",
    "eye_color": "pale ice-blue",
    "lip": "pale cool pink",
    "skin": "fair, cool-toned skin",
@@ -1593,7 +1593,8 @@
     "brows": "soft_arch",
     "nose": "button",
     "lips": "soft_full",
-    "body": "willowy"
+    "body": "willowy",
+    "age": "mid_20s"
    },
    "build": "long, lean limbs and a tall, still bearing",
    "hair": "straight ash-brown hair fading to frost-white at the ends",
@@ -1769,7 +1770,7 @@
     "https://en.wikipedia.org/wiki/Succubus"
    ],
    "intro": "succubus, the dream-visiting demon of medieval European legend",
-   "age": "around thirty — a clear adult face.",
+   "age_note": "2026-12-06 사용자 「신수쪽 구미호,서큐버스는 우선 19세 성인으로 바꿔주고, 나머지는 자동값에 맡길게」",
    "eye_color": "deep violet",
    "lip": "soft rose-pink",
    "skin": "warm, creamy skin",
@@ -1780,7 +1781,8 @@
     "brows": "straight_thick",
     "nose": "button",
     "lips": "small_bow",
-    "body": "voluptuous"
+    "body": "voluptuous",
+    "age": "nineteen"
    },
    "build": "soft, rounded shoulders and a languid ease",
    "hair": "voluminous wine-red hair in soft waves",

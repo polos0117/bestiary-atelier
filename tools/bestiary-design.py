@@ -1,4 +1,5 @@
 """신수 설계표 검사기 — python -I -X utf8 tools/bestiary-design.py check [표 경로]
+나이 나누기 — python -I -X utf8 tools/bestiary-design.py ages [--dry]  (look.age — 다시 돌리면 0)
 
 본다: 세계 사전 여섯 · 신수마다 필수 칸 · 전승은 몸 특징 칸만, 다섯 세계는 세 표지(head · worn · weapon)만 ·
 열쇠 꼴 · 근거 주소 · 얼굴 · 머리 겹침 · 금지 낱말(어린 · 알몸) · 글자 그리기 말 · 실사로 끄는 얼굴 말 · 진한 입술 ·
@@ -16,7 +17,7 @@ def look_vocab():
 
 
 WORLDS = ['lore', 'fantasy', 'steampunk', 'cyberpunk', 'mecha', 'solarpunk']
-TOP = ['key', 'ko', 'origin', 'region', 'mood', 'summary', 'sign', 'src', 'intro', 'age', 'eye_color', 'lip', 'skin', 'look', 'build', 'hair',
+TOP = ['key', 'ko', 'origin', 'region', 'mood', 'summary', 'sign', 'src', 'intro', 'eye_color', 'lip', 'skin', 'look', 'build', 'hair',
        'personality', 'expression', 'avoid_face', 'worlds']
 ALL = ['role', 'held', 'costume', 'colours', 'scene', 'light', 'look', 'alt']
 LORE = ['exposure', 'label', 'traits_label', 'traits', 'materials', 'sharp', 'top', 'constraint', 'avoid']
@@ -61,8 +62,13 @@ def check(D, V=None):
         for u in c.get('src') or []:
             if not str(u).startswith('https://'):
                 err.append(f'{at} src 는 https 주소')
-        if 'adult' not in str(c.get('age', '')):
-            err.append(f'{at} age 에 adult 말이 있어야 한다')
+        if 'age' in c:
+            err.append(f'{at} 나이는 look.age 열쇠 하나 — 글 age 칸은 없앴다(2026-12-06)')
+        a = (c.get('look') or {}).get('age')
+        if a not in (V.get('AGE') or {}):
+            err.append(f'{at} look.age 는 ' + ' · '.join(V.get('AGE') or {}) + f' 가운데 하나 — {a!r}')
+        elif 'adult' not in V['AGE'][a]['en']:
+            err.append(f'{at} 나이 글 {a} 에 adult 말이 있어야 한다')
         for f in ('mark', 'skin', 'build', 'eye_color'):
             m = REAL_FACE.search(str(c.get(f, '')))
             if m:
@@ -148,7 +154,54 @@ def check(D, V=None):
     return err, warn
 
 
+# 나이 나누기(2026-12-06 사용자 「설계표에 19세랑 동안 값도 같이 넣고 기존 이미지 있는것도 포함해서 재분배」 · 「나머지는 자동값에 맡길게」).
+# 삼국 · 원소 · 도시와 같은 몫 — 전체 신수 수로 목표 수를 잡고(큰 나머지, 같으면 어린 쪽), 사용자가 정한 신수(age_note)는 그대로 두고 그 몫에서 뺀다.
+# 나머지는 지금 나이 차례(나이 든 쪽은 그대로 나이 든 쪽) · 열쇠 해시로 줄 세워 어린 값부터 나눈다. 다시 돌리면 0.
+AGE_ORDER = ['nineteen', 'baby_faced', 'early_20s', 'mid_20s', 'late_20s', 'early_30s', 'late_30s']
+AGE_SHARE = {'nineteen': .20, 'baby_faced': .20, 'early_20s': .25, 'mid_20s': .20, 'late_20s': .15}
+
+
+def age_targets(n):
+    keys = [k for k in AGE_ORDER if k in AGE_SHARE]
+    raw = {k: AGE_SHARE[k] * n for k in keys}
+    t = {k: int(raw[k]) for k in keys}
+    for k in sorted(keys, key=lambda k: (-(raw[k] - t[k]), keys.index(k)))[:n - sum(t.values())]:
+        t[k] += 1
+    return t
+
+
+def ages(D):
+    import hashlib
+    cs = D.get('creatures') or []
+    t = age_targets(len(cs))
+    fixed = [c for c in cs if c.get('age_note')]
+    for c in fixed:
+        k = c['look']['age']
+        if k in t:
+            t[k] = max(0, t[k] - 1)
+    h = lambda c: hashlib.md5(c['key'].encode()).hexdigest()
+    rest = sorted([c for c in cs if not c.get('age_note')], key=lambda c: (AGE_ORDER.index(c['look'].get('age', 'mid_20s')), h(c)))
+    seq = [k for k in AGE_ORDER if k in t for _ in range(t[k])]
+    seq += [seq[-1] if seq else 'mid_20s'] * (len(rest) - len(seq))
+    out = []
+    for c, k in zip(rest, seq):
+        if c['look'].get('age') != k:
+            out.append((c['key'], c['look'].get('age'), k))
+            c['look']['age'] = k
+    return out
+
+
 def main(argv):
+    if len(argv) >= 2 and argv[1] == 'ages':
+        path = 'data/bestiary-design.json'
+        D = json.load(open(path, encoding='utf-8'))
+        ch = ages(D)
+        for k, a, b in ch:
+            print(f'{k}: {a} → {b}')
+        if ch and '--dry' not in argv:
+            open(path, 'w', encoding='utf-8').write(json.dumps(D, ensure_ascii=False, indent=1) + '\n')
+        print(f'바꾼 신수 {len(ch)}')
+        return 0
     if len(argv) < 2 or argv[1] != 'check':
         print(__doc__)
         return 2

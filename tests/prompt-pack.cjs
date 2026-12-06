@@ -31,7 +31,7 @@ for (const w of ['lore', 'fantasy']) {
   const g1 = fill('gumiho', w, 0), g2 = fill('gumiho', w, 1);
   ok(K.fillErrors('gumiho', w, g1, g2).length === 0, '맞는 글이 틀림: ' + w + ' ' + K.fillErrors('gumiho', w, g1, g2).join(' / '));
   ok(K.fillErrors('gumiho', w, g1.replace(/^SUMMARY.*\n\n/, '')).length > 0, 'SUMMARY 없음을 못 잡음');
-  ok(K.fillErrors('gumiho', w, g1.replace('late twenties', 'early twenties')).length > 0, '틀 밖 글 바뀜을 못 잡음');
+  ok(K.fillErrors('gumiho', w, g1.replace('nineteen years old adult', 'twenty years old adult')).length > 0, '틀 밖 글 바뀜을 못 잡음');
   ok(K.fillErrors('gumiho', w, g1, g1).some(e => /다른 GPT/.test(e)), '두 GPT 설계 같음을 못 잡음');
   const c = P.find(D, 'gumiho'), ours = L.SIL[w][c.worlds[w].look.sil].en;
   ok(K.fillErrors('gumiho', w, fill('gumiho', w, 0, { SILHOUETTE: ours })).some(e => /Silhouette/.test(e)), '우리 실루엣을 못 잡음');
