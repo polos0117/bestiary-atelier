@@ -8,6 +8,9 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-07 · gpt · 청룡 솔라펑크 세계컷 1번 · 일상컷 도감 등록
+- .github/workflows/register-images.yml — 확정 세계컷과 일상컷 1~11·90의 등록·색인 자동 작업을 실행한다. 생성 당시 긴 겉옷형 설계와 선택 원본을 보존했다.
+
 ## 2026-12-07 · gpt · 청룡 메카 일상컷 90번 팔 오류 수정과 등록
 - 그림 저장소 img/ · records/qinglong/mecha-casual90.bestiary_cine_gloss-ui.json — 사용자 요청에 따라 보류 원본의 여분 팔과 난간 위 손만 제거하는 이미지 편집을 했다. 귀에 댄 팔·얼굴·의상·배경을 유지하고 수정 지시문·원본 해시를 기록했다. 기존 파일 삭제 없이 새 90번을 추가해 일상컷 1~11·90번을 완성했다.
 - .github/workflows/register-images.yml — 기존 push 트리거로 도감과 일상컷 색인을 갱신한다. data/img.json은 직접 수정하지 않는다.
