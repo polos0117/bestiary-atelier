@@ -104,12 +104,140 @@ const server = http.createServer((req, res) => {
     assert.match(fav[0].link, new RegExp('^/bestiary-atelier/\\?c=' + k0 + '&w=lore&pic='));
     await box.keyboard.press('Escape');
     assert.equal(await box.locator('.lb').isHidden(), true, 'Esc 로 닫힌다');
-    assert.doesNotMatch(box.url(), /&pic=/);
+    await box.waitForFunction(() => !/[?&]pic=/.test(location.search));   // 연 칸을 뒤로 걷는다(크게 보기는 한 칸 쌓인다)
+    assert.match(box.url(), new RegExp('\\?c=' + k0 + '&w=lore$'));
     assert.equal(await box.locator('.shot[data-n="1"] .shot-fav').count(), 1, '담은 칸 표시');
     await box.goto(base + '?c=' + k0 + '&w=lore&p=' + c90);   // 옛 p 도 읽는다
     await box.waitForSelector('.lb:not([hidden])');
     assert.equal(await box.locator('.lb-count').textContent(), '3 / 3', '주소로 바로 연다');
     await box.close();
+
+    /* 다른 공방 도감 기능(2026-12-07) — 새 그림 · 최근 띠 · 뒤로 가기 · 목록 스크롤 · 끝에서 다음 세계/신수 · 꽉 채우기 · 확대 · 거르기 · 목록형 · 모든 판 · 패치 기록 · 바탕 */
+    const day = n => { const d = new Date(); d.setDate(d.getDate() - n); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
+    const k1 = D.creatures[1].key, CS = 'bestiary_cine_gloss', PS = 'bestiary_paint_gloss';
+    const fA = k0 + '_lore_' + CS + '_f.webp', fA1 = k0 + '_lore_' + CS + '_f_casual1.webp', fB = k0 + '_lore_' + PS + '_f.webp';
+    const fC = k0 + '_fantasy_' + PS + '_f.webp', fC1 = k0 + '_fantasy_' + PS + '_f_casual1.webp', fE = k1 + '_lore_' + CS + '_f.webp';
+    const reg = { img: {
+      [k0]: { byStyle: { [CS]: { byForm: { lore: { f: fA, casual: [fA1] } } }, [PS]: { byForm: { lore: { f: fB }, fantasy: { f: fC, casual: [fC1] } } } } },
+      [k1]: { byStyle: { [CS]: { byForm: { lore: { f: fE } } } } } },
+      added: { [fA]: day(3), [fA1]: day(0), [fC]: day(1), [fE]: '2025-01-01' } };
+    const mk = async (w, h) => {
+      const p = await browser.newPage({ viewport: { width: w || 1200, height: h || 700 } });
+      p.on('pageerror', e => errors.push(e.message));
+      p.on('console', m => { if (m.type() === 'error' && !/fonts\.g/.test(m.text())) errors.push(m.text()); });
+      await p.route(/fonts\.(googleapis|gstatic)\.com/, r => r.fulfill({ status: 200, contentType: 'text/css', body: '' }));
+      await p.route(/data\/img\.json/, r => r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(reg) }));
+      await p.route(/data\/casual-index\.json/, r => r.fulfill({ status: 200, contentType: 'application/json', body: '{"rows":[]}' }));
+      await p.route(/bestiary-atelier-img/, r => r.fulfill({ status: 200, contentType: 'image/gif', body: Buffer.from('R0lGODlhAQABAAAAACw=', 'base64') }));
+      return p;
+    };
+    const nav = await mk();
+    await nav.goto(base);
+    await nav.waitForSelector('.card');
+    assert.equal(await nav.locator('.card[data-c="' + k0 + '"] .new-badge').textContent(), '새 2', '새 그림 둘(오늘 · 어제)');
+    assert.equal(await nav.locator('.tools .new-n').textContent(), '새 그림 2');
+    assert.equal(await nav.locator('.recent-pic').count(), 2, '최근 7일 — 신수 · 세계 묶음 둘(옛 것 · 날짜 없는 것 빼고)');
+    assert.equal(await nav.locator('.recent-pic').first().getAttribute('data-file'), fA, '오늘 묶음 먼저, 묶음 안은 세계 그림부터');
+    assert.match(await nav.locator('.recent-h span').textContent(), /3장/);
+    assert.match(await nav.locator('#count').textContent(), /세계 그림 3\/60 · 일상컷 2/, '머리 진행 수');
+    // 목록 스크롤 — 신수를 열고 뒤로 단추로 돌아오면 그 자리
+    const y0 = await nav.evaluate(() => { window.scrollTo(0, 500); return window.scrollY; });
+    assert(y0 > 100, '스크롤할 만큼 길다');
+    await nav.evaluate(k => document.querySelector('.card[data-c="' + k + '"]').click(), k1);
+    await nav.waitForSelector('#one.on');
+    await nav.locator('#back').click();
+    await nav.waitForSelector('#list.on .card');
+    await nav.waitForFunction(() => !location.search);
+    assert.equal(await nav.evaluate(() => window.scrollY), y0, '목록 자리 그대로');
+    // 크게 보기 위에서 뒤로 가기 — 크게 보기만 닫힌다
+    await nav.goto(base + '?c=' + k0 + '&w=lore');
+    await nav.waitForSelector('.frame .zoom');
+    await nav.locator('.frame .zoom').click();
+    await nav.waitForSelector('.lb:not([hidden])');
+    await nav.goBack();
+    await nav.waitForSelector('.lb', { state: 'hidden' });
+    assert.equal(await nav.locator('#one.on').count(), 1, '신수 화면에 남는다');
+    assert.match(nav.url(), new RegExp('\\?c=' + k0 + '&w=lore$'));
+    // 끝에서 다음 세계 → 다음 신수
+    await nav.locator('.frame .zoom').click();
+    await nav.waitForSelector('.lb:not([hidden])');
+    assert(!(await nav.locator('.lb-nav.next').isDisabled()));
+    await nav.keyboard.press('ArrowRight'); await nav.keyboard.press('ArrowRight');
+    assert.equal(await nav.locator('.lb-name').textContent(), D.creatures[0].ko + ' · ' + D.worlds.fantasy.ko, '다음 세계로');
+    assert.match(nav.url(), new RegExp('w=fantasy&pic=' + fC.replace(/\./g, '\\.') + '$'));
+    await nav.keyboard.press('ArrowRight'); await nav.keyboard.press('ArrowRight');
+    assert.equal(await nav.locator('.lb-name').textContent(), D.creatures[1].ko + ' · ' + D.worlds.lore.ko, '다음 신수로');
+    assert(await nav.locator('.lb-nav.next').isDisabled(), '맨 끝');
+    await nav.keyboard.press('ArrowLeft');
+    assert.equal(await nav.locator('.lb-sub').textContent(), '일상컷 1번', '앞 신수의 마지막 컷으로 돌아간다');
+    // 꽉 채우기(기억) · 확대 — Esc 는 확대부터 끈다
+    await nav.locator('.lb-fill').click();
+    assert.equal(await nav.locator('.lb.fill').count(), 1);
+    assert.equal(await nav.evaluate(() => localStorage.getItem('bestiary_lb_fill_v1')), 'true');
+    await nav.locator('.lb-zoom').click();
+    assert.equal(await nav.locator('.lb.zoomed').count(), 1);
+    assert.match(await nav.locator('.lb-img').getAttribute('style'), /scale\(2\.5\)/);
+    await nav.keyboard.press('Escape');
+    assert.equal(await nav.locator('.lb.zoomed').count(), 0, 'Esc — 확대만 끈다');
+    assert.equal(await nav.locator('.lb').isHidden(), false);
+    await nav.keyboard.press('Escape');
+    await nav.waitForSelector('.lb', { state: 'hidden' });
+    await nav.waitForFunction(() => !/pic=/.test(location.search));
+    assert.match(nav.url(), new RegExp('\\?c=' + k0 + '&w=lore$'), '처음 연 신수 화면으로');
+    assert.equal(await nav.locator('.tab .new-mark').count(), 0, '본 그림은 새 표시가 없다');
+    // 모든 판 — 옛 화풍 세계 그림이 「다른 판」 칸으로
+    assert.equal(await nav.locator('.shot').count(), 1);
+    await nav.evaluate(() => { const s = JSON.parse(localStorage.getItem('bestiary_dex_v1') || '{}'); s.st = 'all'; localStorage.setItem('bestiary_dex_v1', JSON.stringify(s)); });
+    await nav.reload();
+    await nav.waitForSelector('.shot');
+    assert.equal(await nav.locator('.shot').count(), 2, '모든 판');
+    assert.equal(await nav.locator('.shot.ed').getAttribute('data-file'), fB);
+    await nav.close();
+
+    const flt = await mk();
+    await flt.goto(base);
+    await flt.waitForSelector('.card');
+    assert.deepEqual(await flt.locator('select[data-k="art"] option').allTextContents(), ['전체 보기', '그림 있는 것', '그림 없는 것', '새 그림만']);
+    await flt.selectOption('select[data-k="art"]', 'none');
+    assert.equal(await flt.locator('.card').count(), D.creatures.length - 2, '그림 없는 것');
+    assert.match(flt.url(), /\?art=none$/);
+    await flt.reload();
+    await flt.waitForSelector('.card');
+    assert.equal(await flt.locator('.card').count(), D.creatures.length - 2, '거르기를 기억한다');
+    await flt.selectOption('select[data-k="art"]', 'new');
+    assert.equal(await flt.locator('.card').count(), 1, '새 그림만');
+    await flt.locator('.seen-all').click();
+    assert.equal(await flt.locator('.card').count(), 0, '다 봤음');
+    assert.equal(await flt.locator('.new-badge').count(), 0);
+    await flt.selectOption('select[data-k="art"]', 'all');
+    assert.equal(await flt.locator('.card').count(), D.creatures.length, '전체 보기');
+    await flt.locator('.seg[aria-label="세계"] button[data-k="fantasy"]').click();
+    await flt.selectOption('select[data-k="art"]', 'has');
+    assert.equal(await flt.locator('.card').count(), 1, '판타지 그림 있는 것');
+    await flt.locator('.reset').click();
+    await flt.locator('#q').fill(D.creatures[1].ko);
+    assert.equal(await flt.locator('.card').count(), 1, '찾기');
+    await flt.locator('#q').fill('');
+    await flt.locator('.seg button[data-k="small"]').click();
+    assert.equal(await flt.locator('.grid.small').count(), 1, '작은 카드');
+    await flt.locator('.seg button[data-k="list"]').click();
+    assert.equal(await flt.locator('.row').count(), D.creatures.length, '목록형');
+    assert.equal(await flt.locator('.row[data-c="' + k0 + '"] .row-slot:not(.none)').count(), 2, '세계 칸 둘');
+    await flt.locator('.row[data-c="' + k0 + '"] .row-more').click();
+    assert.equal(await flt.locator('.row-cas .shot').count(), 2, '펼친 일상컷');
+    await flt.locator('.row[data-c="' + k0 + '"] .row-cas .shot').first().click();
+    await flt.waitForSelector('.lb:not([hidden])');
+    await flt.goBack();
+    await flt.waitForSelector('.lb', { state: 'hidden' });
+    assert.equal(await flt.locator('#list.on .row').count(), D.creatures.length, '목록 위 크게 보기를 닫으면 목록 그대로');
+    await flt.selectOption('select[data-k="md"]', 'casual');
+    assert.equal(await flt.locator('.row-slots').count(), 0, '일상컷만 — 세계 칸 없이');
+    assert.equal(await flt.locator('.row-cas .shot').count(), 2);
+    await flt.locator('.patch-open').click();
+    await flt.waitForSelector('.patch-entry');
+    await flt.locator('#room').click();
+    assert.equal(await flt.evaluate(() => document.documentElement.dataset.theme), 'day', '바탕 바꾸기');
+    await flt.close();
 
     const phone = await browser.newPage({ viewport: { width: 375, height: 800 } });
     await phone.route(/fonts\.(googleapis|gstatic)\.com/, r => r.fulfill({ status: 200, contentType: 'text/css', body: '' }));
@@ -117,8 +245,11 @@ const server = http.createServer((req, res) => {
     await phone.waitForSelector('.prompt pre');
     const over = await phone.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
     assert(over <= 0, '좁은 화면에서 가로로 넘친다: ' + over);
+    await phone.goto(base + '?view=list');
+    await phone.waitForSelector('.row');
+    assert(await phone.evaluate(() => document.documentElement.scrollWidth - window.innerWidth) <= 0, '좁은 화면 목록형이 넘친다');
     assert.deepEqual(errors, [], '화면 오류');
-    console.log('PASS 화면: 카드 ' + D.creatures.length + ' · 탭 6 · 그림 · 1안/2안 · 세 표지 · 주소 · 뒤로 · 크게 보기(넘기기 · 밀기 · 즐겨찾기 · 설명) · 좁은 화면');
+    console.log('PASS 화면: 카드 ' + D.creatures.length + ' · 탭 6 · 그림 · 1안/2안 · 세 표지 · 주소 · 뒤로 · 크게 보기(넘기기 · 밀기 · 즐겨찾기 · 설명) · 새 그림 · 최근 띠 · 뒤로 가기 · 목록 자리 · 다음 세계/신수 · 채우기 · 확대 · 거르기 · 목록형 · 모든 판 · 패치 · 바탕 · 좁은 화면');
   } finally {
     await browser.close();
     server.close();

@@ -3,10 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#15110d">
+<script src="lib/workspace-theme.js?v=1"></script>
 <title>신수 공방</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap">
-<link rel="stylesheet" href="lib/bestiary.css?v=5">
+<link rel="stylesheet" href="lib/bestiary.css?v=6">
 </head>
 <body>
 <div class="wrap">
@@ -15,9 +17,15 @@
     <p id="sub"></p>
     <div class="count" id="count"></div>
     <div class="ornament"></div>
+    <button class="room" id="room" type="button"></button>
   </header>
   <main>
-    <section class="page on" id="list"><div class="grid" id="grid"></div></section>
+    <section class="page on" id="list">
+      <div class="tools" id="tools"></div>
+      <section class="recent" id="recent" hidden></section>
+      <div class="grid" id="grid"></div>
+      <div class="patch" id="patch"></div>
+    </section>
     <section class="page" id="one">
       <button class="back" id="back" type="button"></button>
       <article class="plate" id="plate"></article>
@@ -25,11 +33,13 @@
   </main>
 </div>
 <script>window.DESIGN_V = '4';</script>
-<script src="lib/words.js?v=3"></script>
+<script src="lib/words.js?v=4"></script>
 <script src="lib/look-bestiary.js?v=2"></script>
 <script src="lib/prompt-bestiary.js?v=8"></script>
 <script src="lib/favorites.js?v=1"></script>
 <script src="lib/cnote.js?v=1"></script>
-<script src="lib/dex.js?v=7"></script>
+<script src="lib/patch.js?v=1"></script>
+<script src="lib/fresh.js?v=cdn1"></script>
+<script src="lib/dex.js?v=8"></script>
 </body>
 </html>
