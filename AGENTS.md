@@ -58,6 +58,7 @@
 - 피 · 상처 · 시체 같은 끔찍한 것은 그리지 않는다. 실제 민족의 성스러운 의례 복식을 흉내 내지 않는다.
 - 눈 색은 노란 계열(amber · gold · honey · hazel)을 줄인다 — 전승이 꼭 요구할 때만.
 - **실사로 가지 않는다**(2026-12-04 사용자 「너무 실사로 가면 안될거 같은데」 · 「진한색 입술도 피하는게」) — 얼굴 · 체격 칸에 골격 · 근육 말(angular · sculpted · hollow · high-bridged · squared jaw · deep-set · toned · muscular …)과 진한 입술 색(plum · wine · bronze · deep rose · dark …)을 쓰지 않는다. 검사기가 막는다.
+- **어두운 피부엔 도톰한 입술 · 붉은 립 없음(2026-12-07 사용자 「어두운톤 계열 피부일때는 도톰한입술과 붉은 립스틱 느낌은 안하는게 좋을거 같아 … 다른 곳도 마찬가지」)** — 피부 글이 deep-brown · dark-brown · bronze · ebony · umber 쪽이면 입술 모양은 `soft_full` · `heart` 말고, 입술 색 · 화장의 입술 말에 red · crimson · coral · berry · wine · plum 같은 붉은 말을 두지 않는다(누드 · 로즈베이지 쪽). `tools/bestiary-design.py check` 가 막는다.
 
 ### 5. 고쳤으면 적는다
 파일을 고쳤으면 `docs/PATCH.md` 맨 위에 한 칸 적는다. 커밋 메시지로 갈음하지 않는다.

@@ -35,6 +35,11 @@ KEY = re.compile(r'^[a-z][a-z0-9_]*$')
 REAL_FACE = re.compile(r'\b(angular|sculpted|hollow(?:ed)?|high[- ]bridged?|squared jaw|strong jaw|firm jaw|sharp jawline|deep-set|classical nose|broad nose|(?<!-)toned|muscular|muscles?|sinewy|athletic|wrinkles?|pores)\b', re.I)
 DARK_LIP = re.compile(r'\b(plum|burgundy|wine|oxblood|maroon|bronze|brown|deep red|deep rose|dark|black|crimson|berry)\b[^,;]*\blips\b|\blips\b[^,;]*\b(plum|burgundy|wine|oxblood|maroon|bronze|brown|deep red|deep rose|dark|black|crimson|berry)\b', re.I)
 
+# 어두운 피부엔 도톰한 입술 · 붉은 립 없음(2026-12-07 사용자 「어두운톤 계열 피부일때는 도톰한입술과 붉은 립스틱 느낌은 안하는게 좋을거 같아 … 다른 곳도 마찬가지」) — 네 공방과 같은 규칙, 여기는 글이라 낱말로
+DARK_SKIN = re.compile(r'\b(deep[- ]brown|dark[- ]brown|bronze|ebony|umber|mahogany|espresso|chocolate)\b', re.I)
+DARK_NO_LIPS = ('soft_full', 'heart')
+RED_LIP = re.compile(r'\b(red|crimson|scarlet|cherry|ruby|coral|vermilion|berry|wine|plum|burgundy)\b', re.I)
+
 
 def check(D, V=None):
     V = V or look_vocab()
@@ -114,6 +119,13 @@ def check(D, V=None):
             m = DARK_LIP.search(str(P.get('lip', '')) + ' lips')
             if m:
                 err.append(f'{wat}.person 입술 색이 진하다: {m.group(0)}')
+            if DARK_SKIN.search(str(P.get('skin', ''))):
+                if P.get('lips') in DARK_NO_LIPS:
+                    err.append(f'{wat}.person 어두운 피부에 도톰한 입술({P.get("lips")}) — 보통 · 얇은 입술로')
+                lipw = str(P.get('lip', '')) + ' ' + ' '.join(x for x in re.split(r'[,;]', str(x.get('makeup', ''))) if re.search(r'\blips?\b', x))
+                m = RED_LIP.search(lipw)
+                if m:
+                    err.append(f'{wat} 어두운 피부에 붉은 입술 말({m.group(0)}) — 누드 · 로즈베이지 쪽으로')
             for f in ('mark', 'skin', 'build', 'eye_color', 'lip'):
                 if BANNED.search(str(P.get(f, ''))):
                     err.append(f'{wat}.person.{f} 금지 낱말')

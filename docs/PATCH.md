@@ -7,6 +7,11 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-07 · claude · 어두운 피부 — 도톰한 입술 · 붉은 입술 말 막기
+- 사용자 「어두운톤 계열 피부일때는 도톰한입술과 붉은 립스틱 느낌은 안하는게 좋을거 같아. 이거는 다른 곳도 마찬가지야」 — 공방 공통 규칙: 어두운 피부(bronze · deep_brown / pkm deep · bronze / 신수는 피부 글)엔 도톰한 입술 · 붉은 립 없음
+- tools/bestiary-design.py — 피부 글이 deep-brown · dark-brown · bronze · ebony · umber … 이면 입술 soft_full · heart, 입술 색 · 화장의 입술 말에 red · crimson · coral · berry · wine · plum … 을 막는다(옛 피닉스 설계를 넣으면 일곱 건이 걸린다 — 지금 표는 0)
+- AGENTS.md 4절 — 규칙 한 줄
+
 ## 2026-12-07 · gpt · 서큐버스 전승 1번과 일상컷 등록 요청
 - .github/workflows/register-images.yml — 세계컷 ours1과 일상컷 1~11·90 등록 및 한글 색인 생성을 실행하도록 등록 요청 기록. 그림은 별도 저장소에 보관하며 도감 데이터는 자동 등록이 작성한다.
 
