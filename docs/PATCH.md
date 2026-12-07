@@ -8,6 +8,10 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-08 · gpt · 웬디고 스팀펑크 세계컷 3번과 일상컷 12장 등록
+- 그림 저장소 img/ · records/wendigo/steampunk* — 선택한 우리 2안 3번과 일상컷 1~11·90을 WebP 품질 90으로 추가했다. 기준 이미지 해시·자유 설계·코스프레 및 계획 대비 구도·소품·배경 차이를 기록했고 원본은 재생성하지 않고 보존했다. 정사각형 네 장은 등록용 사본만 비례 축소했다.
+- .github/workflows/register-images.yml — 이미지 커밋 2a6eedafacbabff3ddf6f4a395744b0a3a4a393c의 도감·일상컷 설명 자동 등록을 요청한다. data/img.json은 직접 수정하지 않는다. Git CLI 인증이 없어 연결된 GitHub 기능으로 main을 강제 갱신 없이 전진시켰다.
+
 ## 2026-12-08 · claude · 새 신수 열(진 · 야크시니 · 나가 · 아세나 · 훌드라 · 루살카 · 요정 · 발람 · 아난시 · 백호) 설계 — 그림 없이
 - data/bestiary-design.json — 신수 스물. 여섯 세계 설계(전승 몸 특징 · 다섯 세계 세 표지 · 색 · 2안 색 · 화장 · 피부 표시 · 기운), 나이는 스물의 몫에 맞춰(ages 다시 돌려도 0). 얼굴 · 몸 · 실루엣 · 머리 · 앞머리는 look-spread 가 빈 칸만 채웠다 — 기존 열 신수 지시문 120장은 한 글자도 안 바뀌었다
 - data/bestiary-design.json — 전승 실루엣이 세 번 넘쳐(two_piece · draped · long_wrap 넷씩) 옷 글을 바꿨다: 아난시 1안 가슴 위 묶은 켄테 천 + 등 트인 조끼(high_waist), 요정 1안 레너 위 무거운 망토(cape_gown), 발람 2안 발목까지 긴 하이필(column)
