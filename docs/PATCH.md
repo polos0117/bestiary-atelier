@@ -8,6 +8,10 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-08 · gpt · 텐구 메카 세계컷 2번과 일상컷 12장 등록
+- 그림 저장소 img/ · records/tengu/mecha* — 선택한 2번(ours1)과 기준 이미지를 참고한 일상컷 1~11·90을 WebP 품질 90으로 추가했다. 생성 원본을 보존하고 정사각형 4·7번은 자르지 않고 비례 축소했다. 구도·의상·4번 손부채 등 계획과 다른 부분은 generation.review_notes에 남겼다.
+- .github/workflows/register-images.yml — 도감과 일상컷 색인의 자동 등록을 요청한다. data/img.json은 직접 편집하지 않는다.
+
 ## 2026-12-08 · gpt · 텐구 사이버펑크 3번과 일상컷 12장 등록
 - 그림 저장소 img/ · records/tengu/cyberpunk* — 선택한 3번(ours2)과 일상컷 1~11·90을 추가했다. 생성 원본·참고 이미지 해시·자유 설계·코스프레 기록을 보존하고 정사각형 한 장은 구도를 유지해 등록 크기로 축소했다. 계획과 다른 행동·구도는 생성 기록에 남겼으며 재생성하지 않았다.
 - .github/workflows/register-images.yml — 이미지 커밋 e8546f833cca6e424d24285db25fd6059c1bc3f5의 도감·일상컷 색인 자동 등록을 요청한다. data/img.json은 직접 수정하지 않는다. 터미널 Git 인증이 없어 연결된 GitHub 기능으로 main을 강제 갱신 없이 전진시켰다.
