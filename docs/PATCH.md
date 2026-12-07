@@ -8,6 +8,9 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-07 · claude · 웬디고 세계마다 머리색 넓히기
+- data/bestiary-design.json — 웬디고 person.hair 가 다섯 세계 모두 잿빛 갈색 · 은빛 재 · 흰색 언저리라(사용자 「흩어지게 하지 않았나?」 → 「웬디고만 바꿔줘」), 그림 없는 다섯 세계를 갈래가 확실히 다른 색으로: 판타지 deep midnight-violet → silver · 스팀펑크 deep burgundy → near-black · 사이버펑크 pale ice-blue → black · 메카 jet-black → ice-blue · 솔라펑크 strawberry-blonde → warm copper. 전승(그린 그림)은 ash-brown → frost-white 그대로. 색은 그 세계 옷 색(colours)에서, 한 세계 안 다른 신수 머리와 갈래가 겹치지 않게. 피닉스는 솔라펑크 하나만 남아 그대로(사용자 「피닉스는 거의 다 끝나가서」)
+
 ## 2026-12-07 · gpt · 피닉스 솔라펑크 세계컷 4번과 일상컷 12장 등록
 - 그림 저장소 img/ · records/phoenix/ — 선택한 4번(ours2)과 같은 인물을 참고한 일상컷 1~11·90번을 WebP 품질 90으로 추가했다. 원본 재생성 없이 보존하고, 계획과 달라진 의상·구도·좌우 손 배치는 review_notes에 남겼다. 4번 정사각형은 구도를 자르지 않고 1024×1024로 축소했다.
 - .github/workflows/register-images.yml — 기존 push 등록 작업으로 도감과 일상컷 색인 자동 갱신을 요청한다. data/img.json은 직접 수정하지 않는다.
