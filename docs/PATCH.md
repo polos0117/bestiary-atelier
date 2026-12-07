@@ -8,6 +8,10 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-08 · gpt · 텐구 솔라펑크 1번과 일상컷 12장 등록
+- 그림 저장소 img/ · records/tengu/solarpunk* — 사용자가 고른 1번(ours1)과 같은 인물을 참고한 일상컷 1~11·90을 WebP 품질 90으로 추가했다. 생성본 재생성·삭제 없이 보존하고 자유 설계·코스프레·손 배치 및 구도 차이를 기록했다. 정사각형 다섯 장은 등록용 사본만 1024×1024로 비례 축소했다.
+- .github/workflows/register-images.yml — 도감과 일상컷 색인의 자동 등록을 요청한다. data/img.json은 직접 편집하지 않는다.
+
 ## 2026-12-08 · gpt · 텐구 메카 세계컷 2번과 일상컷 12장 등록
 - 그림 저장소 img/ · records/tengu/mecha* — 선택한 2번(ours1)과 기준 이미지를 참고한 일상컷 1~11·90을 WebP 품질 90으로 추가했다. 생성 원본을 보존하고 정사각형 4·7번은 자르지 않고 비례 축소했다. 구도·의상·4번 손부채 등 계획과 다른 부분은 generation.review_notes에 남겼다.
 - .github/workflows/register-images.yml — 도감과 일상컷 색인의 자동 등록을 요청한다. data/img.json은 직접 편집하지 않는다.
