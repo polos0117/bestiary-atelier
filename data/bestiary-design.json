@@ -1636,11 +1636,11 @@
       "eyes": "double_lid",
       "brows": "lifted",
       "nose": "pointed",
-      "lips": "soft_full",
+      "lips": "soft_medium",
       "body": "willowy",
       "eye_color": "warm garnet-gold",
-      "lip": "soft warm coral",
-      "skin": "warm deep-brown skin with a golden glow",
+      "lip": "pale rose-beige",
+      "skin": "sun-tanned golden-beige skin with a soft golden glow, one even tone on her face and body, a subtle champagne sheen on her shoulders, collarbones and thighs",
       "mark": "thick dark lashes",
       "build": "open, proud shoulders",
       "hair": {
@@ -1668,7 +1668,7 @@
       "hair": "lob",
       "bangs": "blunt"
      },
-     "makeup": "flame-gold shimmer on her lids, a fine crimson wing liner, a soft rose lip",
+     "makeup": "a thin dark liner, only a faint warm sheen on her lids, a pale rose-beige lip with softly blurred edges",
      "hair_care": "tiny gold flame-shaped clips scattered through the curls",
      "skin_mark": "thin glowing gold flame-rune lines along her left collarbone and arm",
      "aura": "a halo of warm sparks and drifting flame-feathers rises around her fan"
@@ -1679,11 +1679,11 @@
       "eyes": "upturned",
       "brows": "straight_thin",
       "nose": "pointed",
-      "lips": "soft_full",
+      "lips": "soft_medium",
       "body": "busty_slender",
       "eye_color": "warm copper-brown",
-      "lip": "natural warm pink",
-      "skin": "warm deep-brown skin with a light sheen",
+      "lip": "natural rose-beige",
+      "skin": "sun-tanned golden-beige skin with a light sheen, one even tone on her face and body",
       "mark": "thick dark lashes and a few faint freckles",
       "build": "relaxed, open shoulders",
       "hair": {
@@ -1711,7 +1711,7 @@
       "hair": "bob",
       "bangs": "centre"
      },
-     "makeup": "soot-smudged goggle lines at her temples, rosy cheeks, a natural coral lip",
+     "makeup": "soot-smudged goggle lines at her temples, a thin dark liner, a natural rose-beige lip with soft edges",
      "hair_care": "tied back with a crimson silk scarf knotted at the nape",
      "skin_mark": "a small copper-ink feather-and-propeller tattoo on her right forearm",
      "aura": "warm exhaust shimmer and orange sparks trail from her glider vanes"
@@ -1722,11 +1722,11 @@
       "eyes": "cat",
       "brows": "soft_arch",
       "nose": "petite_straight",
-      "lips": "soft_full",
+      "lips": "soft_medium",
       "body": "long_legged",
       "eye_color": "hot magenta-red",
-      "lip": "glossy coral",
-      "skin": "deep-brown skin with a cool sheen",
+      "lip": "glossy pale rose-beige",
+      "skin": "golden-beige tanned skin with a cool champagne sheen, one even tone on her face and body",
       "mark": "thick lashes",
       "build": "loose, open shoulders",
       "hair": {
@@ -1739,7 +1739,7 @@
      "costume": "glossy black-and-red synthetic with flame-orange panels and reflective stripes, chrome buckles, red high-top footwear",
      "colours": "black and crimson, flame orange, chrome, with hot magenta light accents.",
      "scene": "a neon megacity overpass at night: a low-slung motorbike with glowing red lines parked beside her, highway lanes of light trails below, giant signs without readable text, drifting smoke and heat shimmer.",
-     "light": "red and orange neon with magenta accents, the plasma blade and the light-wings throwing warm light on her skin, wet asphalt mirroring colour.",
+     "light": "red and orange neon with magenta accents, the plasma blade and the light-wings throwing warm light on the gold, her skin keeping its golden-beige tone, wet asphalt mirroring colour.",
      "frame": "the spread light-wings fully inside the frame",
      "head": "a sleek racing visor pushed up into her hair with a crest of holographic flame feathers flaring back from it",
      "worn": "two folded wing-shaped light panels on the back of her racing jacket flare open into spread wings of orange-red holographic light",
@@ -1754,7 +1754,7 @@
       "hair": "twin_tails",
       "bangs": "side"
      },
-     "makeup": "graphic flame-orange liner, a glossy coral lip, tiny magenta gems at her eye corners",
+     "makeup": "a thin dark liner with one fine flame-orange flick, a sheer rose-beige gloss, tiny magenta gems at her eye corners",
      "hair_care": "the curls glossed to a wet-look shine",
      "skin_mark": "thin glowing orange circuit lines shaped like feathers down her left arm",
      "aura": "plasma embers and flame-shaped light trails streak around her blade"
@@ -1768,8 +1768,8 @@
       "lips": "thin_bow",
       "body": "petite_curvy",
       "eye_color": "bright red-orange",
-      "lip": "soft warm pink",
-      "skin": "smooth deep-brown skin",
+      "lip": "soft pale rose-beige",
+      "skin": "smooth golden-beige tanned skin, one even tone on her face and body",
       "mark": "thick dark lashes",
       "build": "squared, open shoulders",
       "hair": {
@@ -1811,8 +1811,8 @@
       "lips": "soft_medium",
       "body": "statuesque",
       "eye_color": "warm amber-brown",
-      "lip": "soft terracotta-pink",
-      "skin": "warm deep-brown skin with a sunlit glow",
+      "lip": "pale rose-beige",
+      "skin": "sun-kissed golden-beige skin with a sunlit glow, one even tone on her face and body",
       "mark": "thick dark lashes and light freckles on her cheekbones",
       "build": "relaxed, open shoulders",
       "hair": {
@@ -1840,7 +1840,7 @@
       "hair": "side_swept",
       "bangs": "curtain"
      },
-     "makeup": "dewy sun-warmed skin, a coral flush on her cheeks and lips, light freckles",
+     "makeup": "dewy sun-warmed skin, a thin dark liner, a pale rose-beige lip, light freckles",
      "hair_care": "a single small orange feather clipped behind one ear",
      "skin_mark": "a delicate gold feather-and-sun line around her right upper arm",
      "aura": "warm golden sunmotes and glowing feather-shaped sparks spiral around her staff"
@@ -1938,8 +1938,8 @@
       "eye_color": "deep amber-gold",
       "lip": "soft rose",
       "skin": "warm bronze-brown skin with a golden sheen",
-      "mark": "a fine dark line of kohl at the outer eye corners",
-      "build": "a long neck and poised shoulders",
+      "mark": "long dark lashes",
+      "build": "a long neck, a small, elegant head and poised shoulders",
       "hair": {
        "main": "deep lapis-blue",
        "accent": "gold"
@@ -1966,14 +1966,14 @@
       "hair": "low_pony",
       "bangs": "centre"
      },
-     "makeup": "a sharp gold kohl wing, lapis shimmer only on her upper lids, a soft rose lip",
+     "makeup": "a fine kohl line, a hint of lapis shimmer on her upper lids, a soft rose lip",
      "hair_care": "thin gold coils wrapped around two front locks",
      "skin_mark": "thin glowing gold glyph-like lines along her left forearm, no readable signs",
      "aura": "floating glyph-shapes of gold light circle her tablet, abstract and unreadable"
     },
     "steampunk": {
      "person": {
-      "face_shape": "round",
+      "face_shape": "long",
       "eyes": "droopy",
       "brows": "straight_thick",
       "nose": "petite_straight",
@@ -1982,8 +1982,8 @@
       "eye_color": "warm hazel-brown",
       "lip": "natural rose-beige",
       "skin": "warm bronze-brown skin, lightly sun-touched",
-      "mark": "a faint line of kohl at the outer eye corners",
-      "build": "a long neck and level, capable shoulders",
+      "mark": "long dark lashes and a few faint freckles",
+      "build": "a long neck, a small, elegant head and level, capable shoulders",
       "hair": {
        "main": "golden-brown",
        "accent": "copper"
@@ -2009,14 +2009,14 @@
       "hair": "side_braid",
       "bangs": "side"
      },
-     "makeup": "a kohl wing, warm bronze lids, a natural rose lip",
+     "makeup": "a fine kohl line, a soft bronze wash on her lids, a natural rose lip",
      "hair_care": "a long braid at one side tied with a brass bead",
      "skin_mark": "a fine brass-ink compass-and-lion tattoo on her right shoulder",
      "aura": "warm lantern light and drifting sand motes glow around her projector"
     },
     "cyberpunk": {
      "person": {
-      "face_shape": "round",
+      "face_shape": "diamond",
       "eyes": "almond",
       "brows": "straight_thin",
       "nose": "slim",
@@ -2025,8 +2025,8 @@
       "eye_color": "dark-ringed bright gold",
       "lip": "glossy rose-beige",
       "skin": "cool-toned bronze-brown skin",
-      "mark": "a sharp line of kohl at the outer eye corners",
-      "build": "a long neck and still, level shoulders",
+      "mark": "long dark lashes",
+      "build": "a long neck, a small, elegant head and still, level shoulders",
       "hair": {
        "main": "metallic gold",
        "accent": "lapis-blue"
@@ -2053,14 +2053,14 @@
       "hair": "long_loose",
       "bangs": "wispy"
      },
-     "makeup": "a graphic gold liner wing, a glossy amber-rose lip, tiny gold dots at her temples",
+     "makeup": "a thin gold liner flick, a sheer rose-beige gloss, tiny gold dots at her temples",
      "hair_care": "a slim gold cuff on one front lock",
      "skin_mark": "thin gold glowing data-lines in geometric bands around her upper arms",
      "aura": "amber holo-glyphs and scrolling light patterns orbit her slate, abstract and unreadable"
     },
     "mecha": {
      "person": {
-      "face_shape": "round",
+      "face_shape": "oval",
       "eyes": "almond",
       "brows": "high_arch",
       "nose": "upturned",
@@ -2069,7 +2069,7 @@
       "eye_color": "pale gold",
       "lip": "soft rose",
       "skin": "smooth bronze-brown skin",
-      "build": "a long neck and straight, level shoulders",
+      "build": "a long neck, a small, elegant head and straight, level shoulders",
       "hair": {
        "main": "desert-sand beige",
        "accent": "amber"
@@ -2111,8 +2111,8 @@
       "eye_color": "warm honey-brown",
       "lip": "soft terracotta-rose",
       "skin": "warm bronze-brown skin with a sunlit glow",
-      "mark": "a soft line of kohl at the outer eye corners",
-      "build": "a long neck and relaxed shoulders",
+      "mark": "light freckles across her nose",
+      "build": "a long neck, a small, elegant head and relaxed shoulders",
       "hair": {
        "main": "terracotta-red",
        "accent": "gold"

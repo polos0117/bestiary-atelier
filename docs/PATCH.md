@@ -7,6 +7,12 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-07 · claude · 피닉스 · 스핑크스 다섯 세계도 전승 손질에 맞춤
+- 사용자 「다른 세계도 맞춰줘」
+- data/bestiary-design.json 피닉스 판타지 · 스팀펑크 · 사이버펑크 · 메카 · 솔라펑크 — skin 진한 갈색 → 세계마다 결이 다른 골든베이지 태닝(얼굴 · 몸 한 톤, 판타지는 샴페인 윤기 · 사이버펑크는 차가운 샴페인 광), lip 코랄 · 웜핑크 → 옅은 로즈베이지 갈래, lips soft_full → soft_medium(판타지 · 스팀펑크 · 사이버펑크), makeup 금빛 눈두덩 · 진한 날개 라인 → 얇은 라인 · 옅은 광(메카는 그대로), 사이버펑크 light 「피부에 따뜻한 빛」 → 금 장식에
+- data/bestiary-design.json 스핑크스 — 둥근 얼굴 셋 바꿈(스팀펑크 long · 사이버펑크 diamond · 메카 oval), build 다섯 세계 모두 「작고 단정한 머리」, mark 의 콜 → 속눈썹 · 주근깨(콜은 makeup 한 곳만), makeup 굵은 콜 날개 · 금 라이너 날개 → 가는 콜 · 은은한 눈두덩(판타지 · 스팀펑크 · 사이버펑크)
+- 검사: bestiary-design check 통과, 다섯 세계 1안 지시문 Face · Makeup 줄 확인
+
 ## 2026-12-07 · claude · 피닉스 · 스핑크스 전승 설계 손질(얼굴 · 화장 · 피부 · 체형 균형)
 - 사용자 전승 세계컷 1–6 을 보고 「피닉스는 입술 옅은 로즈베이지 · 윤곽 부드럽게, 이 안 보이는 작은 미소, 금빛 줄이고 얇은 아이라인 … 밝은 피부를 햇볕에 태운 골든베이지 · 어깨 · 쇄골 · 허벅지 샴페인빛 윤기 · 얼굴도 같은 톤」, 「스핑크스는 얼굴은 크게 나오고 화장도 진한데 체형은 작아」
 - data/bestiary-design.json 피닉스 — expression 「a small, closed-lip smile, her teeth hidden」(모든 세계), 전승 person.lips soft_full → soft_medium · lip pale rose-beige · skin 골든베이지 태닝(얼굴 · 몸 한 톤 · 샴페인 윤기), makeup 얇은 아이라인 · 옅은 눈두덩 · 부드러운 입술 윤곽, light 「피부에 불빛」 → 피부는 골든베이지 그대로
