@@ -1,5 +1,8 @@
 # 작업 지침
 
+## 코스튬 목록 현재 규칙(2026-12-07)
+게임·애니 코스튬은 공방의 성인 인물이 자신의 얼굴과 몸으로 입는다. `data/game-cosplay.json` · `data/anime-cosplay.json`의 캐릭터별 `modest` 지정은 모두 제거했다. 모든 목록 항목은 일반 의상·자세·프롬프트 규칙을 따른다. `modest_ok`는 재단 분류와 선택 무게에 쓰는 별도 필드이며 캐릭터 제한이 아니다. 옛 기록용 호환 코드·검사 자료는 현재 목록의 제한 근거로 쓰지 않는다. 원본은 game-atelier, 사본은 pkm·element·sam·city·bestiary에 동기화한다.
+
 **신수 공방(bestiary-atelier)** — 세계 신화 · 전승의 신수를 성인 여성 한 사람으로 의인화해, 같은 사람을 여섯 세계(전승 · 판타지 · 스팀펑크 · 사이버펑크 · 메카 · 솔라펑크)에 세우는 도감 공방. 2026-12-04 구미호 · 유니콘 시험 그림에서 설계 · 화풍을 정하고 세웠다.
 설계: `docs/superpowers/specs/2026-12-04-bestiary-atelier-design.md` · 계획: `docs/superpowers/plans/2026-12-04-bestiary-atelier.md` — 일하기 전에 둘 다 읽는다.
 
