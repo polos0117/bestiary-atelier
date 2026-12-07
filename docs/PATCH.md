@@ -8,6 +8,10 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-07 · gpt · 스핑크스 판타지 세계컷 1번과 일상컷 12장 등록
+- 그림 저장소 img/ · records/sphinx/fantasy* — 선택한 우리 1안 1번과 같은 인물을 참고한 일상컷 1~11·90을 WebP 품질 90으로 추가했다. 생성 원본과 자유 설계·코스프레 기록을 보존했으며 정사각형 원본은 등록 크기로만 축소했다.
+- .github/workflows/register-images.yml — 이미지 커밋 1ec8fe5의 도감·일상컷 설명 자동 등록을 요청한다. data/img.json은 직접 수정하지 않는다.
+
 ## 2026-12-07 · claude · 웬디고 세계마다 머리색 넓히기
 - data/bestiary-design.json — 웬디고 person.hair 가 다섯 세계 모두 잿빛 갈색 · 은빛 재 · 흰색 언저리라(사용자 「흩어지게 하지 않았나?」 → 「웬디고만 바꿔줘」), 그림 없는 다섯 세계를 갈래가 확실히 다른 색으로: 판타지 deep midnight-violet → silver · 스팀펑크 deep burgundy → near-black · 사이버펑크 pale ice-blue → black · 메카 jet-black → ice-blue · 솔라펑크 strawberry-blonde → warm copper. 전승(그린 그림)은 ash-brown → frost-white 그대로. 색은 그 세계 옷 색(colours)에서, 한 세계 안 다른 신수 머리와 갈래가 겹치지 않게. 피닉스는 솔라펑크 하나만 남아 그대로(사용자 「피닉스는 거의 다 끝나가서」)
 
