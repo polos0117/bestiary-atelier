@@ -142,10 +142,10 @@ function freeBrief(card, world) {
   ].filter((l, i, a) => !(l === '' && a[i - 1] === '')).join('\n') + '\n';
 }
 
-function uiRecord(card, world, v) {
-  const c = P.find(D, card), r = P.build(D, card, world, v), X = c.worlds[world][v === 2 ? 'alt' : 'look'];
+function uiRecord(card, world, v, wardrobe) {
+  const c = P.find(D, card), r = P.build(D, card, world, v, { wardrobe }), X = c.worlds[world][v === 2 ? 'alt' : 'look'];
   return { creature: card, ko: c.ko, world, world_ko: D.worlds[world].ko, style: P.STYLE_KEY, size: [1024, 1536],
-    design: v === 2 ? 'ours2' : 'ours1', sil: X.sil, hair: X.hair, bangs: X.bangs, prompt: r.text };
+    design: v === 2 ? 'ours2' : 'ours1', sil: X.sil, hair: X.hair, bangs: X.bangs, ...(r.worldWardrobe ? { worldWardrobe: r.worldWardrobe } : {}), prompt: r.text };
 }
 
 function cmdBuild(o) {
@@ -153,10 +153,15 @@ function cmdBuild(o) {
   for (const w of worlds) need(card, w);
   if (!o.out) throw new Error('--out <폴더> 가 필요하다');
   fs.mkdirSync(o.out, { recursive: true });
-  const c = P.find(D, card), rows = [];
+  const c = P.find(D, card), rows = [], prepared = {};
+  for (const w of worlds) for (const v of [1, 2]) {
+    const oldPath = path.join(o.out, w + '-ui' + (v === 2 ? '2' : '') + '.json');
+    const previous = fs.existsSync(oldPath) ? JSON.parse(fs.readFileSync(oldPath, 'utf8')) : null;
+    prepared[w + v] = uiRecord(card, w, v, o.wardrobe || (previous ? previous.worldWardrobe || null : 'auto'));
+  }
   for (const w of worlds) {
     for (const v of [1, 2]) {
-      const rec = uiRecord(card, w, v), suf = v === 2 ? '2' : '';
+      const suf = v === 2 ? '2' : '', rec = prepared[w + v];
       fs.writeFileSync(path.join(o.out, w + '-prompt' + suf + '.txt'), rec.prompt + '\n');
       fs.writeFileSync(path.join(o.out, w + '-ui' + suf + '.json'), JSON.stringify(rec, null, 1) + '\n');
     }
@@ -181,7 +186,7 @@ function cmdStage(o) {
   if (design.startsWith('ours')) {
     if (!o.pack) throw new Error('--pack <지시문 묶음 폴더> 가 필요하다');
     rec = JSON.parse(fs.readFileSync(path.join(o.pack, world + '-ui' + (design === 'ours2' ? '2' : '') + '.json'), 'utf8'));
-    const now = P.build(D, card, world, design === 'ours2' ? 2 : 1).text;
+    const now = P.build(D, card, world, design === 'ours2' ? 2 : 1, { wardrobe: rec.worldWardrobe }).text;
     if (rec.prompt !== now) throw new Error('묶음의 지시문이 지금 설계표와 다르다 — build 를 다시 돌리고 그 지시문으로 그린 그림인지 본다');
   } else {
     if (!o.free) throw new Error('GPT 설계는 --free <채운 글> 이 필요하다');
