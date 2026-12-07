@@ -8,6 +8,10 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-07 · gpt · 스핑크스 사이버펑크 1번과 일상컷 12장 등록
+- 그림 저장소 img/ · records/sphinx/cyberpunk* — 선택한 1번(ours1)과 같은 인물을 참고한 일상컷 1~11·90을 추가했다. 원본 재생성 없이 보존했으며, 정사각형 세 장은 비례 축소하고 계획과 달라진 의상·자세·소품은 generation.review_notes에 기록했다.
+- .github/workflows/register-images.yml — 도감과 일상컷 색인의 자동 등록을 요청한다. data/img.json은 직접 편집하지 않는다.
+
 ## 2026-12-07 · gpt · 스핑크스 스팀펑크 세계컷 1번과 일상컷 12장 등록
 - 그림 저장소 img/ · records/sphinx/ — 사용자가 선택한 우리 1안 1번과 일상컷 1~11·90을 추가했다. 기준 이미지 해시·자유 설계·코스프레 기록과 생성 결과의 차이를 보존했다. 정사각형 다섯 장은 등록용 사본만 비례 축소했고 생성본 재생성·삭제는 하지 않았다.
 - .github/workflows/register-images.yml — 도감 및 일상컷 설명 색인 자동 갱신을 요청한다. data/img.json은 직접 수정하지 않는다.
