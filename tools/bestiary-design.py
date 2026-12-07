@@ -94,9 +94,12 @@ def colours_one(t):
     clauses = [c.strip() for c in t.split(',') if c.strip()]
     lead = re.split(r'\band\b', clauses[0])[0] if clauses else ''
     acc = [c for c in clauses if re.search(r'\baccents?\b', c)]
+    wi = [i for i, c in enumerate(clauses) if re.match(r'with\b', c)]
+    tail = ', '.join(clauses[wi[-1]:]) if wi else ''
     if not acc:
-        wi = [i for i, c in enumerate(clauses) if re.match(r'with\b', c)]
-        acc = [', '.join(clauses[wi[-1]:])] if wi else clauses[-1:]
+        acc = [tail] if tail else clauses[-1:]
+    elif tail and tail not in acc:   # 「lapis-blue accents, …, with small amber sensor lights」 — 끝 with 마디의 빛도 덧색이다(2026-12-07)
+        acc = [', '.join(acc + [tail])]
     ms = metals(t)
     return {'lead': hues(lead), 'accent': hues(acc[0]) if acc else set(), 'accent_text': acc[0] if acc else '',
             'metal': ms[0][0] if ms else '', 'metal_families': {f for _, f in ms}, 'family': hues(t)}
@@ -137,6 +140,10 @@ def colours_alt_errors(colours, A):
     for t in colour_terms(A['rest']):
         if not hues(t):
             err.append(f'colours_alt.rest 「{t}」 에 색이 안 보인다')
+    # 2안 안에서도 덧색은 튀어야 한다 — 주색 · 둘째 색 · 금속과 같은 갈래면 묻힌다(2026-12-07 「응 그렇게 고쳐줘」: 진홍 갑주에 짙은 빨강 센서, 흰 비단에 진주 흰 덧색 같은 것)
+    same = ga & (gm | hues(A['rest']) | hues(metal))
+    if ga and same:
+        err.append(f'colours_alt.accent 가 2안 주색 · 둘째 색 · 금속과 같은 갈래({" · ".join(sorted(same))}) — 덧색은 2안 안에서 다른 갈래로')
     used = gm | ga | hues(A['rest']) | hues(metal)
     out = sorted(g for g in used if (g[6:] not in one['metal_families'] if g.startswith('metal:') else g not in one['family']))
     if out:

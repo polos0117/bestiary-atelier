@@ -46,7 +46,11 @@ const bad = [
       ['2안 금속이 1안과 같다', t => { at(t).colours_alt.metal = 'gold'; }, /metal 이 1안 금속\(gold\)과 같다/],
       ['2안 덧색이 1안과 같은 갈래', t => { at(t).colours_alt.accent = 'amber sensor light'; }, /accent 가 1안 덧색/],
       ['2안 색이 계열 밖', t => { at(t).colours_alt.rest = 'teal plates and a black undersuit'; }, /1안 색 계열 밖이다: teal/],
-      ['2안 금속이 계열 밖', t => { at(t).colours_alt.metal = 'silver'; }, /계열 밖이다: metal:silver/]
+      ['2안 금속이 계열 밖', t => { at(t).colours_alt.metal = 'silver'; }, /계열 밖이다: metal:silver/],
+      /* 2안 안에서도 덧색은 주색 · 둘째 색 · 금속과 다른 갈래(2026-12-07) */
+      ['2안 덧색이 2안 둘째 색과 같은 갈래', t => { at(t).colours_alt.accent = 'white sensor light'; }, /2안 주색 · 둘째 색 · 금속과 같은 갈래\(white\)/],
+      ['2안 덧색이 2안 금속과 같은 갈래', t => { at(t).colours_alt.accent = 'golden sensor light'; }, /2안 주색 · 둘째 색 · 금속과 같은 갈래\(metal:gold\)/],
+      ['2안 덧색이 1안 끝 with 빛과 같은 갈래', t => { t.creatures.find(c => c.key === 'sphinx').worlds.mecha.colours_alt.accent = 'amber sensor light'; }, /1안 덧색\(lapis-blue accents, with small amber sensor lights\)과 같은 갈래\(orange\)/]
     ];
   })()
 ];

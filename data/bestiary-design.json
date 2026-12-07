@@ -430,10 +430,10 @@
      "colours": "white and ivory, deep midnight blue, silver, with small accents of rose and spring green.",
      "colours_alt": {
       "main": "deep midnight blue",
-      "rest": "white and ivory silk, soft rose and spring-green embroidery",
+      "rest": "soft rose and spring-green embroidery",
       "metal": "moonlit silver",
       "accent": "pearl white",
-      "why": "1안 흰 · 상아 바탕을 밤하늘 남색 주색으로, 장미 · 봄풀색은 수로 물리고 진주 흰색을 덧색으로"
+      "why": "1안 흰 · 상아 주색을 밤하늘 남색으로, 장미 · 봄풀색은 수로 물리고, 은 대신 달빛 은, 진주 흰색을 덧색으로"
      },
      "exposure": "the laced bodice cut into a deep square neckline with natural cleavage and bare shoulders, the hanging sleeves open from the shoulder, the skirt parted by a high side slit along its full length — it shows the side line of one leg as she stands, no leg pushed out for it.",
      "scene": "an enchanted medieval forest: a quiet glade with an old stone well and a clear spring, ancient oaks, a carpet of small wildflowers, a distant castle tower in the mist.",
@@ -534,10 +534,10 @@
      "colours": "cream and tan leather, deep burgundy, brass and copper, with small accents of white.",
      "colours_alt": {
       "main": "deep burgundy leather",
-      "rest": "cream linen and tan leather",
+      "rest": "cream linen",
       "metal": "copper",
-      "accent": "dark tan stitching",
-      "why": "1안 크림 주색을 짙은 버건디로, 놋쇠 대신 구리, 흰 덧색 대신 짙은 황갈 바늘땀"
+      "accent": "tan leather straps",
+      "why": "1안 크림 주색을 짙은 버건디 가죽으로, 크림은 리넨으로 물리고, 놋쇠 대신 구리, 흰 덧색 대신 황갈 가죽끈"
      },
      "scene": "the stable deck of a great steam airship dock: riveted iron girders, brass mechanical horses being serviced, gauges and chains, airships moored beyond tall windows.",
      "light": "shafts of sunlight through tall windows, cut by drifting steam, warm highlights on brass and leather.",
@@ -585,10 +585,10 @@
      "colours": "pearl white and iridescent silver, with pastel pink, lilac and cyan light.",
      "colours_alt": {
       "main": "soft lilac",
-      "rest": "pearl white panels, pastel pink and cyan light",
+      "rest": "pastel pink and cyan light",
       "metal": "chrome",
       "accent": "bright white light",
-      "why": "1안 진주 흰색 주색을 연보라로, 무지갯빛 은 대신 크롬, 파스텔 빛은 판 사이로 물리고 흰 빛을 덧색으로"
+      "why": "1안 진주 흰색 주색을 연보라로, 무지갯빛 은 대신 크롬, 분홍 · 청록 빛은 둘째로, 흰 빛을 덧색으로"
      },
      "scene": "a dense neon megacity street at night: stacked signs and billboards without readable text, cables overhead, steam from vents, puddles.",
      "light": "neon light from the signs, wet ground reflecting pink and cyan, her crystal rapier and hair extensions casting their own soft glow on her skin.",
@@ -1101,10 +1101,10 @@
      "colours": "pearl white and aquamarine, gold, sea-green cloth, with soft turquoise magic light.",
      "colours_alt": {
       "main": "deep sea-green cloth",
-      "rest": "pearl white and aquamarine silk",
+      "rest": "aquamarine silk",
       "metal": "antique gold",
       "accent": "pearl-white magic light",
-      "why": "1안 진주 흰색 주색을 짙은 바다 녹색 천으로, 청록 마법 빛 대신 진주빛 흰 빛"
+      "why": "1안 진주 흰색 주색을 짙은 바다 녹색 천으로, 남옥 비단은 둘째로, 금 대신 옛 금, 청록 마법 빛 대신 진주빛 흰 빛"
      },
      "scene": "a sea-palace of a high-fantasy realm risen above the waves: coral-encrusted white arches, a great curving staircase descending into turquoise water, waterfalls spilling from the terraces, floating bubbles of rune-light.",
      "light": "bright daylight, with rippling turquoise light reflected from the water dancing over the armour and her skin.",
@@ -1365,10 +1365,10 @@
      "colours": "azure and deep blue, white, silver, with small accents of jade green and plum.",
      "colours_alt": {
       "main": "moon white",
-      "rest": "azure and jade green",
+      "rest": "jade green and soft plum",
       "metal": "pale silver",
       "accent": "deep blue",
-      "why": "1안 하늘 파랑 주색을 달빛 흰색으로 뒤집고, 비취를 둘째 색으로, 짙은 파랑을 덧색으로"
+      "why": "1안 하늘 파랑 주색을 달빛 흰색으로 뒤집고, 비취 · 자두색을 둘째로, 은 대신 옅은 은, 짙은 파랑을 덧색으로"
      },
      "exposure": "the skirt tied high above the bust into a deep neckline with natural cleavage, the jacket slipped back to bare her shoulders, the skirt parted by a high side slit along its full length — it shows the side line of one leg as she stands, no leg pushed out for it.",
      "scene": "a sacred eastern mountain of classical China at dawn: a marble terrace and a red-pillared pavilion on a cliff above a sea of clouds, twisted pines, a waterfall falling into mist.",
@@ -1424,10 +1424,10 @@
      "colours": "azure and deep sapphire, silver, white cloth, with jade-green magic light.",
      "colours_alt": {
       "main": "jade green",
-      "rest": "white cloth and deep sapphire",
+      "rest": "white cloth",
       "metal": "burnished silver",
       "accent": "azure magic light",
-      "why": "1안 하늘 · 사파이어 주색을 비취 녹색으로, 비취 마법 빛 대신 하늘색 빛을 덧색으로"
+      "why": "1안 하늘 · 사파이어 주색을 비취 녹색으로, 흰 천은 그대로 둘째, 은 대신 윤낸 은, 비취 마법 빛 대신 하늘색 빛"
      },
      "scene": "a floating mountain monastery of a high-fantasy realm: tiered pagoda roofs on islands of rock above the clouds, long chain bridges, waterfalls pouring off the edges into the sky, glowing lanterns of rune-light.",
      "light": "bright high daylight, with a cool jade-blue glow from the pearl catching the silver filigree and the scaled sash.",
@@ -1795,10 +1795,10 @@
      "colours": "brown and tan leather, crimson, brass and copper, with small accents of flame orange.",
      "colours_alt": {
       "main": "crimson leather",
-      "rest": "flame-orange lining and dark brown leather",
+      "rest": "flame-orange lining",
       "metal": "copper",
-      "accent": "tan stitching",
-      "why": "1안 갈색 가죽 주색을 진홍 가죽으로, 놋쇠 대신 구리, 주황 덧색은 안감으로 · 황갈 바늘땀을 덧색으로"
+      "accent": "dark brown leather straps",
+      "why": "1안 갈색 가죽 주색을 진홍 가죽으로, 주황은 안감으로, 놋쇠 대신 구리, 주황 덧색 대신 짙은 갈색 가죽끈"
      },
      "scene": "a clifftop glider launch ramp of timber and iron above a red canyon at sunset: hot-air balloons drifting in the distance, a workshop with brass chimneys venting steam, wind socks snapping on iron poles.",
      "light": "warm low sunset from the side, the glider vanes glowing crimson where the light passes through, steam and heat haze.",
@@ -1894,11 +1894,11 @@
      "costume": "crimson and gold enamelled plates with feather-edged flares at the shoulders, white trim, small orange sensor lights",
      "colours": "crimson and gold armour, white trim, black undersuit, with small orange sensor lights.",
      "colours_alt": {
-      "main": "white armour",
-      "rest": "crimson plates and a black undersuit",
+      "main": "flame-orange armour",
+      "rest": "white trim plates and a black undersuit",
       "metal": "pale gold",
-      "accent": "deep red sensor light",
-      "why": "1안 진홍 · 금 갑주를 흰 갑주로, 진홍은 판으로 물리고, 주황 센서 빛 대신 짙은 빨강"
+      "accent": "crimson sensor light",
+      "why": "1안 진홍 · 금 갑주를 불꽃 주황 갑주로, 흰 판 · 검은 속옷은 둘째로, 주황 센서 빛 대신 진홍 빛"
      },
      "scene": "the open flight deck of a carrier at sunset: lines of launch lights along the deck, a catapult track and raised blast deflectors, a giant crimson firebird-frame standing ready behind her, the sea burning orange to the horizon.",
      "light": "low sunset from the side lighting every plate edge, warm thruster glow from her back.",
@@ -2076,11 +2076,11 @@
      "costume": "burnished gold and lapis enamel, mane-like fluting on the shoulder pieces, bleached white cloth, bracers set with glowing carnelian rune-stones",
      "colours": "burnished gold and deep lapis blue, bleached white cloth, with carnelian red and warm sun-gold magic light.",
      "colours_alt": {
-      "main": "deep lapis blue",
-      "rest": "bleached white cloth and carnelian red",
+      "main": "bleached white cloth",
+      "rest": "carnelian red",
       "metal": "antique gold",
-      "accent": "pale blue magic light",
-      "why": "1안 윤낸 금 주색을 짙은 청금석 파랑으로, 옛 금 테, 홍옥수 · 해금빛 덧색 대신 옅은 파랑 마법 빛"
+      "accent": "deep lapis-blue magic light",
+      "why": "1안 윤낸 금 · 청금석 주색을 바랜 흰 천으로, 홍옥수 빨강은 둘째로, 옛 금 테, 해금빛 덧색 대신 청금석 파랑 마법 빛"
      },
      "scene": "a vast desert sanctum of a high-fantasy realm: a sunken sandstone amphitheatre ringed by colossal hooded guardian statues, great rings of floating glyphs turning in the air, a golden sea of dunes beyond.",
      "light": "bright desert sun from above, with warm gold light rising from the turning glyphs and catching the filigree and the rim of her shield.",
@@ -2128,10 +2128,10 @@
      "colours": "khaki and tan leather, brass and copper, with deep lapis blue and soot-grey accents.",
      "colours_alt": {
       "main": "deep lapis blue",
-      "rest": "khaki leather and soot-grey canvas",
+      "rest": "soot-grey canvas",
       "metal": "copper",
-      "accent": "tan stitching",
-      "why": "1안 카키 주색을 청금석 파랑으로 뒤집고, 놋쇠 대신 구리, 황갈 바늘땀을 덧색으로"
+      "accent": "tan leather straps",
+      "why": "1안 카키 주색을 청금석 파랑으로 뒤집고, 그을음 회색은 캔버스로, 놋쇠 대신 구리, 파랑 · 회색 덧색 대신 황갈 가죽끈"
      },
      "scene": "the excavation hall of a steam-age archaeological expedition: a half-uncovered colossal sandstone gate with blank carved panels, iron scaffolds and a steam crane, brass pumps, crates and lanterns under a canvas roof.",
      "light": "hot desert sun slanting through gaps in the canvas roof, cut by drifting steam and dust, warm highlights on brass and leather.",
@@ -2228,10 +2228,10 @@
      "colours": "sand-white and gold armour, lapis-blue accents, black undersuit, with small amber sensor lights.",
      "colours_alt": {
       "main": "deep lapis-blue armour",
-      "rest": "sand-white plates and a black undersuit",
+      "rest": "a black undersuit",
       "metal": "pale gold",
-      "accent": "amber sensor light",
-      "why": "1안 모래 흰 갑주를 청금석 파랑 갑주로, 옅은 금 테, 파랑 덧색 대신 호박색 센서 빛"
+      "accent": "sand-white sensor light",
+      "why": "1안 모래 흰 갑주를 청금석 파랑 갑주로, 옅은 금 테, 파랑 덧색 · 호박색 센서 빛 대신 모래 흰 센서 빛"
      },
      "scene": "a desert launch deck: a vast launch platform cut into sandstone cliffs, heat haze shimmering over the rails, a giant sand-white guardian frame kneeling in its gantry behind her.",
      "light": "hard desert sunlight from the side revealing each facet of the armour, warm bounce light from the sand, amber glow from the glyphs of her shield.",
@@ -2513,9 +2513,9 @@
      "colours": "matte black and graphite, glossy crimson, with cold white and red light.",
      "colours_alt": {
       "main": "glossy crimson",
-      "rest": "matte black, cold white light",
-      "accent": "graphite",
-      "why": "1안 무광 검정 주색을 윤나는 진홍으로, 흰 · 빨강 빛 대신 흑연색 덧색(금속 없음 그대로)"
+      "rest": "cold white light",
+      "accent": "matte graphite",
+      "why": "1안 무광 검정 주색을 윤나는 진홍으로, 흰 빛은 둘째로, 흰 · 빨강 빛 대신 무광 흑연 덧색(금속 없음 그대로)"
      },
      "scene": "a neon megacity rooftop at night in the rain: antenna masts and humming vents, a torii-shaped gate of red neon over the roof edge, towers and signs without readable text glowing far below.",
      "light": "red and cold white neon from below and behind, rain catching the light, the red edges of the feather drones casting thin lines of light across her face.",
@@ -2560,11 +2560,11 @@
      "costume": "gloss black and crimson enamelled plates layered like overlapping feathers, gunmetal joints, split-toe soles, small white sensor lights",
      "colours": "gloss black and crimson armour, gunmetal joints, black undersuit, with small white sensor lights.",
      "colours_alt": {
-      "main": "crimson armour",
+      "main": "white armour",
       "rest": "gloss black plates and a black undersuit",
       "metal": "chrome",
-      "accent": "deep red sensor light",
-      "why": "1안 검정 갑주를 진홍 갑주로, 건메탈 대신 크롬, 흰 센서 빛 대신 짙은 빨강"
+      "accent": "crimson sensor light",
+      "why": "1안 검정 · 진홍 갑주를 흰 갑주로 뒤집고, 건메탈 대신 크롬, 흰 센서 빛 대신 진홍 빛"
      },
      "scene": "a mountain-top launch deck: a catapult runway cut into a cliff above the clouds, red guide lights along the rails, a sleek black winged frame waiting in the gantry behind her.",
      "light": "cold dawn light from the side catching each facet of the armour, red guide lights rimming her from below.",
@@ -2897,10 +2897,10 @@
      "costume": "bone-white and frost-grey enamelled plates, long dark claw-tips on the gauntlets, snow cleats on the boots, small ice-blue sensor lights",
      "colours": "bone-white and frost-grey armour, charcoal undersuit, with small ice-blue sensor lights.",
      "colours_alt": {
-      "main": "frost-grey armour",
-      "rest": "a charcoal undersuit, ice-blue sensor lights",
-      "accent": "bone white",
-      "why": "1안 뼈 흰 갑주를 서리 회색 갑주로, 뼈 흰색을 덧색으로(금속 없음 그대로)"
+      "main": "charcoal-black armour",
+      "rest": "frost-grey plates, an ice-blue undersuit",
+      "accent": "bone-white sensor lights",
+      "why": "1안 뼈 흰 · 서리 회색 갑주를 숯검정 갑주로 뒤집고, 서리 회색은 판으로 · 얼음 파랑은 속옷으로, 얼음 파랑 센서 빛 대신 뼈 흰 빛(금속 없음 그대로)"
      },
      "scene": "an arctic launch deck at night: an open steel platform dusted with snow, floodlights cutting through a blizzard, a towering white antlered frame being de-iced in its gantry behind her.",
      "light": "hard white floodlight from the side revealing each facet of the armour, blowing snow glittering, cold blue fill from the night.",
@@ -3025,11 +3025,11 @@
      "costume": "a gothic noble gown of the late Middle Ages — a fitted black velvet bodice laced with dark-gold cord, long hanging sleeves lined in deep crimson silk, a full skirt of black and crimson silk, a low girdle of dark-gold links set with garnets, soft velvet slippers; velvet, silk, dark gold and garnet.",
      "colours": "black and deep crimson, dark gold, with small accents of violet dream-light.",
      "colours_alt": {
-      "main": "deep crimson",
-      "rest": "black silk and violet dream-light",
+      "main": "deep violet",
+      "rest": "black silk",
       "metal": "antique gold",
-      "accent": "dark garnet",
-      "why": "1안 검정 주색을 짙은 진홍으로, 짙은 금 대신 옛 금, 보라 꿈빛은 둘째로 · 짙은 석류석을 덧색으로"
+      "accent": "deep crimson",
+      "why": "1안 검정 주색을 짙은 보라로, 검정은 비단으로 물리고, 짙은 금 대신 옛 금, 보라 꿈빛 대신 짙은 진홍 덧색"
      },
      "exposure": "the laced bodice cut into a deep sweetheart neckline with natural cleavage and bare shoulders, the hanging sleeves open from the shoulder, the skirt parted by a high side slit along its full length — it shows the side line of one leg as she stands, no leg pushed out for it.",
      "scene": "a medieval cathedral town at night: a cobbled square beneath a towering gothic cathedral with flying buttresses and a faintly glowing rose window, crooked timber houses, a full moon in drifting clouds, a thin violet dream-mist over the stones.",
@@ -3135,10 +3135,10 @@
      "colours": "black and wine red, brass and copper, with glowing violet accents.",
      "colours_alt": {
       "main": "wine red leather",
-      "rest": "black leather and glowing violet glass",
+      "rest": "glowing violet glass",
       "metal": "copper",
-      "accent": "black stitching",
-      "why": "1안 검정 주색을 와인 빨강 가죽으로, 놋쇠 대신 구리, 보라는 유리로 · 검은 바늘땀을 덧색으로"
+      "accent": "black lace",
+      "why": "1안 검정 주색을 와인 빨강 가죽으로, 보라는 빛나는 유리로, 놋쇠 대신 구리, 보라 덧색 대신 검은 레이스"
      },
      "scene": "inside a great steam-age clock tower at night: huge turning brass gears and pendulums, iron catwalks, the back of an enormous glowing clock face with no numbers, moonlit city roofs beyond.",
      "light": "cool moonlight through the clock face, warm lamp glow on brass gears, violet light from the hourglass chamber on her hands, drifting steam.",
@@ -3233,11 +3233,11 @@
      "costume": "gloss black and deep wine-red enamelled plates with dark-gold trim, a sweetheart-shaped chest edge, small violet sensor lights",
      "colours": "gloss black and deep wine-red armour, dark-gold trim, black undersuit, with small violet sensor lights.",
      "colours_alt": {
-      "main": "deep wine-red armour",
+      "main": "deep violet armour",
       "rest": "gloss black plates and a black undersuit",
       "metal": "antique gold",
-      "accent": "deep red sensor light",
-      "why": "1안 검정 갑주를 와인 빨강 갑주로, 짙은 금 대신 옛 금, 보라 센서 빛 대신 짙은 빨강"
+      "accent": "wine-red sensor light",
+      "why": "1안 검정 · 와인 빨강 갑주를 짙은 보라 갑주로, 짙은 금 대신 옛 금, 보라 센서 빛 대신 와인 빨강 빛"
      },
      "scene": "a carrier launch deck at night: wet steel plating, violet guide lights along the catapult rails, a dark winged frame waiting under a gantry, a huge moon over the sea.",
      "light": "cold moonlight from above and violet guide lights from below, rim light tracing the armour edges and the vanes.",
