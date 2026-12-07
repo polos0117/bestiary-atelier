@@ -8,6 +8,11 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+
+## 2026-12-07 · gpt · 메두사 판타지 일상컷 2번 보류 해제와 등록
+- 그림 저장소 img/ · records/medusa/fantasy-casual2.bestiary_cine_gloss-ui.json — 사용자 「2번 올려줘」 요청에 따라 보류했던 생성본을 그대로 WebP 품질 90으로 등록했다. 뱀처럼 보이는 머리·현대 가열대 표현의 검토 기록을 유지했고 재생성·기존 파일 삭제 없이 추가했다.
+- .github/workflows/register-images.yml — 2번 추가 등록 요청 주석으로 도감과 일상컷 색인을 자동 갱신한다.
+
 ## 2026-12-07 · gpt · 메두사 스팀펑크 일상컷 5번 보류 해제
 - 그림 저장소 img/medusa_steampunk_bestiary_cine_gloss_f_casual5.webp · records/medusa/steampunk-casual5.bestiary_cine_gloss-ui.json — 사용자 「5번 올려줘」에 따라 보류한 생성 원본을 그대로 등록했다. 큰 머리장식 차이와 사용자 승인을 기록했고 재생성·기존 파일 삭제는 하지 않았다.
 - .github/workflows/register-images.yml — 추가 등록 요청 주석으로 도감·일상컷 색인 자동 등록을 실행한다.
