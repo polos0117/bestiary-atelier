@@ -14,7 +14,7 @@
   신수 결(설계표 mood)과 태그가 많이 겹치는 것, 같은 신수의 1안 · 2안은 다르게. 전승 1안은 이미 쓴 옷에 맞춰 LORE_V1 로 박는다.
 - 머리 모양 · 앞머리도 세계마다 1안 · 2안 — 그 세계에서 적게, 그 신수가 다른 세계에서 덜 쓴 것. 긴 머리만 되는 신수는 LONG, 전승엔 요즘 머리(lore: false)를 안 준다.
 """
-import collections, hashlib, json, os, subprocess, sys
+import collections, hashlib, json, os, re, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DESIGN = os.path.join(ROOT, 'data', 'bestiary-design.json')
@@ -27,17 +27,38 @@ PINS = {
     'wendigo': {'body': 'willowy'},
     'sphinx': {'eyes': 'almond'},
     'succubus': {'eyes': 'droopy'},
+    'yakshini': {'body': 'hourglass'},
+    'balam': {'eyes': 'cat'},
+    'anansi': {'lips': 'small_bow'},
+    'baekho': {'eyes': 'cat'},
 }
 # 갈기 · 긴 머리가 전설인 신수 — 짧은 머리(len short)는 주지 않는다
-LONG = {'unicorn', 'qinglong', 'sphinx', 'wendigo'}
+LONG = {'unicorn', 'qinglong', 'sphinx', 'wendigo', 'yakshini', 'huldra', 'rusalka'}
 # 전승 1안 — 이미 쓴 옷(worlds.lore.costume)의 꼴. 2026-12-07 실루엣 표를 늘리며 옷 글에 더 맞는 새 꼴로: 청룡 당 유군(가슴 위 높은 허리) → high_waist,
 # 텐구 짧은 하카마 → pleated_divided(옷 글은 그대로)
 LORE_V1 = {'gumiho': 'long_wrap', 'unicorn': 'fitted_gown', 'medusa': 'draped', 'siren': 'two_piece', 'qinglong': 'high_waist',
-           'phoenix': 'column', 'sphinx': 'two_piece', 'tengu': 'pleated_divided', 'wendigo': 'hunter', 'succubus': 'fitted_gown'}
+           'phoenix': 'column', 'sphinx': 'two_piece', 'tengu': 'pleated_divided', 'wendigo': 'hunter', 'succubus': 'fitted_gown',
+           'jinn': 'tunic_trousers', 'yakshini': 'two_piece', 'naga': 'long_wrap', 'asena': 'kaftan', 'huldra': 'tiered_skirts', 'rusalka': 'long_wrap', 'fae': 'cape_gown', 'balam': 'short_tunic', 'anansi': 'high_waist', 'baekho': 'period_armour'}
 # 전승 2안 — 그 땅 옷으로 어색한 것만 손으로(텐구 기둥 드레스 → 겹옷, 스핑크스 겹옷 → 이집트 시스 드레스, 세이렌 겹옷 → 띠 두른 겉옷).
 # 2026-12-07 — 전승 2안 옷 글(alt.costume)은 손으로 쓴 그 땅 옷이라 실루엣을 옷 글에 맞춰 모두 박는다(유니콘 옆 트인 서코트 → sideless_surcoat, 봉황 주름 감싼 옷 → pleated_wrap)
 LORE_V2 = {'gumiho': 'short_tunic', 'unicorn': 'sideless_surcoat', 'medusa': 'hunter', 'siren': 'sash_robe', 'qinglong': 'cape_gown',
-           'phoenix': 'pleated_wrap', 'sphinx': 'column', 'tengu': 'layered_robe', 'wendigo': 'cape_gown', 'succubus': 'sash_robe'}
+           'phoenix': 'pleated_wrap', 'sphinx': 'column', 'tengu': 'layered_robe', 'wendigo': 'cape_gown', 'succubus': 'sash_robe',
+           'jinn': 'kaftan', 'yakshini': 'draped', 'naga': 'pleated_wrap', 'asena': 'period_armour', 'huldra': 'veil_mantle', 'rusalka': 'draped', 'fae': 'veil_mantle', 'balam': 'column', 'anansi': 'short_tunic', 'baekho': 'sash_robe'}
+# 어두운 피부엔 도톰한 입술 없음(2026-12-07 사용자 「어두운톤 계열 피부일때는 도톰한입술과 붉은 립스틱 느낌은 안하는게 좋을거 같아」) — 검사기(tools/bestiary-design.py DARK_SKIN · DARK_NO_LIPS)와 같은 말
+DARK_SKIN = re.compile(r'\b(deep[- ]brown|dark[- ]brown|bronze|ebony|umber|mahogany|espresso|chocolate)\b', re.I)
+DARK_NO_LIPS = ('soft_full', 'heart')
+
+
+# 한 나라 옷 꼴 실루엣은 그 나라 신수만(2026-12-07 신수 스물 — 슬라브 루살카 · 고구려 백호에 기모노 갑옷, 크메르 나가 · 튀르크 아세나에 치파오가 나왔다)
+NATION_SIL = {'qipao': {'Chinese'}, 'kimono_armour': {'Japanese'}}
+
+
+def sil_ok(c, k):
+    return k not in NATION_SIL or c.get('people') in NATION_SIL[k]
+
+
+def lips_ok(f, v, skin):
+    return not (f == 'lips' and v in DARK_NO_LIPS and DARK_SKIN.search(str(skin or '')))
 
 
 def vocab():
@@ -70,7 +91,14 @@ def spread(D, V):
                 used[p] += 1
         for c in order:
             if not lore(c).get(f):
-                lore(c)[f] = pick(vals, c['key'] + f, lambda v: used[v])
+                def clash(v, c=c, f=f):   # 전승에서도 다른 신수와 세 칸 넘게 같지 않게(2026-12-07 신수 스물 — 검사기와 같은 선)
+                    if f == 'body':
+                        return 0
+                    trial = dict((g, lore(c).get(g)) for g in F)
+                    trial[f] = v
+                    return max([sum(trial[g] is not None and trial[g] == lore(o).get(g) for g in F) for o in cs if o is not c] + [0]) > 2
+                cand = [v for v in vals if lips_ok(f, v, lore(c).get('skin')) and not (v == 'monolid' and c.get('region') != 'east')]   # 홑꺼풀은 동아시아 신수만
+                lore(c)[f] = pick(cand, c['key'] + f, clash, lambda v: used[v])
                 used[lore(c)[f]] += 1
     others = [w for w in D['world_order'] if w != 'lore']
     for i, w in enumerate(others):
@@ -89,7 +117,8 @@ def spread(D, V):
                     trial = dict((g, per.get(g) or base[g]) for g in F)
                     trial[f] = v
                     return max([sum(trial[g] == (o['worlds'][w].get('person') or {}).get(g) for g in F) for o in cs if o is not c] + [0]) > 2
-                cand = [v for v in V['FACE'][f] if v != base[f] and not (v == 'monolid' and c.get('region') != 'east')]   # 홑꺼풀은 동아시아 신수만(얼굴 계통 people)
+                cand = [v for v in V['FACE'][f] if v != base[f] and not (v == 'monolid' and c.get('region') != 'east')   # 홑꺼풀은 동아시아 신수만(얼굴 계통 people)
+                        and lips_ok(f, v, per.get('skin') or base.get('skin'))]   # 어두운 피부엔 soft_full · heart 없음
                 per[f] = pick(cand, c['key'] + w + f, clash, lambda v: mine[f][v], lambda v: wused[f][v])
                 wused[f][per[f]] += 1
             if not per.get('body'):
@@ -129,7 +158,7 @@ def spread(D, V):
                     elif w == 'lore' and c['key'] in LORE_V2:
                         x['sil'] = LORE_V2[c['key']]
                     else:
-                        cand = [k for k in sils if k != other.get('sil')]
+                        cand = [k for k in sils if k != other.get('sil') and sil_ok(c, k)]
                         x['sil'] = pick(cand, c['key'] + w + slot, lambda v: used[v], lambda v: -len(mood & set(sils[v]['tags'])))
                     used[x['sil']] += 1
                 if not x.get('hair'):
@@ -203,7 +232,7 @@ def respread(D, V):
             o = 'alt' if slot == 'look' else 'look'
             return got.get((c['key'], o), c['worlds'][w][o].get('sil'))
         for c, slot in later:
-            k = pick([k for k in sils if k != oth(c, slot)], c['key'] + w + slot, lambda v: used[v], lambda v: -fit(c, v))
+            k = pick([k for k in sils if k != oth(c, slot) and sil_ok(c, k)], c['key'] + w + slot, lambda v: used[v], lambda v: -fit(c, v))
             got[(c['key'], slot)] = k
             used[k] += 1
         byk = {c['key']: c for c, _ in later}
@@ -215,7 +244,7 @@ def respread(D, V):
                 ca = byk[a[0]]
                 for k in sorted(sils, key=lambda k: h(a[0] + w + a[1], k)):
                     ka = got[a]
-                    if k == ka or k == oth(ca, a[1]):
+                    if k == ka or k == oth(ca, a[1]) or not sil_ok(ca, k):
                         continue
                     if used[k] < used[ka] - 1 or (used[k] == used[ka] - 1 and fit(ca, k) > fit(ca, ka)):
                         used[ka] -= 1
@@ -225,7 +254,7 @@ def respread(D, V):
                 for b in keys[i + 1:]:
                     cb = byk[b[0]]
                     ka, kb = got[a], got[b]
-                    if ka == kb or kb == oth(ca, a[1]) or ka == oth(cb, b[1]):
+                    if ka == kb or kb == oth(ca, a[1]) or ka == oth(cb, b[1]) or not sil_ok(ca, kb) or not sil_ok(cb, ka):
                         continue
                     if fit(ca, kb) + fit(cb, ka) > fit(ca, ka) + fit(cb, kb):
                         got[a], got[b] = kb, ka

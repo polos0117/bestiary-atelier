@@ -22,6 +22,7 @@ for (const [name, rows] of Object.entries(lists)) {
     for (const k of ['key', 'ko', 'base', 'en']) assert(r[k], at + ': ' + k);
     assert(treeHas(r.base), at + ': 받침 ' + r.base + ' 가 트리에 없다');
     assert(!seen.has(name + r.key), at + ': 열쇠가 겹친다'); seen.add(name + r.key);
+    if (name === 'world.lore' && r.creatures) assert(r.creatures.length && r.creatures.every(k => D.creatures.some(c => c.key === k)), at + ': creatures 는 설계표 열쇠');
     if (name === 'world.lore' && r.regions) assert(r.regions.length && r.regions.every(g => D.creatures.some(c => c.region === g)), at + ': regions 는 설계표 region(없으면 모든 신수)');
     if (name === 'dream') assert(!(r.weathers || []).length && !(r.seasons || []).length, at + ': 꿈은 날씨 · 계절 없이');
   }

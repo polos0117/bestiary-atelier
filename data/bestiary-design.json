@@ -3311,6 +3311,3363 @@
      "aura": "drifting golden light motes and tiny luminous petals spiral around her staff"
     }
    }
+  },
+  {
+   "key": "jinn",
+   "ko": "진",
+   "origin": "아라비아 · 페르시아(천일야화)",
+   "region": "mideast",
+   "people": "Middle Eastern",
+   "mood": [
+    "trick",
+    "bold",
+    "playful"
+   ],
+   "avoid_face": "a blue- or red-skinned cartoon genie face or pointed elf ears",
+   "summary": "천일야화 속 바그다드와 페르시아 이야기에 나오는, 연기 없는 불로 빚어졌다는 정령. 놋쇠 등잔이나 병에 갇혀 있다가 꺼내 준 이의 소원을 들어주지만, 말의 틈을 파고들어 소원을 비틀어 놓기도 한다고 전한다.",
+   "sign": "소원의 등잔",
+   "src": [
+    "https://en.wikipedia.org/wiki/Jinn",
+    "https://en.wikipedia.org/wiki/One_Thousand_and_One_Nights"
+   ],
+   "intro": "jinn, the lamp-bound spirit of smokeless fire from the tales of the Thousand and One Nights",
+   "look": {
+    "age": "late_20s"
+   },
+   "hair_feature": "thick, wavy {main} hair whose ends curl up like rising smoke, with a glowing {accent} sheen in its depths",
+   "personality": "bold, playful and sly — she grants exactly what you said, not what you meant.",
+   "expression": "a sly, lopsided smile with a gleam of mischief in her eyes",
+   "worlds": {
+    "lore": {
+     "person": {
+      "eye_color": "ember-flecked dark brown",
+      "lip": "warm rose-beige",
+      "skin": "warm light-tan skin",
+      "mark": "long dark lashes and a beauty mark beside her lips",
+      "build": "soft rounded shoulders and a loose, swaying ease",
+      "hair": {
+       "main": "deep indigo-violet",
+       "accent": "ember-orange"
+      },
+      "face_shape": "heart",
+      "eyes": "double_lid",
+      "brows": "soft_arch",
+      "nose": "upturned",
+      "lips": "soft_full",
+      "body": "busty_slender"
+     },
+     "role": "as she appears in the old tales of caliph-era Baghdad",
+     "held": "her small brass wish lamp on her open palm at chest height, a thread of blue smoke rising from its spout, her other hand lifted, smoke trailing from her fingertips",
+     "costume": "an Abbasid-era Baghdad dress — a long close-fitting sleeveless tunic of saffron silk brocade, slit high at both sides, over loose indigo silk trousers gathered at the ankle, a striped sash fringed with small brass coins at the hip, a short sheer ivory veil pinned behind her hair, brass bangles and anklets, embroidered slippers; silk, gauze, brass, carnelian and turquoise.",
+     "colours": "deep indigo and saffron silk, ivory gauze, hammered brass, with turquoise and carnelian accents.",
+     "colours_alt": {
+      "main": "saffron silk",
+      "rest": "deep indigo and turquoise",
+      "metal": "antique gold",
+      "accent": "ivory pearls",
+      "why": "1안 짙은 쪽빛 주색을 사프란 비단으로, 망치로 두드린 놋쇠 대신 옛 금, 청록 · 홍옥수 덧색 대신 상아빛 진주"
+     },
+     "exposure": "the tunic cut into a deep plunging neckline with natural cleavage, sleeveless with bare shoulders and arms, its side slits rising to the waist over a bare line of hip above the low-slung trousers.",
+     "scene": "a palace rooftop of Abbasid Baghdad at night: carved cedar lattice screens, blue-and-white tile in arabesque and star patterns, hanging brass lanterns, domes across the city and the Tigris glinting under a huge moon.",
+     "light": "cool moonlight from above and warm light from her lamp, the blue smoke catching both.",
+     "materials": "a soft sheen on silk and gauze, warm glints on hammered brass, glassy sparks on carnelian and turquoise, translucent blue smoke and cool glazed tile",
+     "top": "wisps of smoke above her head",
+     "frame": "the rising smoke and the lamp inside the frame",
+     "label": "THOUSAND AND ONE NIGHTS",
+     "traits_label": "Jinn traits",
+     "traits": "pale blue smoke rising in soft wisps from the crown of her hair and curling from her fingertips; a faint ember-orange glow under her skin like banked coals, brightest at her collarbones and wrists. Her legs and feet are fully human and stand on the ground; her face stays human.",
+     "sharp": "her eyes, her hands and the hammered brass of her lamp",
+     "constraint": "Abbasid-era clothing, architecture and materials only — a spirit of the tales, never a religious figure; arabesque and star patterns, never readable script.",
+     "avoid": "a smoke tail in place of her legs, blue, red or green skin, horns, pointed ears, a cartoon genie look, a jewelled turban, religious imagery, calligraphy",
+     "anatomy": "the smoke and the ember glow are the only unearthly parts",
+     "look": {
+      "sil": "tunic_trousers",
+      "hair": "hime",
+      "bangs": "centre"
+     },
+     "alt": {
+      "costume": "an Abbasid court coat-dress — a long open-fronted robe of indigo silk brocade with wide sleeves, closed only by a brass clasp at the waist, over a short fitted saffron bodice and slim ivory gauze trousers gathered at the ankle, brass bangles and embroidered slippers; silk, gauze, brass and turquoise",
+      "exposure": "the robe open above the clasp over the short bodice with a deep neckline and natural cleavage, slipping off her bare shoulders, a bare midriff between bodice and trousers, the robe parting below the waist",
+      "sil": "kaftan",
+      "hair": "chignon",
+      "bangs": "side"
+     },
+     "makeup": "long winged kohl, a brass-gold shimmer on her lids, a soft rose-beige lip",
+     "hair_care": "a fine chain of tiny brass coins across her crown",
+     "skin_mark": "faint ember-orange arabesque lines on the backs of her hands",
+     "aura": "threads of blue smoke spiral up from her lamp around her arms, glittering with tiny embers"
+    },
+    "fantasy": {
+     "person": {
+      "eye_color": "deep turquoise-blue",
+      "lip": "pale rose-beige",
+      "skin": "warm light-tan skin with a golden sheen",
+      "mark": "long dark lashes and a beauty mark beside her lips",
+      "build": "soft rounded shoulders and a loose, swaying ease",
+      "hair": {
+       "main": "smoky blue-black",
+       "accent": "sapphire-blue"
+      },
+      "face_shape": "soft_square",
+      "eyes": "upturned",
+      "brows": "soft_arch",
+      "nose": "upturned",
+      "lips": "soft_full",
+      "body": "pear"
+     },
+     "role": "a lamp-bound wish-sorceress of a high-fantasy desert realm",
+     "held": "her smoke-blade scimitar held low and angled out from her side, its blue glow spilling across the floor",
+     "costume": "deep indigo silk with arabesque embroidery, hammered brass armlets etched with stars, a coin-fringed hip sash, bracers set with glowing turquoise wish-stones",
+     "colours": "deep indigo and hammered brass, ivory and smoke-grey silk, with turquoise and ember-orange magic light.",
+     "colours_alt": {
+      "main": "ivory silk",
+      "rest": "smoke-grey and turquoise silk",
+      "metal": "antique gold",
+      "accent": "deep indigo magic light",
+      "why": "1안 쪽빛 · 놋쇠 주색을 상아 비단으로, 놋쇠 대신 옛 금, 청록 · 불씨 주황 빛 대신 짙은 쪽빛 마법 빛"
+     },
+     "scene": "a high-fantasy desert palace of wishes: a vast hall of blue-and-gold tile in arabesque star patterns, colossal brass lamps hanging from a dome, blue smoke pooling over polished marble, huge stars through open arches.",
+     "light": "warm brass lamplight from above and cool blue glow from the smoke and her blade, turquoise sparks on the enamel.",
+     "frame": "the whole blade and the trailing smoke fully inside the frame",
+     "head": "a brass filigree circlet with a tiny lamp-shaped pendant at her brow trailing a wisp of blue smoke, and a sheer smoke-blue veil behind her shoulders",
+     "worn": "a small brass oil lamp on a chain at her hip, and sheer smoke-blue sleeves that dissolve into drifting smoke at the wrists",
+     "weapon": "a smoke-blade scimitar — a curved blade of glowing blue smoke-glass on a brass hilt shaped like a lamp spout, trailing wisps of smoke",
+     "look": {
+      "sil": "bard",
+      "hair": "wolf_cut",
+      "bangs": "back"
+     },
+     "alt": {
+      "sil": "blade_dancer",
+      "hair": "updo",
+      "bangs": "wispy"
+     },
+     "makeup": "long winged kohl with a fleck of turquoise at the inner corners, a soft rose-beige lip",
+     "hair_care": "slim brass rings stacked along a few front strands",
+     "skin_mark": "fine glowing turquoise star-pattern lines along her collarbones",
+     "aura": "three glowing sparks — her three wishes — orbit her inside curling ribbons of blue smoke"
+    },
+    "steampunk": {
+     "person": {
+      "eye_color": "smoky grey-blue",
+      "lip": "natural rose-beige",
+      "skin": "warm light-tan skin with a faint flush",
+      "mark": "a beauty mark beside her lips and a few faint freckles",
+      "build": "soft rounded shoulders and a quick, playful poise",
+      "hair": {
+       "main": "dark sapphire-blue",
+       "accent": "copper"
+      },
+      "face_shape": "heart",
+      "eyes": "cat",
+      "brows": "straight_thick",
+      "nose": "upturned",
+      "lips": "soft_full",
+      "body": "petite_curvy"
+     },
+     "role": "a smoke-illusionist of a steam-age bazaar city",
+     "held": "her steam sabre held low in one hand, its edge venting a curl of blue-tinted steam",
+     "costume": "indigo velvet and tan leather, brass buttons and arabesque-etched buckles, a coin-fringed hip sash, fingerless lace gloves, small pressure gauges on her belt",
+     "colours": "indigo velvet and tan leather, ivory lace, polished brass, with turquoise enamel and soot-black accents.",
+     "colours_alt": {
+      "main": "tan leather",
+      "rest": "indigo velvet and turquoise enamel",
+      "metal": "aged brass",
+      "accent": "ivory lace",
+      "why": "1안 쪽빛 벨벳 주색을 황갈 가죽으로, 윤낸 놋쇠 대신 묵은 놋쇠, 청록 · 그을음 검정 덧색 대신 상아빛 레이스"
+     },
+     "scene": "a steam-age bazaar under a vast iron-and-glass arcade: stalls of brass lamps and rolled carpets, hissing copper stills, a small velvet-curtained stage, gaslight through drifting steam.",
+     "light": "warm gaslight and lamp glow through drifting steam, cool daylight from the glass roof, blue-tinted steam glowing around her sabre.",
+     "frame": "the whole sabre fully inside the frame",
+     "head": "a small tilted velvet pillbox hat crowned by a tiny brass oil lamp, a thread of blue steam rising from its spout",
+     "worn": "a lamp-shaped brass boiler strapped at the small of her back, venting soft blue-tinted steam through slim pipes at her shoulders — equipment strapped to her, not part of her body",
+     "weapon": "a steam sabre — a curved brass-backed blade whose hollow edge vents jets of blue-tinted steam from a small lamp-shaped boiler in the guard",
+     "look": {
+      "sil": "tailcoat",
+      "hair": "long_loose",
+      "bangs": "curtain"
+     },
+     "alt": {
+      "sil": "corset_shorts",
+      "hair": "twin_tails",
+      "bangs": "centre"
+     },
+     "makeup": "smoky kohl liner, a warm copper shimmer on her lids, a soft rose-beige lip",
+     "hair_care": "a brass comb shaped like a lamp spout tucked in at one side",
+     "skin_mark": "a fine copper-ink arabesque tattoo curling around her left wrist",
+     "aura": "rings of blue-tinted steam drift around her like slow smoke rings, each glinting with a tiny spark"
+    },
+    "cyberpunk": {
+     "person": {
+      "eye_color": "vivid smoke-blue",
+      "lip": "glossy rose-beige",
+      "skin": "warm light-tan skin with a cool neon cast",
+      "mark": "a beauty mark beside her lips",
+      "build": "soft rounded shoulders and a loose, swaggering ease",
+      "hair": {
+       "main": "neon citrine-yellow",
+       "accent": "smoke-violet"
+      },
+      "face_shape": "heart",
+      "eyes": "double_lid",
+      "brows": "faint",
+      "nose": "snub",
+      "lips": "soft_full",
+      "body": "hourglass"
+     },
+     "role": "a black-market wish-broker of a neon megacity",
+     "held": "her hard-light scimitar held angled down at her side in one hand, its blue glow reflected in the wet ground",
+     "costume": "glossy black vinyl and smoke-grey mesh with thin glowing turquoise strips, a coin-fringed chain belt, brass ear cuffs",
+     "colours": "black vinyl and smoke-grey mesh, brushed brass, deep violet glow, with electric turquoise and hot orange light.",
+     "colours_alt": {
+      "main": "smoke-grey mesh",
+      "rest": "black vinyl and electric turquoise light",
+      "metal": "metallic gold",
+      "accent": "deep violet light",
+      "why": "1안 검정 비닐 주색을 연기 회색 그물로, 솔질한 놋쇠 대신 금속 금, 청록 · 주황 빛 덧색 대신 짙은 보라 빛"
+     },
+     "scene": "a neon megacity night bazaar: a maze of stalls under hanging cables and holo-lanterns, vapour drifting from street-food grills, glowing arabesque signs without readable text, rain on the tiles.",
+     "light": "electric turquoise and hot orange neon from the stalls, the blue light of her blade from below, vapour glowing around her.",
+     "frame": "the whole blade fully inside the frame",
+     "head": "a slim brass-coloured visor-band with a tiny glowing lamp-shaped emitter at her temple, trailing a thin stream of blue holo-smoke",
+     "worn": "a cropped jacket with vents along the sleeves pouring soft blue vapour from her wrists, and a small brass lamp-shaped drive on a chain at her belt",
+     "weapon": "a hard-light scimitar — a curved blade of blue light projected from a lamp-shaped brass emitter hilt, holographic smoke streaming off its edge",
+     "look": {
+      "sil": "vinyl_dress",
+      "hair": "half_up",
+      "bangs": "blunt"
+     },
+     "alt": {
+      "sil": "idol",
+      "hair": "back_braid",
+      "bangs": "curtain"
+     },
+     "makeup": "graphic winged liner in turquoise, a sheer rose-beige gloss, tiny brass studs along one brow",
+     "hair_care": "a slim glowing ring around one long front strand",
+     "skin_mark": "thin glowing orange circuit-arabesque lines down the backs of her hands",
+     "aura": "glitching holo-smoke curls around her, briefly forming three glowing sparks — her three wishes"
+    },
+    "mecha": {
+     "person": {
+      "eye_color": "pale smoke-grey",
+      "lip": "light rose",
+      "skin": "smooth light-tan skin",
+      "build": "soft rounded shoulders and a light, poised stance",
+      "hair": {
+       "main": "dark cocoa-brown",
+       "accent": "ember-orange"
+      },
+      "face_shape": "heart",
+      "eyes": "double_lid",
+      "brows": "soft_arch",
+      "nose": "button",
+      "lips": "thin_bow",
+      "body": "voluptuous"
+     },
+     "role": "a lamp-core pilot of an experimental smoke-screen frame",
+     "held": "her plasma scimitar held out low to one side in one hand, its blade glowing blue",
+     "costume": "midnight-blue and brass enamelled plates with arabesque panel lines, smoke-grey rubberised joints, small turquoise sensor lights",
+     "colours": "midnight-blue and brass armour, ivory panels, smoke-grey joints, with small turquoise sensor lights and an ember-orange core glow.",
+     "colours_alt": {
+      "main": "smoke-grey armour",
+      "rest": "ivory panels and an ember-orange core glow",
+      "metal": "pale gold",
+      "accent": "midnight-blue sensor light",
+      "why": "1안 한밤 파랑 갑주를 연기 회색 갑주로, 놋쇠 대신 옅은 금, 청록 센서 빛 대신 한밤 파랑 센서 빛"
+     },
+     "scene": "a night launch bay cut into a desert mesa: a vast hangar of blue-tiled arches, a giant smoke-grey frame with a rounded lamp-shaped core kneeling in its gantry, vapour pooling over the deck under a sky of stars.",
+     "light": "cool blue floodlights from the gantry, warm orange glow from her core, hard specular edges along the plates.",
+     "frame": "the whole blade fully inside the frame",
+     "head": "a slim armoured headpiece with a lamp-spout-shaped sensor crest at the brow, venting a thin plume of blue coolant vapour",
+     "worn": "a rounded brass lamp-shaped reactor core mounted at the small of her back, its vents pouring a soft trail of blue smoke-screen vapour behind her — an armour part, not part of her body",
+     "weapon": "a plasma scimitar — a long curved blade of blue plasma held in a gold lamp-spout emitter, trailing smoke-like vapour along its edge",
+     "look": {
+      "sil": "minimal_plate",
+      "hair": "side_swept",
+      "bangs": "wispy"
+     },
+     "alt": {
+      "sil": "pilot_suit",
+      "hair": "double_buns",
+      "bangs": "curtain"
+     },
+     "makeup": "a sheer gloss, a small turquoise dot decal at the outer corner of each eye",
+     "hair_care": "the ends gathered into a slim brass ring clip",
+     "skin_mark": "glowing ember-orange link seams along her collarbones",
+     "aura": "a soft smoke-screen of blue vapour drifts around her feet, lit by sparks from her blade"
+    },
+    "solarpunk": {
+     "person": {
+      "eye_color": "warm dark brown",
+      "lip": "sheer rose",
+      "skin": "warm light-tan skin with a sunlit glow",
+      "mark": "light freckles and a beauty mark beside her lips",
+      "build": "soft rounded shoulders and a relaxed, easy sway",
+      "hair": {
+       "main": "warm cinnamon-red",
+       "accent": "gold"
+      },
+      "face_shape": "petite",
+      "eyes": "double_lid",
+      "brows": "soft_arch",
+      "nose": "upturned",
+      "lips": "soft_medium",
+      "body": "tall_curvy"
+     },
+     "role": "a solar-lamp designer of a bright near-future oasis city",
+     "held": "her light scimitar held low at her side, its glass edge shimmering",
+     "costume": "pale turquoise photovoltaic fabric with a fine grid of solar cells, ivory technical knit, sand-coloured mycelium leather, a belt of honey-tinted bio-resin panels, a thin gold earpiece",
+     "colours": "ivory and pale turquoise, sand-coloured leather, deep indigo shade-cloth, warm gold, with small accents of rose pink and leaf green.",
+     "colours_alt": {
+      "main": "pale turquoise",
+      "rest": "ivory and sand-coloured leather",
+      "metal": "pale gold",
+      "accent": "deep indigo",
+      "why": "1안 상아 주색을 옅은 청록으로, 따뜻한 금 대신 옅은 금, 장미 분홍 · 잎 초록 덧색 대신 짙은 쪽빛"
+     },
+     "scene": "a bright solarpunk oasis city of the near future: white terraced towers with lattice sun-screens draped in greenery, a palm-lined canal, solar-glass domes and wind-catcher towers misting cool air over sky gardens.",
+     "light": "clear desert sun filtered through lattice screens and palm shade, dappled star-shaped light across her skin, the mist glowing.",
+     "frame": "the whole blade fully inside the frame",
+     "head": "a slim white composite circlet with a tiny honey-tinted bio-resin lamp at her brow, a faint mist curling up from it",
+     "worn": "a gauze stole of photovoltaic film over one shoulder, misting cool vapour from tiny nozzles along its hem like drifting smoke, and a small white solar lamp clipped at her hip",
+     "weapon": "a light scimitar — a curved blade of clear solar glass on a white composite hilt shaped like a lamp spout, a soft mist streaming from its glowing edge",
+     "look": {
+      "sil": "harness_two",
+      "hair": "lob",
+      "bangs": "blunt"
+     },
+     "alt": {
+      "sil": "romper",
+      "hair": "low_pony",
+      "bangs": "back"
+     },
+     "makeup": "dewy skin, a soft gold shimmer at the inner corners of her eyes, a soft rose lip",
+     "hair_care": "a fresh jasmine sprig tucked behind one ear",
+     "skin_mark": "a fine rose-gold star-pattern line along her right collarbone",
+     "aura": "cool mist curls from her stole and blade into fleeting smoke-like ribbons, glittering in the sunlight"
+    }
+   }
+  },
+  {
+   "key": "yakshini",
+   "ko": "야크시니",
+   "origin": "인도(고대 조각 · 설화)",
+   "region": "south",
+   "people": "Indian",
+   "mood": [
+    "elegant",
+    "flowing",
+    "regal"
+   ],
+   "avoid_face": "a carved stone-statue face, or bark or leaves on her face",
+   "summary": "고대 인도의 나무와 숲에 깃든 풍요의 정령으로, 산치 대탑의 문과 마투라의 조각에 꽃 핀 나뭇가지를 잡고 선 여인으로 새겨졌다. 그녀가 발끝으로 아소카 나무를 건드리면 꽃이 한꺼번에 피어난다는 이야기로 이어져 왔다.",
+   "sign": "아소카 꽃가지",
+   "src": [
+    "https://en.wikipedia.org/wiki/Yakshini",
+    "https://en.wikipedia.org/wiki/Shalabhanjika"
+   ],
+   "intro": "yakshini, the blossoming tree spirit of ancient Indian sculpture and tale",
+   "look": {
+    "age": "baby_faced"
+   },
+   "hair_feature": "long, heavy {main} hair in soft waves, with fine strands of {accent} running through it like new growth",
+   "personality": "serene, generous and gently proud — wherever she rests her hand, the branches answer.",
+   "expression": "a serene, dreamy smile with softly lowered lids",
+   "worlds": {
+    "lore": {
+     "person": {
+      "eye_color": "warm dark brown",
+      "lip": "light rose-pink",
+      "skin": "warm golden-brown skin",
+      "mark": "long dark lashes",
+      "build": "rounded shoulders and a graceful sway of the hips",
+      "hair": {
+       "main": "deep henna-auburn",
+       "accent": "leaf-green"
+      },
+      "face_shape": "soft_square",
+      "eyes": "phoenix",
+      "brows": "feathered",
+      "nose": "pointed",
+      "lips": "thin_bow",
+      "body": "hourglass"
+     },
+     "role": "as she appears in the old stone carvings and tales of ancient India",
+     "held": "an orange-red flowering ashoka branch raised in one hand above her shoulder, her other hand at her hip",
+     "costume": "an ancient Indian dress of the Shunga era, as in the old carvings — a fitted silk breast band knotted at the front, a long pleated saffron muslin wrap worn low on her hips and falling to the ankles, a girdle of many strands of gold beads, a light ivory shawl looped over her arms, heavy gold ear discs, a beaded necklace, bangles and anklets; muslin, silk, gold and carnelian.",
+     "colours": "saffron and ivory muslin, burnished gold, leaf green and lotus pink, with ashoka orange-red and carnelian accents.",
+     "colours_alt": {
+      "main": "leaf-green muslin",
+      "rest": "ivory and saffron",
+      "metal": "antique gold",
+      "accent": "lotus pink",
+      "why": "1안 사프란 주색을 잎 초록 모슬린으로, 윤낸 금 대신 옛 금, 아소카 주홍 · 홍옥수 덧색 대신 연꽃 분홍"
+     },
+     "exposure": "the silk breast band showing natural cleavage, bare shoulders and arms, a fully bare midriff down to the low-slung girdle, the wrap parted by a long front slit along one leg.",
+     "scene": "a grove of flowering ashoka trees by a carved sandstone city gateway of ancient India: curved crossbeams carved with elephants, vines and blossoms, a stone-stepped lotus pond and the timber houses of a river town.",
+     "light": "warm late-morning sun through the blossoms, dappled light on her skin and gold, a soft green glow from the veins on her arms.",
+     "materials": "a soft sheen on muslin and silk, warm glints on gold beads, glassy sparks on carnelian, translucent glowing petals and leaves, and grainy sandstone",
+     "top": "blossoms crowning her hair",
+     "frame": "the raised branch fully inside the frame",
+     "label": "ANCIENT INDIAN TALE",
+     "traits_label": "Yakshini traits",
+     "traits": "slender flowering vines growing from her hair and the tops of her shoulders, twining down her upper arms, with small glossy leaves and clusters of orange-red ashoka blossoms; faint leaf-vein patterns glowing soft green under the skin of her arms and collarbones, never on her face. Her face, hands and feet stay human.",
+     "sharp": "her eyes, her hands, her gold ornaments and the blossoms",
+     "constraint": "Ancient Indian clothing, architecture and materials only — a spirit of tales and sculpture, never a figure of worship or ritual; unlike the old carvings, her chest stays covered by the breast band; floral and animal carving only, no readable script.",
+     "avoid": "a stone-statue face, bark or leaves on her face, green or bark-textured skin, extra arms, a bare chest, roots for feet, vines growing from anywhere but her hair and shoulders, a forehead mark",
+     "anatomy": "the vines are the only extra parts",
+     "look": {
+      "sil": "two_piece",
+      "hair": "updo",
+      "bangs": "blunt"
+     },
+     "alt": {
+      "costume": "an ancient Indian draped dress of the Kushan era, as in the old Mathura carvings — a long length of fine leaf-green muslin draped from one shoulder across the body and pinned with a gold clasp, falling in soft folds to the ankles over a fitted silk breast band, a jewelled bead girdle at the hips, heavy gold ear discs, armlets and anklets; muslin, silk, gold and carnelian",
+      "exposure": "the drape crossing into a deep neckline over the breast band with natural cleavage, one shoulder and both arms bare, a high side slit along one leg",
+      "sil": "draped",
+      "hair": "hime",
+      "bangs": "side"
+     },
+     "makeup": "a fine kohl line, rose-gold shimmer on her lids, a soft rose-pink lip",
+     "hair_care": "small gold beads looped through her hair at the crown",
+     "skin_mark": "a delicate red-brown henna vine pattern on the backs of her hands",
+     "aura": "ashoka petals drift slowly around her, fresh leaves unfurling near her hand"
+    },
+    "fantasy": {
+     "person": {
+      "eye_color": "deep green-brown",
+      "lip": "peach-rose",
+      "skin": "warm golden-brown skin with a soft glow",
+      "mark": "long dark lashes",
+      "build": "rounded shoulders and a gentle, unhurried grace",
+      "hair": {
+       "main": "soft blossom-pink",
+       "accent": "gold"
+      },
+      "face_shape": "v_line",
+      "eyes": "doe",
+      "brows": "feathered",
+      "nose": "pointed",
+      "lips": "thin_bow",
+      "body": "willowy"
+     },
+     "role": "a grove-queen enchantress of a high-fantasy forest realm",
+     "held": "her blossoming staff held upright in one hand beside her, its flowering crown above her shoulder",
+     "costume": "burnished gold filigree shaped like vines and leaves, leaf-green enamel, ivory silk, bracers set with glowing carnelian blossom-stones",
+     "colours": "leaf green and burnished gold, ivory silk, deep teal shadows, with ashoka orange and soft pink magic light.",
+     "colours_alt": {
+      "main": "deep teal silk",
+      "rest": "ivory silk and ashoka orange light",
+      "metal": "antique gold",
+      "accent": "leaf-green magic light",
+      "why": "1안 잎 초록 · 금 주색을 짙은 청록 비단으로, 윤낸 금 대신 옛 금, 주황 · 분홍 마법 빛 덧색 대신 잎 초록 마법 빛"
+     },
+     "scene": "a palace grown among colossal flowering trees in a high-fantasy forest realm: carved sandstone terraces wrapped in roots, a stepwell of clear green water, hanging gardens and drifting glowing petals.",
+     "light": "warm golden sunlight through the giant canopy, glowing petals casting orange and pink light on her skin and gold.",
+     "frame": "the whole staff and the trailing mantle fully inside the frame",
+     "head": "a gilded circlet of interlaced leaves set with carved carnelian blossoms, small living ashoka flowers opening along it",
+     "worn": "a long mantle of layered leaf-shaped silk panels and gold vine filigree trailing behind her, with flowering vines twining around her gold armlets — worn, not grown",
+     "weapon": "a blossoming staff — a tall staff of living ashoka wood with a crown of gold filigree branches bursting into glowing orange-red blossoms, petals of light falling from it",
+     "look": {
+      "sil": "archmage",
+      "hair": "long_loose",
+      "bangs": "curtain"
+     },
+     "alt": {
+      "sil": "queen_armour",
+      "hair": "chignon",
+      "bangs": "wispy"
+     },
+     "makeup": "a soft gold shimmer on her lids, a fine kohl line, a soft peach-rose lip",
+     "hair_care": "fine gold leaf-shaped pins along one side",
+     "skin_mark": "thin glowing green leaf-vein lines along her left forearm",
+     "aura": "glowing orange-red petals swirl slowly around her staff"
+    },
+    "steampunk": {
+     "person": {
+      "eye_color": "warm brown",
+      "lip": "natural rose",
+      "skin": "warm golden-brown skin with a light flush",
+      "mark": "long dark lashes and a few faint freckles",
+      "build": "rounded shoulders and a quiet, upright poise",
+      "hair": {
+       "main": "dark chocolate-brown",
+       "accent": "moss-green"
+      },
+      "face_shape": "soft_square",
+      "eyes": "droopy",
+      "brows": "lifted",
+      "nose": "pointed",
+      "lips": "thin_bow",
+      "body": "tall_curvy"
+     },
+     "role": "a botanist of a steam-age glasshouse",
+     "held": "her vine whip coiled in one hand at her side, a loose loop of it trailing to the floor",
+     "costume": "olive-green velvet and tan leather with brass buttons and etched botanical buckles, a gardening tool belt with a brass mister and small shears, fingerless gloves",
+     "colours": "olive-green velvet and tan leather, ivory lace, polished copper and brass, with ashoka orange and rose-pink accents.",
+     "colours_alt": {
+      "main": "ivory lace",
+      "rest": "olive-green velvet",
+      "metal": "brass",
+      "accent": "tan leather straps",
+      "why": "1안 올리브 녹색 주색을 상아빛 레이스로, 윤낸 구리 대신 놋쇠, 주황 · 장밋빛 덧색 대신 황갈 가죽끈"
+     },
+     "scene": "a vast steam-age glasshouse: an iron-and-glass palm house with spiral stairs and catwalks, giant flowering trees in brass tubs, steam pipes misting the air, botanical specimen cases and gas lamps.",
+     "light": "soft hazy daylight through the steamy glass roof, warm gaslight from the lamps, sparkles on the misted glass and brass.",
+     "frame": "the whole whip fully inside the frame",
+     "head": "a brass filigree headband shaped like leafy branches, set with tiny glass-blown ashoka blossoms glowing warm orange",
+     "worn": "a brass-ribbed corset harness threaded with live flowering vines growing in small glass tubes of water, little ashoka blossoms opening at her shoulders — equipment, not part of her body",
+     "weapon": "a vine whip — a long lash of braided copper wire and living green vine on a brass handle with a small pressure valve, tiny blossoms along it and steam hissing from the handle",
+     "look": {
+      "sil": "bustle_gown",
+      "hair": "high_pony",
+      "bangs": "wispy"
+     },
+     "alt": {
+      "sil": "officer",
+      "hair": "low_pony",
+      "bangs": "back"
+     },
+     "makeup": "a soft copper shimmer on her lids, a natural rose lip",
+     "hair_care": "a brass clip shaped like a leaf holding back one side",
+     "skin_mark": "a fine sepia-ink botanical tattoo of an ashoka sprig on her right shoulder",
+     "aura": "warm steam drifts around her and tiny blossoms open along the vines as she passes"
+    },
+    "cyberpunk": {
+     "person": {
+      "eye_color": "vivid jade-green",
+      "lip": "glossy peach",
+      "skin": "warm golden-brown skin with a cool neon cast",
+      "mark": "long dark lashes",
+      "build": "rounded shoulders and a light, swaying stance",
+      "hair": {
+       "main": "hot coral-pink",
+       "accent": "teal"
+      },
+      "face_shape": "soft_square",
+      "eyes": "phoenix",
+      "brows": "straight_thin",
+      "nose": "snub",
+      "lips": "thin_bow",
+      "body": "long_legged"
+     },
+     "role": "a guerrilla gardener of a neon megacity",
+     "held": "her light-vine whip held loosely in one hand, its glowing lash curling across the wet ground",
+     "costume": "glossy black technical fabric with glowing green seams, translucent pink vinyl panels, a strapped garter rig with seed capsules",
+     "colours": "black and translucent pink, gunmetal, deep teal, with acid green and hot orange light.",
+     "colours_alt": {
+      "main": "translucent pink vinyl",
+      "rest": "black panels and acid-green light",
+      "metal": "chrome",
+      "accent": "deep teal light",
+      "why": "1안 검정 주색을 반투명 분홍 비닐로, 건메탈 대신 크롬, 형광 초록 · 주황 빛 덧색 대신 짙은 청록 빛"
+     },
+     "scene": "a neon megacity rooftop jungle at night: a forgotten sky garden run wild between towers, vines swallowing old billboards without readable text, puddles mirroring neon, a flowering tree under grow-lights.",
+     "light": "acid green and hot orange neon through hanging vines, glowing blossoms lighting her face, rain sparkling.",
+     "frame": "the whole glowing lash fully inside the frame",
+     "head": "a slim headset with a crown of glowing fibre-optic vines and tiny orange-red holo-blossoms",
+     "worn": "a cropped jacket with luminous vine-circuit embroidery and a living moss-and-flower panel across its back, its blossoms lit by tiny grow-lights",
+     "weapon": "a vine whip — a long segmented lash of glowing green fibre-optic cable studded with orange holo-blossoms, on a slim chrome handle",
+     "look": {
+      "sil": "wrap_coat",
+      "hair": "side_swept",
+      "bangs": "curtain"
+     },
+     "alt": {
+      "sil": "hoodie",
+      "hair": "half_up",
+      "bangs": "centre"
+     },
+     "makeup": "graphic green liner, a sheer peach gloss, tiny glowing dots along her cheekbones",
+     "hair_care": "a few braided strands threaded with tiny glowing flower beads",
+     "skin_mark": "thin glowing green leaf-vein circuit lines along her collarbones and one arm",
+     "aura": "holographic petals drift and flicker around her, dissolving into pixels"
+    },
+    "mecha": {
+     "person": {
+      "eye_color": "pale jade-green",
+      "lip": "light rose",
+      "skin": "smooth golden-brown skin",
+      "build": "rounded shoulders and a calm, upright stance",
+      "hair": {
+       "main": "honey-blonde",
+       "accent": "jade-green"
+      },
+      "face_shape": "soft_square",
+      "eyes": "phoenix",
+      "brows": "feathered",
+      "nose": "slim",
+      "lips": "cat_mouth",
+      "body": "statuesque"
+     },
+     "role": "a grove-guardian pilot of a terraforming frame",
+     "held": "her seed-staff braced upright beside her in one hand, its emitter crown above her head",
+     "costume": "ivory and leaf-green enamelled plates with gold vein-pattern panel lines, a black undersuit, small orange sensor lights",
+     "colours": "ivory and leaf-green armour, gold trim, black undersuit, with small ashoka-orange sensor lights.",
+     "colours_alt": {
+      "main": "leaf-green armour",
+      "rest": "a black undersuit",
+      "metal": "pale gold",
+      "accent": "ivory-white sensor light",
+      "why": "1안 상아 갑주를 잎 초록 갑주로, 금 대신 옅은 금, 주황 센서 빛 대신 상아빛 흰 센서 빛"
+     },
+     "scene": "a terraforming station on a red desert world: a vast glass dome sheltering a young flowering forest, a giant ivory guardian frame kneeling in its gantry among the trees, misting towers.",
+     "light": "bright filtered light through the dome glass, warm orange glow from her staff, green reflections from the leaves on her plates.",
+     "frame": "the whole staff fully inside the frame",
+     "head": "a slim armoured headpiece with branching antenna crests shaped like budding ashoka twigs, tipped with small orange-red sensor lights",
+     "worn": "segmented vine-like cables of green armour running from her back unit over her shoulders and coiling down her arms, studded with small blossom-shaped emitters — armour parts, not part of her body",
+     "weapon": "a seed-staff — a long white ceramic staff ending in a crown of branching gold emitter twigs that blooms into a fan of orange-red hard-light blossoms",
+     "look": {
+      "sil": "collar_mantle",
+      "hair": "low_pony",
+      "bangs": "centre"
+     },
+     "alt": {
+      "sil": "asym_frame",
+      "hair": "back_braid",
+      "bangs": "back"
+     },
+     "makeup": "almost bare, a thin leaf-shaped green decal at the outer corner of one eye",
+     "hair_care": "a slim white ceramic band holding the hair at the nape",
+     "skin_mark": "glowing green vein-like link seams down the sides of her neck",
+     "aura": "a slow ring of floating hard-light petals turns around her staff"
+    },
+    "solarpunk": {
+     "person": {
+      "eye_color": "warm dark brown",
+      "lip": "warm rose-pink",
+      "skin": "warm golden-brown skin with a sunlit glow",
+      "mark": "light freckles across her nose",
+      "build": "relaxed, rounded shoulders and an easy grace",
+      "hair": {
+       "main": "sunlit copper-red",
+       "accent": "honey-gold"
+      },
+      "face_shape": "diamond",
+      "eyes": "phoenix",
+      "brows": "feathered",
+      "nose": "pointed",
+      "lips": "heart",
+      "body": "petite_curvy"
+     },
+     "role": "an urban-forest architect of a bright near-future city",
+     "held": "her vine whip coiled loosely in one hand at her hip",
+     "costume": "leaf-green photovoltaic fabric with a fine grid of solar cells, ivory technical knit, smooth mycelium leather, a slim belt of amber-tinted bio-resin seed pods, a thin gold earpiece",
+     "colours": "leaf green and ivory, sky blue, warm gold, with small accents of ashoka orange and lotus pink.",
+     "colours_alt": {
+      "main": "ivory",
+      "rest": "leaf green and lotus pink",
+      "metal": "pale gold",
+      "accent": "sky blue",
+      "why": "1안 잎 초록 주색을 상아로, 따뜻한 금 대신 옅은 금, 주황 · 연꽃 분홍 덧색 대신 하늘색"
+     },
+     "scene": "a bright solarpunk city of the near future: vertical-forest towers wrapped in flowering trees, a stepwell-shaped public pool of clear water, solar-glass canopies and a footbridge through blossoming ashoka trees.",
+     "light": "warm morning sun through the blossoms and solar-glass canopies, dappled petals of light on her skin.",
+     "frame": "the whole whip and the arching trellis fully inside the frame",
+     "head": "a slim white composite circlet sprouting fresh ashoka blossoms from small bio-resin pods",
+     "worn": "a light back harness of white composite holding a living trellis of flowering vines that arches over one shoulder — equipment, not part of her body",
+     "weapon": "a vine whip — a long flexible lash of braided bio-fibre threaded with living vine and small blossoms, on a handle of white grown composite",
+     "look": {
+      "sil": "halter_skirt",
+      "hair": "half_up",
+      "bangs": "side"
+     },
+     "alt": {
+      "sil": "wrap_dress",
+      "hair": "double_buns",
+      "bangs": "back"
+     },
+     "makeup": "dewy skin, a soft rose flush on her cheeks and lips",
+     "hair_care": "a fresh ashoka blossom tucked behind one ear",
+     "skin_mark": "a delicate leaf-green vine line around her left upper arm",
+     "aura": "fresh petals drift on a warm breeze around her and small buds open along her whip"
+    }
+   }
+  },
+  {
+   "key": "naga",
+   "ko": "나가",
+   "origin": "캄보디아 · 태국(크메르 건국 설화의 나가 공주 소마)",
+   "region": "south",
+   "people": "Cambodian",
+   "mood": [
+    "regal",
+    "flowing",
+    "sea"
+   ],
+   "second": "snake",
+   "avoid_face": "a snake face, reptile eyes or a forked tongue",
+   "summary": "캄보디아 · 태국 일대에 전하는 물의 뱀 정령 나가의 공주. 크메르 건국 설화에서 나가 왕의 딸 소마는 바다를 건너온 카운딘야와 혼인했고, 나가 왕은 땅을 덮은 물을 들이마셔 두 사람이 나라를 세울 땅을 내주었다고 전한다.",
+   "sign": "나가 보석",
+   "src": [
+    "https://en.wikipedia.org/wiki/N%C4%81ga",
+    "https://en.wikipedia.org/wiki/Kaundinya_I"
+   ],
+   "intro": "naga, the serpent princess of the waters from the Khmer founding legend",
+   "look": {
+    "age": "late_20s"
+   },
+   "hair_feature": "{main} hair with a glossy, scale-like sheen and soft ripples of {accent} moving beneath it like light under water",
+   "personality": "serene, gracious and quietly unbending — she gives generously, but the water remembers every promise.",
+   "expression": "a calm, gracious half-smile with softly lowered lids and a steady gaze",
+   "worlds": {
+    "lore": {
+     "person": {
+      "eye_color": "dark jade-brown",
+      "lip": "soft rose-beige",
+      "skin": "warm golden-tan skin",
+      "build": "graceful, sloping shoulders and a long, poised neck",
+      "hair": {
+       "main": "deep jade-green",
+       "accent": "pale gold"
+      },
+      "face_shape": "diamond",
+      "eyes": "wide_set",
+      "brows": "high_arch",
+      "nose": "slim",
+      "lips": "heart",
+      "body": "petite_curvy"
+     },
+     "role": "as she appears in the old river tales of the Khmer kingdom",
+     "held": "her naga jewel, a water-clear gem glowing pale blue-green, cupped in one palm at her waist",
+     "costume": "an Angkor-era Khmer court dress of legend — a long sampot of deep sea-green silk wrapped high at the waist with a fan of pleats at the front, a wide belt of linked gold plaques, a short fitted breast cloth of gold-brocaded silk with a narrow ivory shawl over one shoulder, gold armlets and anklets, heavy gold earrings, bare feet; silk, gold and pearls.",
+     "colours": "deep sea-green silk, burnished gold, ivory, with small accents of lotus pink.",
+     "colours_alt": {
+      "main": "ivory silk",
+      "rest": "lotus pink",
+      "metal": "pale gold",
+      "accent": "deep sea-green",
+      "why": "1안 짙은 바다초록 주색을 상아 비단으로, 윤낸 금 대신 옅은 금, 연분홍은 둘째로 · 바다초록을 덧색으로(같은 계열 안)"
+     },
+     "exposure": "the breast cloth cut short and low into a deep neckline with natural cleavage, bare shoulders and arms, a bare midriff above the gold belt, the sampot parted by a high side slit over one bare leg.",
+     "scene": "an Angkor-era Khmer river bank: sandstone steps descending into lotus-covered water, a stone balustrade carved as a seven-headed serpent, sugar palms and distant temple towers across the wide, still river.",
+     "light": "warm late-afternoon light over the river, rippling reflections on her skin and the golden scales of her hood.",
+     "materials": "a liquid sheen on silk, warm glints on hammered gold, a smooth gleam on golden scales, and warm, weathered sandstone",
+     "top": "top of her serpent hood",
+     "frame": "the whole serpent hood fully inside the frame",
+     "label": "KHMER LEGEND",
+     "traits_label": "Naga traits",
+     "traits": "a fan of seven small golden serpent heads rising from the nape of her neck and spreading behind her head like a cobra's open hood — slender, gleaming golden necks and small calm heads with closed mouths; and fine golden scales shimmering over her shoulders, the backs of her upper arms and her hips, fading softly into her skin. Her hair is ordinary hair, her face fully human, and she stands on her own two legs.",
+     "sharp": "her eyes, her hands and the small heads of her golden serpent hood",
+     "constraint": "Angkor-era Khmer clothing, architecture and materials only — a court costume of legend, not a temple dancer's ritual dress or a sacred statue.",
+     "avoid": "a snake face, reptile eyes or a forked tongue, a snake tail or any tail, snakes in her hair, serpent heads growing from anywhere but her nape, open fangs, a tall dancer's crown, a temple statue pose",
+     "anatomy": "the serpent hood and the faint scales are the only additions",
+     "look": {
+      "sil": "long_wrap",
+      "hair": "low_pony",
+      "bangs": "blunt"
+     },
+     "alt": {
+      "costume": "a Khmer court robe of legend — fine narrow-pleated ivory silk wrapped around her body and knotted beneath the bust with a gold cord, falling straight to the ankles, a long sea-green silk shawl trailing from one shoulder, a gold collar of small lotus plaques, gold armlets and anklets, bare feet; silk, gold and pearls",
+      "exposure": "the robe wrapped low into a deep neckline with natural cleavage above the knot, bare shoulders beside the shawl, the pleated skirt opened by a long front slit over bare legs to the thigh",
+      "sil": "pleated_wrap",
+      "hair": "side_braid",
+      "bangs": "back"
+     },
+     "hair_note": "a few white jasmine buds tucked behind one ear",
+     "makeup": "a fine dark liner drawn long toward her temples, a touch of gold on her lids, a soft rose-beige lip",
+     "hair_care": "a single gold pin shaped like a small coiled serpent",
+     "skin_mark": "a fine gold-ink line of tiny scale shapes along her collarbones",
+     "aura": "river water rises around her in slow, glittering ribbons"
+    },
+    "fantasy": {
+     "person": {
+      "eye_color": "deep sea-green",
+      "lip": "soft pearl-pink",
+      "skin": "warm golden-tan skin with a pearly glow",
+      "build": "graceful, level shoulders",
+      "hair": {
+       "main": "moonlit silver-grey",
+       "accent": "aquamarine"
+      },
+      "face_shape": "v_line",
+      "eyes": "almond",
+      "brows": "high_arch",
+      "nose": "slim",
+      "lips": "heart",
+      "body": "wasp_waist"
+     },
+     "role": "a tide-queen of a sunken high-fantasy sea kingdom",
+     "held": "her tide spear held upright in one hand, its curling blade above her shoulder",
+     "costume": "sea-green enamel and gold wave filigree, scale-patterned gold links at the waist, strands of pearls, small glowing aquamarine gems at her wrists and collar",
+     "colours": "sea-green enamel and burnished gold, pearl white, with glowing aquamarine accents.",
+     "colours_alt": {
+      "main": "pale aquamarine",
+      "rest": "pearl white",
+      "metal": "antique gold",
+      "accent": "deep sea-green",
+      "why": "1안 바다초록 주색을 옅은 아쿠아마린으로, 윤낸 금 대신 옛 금, 진주 흰색은 둘째로 · 바다초록을 덧색으로"
+     },
+     "scene": "the throne terrace of a sunken high-fantasy sea palace: coral-crusted columns and tiered golden roofs beneath a vast dome of held-back water, shoals of silver fish gliding past outside, a long golden serpent balustrade winding down the steps.",
+     "light": "cool blue-green light filtering down through the water dome, rippling patterns of light across her armour, warm glints from glowing aquamarine lamps on the gold.",
+     "top": "top of her serpent crown",
+     "frame": "the whole spear and the crown fully inside the frame",
+     "head": "a golden crown whose back rises in a fan of seven small serpent heads like a cobra's open hood, a water-clear naga jewel glowing at its centre",
+     "worn": "a mantle of overlapping gold-and-sea-green scale plates over her shoulders and hips, flowing into a long train of sea-green silk that ripples like water — armour, not scales growing from her body",
+     "weapon": "a tide spear — a long shaft of sea-green enamel and gold coiled with a carved serpent, its broad wave-shaped blade of clear living water curling like a breaking crest",
+     "look": {
+      "sil": "druid",
+      "hair": "side_swept",
+      "bangs": "centre"
+     },
+     "alt": {
+      "sil": "priestess",
+      "hair": "updo",
+      "bangs": "side"
+     },
+     "makeup": "a shimmer of sea-green on her lids, a fine gold liner, a soft pearl-pink lip",
+     "hair_care": "small gold scale-shaped clasps along one side",
+     "skin_mark": "a faint glowing aquamarine wave pattern along her left forearm",
+     "aura": "ribbons of glowing water and drifting bubbles spiral around her spear"
+    },
+    "steampunk": {
+     "person": {
+      "eye_color": "warm brown",
+      "lip": "soft rose-beige",
+      "skin": "warm golden-tan skin with a light flush",
+      "build": "straight, steady shoulders",
+      "hair": {
+       "main": "dusky rose-pink",
+       "accent": "verdigris green"
+      },
+      "face_shape": "diamond",
+      "eyes": "doe",
+      "brows": "soft_arch",
+      "nose": "slim",
+      "lips": "heart",
+      "body": "willowy"
+     },
+     "role": "a diving-bell captain of a steam-age river port",
+     "held": "the grip of her serpent whip in one hand at her side, the brass lash looped loosely at her feet",
+     "costume": "oiled sea-green leather and brass rivets, verdigris copper buckles, a wide belt of small brass pressure gauges, waterproof canvas gauntlets, a small glass jewel lamp at her belt",
+     "colours": "sea-green oiled leather, brass and verdigris copper, cream canvas, with small accents of dusky rose.",
+     "colours_alt": {
+      "main": "cream canvas",
+      "rest": "dusky rose piping",
+      "metal": "copper",
+      "accent": "sea-green leather",
+      "why": "1안 바다초록 가죽 주색을 크림 캔버스로, 놋쇠 대신 구리, 장밋빛은 둘째로 · 바다초록 가죽을 덧색으로"
+     },
+     "scene": "a steam-age river port on a wide delta: iron cranes and riveted paddle steamers, a brass diving bell hanging from a gantry over the water, stilt warehouses with tiered roofs, steam drifting low over the river.",
+     "light": "hazy tropical afternoon sun through the steam, warm glints on brass and copper, the river throwing rippling reflections up onto her.",
+     "top": "top of her serpent crest",
+     "frame": "the whole whip and the serpent crest fully inside the frame",
+     "head": "a brass diving-helmet crest worn as a tiara — a fan of seven small riveted brass serpent heads rising behind her head like a cobra's hood, a pale blue-green glass jewel set at its centre",
+     "worn": "a pressure harness of copper-scaled leather plates at her shoulders and hips, with a coiled brass breathing hose wound around her waist like a serpent — equipment, not part of her body",
+     "weapon": "a serpent whip — a long lash of jointed brass scales like a snake's spine, its tip a small brass serpent head, a pressure valve at the grip that makes it hiss with steam",
+     "look": {
+      "sil": "sailor",
+      "hair": "lob",
+      "bangs": "curtain"
+     },
+     "alt": {
+      "sil": "diver",
+      "hair": "chignon",
+      "bangs": "wispy"
+     },
+     "makeup": "a light copper shimmer on her lids, a faint flush on her cheeks, a soft rose-beige lip",
+     "hair_care": "a small brass serpent clip above one ear",
+     "skin_mark": "a small sea-green ink tattoo of a coiled serpent on her right shoulder",
+     "aura": "steam and fine river spray coil around her in long serpent shapes"
+    },
+    "cyberpunk": {
+     "person": {
+      "eye_color": "teal-ringed dark brown",
+      "lip": "glossy rose-beige",
+      "skin": "warm golden-tan skin with a cool neon sheen",
+      "build": "slim, poised shoulders",
+      "hair": {
+       "main": "electric teal",
+       "accent": "hot pink"
+      },
+      "face_shape": "diamond",
+      "eyes": "wide_set",
+      "brows": "lifted",
+      "nose": "upturned",
+      "lips": "heart",
+      "body": "pear"
+     },
+     "role": "a water-grid broker of a flooded neon megacity",
+     "held": "the grip of her hard-light whip held low in one hand, the glowing lash coiled in loops at her feet",
+     "costume": "glossy black vinyl and translucent iridescent synthetic, glowing teal seams, a slim gem-studded choker, a waterproof thigh holster",
+     "colours": "glossy black and deep teal, iridescent silver, with hot pink light.",
+     "colours_alt": {
+      "main": "deep teal",
+      "rest": "hot pink light",
+      "metal": "chrome",
+      "accent": "glossy black",
+      "why": "1안 윤나는 검정 주색을 짙은 청록으로, 무지갯빛 은 대신 크롬, 분홍 빛은 둘째로 · 윤나는 검정을 덧색으로"
+     },
+     "scene": "a flooded neon megacity at night: canals running between towers, water taxis with glowing hulls, holographic koi and serpents drifting above the water, signs without readable text mirrored in the black water, rain falling.",
+     "light": "teal and pink neon reflected up from the water, rain catching the light, her whip throwing a cool teal glow across her face.",
+     "frame": "the whole coiled whip fully inside the frame",
+     "head": "a slim black headset with a fan of seven thin glowing teal light-fins rising behind her head like a cobra's hood, a clear blue-green gem flickering at its centre",
+     "worn": "a long translucent sash-cape printed with a shifting scale pattern that ripples like water, clipped at one shoulder and trailing to her ankles",
+     "weapon": "a hard-light whip — a sleek black grip from which a long lash of segmented teal light uncoils like a swimming serpent, its tip a small glowing serpent head",
+     "look": {
+      "sil": "fishtail_gown",
+      "hair": "twin_tails",
+      "bangs": "curtain"
+     },
+     "alt": {
+      "sil": "long_coat",
+      "hair": "hime",
+      "bangs": "blunt"
+     },
+     "makeup": "graphic teal liner, an iridescent highlight on her cheekbones, a glossy rose-beige lip",
+     "hair_care": "small chrome scale-cuffs on a few strands",
+     "skin_mark": "thin glowing teal scale-circuit lines across her collarbones",
+     "aura": "glowing ripples of water-light and drifting holographic droplets circle her"
+    },
+    "mecha": {
+     "person": {
+      "eye_color": "clear grey-green",
+      "lip": "pale rose",
+      "skin": "smooth, warm golden-tan skin",
+      "build": "level, balanced shoulders",
+      "hair": {
+       "main": "pale mint-green",
+       "accent": "deep blue"
+      },
+      "face_shape": "diamond",
+      "eyes": "wide_set",
+      "brows": "high_arch",
+      "nose": "petite_straight",
+      "lips": "thin_bow",
+      "body": "long_legged"
+     },
+     "role": "an amphibious guardian frame of a sea-floor colony",
+     "held": "her wave glaive held diagonally across her body in both hands",
+     "costume": "white enamelled armour with gold edge lines layered like scales, pale sea-green joints, small blue-green sensor lights, a slim pearl-white undersuit",
+     "colours": "white and pale gold armour, pale sea-green joints, with blue-green sensor lights.",
+     "colours_alt": {
+      "main": "pale sea-green armour",
+      "rest": "deep blue undersuit",
+      "metal": "brushed gold",
+      "accent": "pearl-white sensor light",
+      "why": "1안 흰 갑주를 옅은 바다초록 갑주로, 옅은 금 대신 솔질한 금, 짙은 파랑 속옷을 둘째로 · 진주 흰 센서 빛을 덧색으로"
+     },
+     "scene": "the moon pool of a sea-floor colony: a circular dock of white composite open to the dark water below, blue-green guide lights glowing under the surface, a sleek white frame surfacing in a burst of bubbles behind her, viewports onto drifting kelp.",
+     "light": "cool blue-green light rising from the moon pool, rippling across each facet of her armour, the gold edge lines glinting warm.",
+     "frame": "the whole glaive fully inside the frame",
+     "head": "a slim white armoured headpiece with a fan of seven small sensor fins rising behind her head like a cobra's hood, a blue-green crystal sensor at its centre",
+     "worn": "a back unit of two folded hydro-jet pods shaped like coiled serpents, glowing blue-green vents along their length — armour parts, not part of her body",
+     "weapon": "a wave glaive — a long armoured shaft with a broad curved blade shaped like a breaking wave, a pale blue-green energy edge and a water-jet thruster at the butt",
+     "look": {
+      "sil": "thruster_skirt",
+      "hair": "long_loose",
+      "bangs": "back"
+     },
+     "alt": {
+      "sil": "deep_sea",
+      "hair": "bob",
+      "bangs": "centre"
+     },
+     "makeup": "almost bare, a pearl highlight on her cheekbones, a pale rose lip",
+     "hair_care": "a slim white clip with a small blue-green light above one ear",
+     "skin_mark": "a row of small glowing blue-green neural-link dots along her collarbone",
+     "aura": "bubbles and glowing streams of water spiral up around her glaive"
+    },
+    "solarpunk": {
+     "person": {
+      "eye_color": "warm dark brown",
+      "lip": "soft rose-beige",
+      "skin": "sun-warmed golden-tan skin",
+      "build": "relaxed, graceful shoulders",
+      "hair": {
+       "main": "ink-black",
+       "accent": "jade-green"
+      },
+      "face_shape": "petite",
+      "eyes": "wide_set",
+      "brows": "high_arch",
+      "nose": "slim",
+      "lips": "soft_full",
+      "body": "voluptuous"
+     },
+     "role": "a river-restoration engineer of a bright solarpunk delta city",
+     "held": "her hydro spear held upright beside her, one hand resting high on the shaft",
+     "costume": "crisp white technical knit and smooth sea-green mycelium leather, a slim gold-tone belt, a clear water-jewel pendant, a soft blue status light at her wrist cuff",
+     "colours": "crisp white and sea-green, warm gold, with accents of lotus pink.",
+     "colours_alt": {
+      "main": "sea-green",
+      "rest": "lotus pink",
+      "metal": "pale gold",
+      "accent": "crisp white",
+      "why": "1안 흰 주색을 바다초록으로, 따뜻한 금 대신 옅은 금, 연분홍은 둘째로 · 흰색을 덧색으로"
+     },
+     "scene": "a bright solarpunk delta city of the near future: canals lined with mangrove gardens and floating lotus farms, tiered towers of white composite draped in greenery, solar sails above the water, slim water taxis gliding past.",
+     "light": "clear morning sun over the canals, reflections dancing up onto her, the solar scales of her cape glinting green-gold.",
+     "top": "top of her headset fins",
+     "frame": "the whole spear and the scale cape fully inside the frame",
+     "head": "a slim white headset with a fan of seven translucent sea-green bio-resin fins rising behind her head like a cobra's hood, a clear water-jewel set at its centre",
+     "worn": "a light shoulder cape of overlapping photovoltaic scale panels shimmering green-gold in the sun, falling from her shoulders like a serpent's hood — equipment, not part of her body",
+     "weapon": "a hydro spear — a slim white composite shaft with a wave-shaped blade of clear bio-resin, a small turbine and filter glowing soft blue-green inside it",
+     "look": {
+      "sil": "palazzo",
+      "hair": "wolf_cut",
+      "bangs": "wispy"
+     },
+     "alt": {
+      "sil": "tiered_skirt",
+      "hair": "bob",
+      "bangs": "blunt"
+     },
+     "makeup": "dewy skin, a sheer peach-pink cheek, a soft rose-beige lip",
+     "hair_care": "a slim sea-green cord with a tiny water-jewel bead woven through one side",
+     "skin_mark": "a delicate gold line of wave-and-lotus shapes around her left wrist",
+     "aura": "glittering water droplets and lotus petals drift in a slow spiral around her"
+    }
+   }
+  },
+  {
+   "key": "asena",
+   "ko": "아세나",
+   "origin": "튀르크 · 몽골 초원(괵튀르크 건국 설화의 회색 암늑대)",
+   "region": "east",
+   "people": "Central Asian",
+   "mood": [
+    "fierce",
+    "noble",
+    "cold"
+   ],
+   "second": "wolf",
+   "avoid_face": "a wolf face, a muzzle or animal eyes",
+   "summary": "튀르크 건국 설화에 나오는 회색 암늑대. 적에게 몰살당한 부족에서 홀로 살아남은 이를 구해 기르고 알타이 산 동굴에서 열 아들을 낳아, 괵튀르크 왕가 아시나 씨족의 시조가 되었다고 전한다.",
+   "sign": "늑대 머리 깃발",
+   "src": [
+    "https://en.wikipedia.org/wiki/Asena",
+    "https://en.wikipedia.org/wiki/G%C3%B6kt%C3%BCrks"
+   ],
+   "intro": "asena, the grey she-wolf of the Göktürk founding legend of the steppe",
+   "look": {
+    "age": "mid_20s"
+   },
+   "hair_feature": "thick, wind-tossed {main} hair grizzled with streaks of {accent} like a wolf's winter coat",
+   "personality": "proud, watchful and fiercely loyal — cold to strangers, but she would cross the whole steppe for her own.",
+   "expression": "a cool, level stare with a faint fierce edge at one corner of her mouth",
+   "worlds": {
+    "lore": {
+     "person": {
+      "eye_color": "pale silver-grey",
+      "lip": "natural rose",
+      "skin": "light, warm ivory skin",
+      "build": "straight, proud shoulders and a long stride",
+      "hair": {
+       "main": "silver-grey",
+       "accent": "soot-black"
+      },
+      "face_shape": "long",
+      "eyes": "doe",
+      "brows": "straight_thick",
+      "nose": "pointed",
+      "lips": "cat_mouth",
+      "body": "petite_curvy"
+     },
+     "role": "as she appears in the founding legend of the Göktürks",
+     "held": "a short horn composite bow held low in one hand, the other hand on the shaft of her wolf-head standard planted beside her",
+     "costume": "an early-medieval Turkic steppe noblewoman's dress of legend — a long open-fronted kaftan of storm-grey silk brocade with wide lapels edged in grey wolf fur, closed only at the waist by a belt of gold plaques, a short deep blue silk bodice beneath, slim cream felt trousers in tall soft riding boots, a gold torque, a bow case at her belt; beside her a tall standard of plain grey cloth under a gold wolf head; silk, felt, fur and gold.",
+     "colours": "storm grey and deep blue silk, cream felt, grey wolf fur, burnished gold, with small accents of deep red.",
+     "colours_alt": {
+      "main": "deep blue silk",
+      "rest": "storm grey fur and deep red cords",
+      "metal": "antique gold",
+      "accent": "cream felt",
+      "why": "1안 폭풍 회색 주색을 짙은 파랑 비단으로, 윤낸 금 대신 옛 금, 붉은빛은 끈으로 · 크림 펠트를 덧색으로"
+     },
+     "exposure": "the kaftan slipped low off her bare shoulders, the short bodice cut into a deep neckline with natural cleavage, a bare midriff above the gold belt.",
+     "scene": "the high steppe below the snow-capped Altai: golden grass to the horizon, round white felt yurts with smoke rising, grazing horses and a cave mouth in the grey rocks behind her.",
+     "light": "clear, cold late-afternoon light, long shadows in the grass, the wind lifting her hair and tail.",
+     "materials": "soft broken highlights along fur, a satin gleam on silk brocade, a matte nap on felt and warm glints on hammered gold",
+     "top": "top of the gold wolf head on her standard",
+     "frame": "her ears, her tail and the whole standard fully inside the frame",
+     "label": "OLD TURKIC STEPPE LEGEND",
+     "traits_label": "She-wolf traits",
+     "traits": "a pair of large upright grey wolf ears rising from the top of her head through her hair, thick-furred with pale inner fur; a long, bushy grey wolf tail growing from the base of her spine and falling to the backs of her knees, its tip darker; a soft ruff of silver-grey fur at her nape blending into her hair. Her face stays entirely human.",
+     "sharp": "her eyes, her hands, the tips of her wolf ears and the gold wolf head of her standard",
+     "constraint": "Early-medieval steppe clothing, felt tents and horses only — the standard is plain cloth under a gold wolf head: no writing, emblem, modern flag or political symbol.",
+     "avoid": "a wolf face, a muzzle or animal eyes, paws or claws, fur covering her body, a second pair of human ears, a wolf or dog beside her, crescent-and-star or national flag designs, blood or wounds",
+     "anatomy": "the wolf ears and the tail are the only extra parts",
+     "look": {
+      "sil": "kaftan",
+      "hair": "back_braid",
+      "bangs": "side"
+     },
+     "alt": {
+      "costume": "an early-medieval Turkic steppe warrior's dress of legend — a short lamellar cuirass of small gold-lacquered iron plates laced with red cord over a knee-length storm-grey silk robe split for riding, fur-edged shoulder plates, laced leather greaves over tall riding boots, a gold-plaque belt with a bow case; beside her a tall standard of plain grey cloth under a gold wolf head; iron, silk, fur, leather and gold",
+      "exposure": "the short cuirass ending below the bust and cut into a deep neckline with natural cleavage, bare shoulders between the shoulder plates, a bare midriff above the gold belt, the robe split high at both sides over bare thighs",
+      "sil": "period_armour",
+      "hair": "bob",
+      "bangs": "curtain"
+     },
+     "hair_note": "two thin braids at her temples bound with gold rings",
+     "makeup": "wind-flushed cheeks, a fine dark line along her upper lids, a natural rose lip",
+     "hair_care": "a small gold wolf-head bead at the end of one braid",
+     "skin_mark": "a small dark-ink tattoo of a running wolf on her left upper arm",
+     "aura": "a cold steppe wind whirls dry grass and fine snow around her"
+    },
+    "fantasy": {
+     "person": {
+      "eye_color": "pale ice-blue",
+      "lip": "cool soft rose",
+      "skin": "light ivory skin with a cool, frosty glow",
+      "build": "straight, commanding shoulders",
+      "hair": {
+       "main": "raven-black",
+       "accent": "frost-silver"
+      },
+      "face_shape": "round",
+      "eyes": "droopy",
+      "brows": "straight_thick",
+      "nose": "pointed",
+      "lips": "cat_mouth",
+      "body": "hourglass"
+     },
+     "role": "a wolf-banner general of a high-fantasy northern steppe realm",
+     "held": "her great recurve bow held upright in one hand, a glowing arrow resting loosely on the string",
+     "costume": "midnight blue and jet black with burnished silver wolf-fang edging, frost-white fur trim, braided silver cords, glowing ice-blue gems at her belt and wrists",
+     "colours": "midnight blue and jet black, burnished silver, frost-white fur, with ice-blue light.",
+     "colours_alt": {
+      "main": "frost-white fur",
+      "rest": "midnight blue silk",
+      "metal": "dark silver",
+      "accent": "jet black",
+      "why": "1안 한밤 파랑 주색을 서리 흰 털로, 윤낸 은 대신 어두운 은, 한밤 파랑은 둘째로 · 칠흑을 덧색으로"
+     },
+     "scene": "a high-fantasy steppe below glacier-crowned mountains: an encampment of great round silk tents with silver roofs, plain banners snapping in the wind, a herd of pale horses, the first auroras beginning to burn over the peaks.",
+     "light": "cold twilight under a green-white aurora, ice-blue light streaming from her bow, silver catching every gleam.",
+     "top": "top of her banner",
+     "frame": "the whole bow and the banner fully inside the frame",
+     "head": "a silver circlet crowned with a snarling wolf-head crest whose fur-like silver plates sweep back over her hair",
+     "worn": "a tall war banner of plain silver-grey cloth topped with a small gold wolf head, strapped upright to her back armour and streaming behind her shoulder — no writing or emblem on the cloth",
+     "weapon": "a great composite recurve bow of black horn and silver, its limbs carved as two running wolves, a string of pale moonlight and arrows tipped with ice-blue light",
+     "look": {
+      "sil": "shrine_maiden",
+      "hair": "half_up",
+      "bangs": "wispy"
+     },
+     "alt": {
+      "sil": "ranger",
+      "hair": "high_pony",
+      "bangs": "blunt"
+     },
+     "makeup": "smoky grey liner, a frost-silver shimmer at the inner corners of her eyes, a cool rose lip",
+     "hair_care": "a few silver rings on thin braids at her temple",
+     "skin_mark": "thin glowing ice-blue wolf-track shapes along her left forearm",
+     "aura": "an ice-blue wind howls around her, scattering frost and silver sparks"
+    },
+    "steampunk": {
+     "person": {
+      "eye_color": "cool grey-green",
+      "lip": "soft rose",
+      "skin": "light ivory skin",
+      "build": "squared, steady shoulders",
+      "hair": {
+       "main": "deep plum",
+       "accent": "ash-grey"
+      },
+      "face_shape": "long",
+      "eyes": "monolid",
+      "brows": "high_arch",
+      "nose": "pointed",
+      "lips": "cat_mouth",
+      "body": "voluptuous"
+     },
+     "role": "a cavalry scout of a steam-age steppe railway frontier",
+     "held": "her cavalry sabre held point-down at her side in one hand",
+     "costume": "charcoal wool and black leather with brass buckles and grey fur trim, oxblood-red piping, a wide belt of brass cartridge loops, leather riding gauntlets, a brass spyglass at her hip",
+     "colours": "charcoal wool and black leather, oxblood-red trim, brass, grey fur, with small accents of deep plum.",
+     "colours_alt": {
+      "main": "dove-grey wool",
+      "rest": "black leather",
+      "metal": "antique brass",
+      "accent": "oxblood red",
+      "why": "1안 숯빛 모직 주색을 비둘기 회색 모직으로, 놋쇠 대신 옛 놋쇠, 자두빛 대신 소피 빨강 덧색"
+     },
+     "scene": "a steam-age frontier rail depot on the open steppe: a riveted iron water tower, a long armoured train hissing at the platform, round felt yurts beside brick sheds, mechanical horses of brass and iron tethered at a rail, snowy mountains far away.",
+     "light": "cold, clear afternoon sun, steam tearing sideways in the steppe wind, warm glints on brass and cold glints on iron.",
+     "top": "top of her pennant",
+     "frame": "the whole sabre and the pennant fully inside the frame",
+     "head": "a fur-lined leather riding cap with smoked-glass goggles and a brass wolf-head crest whose two pointed brass fins sweep back over it",
+     "worn": "a narrow pennant of plain grey canvas on a slim brass pole mounted at her back, a small brass wolf head at its top, snapping in the wind — equipment, no writing or emblem on the cloth",
+     "weapon": "a curved cavalry sabre with a brass wolf-head guard, its spine notched like a row of wolf teeth, steam venting from a small chamber at the hilt",
+     "look": {
+      "sil": "trouser_suit",
+      "hair": "side_swept",
+      "bangs": "centre"
+     },
+     "alt": {
+      "sil": "duster",
+      "hair": "updo",
+      "bangs": "side"
+     },
+     "makeup": "cold-flushed cheeks, a smudge of soot on one cheekbone, a soft rose lip",
+     "hair_care": "a brass wolf-tooth clasp holding back one side",
+     "skin_mark": "a small grey-ink tattoo of a wolf's head on her right forearm",
+     "aura": "steam and blown snow streak sideways in the wind around her"
+    },
+    "cyberpunk": {
+     "person": {
+      "eye_color": "silver-ringed pale blue",
+      "lip": "soft dusty rose",
+      "skin": "cool, light ivory skin",
+      "build": "lean, watchful shoulders",
+      "hair": {
+       "main": "ember-orange",
+       "accent": "steel-grey"
+      },
+      "face_shape": "long",
+      "eyes": "doe",
+      "brows": "lifted",
+      "nose": "slim",
+      "lips": "cat_mouth",
+      "body": "statuesque"
+     },
+     "role": "a lone tracker of a neon megacity's frozen outskirts",
+     "held": "her folding compound bow held at her side in one hand, a light-arrow glowing on the string",
+     "costume": "matte black technical fabric and grey faux fur, ember-orange light strips, a harness of straps across her chest, tall black tech boots",
+     "colours": "matte black and graphite, grey faux fur, cold white, with ember-orange light.",
+     "colours_alt": {
+      "main": "smoke grey",
+      "rest": "matte black and ember-orange light",
+      "accent": "cold white light",
+      "why": "1안 무광 검정 주색을 연기 회색으로, 주황 빛은 둘째로 · 찬 흰 빛을 덧색으로(금속 없음 그대로)"
+     },
+     "scene": "the edge of a neon megacity at night where the towers give way to a frozen wasteland: a broken elevated highway, a wind-turbine field blinking red, glowing signs without readable text far behind, snow blowing across the asphalt.",
+     "light": "ember-orange and cold white light, blowing snow catching the glow, her holo-banner throwing flickering grey light over her shoulders.",
+     "top": "top of her holo-banner",
+     "frame": "the whole bow and the holo-banner fully inside the frame",
+     "head": "a sleek black headset with two tall pointed fins like a wolf's ears, glowing ember-orange along their edges",
+     "worn": "a holographic banner of plain flickering grey light projected from a slim pole at her back, a wolf head outlined in it — no writing — and a thick grey faux-fur collar around her neck",
+     "weapon": "a folding compound bow of matte black carbon, its limbs edged with ember-orange light, firing arrows of hard light from a slim quiver of glowing cartridges",
+     "look": {
+      "sil": "corp_suit",
+      "hair": "lob",
+      "bangs": "back"
+     },
+     "alt": {
+      "sil": "hooded_cloak",
+      "hair": "double_buns",
+      "bangs": "centre"
+     },
+     "makeup": "graphic ember-orange liner flicked sharp, cool matte skin, a soft dusty-rose lip",
+     "hair_care": "a few chrome cuffs shaped like wolf teeth on a side lock",
+     "skin_mark": "thin glowing ember-orange circuit lines in a wolf-track pattern down one forearm",
+     "aura": "glowing snow and ember-orange glitch sparks whirl around her in the wind"
+    },
+    "mecha": {
+     "person": {
+      "eye_color": "pale steel-blue",
+      "lip": "pale beige-pink",
+      "skin": "smooth, light ivory skin",
+      "build": "squared, braced shoulders",
+      "hair": {
+       "main": "dark teal",
+       "accent": "white"
+      },
+      "face_shape": "long",
+      "eyes": "doe",
+      "brows": "straight_thick",
+      "nose": "snub",
+      "lips": "soft_medium",
+      "body": "willowy"
+     },
+     "role": "a long-range rail-bow frame of a frozen frontier",
+     "held": "her rail-bow held upright in one hand beside her, its long limbs rising past her shoulder",
+     "costume": "gunmetal-grey and white enamelled plates, fur-textured grey shoulder padding, deep red trim lines, black joints, small teal sensor lights",
+     "colours": "gunmetal grey and white armour, black joints, deep red trim lines, with teal sensor lights.",
+     "colours_alt": {
+      "main": "white armour",
+      "rest": "black joints and grey padding",
+      "metal": "chrome",
+      "accent": "deep red sensor light",
+      "why": "1안 건메탈 회색 갑주를 흰 갑주로, 건메탈 대신 크롬, 청록 센서 빛 대신 짙은 빨강 빛"
+     },
+     "scene": "a snow-swept frontier listening post on a mountain ridge: an iced-over launch gantry and radar dishes, a grey long-limbed frame kneeling in the snow behind her, the endless frozen steppe below under a pale sky.",
+     "light": "pale, cold overcast daylight, snow glare from below, teal sensor lights glinting along her armour.",
+     "top": "top of her banner-mast",
+     "frame": "the whole rail-bow and the banner-mast fully inside the frame",
+     "head": "a slim grey armoured headpiece with two tall pointed antenna fins swept back like a wolf's ears and a teal visor line across her brow",
+     "worn": "a tall banner-mast rising from her back unit — a narrow flag of plain grey armour-cloth with a small chrome wolf head at its top, half-unfurled in the wind — armour parts, not part of her body, no writing or emblem on the cloth",
+     "weapon": "a rail-bow — a long armoured bow of segmented white alloy limbs with a glowing teal rail-string that launches slim energy bolts, a wolf-fang blade folded along its grip",
+     "look": {
+      "sil": "armour_coat",
+      "hair": "pixie",
+      "bangs": "curtain"
+     },
+     "alt": {
+      "sil": "wide_leg_frame",
+      "hair": "long_loose",
+      "bangs": "side"
+     },
+     "makeup": "almost bare, a cold-flushed nose and cheeks, a pale beige-pink lip",
+     "hair_care": "a small grey magnetic clip above one ear",
+     "skin_mark": "a small glowing teal wolf-track mark on the back of her left hand",
+     "aura": "a freezing wind drives snow sideways around her, teal targeting lines flickering in the air"
+    },
+    "solarpunk": {
+     "person": {
+      "eye_color": "clear light grey",
+      "lip": "soft rose",
+      "skin": "light, sun-warmed ivory skin",
+      "build": "straight, easy shoulders",
+      "hair": {
+       "main": "pale smoke-grey",
+       "accent": "warm wheat-gold"
+      },
+      "face_shape": "oval",
+      "eyes": "doe",
+      "brows": "straight_thick",
+      "nose": "pointed",
+      "lips": "heart",
+      "body": "soft_plush"
+     },
+     "role": "a wind-farm ranger of a bright solarpunk steppe city",
+     "held": "her recurve bow held low at her side in one hand",
+     "costume": "crisp white technical knit and soft grey mycelium leather, warm sand felt-textured panels, fingerless gloves with a soft green status light, a slim drone-arrow holster at her hip",
+     "colours": "crisp white and soft grey, warm sand, with accents of sky blue and grass green.",
+     "colours_alt": {
+      "main": "soft grey",
+      "rest": "crisp white and grass green",
+      "accent": "warm sand",
+      "why": "1안 흰 주색을 부드러운 회색으로, 하늘색 · 풀빛 덧색 대신 모래빛 덧색(금속 없음 그대로)"
+     },
+     "scene": "a bright solarpunk steppe city of the near future: round white composite dome-houses shaped like yurts among endless green grass, rows of slim wind turbines along the hills, solar canopies over a horse paddock, snowy mountains on the horizon.",
+     "light": "clear, wide midday sun and a strong wind rippling the grass, glinting on her solar pennant.",
+     "top": "top of her pennant",
+     "frame": "the whole bow and the pennant fully inside the frame",
+     "head": "a slim white headset with two pointed fins of pale grey bio-resin like a wolf's ears",
+     "worn": "a tall pennant of grey photovoltaic cloth on a flexible white pole clipped to her back, a slim white wolf head at its top, its solar weave glinting — equipment, no writing or emblem on the cloth",
+     "weapon": "a recurve bow of laminated white composite and pale bamboo, a soft green-white light running along its string, arrows tipped with small seed-pod drones",
+     "look": {
+      "sil": "coat_dress",
+      "hair": "side_braid",
+      "bangs": "back"
+     },
+     "alt": {
+      "sil": "jumpsuit",
+      "hair": "chignon",
+      "bangs": "curtain"
+     },
+     "makeup": "dewy skin, a wind-flushed cheek, a soft rose lip",
+     "hair_care": "a slim grey cord with a tiny white wolf-tooth bead braided through one side",
+     "skin_mark": "a delicate grey line of wind-and-grass shapes around her right wrist",
+     "aura": "a bright wind ripples the grass in waves around her, seed fluff and leaves streaming past"
+    }
+   }
+  },
+  {
+   "key": "huldra",
+   "ko": "훌드라",
+   "origin": "노르웨이 · 스웨덴(숲 정령 전승)",
+   "region": "west",
+   "people": "Scandinavian",
+   "mood": [
+    "trick",
+    "elegant",
+    "cold"
+   ],
+   "second": "cow",
+   "avoid_face": "a cow face, cow ears or a face of tree bark",
+   "summary": "노르웨이 · 스웨덴의 깊은 숲과 산에 산다는 아름다운 숲의 여인. 여름 목초지 산장 가까이에서 소를 몰고 뿔피리를 불며 노래로 나그네를 홀리지만, 긴 치맛자락 아래로 비치는 소꼬리가 정체를 드러낸다고 전한다.",
+   "sign": "자작나무 껍질 뿔피리(lur)",
+   "src": [
+    "https://en.wikipedia.org/wiki/Huldra",
+    "https://no.wikipedia.org/wiki/Hulder"
+   ],
+   "intro": "huldra, the alluring cow-tailed forest spirit of Norwegian and Swedish folklore",
+   "look": {
+    "age": "early_20s"
+   },
+   "hair_feature": "very long, thick {main} hair with a soft wave, fine strands of {accent} running through it like wild grass",
+   "personality": "teasing, graceful and aloof — she lures you closer with a song and is gone before you reach her.",
+   "expression": "a knowing half-smile, her eyes amused and a little cool",
+   "worlds": {
+    "lore": {
+     "person": {
+      "eye_color": "clear grey-green",
+      "lip": "soft natural pink",
+      "skin": "fair skin with a light summer flush",
+      "mark": "a few faint freckles across her nose",
+      "build": "long limbs and a light, graceful bearing",
+      "hair": {
+       "main": "pale flaxen-blonde",
+       "accent": "moss-green"
+      },
+      "face_shape": "petite",
+      "eyes": "round_large",
+      "brows": "lifted",
+      "nose": "petite_straight",
+      "lips": "heart",
+      "body": "statuesque"
+     },
+     "role": "as she appears in the old tales of the Norwegian mountain forests and summer farms",
+     "held": "her long birch-bark lur held loosely in one hand, its flared end resting in the grass by her feet",
+     "costume": "an everyday 18th-century Norwegian summer-farm dairymaid's dress — a laced moss-green wool bodice over a loose white linen shirt, tiered skirts of undyed wool and faded blue linen to mid-calf, a long grey wool shawl around her shoulders and down her back, a plain leather belt, bare feet; wool, linen and leather.",
+     "colours": "moss green and undyed cream wool, faded blue linen, birch-bark white and grey, with small accents of meadow-flower red and buttercup yellow.",
+     "colours_alt": {
+      "main": "faded blue",
+      "rest": "undyed cream wool and moss green",
+      "accent": "birch-bark grey",
+      "why": "1안 이끼 녹색 주색을 바랜 파랑 리넨으로, 들꽃 빨강 · 미나리아재비 노랑 덧색 대신 자작나무 껍질 회색(금속 없음 그대로)"
+     },
+     "exposure": "the laced bodice cut low into a deep neckline with natural cleavage, the linen shirt slipping off both shoulders, the tiered skirts hitched up into the belt at one side over a bare leg to the upper thigh, the shawl draped low across her back.",
+     "scene": "a Norwegian mountain summer farm at the edge of a spruce forest: a log hut with a flowering turf roof, milk pails drying on a bench and a cowbell by the door, green slopes falling to a fjord far below, white birches and midsummer haze.",
+     "light": "the low golden light of a midsummer evening that never quite becomes night, warm on her hair and skin, cool blue-green in the spruce shadows.",
+     "materials": "a soft matte nap on wool, a crisp weave on linen, the papery sheen of birch bark, and dewy meadow grass",
+     "top": "top of her head",
+     "frame": "the whole lur and the tuft of her tail fully inside the frame",
+     "label": "NORWEGIAN FOLKLORE",
+     "traits_label": "Huldra traits",
+     "traits": "a long, slender cow's tail growing from the base of her spine, covered in short, soft fawn hair and ending in a full tuft the colour of her hair, curling out from beneath her skirts and swaying behind her; her back always hidden under the shawl and her long hair. Beautiful and mischievous — nothing grim.",
+     "sharp": "her eyes, her hands and the tuft of her tail",
+     "constraint": "Everyday 18th-century Norwegian farm clothing and wild mountain forest only — no festival folk costume, bridal crowns or church dress.",
+     "avoid": "a cow face, cow ears, horns or antlers, hooves, wounds, a second tail, festival folk costume or bridal silver",
+     "anatomy": "the cow's tail is the only extra part",
+     "alt": {
+      "costume": "an 18th-century Norwegian forest wanderer's dress — a long hooded mantle of grey wool lined with moss-green linen, drawn over her head and falling down her back to the knees, over a long fitted dress of faded blue wool laced at the front, a plaited leather belt with a small birch-bark pouch, bare feet; wool, linen and leather",
+      "exposure": "the mantle falling open at the front, the laced dress cut into a deep neckline with natural cleavage, short sleeves over bare arms, the skirt parted by a high front slit over bare legs to the thigh, the mantle always covering her back",
+      "sil": "veil_mantle",
+      "hair": "half_up",
+      "bangs": "back"
+     },
+     "makeup": "bare-looking skin, a rosy flush on her cheeks, a natural pink lip",
+     "hair_care": "a few harebells and buttercups tucked into her hair at the temple",
+     "skin_mark": "faint silvery streaks like the grain of birch bark on the backs of her hands",
+     "aura": "drifting pollen and spinning birch leaves circle her lazily in the evening air",
+     "look": {
+      "sil": "tiered_skirts",
+      "hair": "low_pony",
+      "bangs": "curtain"
+     }
+    },
+    "fantasy": {
+     "person": {
+      "eye_color": "deep forest-green",
+      "lip": "soft rose-pink",
+      "skin": "fair skin with a faint pearly glow",
+      "mark": "a few faint freckles across her nose",
+      "build": "long limbs and a light, graceful bearing",
+      "hair": {
+       "main": "dark walnut-brown",
+       "accent": "pale gold"
+      },
+      "face_shape": "long",
+      "eyes": "wide_set",
+      "brows": "lifted",
+      "nose": "petite_straight",
+      "lips": "heart",
+      "body": "petite_curvy"
+     },
+     "role": "a forest warden-enchantress of a high-fantasy northern realm",
+     "held": "her birch bow held upright in one hand, its lower tip resting on the moss beside her",
+     "costume": "moss-green enamelled leaf-plates edged in pale silver, layered birch-white cloth, a soft grey wool mantle over her back, bracers carved with spiral knotwork",
+     "colours": "birch white and moss green, pale silver, with small accents of soft gold and cornflower blue.",
+     "colours_alt": {
+      "main": "deep moss green",
+      "rest": "cornflower blue cloth",
+      "metal": "antique silver",
+      "accent": "birch white",
+      "why": "1안 자작나무 흰 주색을 짙은 이끼 녹색으로, 옅은 은 대신 고은, 금빛 · 수레국화 파랑 덧색 대신 자작나무 흰색"
+     },
+     "scene": "a high-fantasy northern forest realm: a silver-white birch wood glowing with lantern-moss, a great timber hall with a grass roof and carved spiral gables, a waterfall plunging into a deep fjord under a pale midsummer sky.",
+     "light": "pale, endless midsummer light filtering through birch leaves, a soft green magic glow running along her bowstring.",
+     "top": "tips of her birch circlet",
+     "frame": "the whole bow and the trailing sash fully inside the frame",
+     "head": "a circlet of woven silver birch twigs set with small white wildflowers of enamel and tiny pale-gold leaves",
+     "worn": "a long braided sash of fawn silk tied at the back of her hip and trailing to her ankles in a full silken tassel that sways like a tail, and a small horn of rolled birch bark bound in silver hanging on a cord at her hip",
+     "weapon": "a tall longbow of pale birch with silver leaf-shaped tips, its grip wound in birch bark and its arms flaring at the ends like the bell of a lur, a faint green glow along the bow's string",
+     "alt": {
+      "sil": "druid",
+      "hair": "long_loose",
+      "bangs": "centre"
+     },
+     "look": {
+      "sil": "hooded_cloak",
+      "hair": "hime",
+      "bangs": "blunt"
+     },
+     "makeup": "a dusting of gold shimmer on her lids, a soft rose lip",
+     "hair_care": "thin braids threaded with tiny silver birch leaves",
+     "skin_mark": "faint silver-green leaf-vein lines along her left forearm",
+     "aura": "green-gold motes and spinning birch leaves drift around her bow"
+    },
+    "steampunk": {
+     "person": {
+      "eye_color": "smoky blue-grey",
+      "lip": "natural rose",
+      "skin": "fair skin with sun-flushed cheeks",
+      "build": "long limbs and an easy, upright bearing",
+      "hair": {
+       "main": "lilac-grey",
+       "accent": "honey-blonde"
+      },
+      "face_shape": "petite",
+      "eyes": "double_lid",
+      "brows": "soft_arch",
+      "nose": "petite_straight",
+      "lips": "heart",
+      "body": "busty_slender"
+     },
+     "role": "a mountain dairy engineer and signal-horn keeper of a steam-powered age",
+     "held": "her horn cannon held upright at her side in one hand, its flared bell resting against her shoulder",
+     "costume": "moss-green waxed canvas and soft tan leather, cream linen, brocade trim woven with a birch-bark pattern, brass gauges and small pressure valves on her belt, wool stockings",
+     "colours": "moss green and tan leather, cream linen, brass and copper, with small accents of rust red.",
+     "colours_alt": {
+      "main": "cream linen",
+      "rest": "tan leather and rust red",
+      "metal": "copper",
+      "accent": "moss green",
+      "why": "1안 이끼 녹색 주색을 크림 리넨으로, 놋쇠 대신 구리, 녹슨 빨강 덧색 대신 이끼 녹색"
+     },
+     "scene": "a steam-age mountain dairy town on a fjord: a cog railway climbing a green slope past turf-roofed sheds, brass milk churns stacked on a loading platform, a paddle steamer at a timber quay far below, spruce forest and waterfalls on the cliffs.",
+     "light": "warm late-afternoon sun through drifting steam, glinting on brass, cool blue shadows over the fjord.",
+     "top": "crown of her hat",
+     "frame": "the whole horn cannon and the brush of her tool-tail fully inside the frame",
+     "head": "a wide-brimmed felt hat banded with birch bark and pinned with a sprig of brass birch leaves",
+     "worn": "a long fringed leather tool-tail hanging from the back of her belt to her calves and ending in a brush of fawn horsehair, swaying as she moves, with small brass cowbells at her belt",
+     "weapon": "a horn cannon — a long brass barrel wound in birch bark that flares into the wide bell of a lur, a small boiler at the stock that blasts a stunning ring of sound and steam",
+     "alt": {
+      "sil": "explorer",
+      "hair": "side_braid",
+      "bangs": "wispy"
+     },
+     "look": {
+      "sil": "cage_crinoline",
+      "hair": "twin_tails",
+      "bangs": "side"
+     },
+     "makeup": "sun-flushed cheeks, a natural rose lip, a smudge of soot on one cheekbone",
+     "hair_care": "a strip of birch bark wound with a brass pin in her hair",
+     "skin_mark": "a small moss-ink tattoo of a birch twig and a horn on her shoulder",
+     "aura": "rings of white steam pulse out from the bell of her horn cannon"
+    },
+    "cyberpunk": {
+     "person": {
+      "eye_color": "bright moss-green",
+      "lip": "glossy pale pink",
+      "skin": "fair, cool skin",
+      "build": "long, slender limbs and a loose, easy bearing",
+      "hair": {
+       "main": "mint-teal",
+       "accent": "black"
+      },
+      "face_shape": "petite",
+      "eyes": "round_large",
+      "brows": "straight_thick",
+      "nose": "upturned",
+      "lips": "heart",
+      "body": "soft_plush"
+     },
+     "role": "a sonic hacker of a rain-soaked neon megacity who lures her targets with a signal",
+     "held": "her sonic lur held loosely in one hand, its flared bell lowered beside her thigh",
+     "costume": "matte birch-white synthetic panels printed with grey bark stripes, a translucent green rain layer, glowing mint seams, chunky white tech boots",
+     "colours": "birch white and charcoal grey, mint green light, with small accents of hot pink.",
+     "colours_alt": {
+      "main": "charcoal",
+      "rest": "birch white panels and hot pink light",
+      "accent": "mint green",
+      "why": "1안 자작나무 흰 주색을 숯빛으로 뒤집고, 진분홍 덧색은 빛으로 · 민트 녹색을 덧색으로(금속 없음 그대로)"
+     },
+     "scene": "a rain-soaked neon megacity at night: a glass atrium forest of white birch trees under grow-lamps between towers, steam rising from street vents, glowing signs without readable text, wet reflections on every surface.",
+     "light": "mint-green and hot-pink neon through falling rain, the pulse of her emitter lighting her face from below.",
+     "frame": "the whole emitter and the trailing cable fully inside the frame",
+     "head": "a slim white headset with a translucent visor patterned with glowing birch-leaf veins",
+     "worn": "a long fibre-optic cable clipped to the back of her belt and trailing to her heels like a tail, sheathed in fawn faux fur and ending in a glowing tufted brush of light fibres",
+     "weapon": "a sonic emitter shaped like a long, slim lur horn of white carbon wrapped in a birch-bark-patterned skin, its flared bell pulsing with rings of green light",
+     "alt": {
+      "sil": "medic",
+      "hair": "side_swept",
+      "bangs": "wispy"
+     },
+     "look": {
+      "sil": "netrunner",
+      "hair": "updo",
+      "bangs": "centre"
+     },
+     "makeup": "graphic mint liner, a glossy pale-pink lip",
+     "hair_care": "the ends threaded with tiny glowing fibre beads",
+     "skin_mark": "thin mint-green circuit lines like birch-leaf veins along her collarbone",
+     "aura": "visible rings of sound and green glitch-light ripple out around her"
+    },
+    "mecha": {
+     "person": {
+      "eye_color": "pale grey-green",
+      "lip": "pale pink",
+      "skin": "smooth fair skin",
+      "build": "long limbs and a light, poised bearing",
+      "hair": {
+       "main": "deep pine-green",
+       "accent": "pale birch-white"
+      },
+      "face_shape": "petite",
+      "eyes": "round_large",
+      "brows": "lifted",
+      "nose": "slim",
+      "lips": "wide_smile",
+      "body": "pear"
+     },
+     "role": "a forest-recon signal pilot-frame",
+     "held": "her horn lance held upright in one hand beside her, its butt resting on the deck",
+     "costume": "birch-white enamelled plates with grey bark-stripe panels, a moss-green undersuit, small sensor lights",
+     "colours": "birch white and bark grey armour, moss-green undersuit, with small accents of soft orange sensor light.",
+     "colours_alt": {
+      "main": "moss green armour",
+      "rest": "bark grey plates and a soft orange undersuit",
+      "accent": "birch white sensor lights",
+      "why": "1안 자작나무 흰 · 껍질 회색 갑주를 이끼 녹색 갑주로, 주황 센서 빛은 속옷으로 · 자작나무 흰 빛을 덧색으로(금속 없음 그대로)"
+     },
+     "scene": "a forest-world launch deck at dusk: a steel platform cut into a mountainside of dark spruce above a fjord, mist drifting over the treetops, a towering white frame with a long segmented cable-tail standing in its gantry behind her.",
+     "light": "low golden dusk from the side picking out each armour facet, soft green and orange sensor glow, cool blue mist.",
+     "frame": "the whole horn lance and the tail-cable fully inside the frame",
+     "head": "a slim white armoured headpiece with a leaf-shaped green visor and two flat birch-leaf sensor vanes swept back along her temples",
+     "worn": "a long segmented tail-cable of fawn and white armour plates hanging from the back of her waist armour to her heels, ending in a tufted brush of fine sensor fibres — a stabiliser, not part of her body",
+     "weapon": "a long sonic lance — a slim birch-white composite shaft flaring into the bell of a lur at its tip, firing focused shock-rings of green light",
+     "alt": {
+      "sil": "work_frame",
+      "hair": "chignon",
+      "bangs": "curtain"
+     },
+     "look": {
+      "sil": "stealth_frame",
+      "hair": "back_braid",
+      "bangs": "side"
+     },
+     "makeup": "almost bare, a thin green line decal at one eye corner",
+     "hair_care": "a white composite clasp in her hair",
+     "skin_mark": "faint green neural-link seams behind her ears",
+     "aura": "concentric rings of green light and stirred pine needles pulse out from the bell of her lance"
+    },
+    "solarpunk": {
+     "person": {
+      "eye_color": "clear sky-blue",
+      "lip": "soft rosy pink",
+      "skin": "fair skin with a light sun-kissed glow",
+      "mark": "light freckles across her nose",
+      "build": "long limbs and a relaxed, graceful bearing",
+      "hair": {
+       "main": "dusty rose-pink",
+       "accent": "pale honey-blonde"
+      },
+      "face_shape": "v_line",
+      "eyes": "round_large",
+      "brows": "lifted",
+      "nose": "petite_straight",
+      "lips": "thin_bow",
+      "body": "wasp_waist"
+     },
+     "role": "a rewilding ranger and sound ecologist of a bright near-future fjord city",
+     "held": "her birch lur held in one hand at her side, its flared bell lowered near her feet",
+     "costume": "birch-white technical knit with a fine bark-stripe weave, smooth tan mycelium leather, a clear bio-resin belt holding seed capsules, a thin silver earpiece",
+     "colours": "birch white and pale sage green, tan mycelium leather, with small accents of sunny yellow and sky blue.",
+     "colours_alt": {
+      "main": "pale sage green",
+      "rest": "birch white and sky blue",
+      "accent": "warm tan",
+      "why": "1안 자작나무 흰 주색을 옅은 세이지 녹색으로, 노랑 · 하늘 파랑 덧색 대신 따뜻한 황갈색(금속 없음 그대로)"
+     },
+     "scene": "a bright solarpunk fjord city of the near future: white timber-and-composite towers terraced into a green mountainside, rooftop summer meadows full of wildflowers, birch groves between solar-glass greenhouses, a clean electric ferry crossing the fjord.",
+     "light": "clear midsummer sun, long and golden, bright reflections off the fjord and the solar glass.",
+     "frame": "the whole lur and the trailing plume fully inside the frame",
+     "head": "a slim white headset with a band of living moss and tiny white bio-resin birch leaves across the crown",
+     "worn": "a long, tail-like pollinator plume clipped to the back of her belt, trailing to her calves and ending in a tufted brush of fawn fibre-optic strands glowing at the tips — equipment, not part of her body",
+     "weapon": "a long, slim lur of grown birch composite, its flared bell fitted with a sound projector that pulses rings of soft green light",
+     "alt": {
+      "sil": "asym_drape",
+      "hair": "half_up",
+      "bangs": "blunt"
+     },
+     "look": {
+      "sil": "solar_poncho",
+      "hair": "double_buns",
+      "bangs": "wispy"
+     },
+     "makeup": "dewy skin, a sun-kissed flush and a soft pink lip",
+     "hair_care": "a sprig of white birch leaves tucked above one ear",
+     "skin_mark": "a delicate sage-green birch-leaf line around her left wrist",
+     "aura": "drifting pollen and birch seeds glow in the sun around her, carried on soft rings of sound"
+    }
+   }
+  },
+  {
+   "key": "rusalka",
+   "ko": "루살카",
+   "origin": "슬라브(러시아 · 우크라이나 · 폴란드 민담)",
+   "region": "west",
+   "people": "Eastern European",
+   "mood": [
+    "dark",
+    "flowing",
+    "elegant"
+   ],
+   "avoid_face": "a fish face, gills or a greenish, ghostly face",
+   "summary": "러시아 · 우크라이나 · 폴란드 등 슬라브 민담에 나오는 강과 숲의 여인 정령. 늘 젖은 긴 머리를 풀어 내리고 초여름 루살리아 무렵 물에서 나와 자작나무 가지에 그네를 매고, 달밤에 노래와 춤으로 사람을 홀린다고 전한다.",
+   "sign": "수련 화관",
+   "src": [
+    "https://en.wikipedia.org/wiki/Rusalka",
+    "https://ru.wikipedia.org/wiki/Русалка"
+   ],
+   "intro": "rusalka, the river and forest spirit of Slavic folklore who rises from the water in early summer",
+   "look": {
+    "age": "baby_faced"
+   },
+   "hair_feature": "long, damp-looking {main} hair in loose, rippling waves with a {accent} sheen like river water",
+   "personality": "dreamy, playful and quietly dangerous — she laughs easily and wants you to dance with her until dawn.",
+   "expression": "a soft, dreamy smile, her eyes shining and inviting",
+   "worlds": {
+    "lore": {
+     "person": {
+      "eye_color": "pale river-green",
+      "lip": "pale cool pink",
+      "skin": "pale, cool fair skin",
+      "mark": "long, dewy pale lashes",
+      "build": "slender, soft shoulders and a light, drifting bearing",
+      "hair": {
+       "main": "pale willow-green",
+       "accent": "pearl-silver"
+      },
+      "face_shape": "soft_square",
+      "eyes": "upturned",
+      "brows": "faint",
+      "nose": "slim",
+      "lips": "wide_smile",
+      "body": "soft_plush"
+     },
+     "role": "as she appears in the old Slavic tales of willow rivers and birch woods",
+     "held": "a carved birchwood comb in one hand, drawn through the ends of her wet hair",
+     "costume": "an old Slavic river village's summer dress — a short loose blouse of white linen with wide sleeves and red-and-green leaf embroidery at the neck, a long wrap-skirt of willow-green and white checked wool tied high at the waist with a woven red sash, strings of glass river-beads, bare feet; linen, wool and glass.",
+     "colours": "river white linen and willow green, red embroidery, with small accents of water-lily pink and pale gold.",
+     "colours_alt": {
+      "main": "willow green",
+      "rest": "white linen and water-lily pink",
+      "metal": "antique gold",
+      "accent": "deep red",
+      "why": "1안 강물 흰 리넨 주색을 버들 녹색으로, 옅은 금 대신 고금, 수련 분홍은 둘째로 · 짙은 빨강을 덧색으로"
+     },
+     "exposure": "the blouse slipped low off both shoulders into a deep neckline with natural cleavage, cropped above a narrow band of bare waist, the wrap-skirt parted at one side up to the hip over a bare leg.",
+     "scene": "the bank of a slow Slavic river in early summer at dusk: weeping willows trailing into dark water, a birch grove hung with ribbons behind, white water lilies on still pools, mist rising off the river and a rye field beyond.",
+     "light": "soft violet-blue dusk with the last warm light on the water and the moon rising behind the birches.",
+     "materials": "a soft matte weave on damp linen, wet highlights on her hair, the waxy sheen of lily petals, and mirror-dark water",
+     "top": "droplets floating above her head",
+     "label": "SLAVIC FOLKLORE",
+     "traits_label": "Rusalka traits",
+     "traits": "hair that is always wet, tiny droplets of river water drifting slowly upward from its ends and floating around her head like beads of light; living white water lilies blooming in her hair among small green pads; a faint cool sheen of pale water-green over her fair skin, like light reflected off a river, strongest on her shoulders and arms. Serene and beautiful — a living spirit of the river.",
+     "sharp": "her eyes, her hands, the comb and the water-lily petals",
+     "constraint": "Old Slavic village clothing, a river bank and birch woods only — no folk-festival costume, church or ritual dress; nothing ghostly or grim.",
+     "avoid": "a mermaid tail, fins, scales, gills, seashells or coral, a ghostly face, webbed fingers, dark rings under the eyes, ragged clothes",
+     "anatomy": "the water lilies in her hair and the drifting droplets are the only additions",
+     "alt": {
+      "costume": "an old Slavic river maiden's summer shift — a long sleeveless dress of fine willow-green linen gathered and tied at each shoulder with white ribbons, falling in long soft folds to her ankles, a loose sash of white linen embroidered in red at the hips, a string of glass river-beads, bare feet; linen, ribbon and glass beads",
+      "exposure": "the shift gathered low at the shoulders into a deep neckline with natural cleavage, both arms and shoulders bare, the folds slit at one side to the upper thigh, the damp linen clinging softly at the hem",
+      "sil": "draped",
+      "hair": "half_up",
+      "bangs": "wispy"
+     },
+     "makeup": "dewy, water-bright skin and a cool pink lip",
+     "hair_care": "a wreath of white water lilies and willow leaves crowning her head",
+     "skin_mark": "a faint pale-green ripple shimmer along her collarbones and wrists",
+     "aura": "a soft river mist curls low around her bare feet, glowing faintly in the dusk",
+     "look": {
+      "sil": "long_wrap",
+      "hair": "chignon",
+      "bangs": "back"
+     }
+    },
+    "fantasy": {
+     "person": {
+      "eye_color": "clear aqua-grey",
+      "lip": "soft cool pink",
+      "skin": "fair skin with a cool pearly glow",
+      "mark": "long pale lashes",
+      "build": "slender shoulders and a light, flowing bearing",
+      "hair": {
+       "main": "deep river-teal",
+       "accent": "pale silver"
+      },
+      "face_shape": "petite",
+      "eyes": "cat",
+      "brows": "faint",
+      "nose": "slim",
+      "lips": "wide_smile",
+      "body": "statuesque"
+     },
+     "role": "a river enchantress of a high-fantasy willow realm",
+     "held": "her water scythe held upright in one hand beside her, its blade arching above her shoulder",
+     "costume": "pale silver plates shaped like willow leaves, layered willow-green and white silk, a girdle of moonstones and freshwater pearls",
+     "colours": "willow green and moonlit silver, pearl white silk, with small accents of water-lily pink and pale aqua light.",
+     "colours_alt": {
+      "main": "pearl white silk",
+      "rest": "pale aqua silk and water-lily pink",
+      "metal": "pale silver",
+      "accent": "willow green",
+      "why": "1안 버들 녹색 주색을 진주 흰 비단으로, 달빛 은 대신 옅은 은, 수련 분홍 · 물빛 덧색은 둘째로 · 버들 녹색을 덧색으로"
+     },
+     "scene": "a high-fantasy willow realm by moonlight: a river winding beneath enormous ancient willows whose curtains of leaves glow with silver light, white water lilies as wide as shields floating on mirror-still pools, a white marble pavilion half sunk in the shallows.",
+     "light": "silver moonlight through willow curtains, pale aqua light from her water scythe rippling across her skin.",
+     "top": "tips of her lily crown",
+     "frame": "the whole water scythe fully inside the frame",
+     "head": "a crown of white water lilies sculpted in pale enamel and moonstone, with fresh lily pads trailing into her hair",
+     "worn": "a tall ornamental comb of mother-of-pearl and silver set into her hair at the back, and a long trailing mantle of sheer willow-green silk that ripples like flowing water",
+     "weapon": "a water scythe — a slender willow-wood shaft with a long curved blade of living, rippling river water glowing pale aqua, droplets spinning off its edge",
+     "alt": {
+      "sil": "sorceress_gown",
+      "hair": "side_swept",
+      "bangs": "centre"
+     },
+     "look": {
+      "sil": "assassin",
+      "hair": "side_braid",
+      "bangs": "curtain"
+     },
+     "makeup": "pearly shimmer on her lids, a soft cool-pink lip",
+     "hair_care": "fine silver chains strung with tiny freshwater pearls",
+     "skin_mark": "faint glowing aqua ripple lines along her right arm",
+     "aura": "ribbons of glowing river water curl and loop around her"
+    },
+    "steampunk": {
+     "person": {
+      "eye_color": "soft grey-green",
+      "lip": "natural rose-pink",
+      "skin": "fair skin with a light flush",
+      "build": "slender shoulders and a light, easy bearing",
+      "hair": {
+       "main": "pearl-silver white",
+       "accent": "pale duckweed-green"
+      },
+      "face_shape": "soft_square",
+      "eyes": "fox",
+      "brows": "feathered",
+      "nose": "slim",
+      "lips": "wide_smile",
+      "body": "wasp_waist"
+     },
+     "role": "a canal lock-keeper and diver of a steam-powered river city",
+     "held": "her coiled water-whip held loosely in one hand, a ribbon of water curling from its brass nozzle",
+     "costume": "willow-green rubberised canvas and cream linen, brass rivets and small pressure gauges, pearl buttons, wet-look leather",
+     "colours": "willow green and cream linen, slate grey, brass, with small accents of water-lily pink.",
+     "colours_alt": {
+      "main": "slate grey",
+      "rest": "cream linen and water-lily pink",
+      "metal": "polished brass",
+      "accent": "willow green",
+      "why": "1안 버들 녹색 주색을 청회색으로, 놋쇠 대신 윤낸 놋쇠, 수련 분홍은 둘째로 · 버들 녹색을 덧색으로"
+     },
+     "scene": "a steam-age canal city at dusk: a great brass lock gate with water roaring through its sluices, iron footbridges, weeping willows along stone quays, a small paddle launch puffing steam, gas lamps reflected in the dark canal.",
+     "light": "warm gaslight and lamp-glow on wet stone, cool blue dusk on the water, spray glittering in the air.",
+     "top": "top of her lily veil",
+     "frame": "the whole uncoiling water-whip fully inside the frame",
+     "head": "a short veil of willow-green net pinned with a cluster of white enamel water lilies and small brass lily pads",
+     "worn": "a large clockwork comb of brass and mother-of-pearl set into her pinned-up hair at the back, a tiny steam vent breathing mist through its teeth",
+     "weapon": "a hydraulic water-whip — a long braided hose of green rubberised canvas fed from a brass tank at her hip, its nozzle lashing out a coiling rope of pressurised river water",
+     "alt": {
+      "sil": "alchemist",
+      "hair": "hime",
+      "bangs": "blunt"
+     },
+     "look": {
+      "sil": "riding_habit",
+      "hair": "double_buns",
+      "bangs": "side"
+     },
+     "makeup": "a dewy flush, a natural rose lip",
+     "hair_care": "small brass lily-pad hairpins",
+     "skin_mark": "a small willow-ink tattoo of a water lily and a cog on her shoulder",
+     "aura": "a fine spray of river mist and steam swirls around her whip"
+    },
+    "cyberpunk": {
+     "person": {
+      "eye_color": "pale aqua-blue",
+      "lip": "glossy pale pink",
+      "skin": "cool, pale skin",
+      "build": "slender shoulders and a languid bearing",
+      "hair": {
+       "main": "pale water-lily pink",
+       "accent": "bright aqua"
+      },
+      "face_shape": "soft_square",
+      "eyes": "upturned",
+      "brows": "high_arch",
+      "nose": "button",
+      "lips": "wide_smile",
+      "body": "willowy"
+     },
+     "role": "a hydro-net diva of a flooded neon megacity",
+     "held": "her water sickle held low in one hand, its glowing blade curving beside her thigh",
+     "costume": "clear vinyl over wet-look black synthetic, glowing aqua seams, pale pink trim, translucent heels",
+     "colours": "wet black and pearl white, aqua light, chrome, with small accents of water-lily pink.",
+     "colours_alt": {
+      "main": "aqua",
+      "rest": "pearl white and water-lily pink",
+      "metal": "brushed chrome",
+      "accent": "jet black",
+      "why": "1안 젖은 검정 주색을 물빛으로 뒤집고, 크롬 대신 솔질한 크롬, 수련 분홍은 둘째로 · 검정을 덧색으로"
+     },
+     "scene": "a flooded neon megacity at night: knee-deep water filling a canal-street between towers, lotus-shaped lantern drones floating above it, rain falling through glowing signs without readable text, pink and aqua reflections everywhere.",
+     "light": "aqua and pink neon through rain, rippling water reflections across her body, the glow of her sickle from below.",
+     "frame": "the whole sickle fully inside the frame",
+     "head": "a slim headset crowned with holographic white water lilies that slowly open and close",
+     "worn": "a translucent comb-shaped neural interface of clear acrylic set into the back of her hair, its long teeth glowing aqua, and a long clear vinyl rain coat streaming with water",
+     "weapon": "a liquid-blade sickle — a slim chrome handle projecting a curved blade of circulating glowing water held in a magnetic field, droplets hissing off its edge",
+     "alt": {
+      "sil": "poncho_cape",
+      "hair": "updo",
+      "bangs": "back"
+     },
+     "look": {
+      "sil": "fishtail_gown",
+      "hair": "back_braid",
+      "bangs": "side"
+     },
+     "makeup": "glossy aqua liner, a dewy glass-skin sheen, a glossy pale-pink lip",
+     "hair_care": "wet-look ends threaded with tiny glowing droplet beads",
+     "skin_mark": "thin aqua circuit lines like ripples along her neck and shoulder",
+     "aura": "glowing droplets of water float upward around her through the rain"
+    },
+    "mecha": {
+     "person": {
+      "eye_color": "pale lilac-grey",
+      "lip": "pale pink",
+      "skin": "smooth, cool fair skin",
+      "build": "slender shoulders and a calm, gliding bearing",
+      "hair": {
+       "main": "dusky violet",
+       "accent": "pale aqua"
+      },
+      "face_shape": "soft_square",
+      "eyes": "upturned",
+      "brows": "faint",
+      "nose": "pointed",
+      "lips": "soft_full",
+      "body": "pear"
+     },
+     "role": "a deep-river amphibious pilot-frame",
+     "held": "her hydro-glaive held upright in one hand beside her, water streaming off its blade",
+     "costume": "pearl-white and willow-green enamelled plates, translucent panels, small sensor lights, water beading on every surface",
+     "colours": "pearl white and willow green armour, dark slate undersuit, with small accents of pink sensor light.",
+     "colours_alt": {
+      "main": "willow green armour",
+      "rest": "a dark slate undersuit",
+      "accent": "pearl white sensor lights",
+      "why": "1안 진주 흰 갑주를 버들 녹색 갑주로, 분홍 센서 빛 대신 진주 흰 빛(금속 없음 그대로)"
+     },
+     "scene": "a deep river base at night: a steel dock half-flooded beneath a cavernous dome of giant willow roots, glowing water channels, a towering pearl-white amphibious frame dripping in its gantry behind her.",
+     "light": "cool aqua underwater light rippling up from the flooded deck, soft pink sensor glow, white floodlight from the side.",
+     "frame": "the whole glaive fully inside the frame",
+     "head": "a slim white armoured headpiece with a crest of overlapping white lily-petal plates",
+     "worn": "a long hydrojet pack on her back topped by a comb-like row of slender pearl fins, trailing fine streams of water",
+     "weapon": "a long hydro-glaive — a slim pearl-white shaft with a curved blade of high-pressure glowing water, a ring of small jets at its base",
+     "alt": {
+      "sil": "long_plate_skirt",
+      "hair": "low_pony",
+      "bangs": "blunt"
+     },
+     "look": {
+      "sil": "binder_long",
+      "hair": "twin_tails",
+      "bangs": "centre"
+     },
+     "makeup": "almost bare, a thin pink line decal under one eye",
+     "hair_care": "a pearl-white clasp in her hair",
+     "skin_mark": "glowing aqua neural-link seams along her collarbone",
+     "aura": "streams of water spiral up around her glaive and break into floating droplets"
+    },
+    "solarpunk": {
+     "person": {
+      "eye_color": "clear green-blue",
+      "lip": "soft rosy pink",
+      "skin": "fair skin with a light sun-kissed warmth",
+      "build": "slender shoulders and a relaxed, flowing bearing",
+      "hair": {
+       "main": "soft ink-black",
+       "accent": "pale willow-green"
+      },
+      "face_shape": "diamond",
+      "eyes": "upturned",
+      "brows": "faint",
+      "nose": "slim",
+      "lips": "thin_bow",
+      "body": "hourglass"
+     },
+     "role": "a river-restoration engineer of a bright near-future willow city",
+     "held": "her willow whip coiled loosely in one hand",
+     "costume": "willow-green technical knit, clear water-resistant bio-resin panels, smooth white mycelium leather, a thin silver earpiece",
+     "colours": "willow green and bright white, clear water blue, with small accents of water-lily pink and sunny yellow.",
+     "colours_alt": {
+      "main": "bright white",
+      "rest": "clear water blue and water-lily pink",
+      "accent": "willow green",
+      "why": "1안 버들 녹색 주색을 밝은 흰색으로, 수련 분홍은 둘째로 · 노랑 대신 버들 녹색을 덧색으로(금속 없음 그대로)"
+     },
+     "scene": "a bright solarpunk river city of the near future: a restored river winding between white composite towers draped in willows and vertical gardens, wetland terraces full of water lilies, clean water stairs where people sit, a solar ferry gliding past.",
+     "light": "soft early-summer sun, rippling water reflections dancing over her skin, dappled willow shade.",
+     "frame": "the whole whip fully inside the frame",
+     "head": "a slim white headset with living white water lilies growing in a clear bio-resin cup above one ear",
+     "worn": "a long translucent bio-resin comb in her hair, its teeth etched like willow leaves and glowing faintly green, and a slim water-filter pack on her back with clear tubes of sparkling river water",
+     "weapon": "a willow whip — a long braided lash of grown willow fibre and clear tubing pulsing with sparkling water, on a white composite handle with a soft green status light",
+     "alt": {
+      "sil": "light_gown",
+      "hair": "high_pony",
+      "bangs": "wispy"
+     },
+     "look": {
+      "sil": "palazzo",
+      "hair": "long_loose",
+      "bangs": "blunt"
+     },
+     "makeup": "dewy skin, a soft rosy lip, a touch of iridescent shimmer at her eyes",
+     "hair_care": "a thin willow-green cord braided through one side",
+     "skin_mark": "a delicate willow-leaf and ripple line around her left wrist",
+     "aura": "sparkling droplets and willow leaves spiral lazily around her whip in the sun"
+    }
+   }
+  },
+  {
+   "key": "fae",
+   "ko": "요정(시)",
+   "origin": "아일랜드 · 스코틀랜드",
+   "region": "west",
+   "people": "Irish",
+   "mood": [
+    "playful",
+    "trick",
+    "elegant"
+   ],
+   "second": "moth",
+   "avoid_face": "insect antennae, compound eyes or an insect-like face",
+   "summary": "아일랜드 · 스코틀랜드 켈트 전승에서 요정 언덕(시)과 옛 고분 아래 다른 세상에 산다는 아름다운 이들. 은빛 사과 종이 달린 은가지를 흔들어 사람을 잠재우고 요정 고리의 춤으로 꾀어 들이며, 장난을 즐기되 한 번 맺은 약속은 반드시 지킨다고 한다.",
+   "sign": "은가지",
+   "src": [
+    "https://en.wikipedia.org/wiki/Aos_Sí",
+    "https://en.wikipedia.org/wiki/Fairy_ring"
+   ],
+   "intro": "aos sí, the elegant trickster fairy of the Irish and Scottish fairy mounds",
+   "look": {
+    "age": "nineteen"
+   },
+   "hair_feature": "light, airy {main} hair lifting as if in a breeze, threaded with gossamer strands of {accent}",
+   "personality": "playful, charming and bound by her word — she laughs easily, bargains cleverly and never forgets a promise or a slight.",
+   "expression": "a sly, sparkling half-smile, as if she has just won a bargain",
+   "worlds": {
+    "lore": {
+     "person": {
+      "eye_color": "pale grey-green",
+      "lip": "petal pink",
+      "skin": "fair, milk-pale skin with a faint pearly glow",
+      "mark": "a light dusting of freckles across her nose and shoulders",
+      "build": "light, slender shoulders and a long neck",
+      "hair": {
+       "main": "strawberry-blonde",
+       "accent": "silver-green"
+      },
+      "face_shape": "oval",
+      "eyes": "fox",
+      "brows": "straight_thin",
+      "nose": "slim",
+      "lips": "wide_smile",
+      "body": "voluptuous"
+     },
+     "role": "as she appears in the old tales of the fairy mounds of Ireland",
+     "held": "her silver branch raised lightly in one hand, its silver apple-bells mid-chime, the other hand lifting the edge of her mantle",
+     "costume": "an early medieval Irish otherworld dress — a long gauzy léine of pale saffron linen pinned at both shoulders with small silver brooches, a woven green-and-silver belt, a heavy fringed moss-green wool mantle worn over the shoulders, split at the back for her wings, and fastened at the breast with a large silver penannular brooch, a twisted silver torc, a circlet of white hawthorn blossom, bare feet; linen, wool, silver and blossom.",
+     "colours": "pale saffron and ivory linen, moss green wool, bright silver, with accents of hawthorn pink.",
+     "colours_alt": {
+      "main": "moss green",
+      "rest": "ivory linen and hawthorn-pink blossom",
+      "metal": "pale silver",
+      "accent": "saffron yellow",
+      "why": "1안 옅은 사프란 주색을 이끼 초록으로, 밝은 은 대신 옅은 은, 산사꽃 분홍은 둘째로 · 사프란 노랑을 덧색으로"
+     },
+     "exposure": "a deep neckline with natural cleavage between the shoulder brooches, bare arms below the mantle, the gauzy linen belted at the waist and slit high at one side to the upper thigh.",
+     "scene": "an Irish fairy mound at dusk: a grassy hill crowned by a ring of mossy standing stones and a stone dolmen, a lone white-flowering hawthorn, a ring of pale mushrooms in the dewy grass, mist over green hills.",
+     "light": "soft violet dusk, a low gold sun behind the hill and a faint silver glow from the fairy ring catching the veins of her wings.",
+     "materials": "soft translucency on fine linen, matte wool, cool glints on silver, a faint rainbow iridescence on her glassy wings, and dewy grass and lichened stone",
+     "top": "tips of her raised wings",
+     "frame": "both pairs of wings fully inside the frame",
+     "label": "IRISH FOLKLORE",
+     "traits_label": "Fairy traits",
+     "traits": "two pairs of large translucent insect wings growing from her shoulder blades — long dragonfly-like upper wings and rounded moth-like lower wings, glass-thin with fine silver veins and a faint rainbow sheen, half-raised behind her; long, delicately pointed ears rising through her hair; a soft moth-dust shimmer on her shoulders and cheekbones. Her face stays entirely human.",
+     "sharp": "her eyes, her hands, the silver veins of her wings and the bells of her branch",
+     "constraint": "Early medieval Irish clothing, stone monuments and materials only — knotwork and spiral patterns, never readable letters or ogham.",
+     "avoid": "antennae, compound eyes or an insect-like face, feathered or bat wings, an insect body or extra limbs, wings growing from anywhere but her back",
+     "anatomy": "the wings and pointed ears are the only extra parts",
+     "look": {
+      "sil": "cape_gown",
+      "hair": "double_buns",
+      "bangs": "back"
+     },
+     "alt": {
+      "costume": "an otherworld queen's dress of early medieval Ireland — a long fitted moss-green linen underdress, a sheer silvery gauze veil-mantle over her hair and shoulders falling to her knees, parted at the back for her wings and edged with small silver bells, a silver torc and arm-rings, a girdle of silver links and hawthorn leaves, bare feet; linen, gauze, silver and leaves",
+      "exposure": "the underdress cut into a deep scooped neckline with natural cleavage and held on thin shoulder cords, the sheer mantle open at the front and falling back behind her bare shoulders, a high slit in the underdress to the upper thigh",
+      "sil": "veil_mantle",
+      "hair": "low_pony",
+      "bangs": "centre"
+     },
+     "makeup": "a soft pearly shimmer on her lids, a flush of petal pink on her cheeks and lips",
+     "hair_care": "two fine braids at her temples tied with green silk thread",
+     "skin_mark": "a fine silver spiral-and-knot pattern painted along her left forearm",
+     "aura": "pale glowing motes drift up from the fairy ring like slow fireflies"
+    },
+    "fantasy": {
+     "person": {
+      "eye_color": "bright silver-green",
+      "lip": "light pink",
+      "skin": "fair, lightly freckled skin with a soft moonlit glow",
+      "build": "slender, light shoulders",
+      "hair": {
+       "main": "rich copper-red",
+       "accent": "pale gold"
+      },
+      "face_shape": "diamond",
+      "eyes": "double_lid",
+      "brows": "straight_thin",
+      "nose": "slim",
+      "lips": "wide_smile",
+      "body": "soft_plush"
+     },
+     "role": "a glamour-duelist of a high-fantasy fairy court",
+     "held": "her thorn rapier held low across her body in one hand, the other hand raised with two fingers lifted as if naming her terms",
+     "costume": "moss-green and silver enamel in leaf-and-vine filigree, a high silver collar like unfurling fern fronds, gauzy ivory panels, a belt of linked silver leaves, pale-green glamour gems at her wrists",
+     "colours": "moss green and silver, ivory gauze, with accents of hawthorn pink and soft violet glamour light.",
+     "colours_alt": {
+      "main": "pale violet",
+      "rest": "ivory gauze and hawthorn pink",
+      "metal": "moonlit silver",
+      "accent": "moss-green leaf filigree",
+      "why": "1안 이끼 초록 주색을 옅은 보라로, 은 대신 달빛 은, 상아 · 산사꽃 분홍은 둘째로 · 이끼 초록을 덧색으로"
+     },
+     "scene": "a high-fantasy fairy court inside a hollow hill: a moonlit hall of living silver birches and glowing mushrooms, a ring of pale stones on a mossy floor, gauze banners and floating violet lanterns.",
+     "light": "cool silver moonlight through the canopy, violet glamour light rising from the stone ring and glinting on the silver filigree and the edge of her rapier.",
+     "frame": "the whole gauze cape and the full length of the rapier inside the frame",
+     "head": "a silver circlet shaped as a fairy ring — a ring of small silver mushrooms and hawthorn blossoms set with pale-green gems around her brow",
+     "worn": "a great cape of layered gauze panels cut like dragonfly and moth wings falls from her shoulder clasps, veined with silver thread and shimmering with a faint rainbow sheen — a cloak, not wings growing from her body",
+     "weapon": "a thorn rapier — a slender blade of dark polished steel shaped like one long blackthorn thorn, a guard of curling silver briars hung with a silver apple-bell that chimes when it strikes",
+     "makeup": "a fine silver liner, a violet shimmer on her lids, a soft pink lip",
+     "hair_care": "small silver leaf pins tucked along one side",
+     "skin_mark": "thin glowing pale-green vine lines curling along her left forearm",
+     "aura": "soft violet glamour motes and drifting petals swirl in a slow ring around her feet",
+     "look": {
+      "sil": "ballgown",
+      "hair": "high_pony",
+      "bangs": "side"
+     },
+     "alt": {
+      "sil": "assassin",
+      "hair": "wolf_cut",
+      "bangs": "blunt"
+     }
+    },
+    "steampunk": {
+     "person": {
+      "eye_color": "bright violet-blue",
+      "lip": "natural pink",
+      "skin": "pale, cream-fair skin with a rosy flush",
+      "mark": "a few faint freckles across her nose",
+      "build": "slight, lifted shoulders",
+      "hair": {
+       "main": "pale mint-green",
+       "accent": "pewter-silver"
+      },
+      "face_shape": "oval",
+      "eyes": "phoenix",
+      "brows": "soft_arch",
+      "nose": "slim",
+      "lips": "wide_smile",
+      "body": "statuesque"
+     },
+     "role": "a stage illusionist of a steam-powered age",
+     "held": "her bell-staff held upright beside her in one hand, the other hand opened in a showman's flourish",
+     "costume": "lavender-grey silk and black lace with silver clockwork filigree, lace trims, mother-of-pearl buttons, a belt of silver watch-chains and glass vials of glowing dust, lace gloves",
+     "colours": "lavender grey and black lace, polished silver, with accents of moss green and pearl white.",
+     "colours_alt": {
+      "main": "black lace",
+      "rest": "pearl-white silk and moss green",
+      "metal": "aged silver",
+      "accent": "dusty lavender",
+      "why": "1안 라벤더 회색 주색을 검은 레이스로, 윤낸 은 대신 바랜 은, 진주 흰색 · 이끼 초록은 둘째로 · 라벤더를 덧색으로"
+     },
+     "scene": "the moonlit stage of a steam-age illusion theatre: silver clockwork moons and paper hawthorn trees, a ring of glowing glass mushrooms on the boards, lavender-grey velvet curtains and puffs of white stage steam.",
+     "light": "warm gaslit footlights from below and a cool silver limelight from above, steam catching the light, glints on silver clockwork and on the fine ribs of her wings.",
+     "top": "tips of her clockwork wings",
+     "frame": "both clockwork wings and the whole staff fully inside the frame",
+     "head": "a small lavender silk top hat tilted on her head, its brim ringed by a fairy ring of small silver clockwork mushrooms",
+     "worn": "a clockwork wing harness strapped to her back — two pairs of translucent wings of oiled silk stretched over fine silver ribs, cut like dragonfly and moth wings and fanned by a ticking spring motor — equipment, not part of her body",
+     "weapon": "a bell-staff — a tall silver walking staff topped with a branch of silver apple-bells on small geared stems that ring a sleeping chime when she taps the floor",
+     "makeup": "a fine black liner flick, a lavender shimmer on her lids, a natural pink lip",
+     "hair_care": "pinned up on one side with a silver comb shaped like a moth",
+     "skin_mark": "a small silver-ink moth tattoo on the inside of her left wrist",
+     "aura": "glowing moth-shaped motes of light flutter out of her staff's chime and fade into the stage steam",
+     "look": {
+      "sil": "brass_tutu",
+      "hair": "bob",
+      "bangs": "blunt"
+     },
+     "alt": {
+      "sil": "sailor",
+      "hair": "long_loose",
+      "bangs": "curtain"
+     }
+    },
+    "cyberpunk": {
+     "person": {
+      "eye_color": "neon-ringed pale green",
+      "lip": "glossy petal pink",
+      "skin": "pale, cool skin with faint freckles",
+      "build": "light, slender shoulders",
+      "hair": {
+       "main": "deep cherry-red",
+       "accent": "mint green"
+      },
+      "face_shape": "oval",
+      "eyes": "fox",
+      "brows": "feathered",
+      "nose": "upturned",
+      "lips": "wide_smile",
+      "body": "wasp_waist"
+     },
+     "role": "a glamour-hacker who bends the holograms of a neon megacity",
+     "held": "her branch baton raised in one hand, its branch of light fanned open beside her shoulder",
+     "costume": "iridescent clear vinyl over matte white technical fabric, thin glowing mint strips, a harness of chrome rings, platform tech boots",
+     "colours": "pearl white and clear iridescent vinyl, chrome, with mint green and soft coral neon accents.",
+     "colours_alt": {
+      "main": "mint green",
+      "rest": "soft coral light",
+      "metal": "polished chrome",
+      "accent": "pearl white",
+      "why": "1안 진주 흰 주색을 민트 초록으로, 크롬 대신 윤낸 크롬, 산호빛은 둘째로 · 진주 흰색을 덧색으로"
+     },
+     "scene": "a neon megacity rooftop garden at night: a ring of glowing mushroom-shaped lamps on artificial turf, holographic hawthorn trees in bloom flickering between ventilation stacks, towers and signs without readable text glowing beyond, drizzle in the air.",
+     "light": "mint and coral neon from below, cool white haze behind her, the branch of light casting soft moving glow across her face and the edges of her wings.",
+     "frame": "both holographic wings and the whole branch of light fully inside the frame",
+     "head": "a slim chrome headband with a ring of small glowing mushroom-shaped light nodes circling her head like a fairy ring",
+     "worn": "two pairs of holographic wings projected from a slim chrome emitter between her shoulder blades — long dragonfly and rounded moth shapes of translucent, softly glitching light — light from a device, not part of her body",
+     "weapon": "a branch baton — a slim chrome rod that unfolds a branch of hard light hung with glowing silver apple-bell nodes, each chime a dizzying sonic pulse",
+     "makeup": "iridescent mint liner, small silver dots at her temples, a glossy petal-pink lip",
+     "hair_care": "two glowing mint clips on one side",
+     "skin_mark": "thin glowing mint circuit lines in a vine pattern across her collarbones",
+     "aura": "glitching holographic petals and moth shapes flicker in a ring around her",
+     "look": {
+      "sil": "shirt_dress",
+      "hair": "side_braid",
+      "bangs": "wispy"
+     },
+     "alt": {
+      "sil": "puffer",
+      "hair": "hime",
+      "bangs": "back"
+     }
+    },
+    "mecha": {
+     "person": {
+      "eye_color": "pale silver-green",
+      "lip": "pale pink",
+      "skin": "smooth, fair skin",
+      "build": "slim, light shoulders",
+      "hair": {
+       "main": "pale blush-pink",
+       "accent": "silver-white"
+      },
+      "face_shape": "oval",
+      "eyes": "fox",
+      "brows": "straight_thin",
+      "nose": "snub",
+      "lips": "soft_full",
+      "body": "hourglass"
+     },
+     "role": "an illusion-warfare pilot-frame of the fairy pattern",
+     "held": "her resonance lance held upright at her side, the bells at its tip glowing",
+     "costume": "pearl-white and pale violet enamelled plates edged like folded leaves, translucent green visor panels, silver joints, small pale-green sensor lights",
+     "colours": "pearl white and pale violet armour, silver joints, grey undersuit, with small pale-green sensor lights.",
+     "colours_alt": {
+      "main": "pale violet armour",
+      "rest": "a grey undersuit",
+      "metal": "brushed silver",
+      "accent": "pearl-white sensor light",
+      "why": "1안 진주 흰 갑주를 옅은 보라 갑주로, 은 대신 솔질한 은, 옅은 초록 센서 빛 대신 진주 흰 빛"
+     },
+     "scene": "the forest-dome hangar of an orbital colony at night: a moss-floored maintenance bay ringed by a circle of glowing landing lights, a slim pale frame with folded translucent wings in the gantry behind her, ferns growing between the rails.",
+     "light": "cool white work lights from above, a pale-green glow from the landing ring below, catching each facet of the armour and the glassy wing vanes.",
+     "top": "tips of her wing vanes",
+     "frame": "both pairs of wing vanes and the whole lance fully inside the frame",
+     "head": "a slim armoured headpiece with a circlet of small glowing sensor nodes ringing her brow like a fairy ring, two fine pointed fins swept back from her temples",
+     "worn": "a wing unit mounted on her back armour with two pairs of long translucent armour vanes — narrow dragonfly-shaped upper vanes and rounded moth-shaped lower vanes of green-tinted glass in silver frames, half-raised — armour parts, not part of her body",
+     "weapon": "a resonance lance — a slim silver lance whose tip opens into a branch of glowing apple-bell emitters, ringing out a disabling pulse",
+     "makeup": "almost bare and dewy, a thin pale-green line decal at the outer corner of one eye",
+     "hair_care": "the ends gathered into a slim silver ring at the nape",
+     "skin_mark": "glowing pale-green neural-link seams along her collarbones",
+     "aura": "a shimmering ring of illusion-light hangs around her, doubling her outline in faint after-images",
+     "look": {
+      "sil": "idol_unit",
+      "hair": "half_up",
+      "bangs": "blunt"
+     },
+     "alt": {
+      "sil": "lamellar",
+      "hair": "lob",
+      "bangs": "side"
+     }
+    },
+    "solarpunk": {
+     "person": {
+      "eye_color": "clear leaf-green",
+      "lip": "petal pink",
+      "skin": "fair skin with sun-kissed freckles",
+      "build": "light, easy shoulders",
+      "hair": {
+       "main": "fresh spring-green",
+       "accent": "hawthorn-blossom pink"
+      },
+      "face_shape": "round",
+      "eyes": "fox",
+      "brows": "straight_thin",
+      "nose": "slim",
+      "lips": "small_bow",
+      "body": "long_legged"
+     },
+     "role": "a pollinator-garden engineer of a bright near-future solarpunk city",
+     "held": "her bell wand raised lightly in one hand at shoulder height, its solar-glass bells catching the sun",
+     "costume": "crisp white technical knit with blossom-pink translucent bio-resin trims, a short sheer overlayer with a fine photovoltaic grid, a slim belt of seed-pod pouches and small sensors, a thin silver earpiece",
+     "colours": "crisp white and blossom pink, leaf green, brushed silver, with accents of sunny yellow.",
+     "colours_alt": {
+      "main": "blossom pink",
+      "rest": "crisp white and sunny yellow",
+      "metal": "pale silver",
+      "accent": "leaf green",
+      "why": "1안 흰 주색을 꽃분홍으로, 솔질한 은 대신 옅은 은, 노랑은 둘째로 · 잎 초록을 덧색으로"
+     },
+     "scene": "a bright solarpunk garden district of the near future: white composite towers wrapped in flowering vines, a circle of mushroom-shaped solar canopies over a meadow plaza, pollinator gardens in full bloom, a clear canal and sky bridges.",
+     "light": "clear late-morning sun through translucent solar canopies, soft dappled shade and bright glints on her wing panels.",
+     "top": "tips of her wing pack",
+     "frame": "both pairs of wing panels fully inside the frame",
+     "head": "a slim white headset with a ring of small pink bio-resin mushroom caps circling it like a fairy ring",
+     "worn": "a light wing pack on her back — two pairs of translucent photovoltaic panels shaped like dragonfly and moth wings, veined with fine silver circuits and glinting with solar cells, half-raised — equipment, not part of her body",
+     "weapon": "a bell wand — a slim white composite wand tipped with a branch of solar-glass apple-bells that chime and glow soft green-white",
+     "makeup": "dewy skin, soft pink cheeks, a petal-pink lip and a touch of gold shimmer on her lids",
+     "hair_care": "a few small fresh blossoms tucked behind one ear",
+     "skin_mark": "a delicate silver vine-and-blossom line around her left wrist",
+     "aura": "drifting blossom petals and bright pollen-like motes of light spiral around her wand",
+     "look": {
+      "sil": "petal_skirt",
+      "hair": "updo",
+      "bangs": "curtain"
+     },
+     "alt": {
+      "sil": "pinafore",
+      "hair": "back_braid",
+      "bangs": "centre"
+     }
+    }
+   }
+  },
+  {
+   "key": "balam",
+   "ko": "발람(재규어 정령)",
+   "origin": "마야(메소아메리카)",
+   "region": "americas",
+   "people": "Mexican",
+   "mood": [
+    "fierce",
+    "agile",
+    "noble"
+   ],
+   "second": "jaguar",
+   "avoid_face": "a jaguar face, muzzle or whiskers",
+   "summary": "마야 말로 재규어를 뜻하는 이름의 밀림 정령. 고전기 마야의 밤 밀림과 세노테 · 계단 신전 사이를 소리 없이 누비며, 유카탄 마야 민간 전승에서는 마을과 옥수수밭의 네 귀퉁이를 밤새 지키는 수호자로 전한다.",
+   "sign": "흑요석 거울",
+   "src": [
+    "https://en.wikipedia.org/wiki/Jaguars_in_Mesoamerican_cultures",
+    "https://en.wikipedia.org/wiki/Maya_civilization"
+   ],
+   "intro": "balam, the jaguar spirit of the Maya jungle night",
+   "look": {
+    "age": "early_20s"
+   },
+   "hair_feature": "thick, glossy {main} hair with faint rosette-shaped dapples of {accent} through its lengths",
+   "personality": "fierce, proud and watchful — quiet in the dark, and fiercely loyal to whatever she has chosen to guard.",
+   "expression": "a steady, unblinking gaze with the faintest curl of a smile",
+   "worlds": {
+    "lore": {
+     "person": {
+      "eye_color": "bright jaguar amber-gold",
+      "lip": "natural warm rose",
+      "skin": "warm golden-brown skin",
+      "mark": "thick dark lashes",
+      "build": "lithe, ready shoulders and a long, supple back",
+      "hair": {
+       "main": "deep espresso-brown",
+       "accent": "tawny gold"
+      },
+      "face_shape": "round",
+      "eyes": "cat",
+      "brows": "lifted",
+      "nose": "button",
+      "lips": "thin_bow",
+      "body": "willowy"
+     },
+     "role": "as she appears in the old tales of the Classic Maya jungle",
+     "held": "her obsidian mirror held up at her side, its polished black face toward the viewer catching a gleam of moonlight, the other hand low, fingers slightly curled",
+     "costume": "a Classic Maya noblewoman's dress — a short sleeveless huipil of fine white cotton woven with red and black diamond-and-step borders, belted with a woven sash over a short wrapped cotton skirt, a broad jade bead collar, jade ear spools, leather sandals with ankle ties; cotton, jade, shell and leather.",
+     "colours": "white cotton, jade green, black and deep red woven borders, with accents of tawny ochre.",
+     "colours_alt": {
+      "main": "jade green",
+      "rest": "white cotton and black borders",
+      "accent": "deep red",
+      "why": "1안 흰 무명 주색을 비취 초록으로, 흰색 · 검은 테는 둘째로, 황갈 덧색 대신 짙은 빨강(금속 없음 그대로)"
+     },
+     "exposure": "the short huipil open at the sides with a deep square neckline and natural cleavage, bare shoulders and arms, a band of bare waist above the short wrapped skirt, split at one side over bare thighs.",
+     "scene": "a Classic Maya jungle city at night: a steep stepped temple pyramid above the canopy, a stone stela carved with abstract patterns, a sunken cenote of still turquoise water ringed by hanging roots, fireflies and mist among great ceiba trees.",
+     "light": "deep blue moonlight through the canopy and warm torchlight from the temple stairs, catching her gold eyes and the sheen of her spotted fur.",
+     "materials": "matte woven cotton, cool glassy jade, black mirror-gloss obsidian, a velvety sheen on spotted fur, and damp limestone and leaves",
+     "top": "tips of her jaguar ears",
+     "frame": "the full curve of her tail inside the frame",
+     "label": "CLASSIC MAYA",
+     "traits_label": "Jaguar traits",
+     "traits": "two rounded jaguar ears of golden fur with black rims and pale inner fur rising from her hair; one long jaguar tail growing from her lower back, golden fur with black rosettes, ringed black toward the tip, curving behind her to her calves; scattered black-and-gold jaguar rosettes across her shoulders, along her spine and down her waist and hips, blending softly into her skin. Her face stays entirely human.",
+     "sharp": "her eyes, her hands, the rosettes of her fur and the polished face of her mirror",
+     "constraint": "Classic Maya clothing, architecture and materials only — abstract step-fret and diamond patterns, never readable glyphs or letters; no ceremonial regalia.",
+     "avoid": "a jaguar face, muzzle or whiskers, claws or paws, a jaguar-pelt costume, a feathered headdress, extra or merged tails, a tail growing from anywhere but her lower back",
+     "anatomy": "the ears and tail are the only extra parts",
+     "look": {
+      "sil": "short_tunic",
+      "hair": "bob",
+      "bangs": "side"
+     },
+     "alt": {
+      "costume": "a Classic Maya court lady's dress — a long jade-green cotton huipil falling straight to the ankles from a broad collar band woven with white and black step-fret borders, a red sash loosely knotted at the hips, a broad jade bead collar, jade ear spools, shell bracelets, bare feet; cotton, jade and shell",
+      "exposure": "the huipil cut into a deep square neckline with natural cleavage, sleeveless with bare shoulders and arms, slit up one side to the upper thigh as she steps",
+      "sil": "column",
+      "hair": "side_swept",
+      "bangs": "blunt"
+     },
+     "hair_note": "the ends wrapped with small jade beads",
+     "makeup": "a fine dark line drawn out at the outer corners of her eyes, a warm rose lip",
+     "hair_care": "a few strands bound with red cotton thread",
+     "skin_mark": "a fine painted pattern of small red-ochre dots along her collarbones",
+     "aura": "fireflies and mist circle slowly around her in the jungle dark"
+    },
+    "fantasy": {
+     "person": {
+      "eye_color": "dark forest-green",
+      "lip": "rose-beige",
+      "skin": "warm golden-brown skin with a soft sheen",
+      "mark": "thick dark lashes",
+      "build": "lithe, poised shoulders",
+      "hair": {
+       "main": "obsidian-black",
+       "accent": "jade-green"
+      },
+      "face_shape": "long",
+      "eyes": "phoenix",
+      "brows": "lifted",
+      "nose": "button",
+      "lips": "thin_bow",
+      "body": "tall_curvy"
+     },
+     "role": "a jungle-temple warden of a high-fantasy realm",
+     "held": "her obsidian war blade held low at her side in one hand, its glassy edges turned toward the viewer",
+     "costume": "black enamel and burnished gold with step-fret filigree, rosette patterns etched into the shoulder pieces, jade-green cloth, bracers set with glowing jade stones",
+     "colours": "glossy black and jade green, burnished gold, with tawny amber and moonlight-white accents.",
+     "colours_alt": {
+      "main": "jade green",
+      "rest": "moonlight white and tawny amber",
+      "metal": "antique gold",
+      "accent": "obsidian black",
+      "why": "1안 윤나는 검정 주색을 비취 초록으로, 윤낸 금 대신 옛 금, 달빛 흰색 · 황갈 호박은 둘째로 · 흑요석 검정을 덧색으로"
+     },
+     "scene": "a high-fantasy jungle temple-city at night: colossal stepped pyramids wrapped in vines, a great sunken cenote glowing jade from below, stone jaguar statues guarding the stairs, spirit lights drifting through the canopy.",
+     "light": "silver moonlight from above and jade-green light rising from the cenote, catching the gold filigree and the glassy edges of her blade.",
+     "frame": "the short cape and the whole war blade fully inside the frame",
+     "head": "a gilded circlet set with a polished obsidian disc at her brow, framed by small carved jade plaques",
+     "worn": "a short cape of golden velvet patterned with black jaguar rosettes falls from her pauldrons, edged with gold, swinging like a big cat's coat as she moves",
+     "weapon": "an obsidian war blade — a broad, flat sword of dark ironwood lined along both edges with rows of polished black obsidian, jaguar rosettes carved into its flat, a jade stone set in the pommel",
+     "makeup": "a fine black liner drawn out to a sharp point, a gold shimmer on her lids, a soft rose-beige lip",
+     "hair_care": "jade beads threaded on two thin braids at one side",
+     "skin_mark": "thin glowing jade rosette-shaped marks along her left forearm",
+     "aura": "jade spirit lights and drifting leaves circle her in a slow, prowling spiral",
+     "look": {
+      "sil": "huntress",
+      "hair": "double_buns",
+      "bangs": "wispy"
+     },
+     "alt": {
+      "sil": "general_armour",
+      "hair": "hime",
+      "bangs": "curtain"
+     }
+    },
+    "steampunk": {
+     "person": {
+      "eye_color": "warm dark brown",
+      "lip": "natural rose",
+      "skin": "warm golden-brown skin, lightly sun-touched",
+      "build": "lean, ready shoulders",
+      "hair": {
+       "main": "deep peacock-teal",
+       "accent": "bronze"
+      },
+      "face_shape": "round",
+      "eyes": "upturned",
+      "brows": "straight_thick",
+      "nose": "button",
+      "lips": "thin_bow",
+      "body": "pear"
+     },
+     "role": "a jungle expedition tracker of a steam-powered age",
+     "held": "her spring atlatl gauntlet raised on one forearm with a javelin seated along it, the other hand low at her side",
+     "costume": "tan canvas and golden suede with brass buckles, a wide belt of brass compasses, pouches and jade charms, laced jungle boots",
+     "colours": "tan canvas and golden suede, brass and copper, with jade green and black rosette accents.",
+     "colours_alt": {
+      "main": "jade green",
+      "rest": "black rosette suede",
+      "metal": "copper",
+      "accent": "tan leather straps",
+      "why": "1안 황갈 캔버스 주색을 비취 초록으로, 놋쇠 대신 구리, 검은 반점 스웨이드는 둘째로 · 황갈 가죽끈을 덧색으로"
+     },
+     "scene": "a steam-age expedition camp at a jungle ruin: a narrow-gauge railway on an iron trestle over a cenote, a half-cleared stepped pyramid swathed in vines, brass steam winches, canvas tents and hanging lanterns in the humid air.",
+     "light": "humid golden afternoon light through the canopy, drifting steam and mist, warm glints on brass and on the polished jade point of her javelin.",
+     "frame": "the whole javelin, gauntlet and sash fully inside the frame",
+     "head": "a leather scout's cap with night goggles of polished obsidian glass in brass rims pushed up on the brim",
+     "worn": "a wide sash of golden suede printed with black jaguar rosettes, knotted at her hip with a carved jade disc, its tasselled ends swinging to her knees",
+     "weapon": "a jade javelin — a brass-hafted javelin with a long, leaf-shaped point of polished jade, launched from a spring-loaded atlatl gauntlet of riveted brass on her forearm",
+     "makeup": "a fine dark liner, a warm bronze wash on her lids, a natural rose lip",
+     "hair_care": "a small brass ring and a jade bead on one front lock",
+     "skin_mark": "a small brass-ink jaguar-rosette tattoo on her right shoulder",
+     "aura": "warm steam and drifting jungle mist curl around her like a prowling shadow",
+     "look": {
+      "sil": "gunslinger",
+      "hair": "low_pony",
+      "bangs": "centre"
+     },
+     "alt": {
+      "sil": "bloomers",
+      "hair": "back_braid",
+      "bangs": "back"
+     }
+    },
+    "cyberpunk": {
+     "person": {
+      "eye_color": "gold-ringed dark brown",
+      "lip": "glossy rose-beige",
+      "skin": "warm golden-brown skin with a cool neon cast",
+      "build": "lean, coiled shoulders",
+      "hair": {
+       "main": "dark mocha-brown",
+       "accent": "neon gold"
+      },
+      "face_shape": "round",
+      "eyes": "cat",
+      "brows": "high_arch",
+      "nose": "petite_straight",
+      "lips": "thin_bow",
+      "body": "busty_slender"
+     },
+     "role": "a night-shift tracker of a neon megacity",
+     "held": "her obsidian dagger held reversed and low in one hand, its jade edge glowing",
+     "costume": "matte black technical fabric with a glossy rosette-patterned panel, thin glowing jade strips, a slim harness, split-sole tech boots",
+     "colours": "matte black and charcoal, glossy jade green, with gold and teal neon accents.",
+     "colours_alt": {
+      "main": "glossy jade green",
+      "rest": "teal neon light",
+      "metal": "pale gold",
+      "accent": "matte black",
+      "why": "1안 무광 검정 주색을 윤나는 비취 초록으로, 금 대신 옅은 금, 청록 네온은 둘째로 · 무광 검정을 덧색으로"
+     },
+     "scene": "the overgrown lower district of a neon megacity at night: a canal-flooded street under elevated walkways, jungle vines and ferns spilling from broken planters, a stepped tower of black glass rising behind, signs without readable text glowing teal and gold in the rain.",
+     "light": "teal and gold neon from the side and below, rain shining on the wet street, a jade glow from her dagger edge tracing her hand and jaw.",
+     "frame": "the trailing scarf and the whole dagger fully inside the frame",
+     "head": "a sleek visor of smoked obsidian glass pushed up on her hair, a jade light line along its rim",
+     "worn": "a long scarf printed with glowing gold jaguar rosettes wound at her throat and trailing behind her, and a slim belt of black rosette-print straps at her hips",
+     "weapon": "an obsidian dagger — a long blade of black volcanic glass set in a matte grip, its edge glowing jade and humming with a cutting field",
+     "makeup": "a sharp gold liner flick, small jade dots at her temples, a sheer rose-beige gloss",
+     "hair_care": "a slim gold cuff on one front lock",
+     "skin_mark": "glowing gold rosette-shaped circuit marks across her shoulders",
+     "aura": "teal light streaks and drifting rain trail her like a prowling shadow",
+     "look": {
+      "sil": "cropped_harness",
+      "hair": "wolf_cut",
+      "bangs": "back"
+     },
+     "alt": {
+      "sil": "biker",
+      "hair": "chignon",
+      "bangs": "side"
+     }
+    },
+    "mecha": {
+     "person": {
+      "eye_color": "pale jade-green",
+      "lip": "pale rose-beige",
+      "skin": "smooth golden-brown skin",
+      "build": "lean, braced shoulders",
+      "hair": {
+       "main": "deep burgundy",
+       "accent": "gold"
+      },
+      "face_shape": "round",
+      "eyes": "cat",
+      "brows": "lifted",
+      "nose": "pointed",
+      "lips": "heart",
+      "body": "wasp_waist"
+     },
+     "role": "a jungle-pursuit pilot-frame",
+     "held": "her obsidian glaive held upright at her side, its glassy edge glowing jade",
+     "costume": "matte black and bone-white enamelled plates etched with rosette patterns, jade-green sensor panels, gunmetal joints, clawed toe-caps",
+     "colours": "matte black and bone-white armour, gold trim, gunmetal joints, jade-green panels, with small amber sensor lights.",
+     "colours_alt": {
+      "main": "bone-white armour",
+      "rest": "jade-green panels and a gunmetal undersuit",
+      "metal": "pale gold",
+      "accent": "black rosette markings",
+      "why": "1안 무광 검정 갑주를 뼈 흰 갑주로, 금 대신 옅은 금, 비취 판 · 건메탈은 둘째로, 호박색 센서 빛 대신 검은 반점 무늬를 덧색으로"
+     },
+     "scene": "a jungle forward base at night: a launch platform hidden under the canopy beside a ruined stepped pyramid, camouflage netting and vines over the gantry, a sleek black frame crouched low behind her like a waiting cat.",
+     "light": "dim moonlight through the canopy, jade-green guide lights from below and a cold white work lamp from the side, catching each facet of the armour.",
+     "frame": "the whole glaive fully inside the frame",
+     "head": "a slim armoured headpiece with a visor of polished obsidian glass and a band of small jade sensor lights",
+     "worn": "shoulder and hip armour patterned with black jaguar rosettes on gold, layered like a big cat's coat, and folded claw-shaped blades along her forearm armour — armour parts, not part of her body",
+     "weapon": "an obsidian glaive — a long black alloy pole with a broad blade of polished obsidian glass, its edge glowing jade",
+     "makeup": "almost bare and matte, three small black dot decals at the outer corner of one eye like rosette spots",
+     "hair_care": "pulled back through a black armoured clamp at the crown",
+     "skin_mark": "glowing jade neural-link seams along her spine",
+     "aura": "a heat-shimmer of jade light ripples around her like the air before a pounce",
+     "look": {
+      "sil": "tank_frame",
+      "hair": "high_pony",
+      "bangs": "blunt"
+     },
+     "alt": {
+      "sil": "knight_frame",
+      "hair": "updo",
+      "bangs": "wispy"
+     }
+    },
+    "solarpunk": {
+     "person": {
+      "eye_color": "warm dark brown",
+      "lip": "rosy beige",
+      "skin": "warm golden-brown skin with a sunlit glow",
+      "mark": "light freckles across her cheekbones",
+      "build": "lean, easy shoulders",
+      "hair": {
+       "main": "dark chocolate-brown",
+       "accent": "sun-gold"
+      },
+      "face_shape": "soft_square",
+      "eyes": "cat",
+      "brows": "lifted",
+      "nose": "button",
+      "lips": "cat_mouth",
+      "body": "statuesque"
+     },
+     "role": "a rainforest canopy ranger of a bright near-future jungle city",
+     "held": "her jade javelin held upright beside her in one hand, its point catching the sun",
+     "costume": "crisp white technical knit and tawny mycelium leather printed with soft rosette patterns, a slim belt of jade-green bio-resin panels, fingerless gloves with a small green status light, a thin gold earpiece",
+     "colours": "crisp white and tawny ochre, jade green, warm gold, with accents of black rosettes and deep teal.",
+     "colours_alt": {
+      "main": "jade green",
+      "rest": "tawny ochre and deep teal",
+      "metal": "pale gold",
+      "accent": "crisp white",
+      "why": "1안 흰 주색을 비취 초록으로, 따뜻한 금 대신 옅은 금, 황갈 · 짙은 청록은 둘째로 · 흰색을 덧색으로"
+     },
+     "scene": "a bright solarpunk rainforest city of the near future: white composite towers rising through the jungle canopy, a stepped terrace garden shaped like an ancient pyramid, a clear cenote pool crossed by solar-glass walkways, sky bridges strung between great ceiba trees.",
+     "light": "warm late-afternoon sun breaking through the canopy in shafts, dappled green shade and bright glints on solar glass and her jade point.",
+     "frame": "the whole javelin and the trailing sash fully inside the frame",
+     "head": "a slim white headset with folding lenses of smoked obsidian glass and a small jade sensor at the temple",
+     "worn": "a light mantle of tawny mycelium leather printed with black jaguar rosettes slung over one shoulder and pinned with a jade-green bio-resin clasp, a long rosette-patterned sash knotted at her hip and trailing to her calves",
+     "weapon": "a jade javelin — a slim white composite javelin with a long leaf-shaped point of jade-green bio-resin, a small solar cell in the grip glowing soft green",
+     "makeup": "dewy sun-kissed skin, a soft warm flush on her cheeks and a rosy-beige lip",
+     "hair_care": "a few fine braids threaded with small jade beads",
+     "skin_mark": "a delicate gold rosette-and-leaf line around her left upper arm",
+     "aura": "dappled light and drifting leaves swirl around her like the shadow of a prowling cat",
+     "look": {
+      "sil": "corset_cargo",
+      "hair": "pixie",
+      "bangs": "back"
+     },
+     "alt": {
+      "sil": "overcoat",
+      "hair": "twin_tails",
+      "bangs": "centre"
+     }
+    }
+   }
+  },
+  {
+   "key": "anansi",
+   "ko": "아난시",
+   "origin": "서아프리카 아칸(가나)",
+   "region": "africa",
+   "people": "West African",
+   "mood": [
+    "trick",
+    "playful",
+    "agile"
+   ],
+   "second": "spider",
+   "avoid_face": "extra eyes, fangs or mandibles on her face, spider legs growing from her own body",
+   "summary": "서아프리카 아칸(가나)의 옛이야기에서 꾀와 말솜씨로 힘센 짐승들을 골탕 먹이는 거미 이야기꾼이다(전승에서는 사내 거미 콰쿠 아난세, 여기서는 여성으로 다시 그린다). 하늘신 니아메에게 비단뱀 · 표범 · 말벌 떼 · 숲의 요정을 꾀로 잡아 바친 값으로 세상의 모든 이야기를 얻어 왔다 하여, 아칸 사람들은 옛이야기를 아난세세엠(거미 이야기)이라 부른다.",
+   "sign": "이야기 상자",
+   "src": [
+    "https://en.wikipedia.org/wiki/Anansi",
+    "https://en.wikipedia.org/wiki/Ashanti_Empire"
+   ],
+   "intro": "anansi, the clever spider storyteller of Akan folklore",
+   "look": {
+    "age": "nineteen"
+   },
+   "hair_feature": "{main} hair with a soft, springy coiled texture and a few fine strands of {accent} wound through it like spun thread",
+   "personality": "quick-witted, teasing and endlessly curious — she is already spinning a story about you.",
+   "expression": "a sly, sidelong half-smile with bright, amused eyes",
+   "worlds": {
+    "lore": {
+     "person": {
+      "eye_color": "warm dark brown",
+      "lip": "soft rose-beige",
+      "skin": "deep brown skin with a warm, glowing undertone",
+      "mark": "long dark lashes",
+      "build": "light, nimble shoulders and long, graceful arms",
+      "hair": {
+       "main": "deep aubergine-black",
+       "accent": "gold"
+      },
+      "face_shape": "round",
+      "eyes": "double_lid",
+      "brows": "feathered",
+      "nose": "pointed",
+      "lips": "small_bow",
+      "body": "busty_slender"
+     },
+     "role": "as she appears in the old Akan tales told in the forest market towns of the Asante kingdom",
+     "held": "a small carved wooden story box resting on one open palm, its lid lifted a crack, soft light spilling out",
+     "costume": "Akan market-town dress of the Asante kingdom era — a long wrap of hand-woven strip cloth in a kente-like pattern of plain blocks and stripes, tied high just above the bust and falling straight to the ankles, under a short open sleeveless jacket of saffron strip cloth cut away at the back for her spider legs, glass and brass bead strands at her neck and wrists, leather sandals; hand-woven cotton, glass beads and brass.",
+     "colours": "saffron yellow, forest green and black strip cloth, burnished brass, with small accents of deep red.",
+     "colours_alt": {
+      "main": "forest green",
+      "rest": "black strip cloth",
+      "metal": "antique gold",
+      "accent": "saffron yellow",
+      "why": "1안 사프란 노랑 주색을 숲 초록으로, 윤낸 놋쇠 대신 옛 금, 검은 줄 천은 둘째로 · 깊은 빨강 덧색 대신 사프란 노랑"
+     },
+     "exposure": "the wrap tied above the bust with natural cleavage, bare arms below the open sleeveless jacket, the wrap parted by a high slit along one side — it shows the side line of one leg as she stands, no leg pushed out for it.",
+     "scene": "a forest market town of the old Asante kingdom: a red-earth square under a great silk-cotton tree, thatched houses with ochre clay walls in plain spiral reliefs, strips of bright cloth drying on lines, baskets of yams, the rainforest rising behind.",
+     "light": "warm late-afternoon sun slanting through the great tree's canopy, dust motes glowing, silver glints along her silk and the black sheen of her spider legs.",
+     "materials": "a soft woven texture on hand-loomed cotton, glassy sparks on beads, warm glints on brass, a fine silver shimmer on spider silk, and red earth and broad green leaves",
+     "top": "tips of her spider legs",
+     "frame": "all four spider legs fully inside the frame",
+     "label": "AKAN FOLKLORE",
+     "traits_label": "Anansi traits",
+     "traits": "four long, slender spider legs growing from her upper back, two arching above her shoulders and two curving down beside her waist, glossy black with gold-brown bands at the joints, smooth and elegant, never hairy; a fine thread of silver spider silk unspooling from her fingertips. Her face, arms and legs stay entirely human.",
+     "sharp": "her eyes, her hands, the fine silk threads and the carving of her story box",
+     "constraint": "Akan clothing, architecture and materials of the old Asante kingdom only — plain block-and-stripe weaving patterns, no royal regalia, no readable letters or symbols.",
+     "avoid": "extra eyes, fangs or mandibles, a spider body or abdomen, more than four spider legs, hairy spider legs, spider legs growing from anywhere but her upper back, webs covering her body",
+     "anatomy": "the four spider legs on her back are the only extra parts",
+     "look": {
+      "sil": "high_waist",
+      "hair": "side_braid",
+      "bangs": "wispy"
+     },
+     "alt": {
+      "costume": "a forest storyteller's dress of the Asante kingdom era — a short sleeveless wrap tunic of hand-woven strip cloth in a kente-like pattern of green, black and saffron blocks, belted at the waist with a braided leather cord hung with a small carved wooden box, strands of glass beads at her neck, brass bangles, leather sandals laced up her calves; hand-woven cotton, leather, glass beads and brass",
+      "exposure": "the tunic wrapped into a deep neckline with natural cleavage, bare shoulders and arms, cut short over bare upper thighs and slit at one side to the hip",
+      "sil": "short_tunic",
+      "hair": "long_loose",
+      "bangs": "centre"
+     },
+     "hair_note": "small brass beads at the ends of a few coils",
+     "makeup": "a fine dark liner at the outer corners, a soft gold sheen on her lids, a soft rose-beige lip",
+     "hair_care": "a narrow band of strip cloth tied around her hairline",
+     "skin_mark": "a fine, silvery web-like shimmer across her shoulders and collarbones",
+     "aura": "fine silver threads drift and glint in the air around her, slowly weaving themselves into the shape of a web"
+    },
+    "fantasy": {
+     "person": {
+      "eye_color": "bright silver-grey",
+      "lip": "pale rose-beige",
+      "skin": "deep brown skin with a soft golden sheen",
+      "mark": "long dark lashes",
+      "build": "nimble, gently sloping shoulders",
+      "hair": {
+       "main": "glossy jet-black",
+       "accent": "moonlit silver"
+      },
+      "face_shape": "oval",
+      "eyes": "phoenix",
+      "brows": "feathered",
+      "nose": "pointed",
+      "lips": "small_bow",
+      "body": "petite_curvy"
+     },
+     "role": "a web-weaving trickster of a high-fantasy realm",
+     "held": "her silk bola whirling slowly from one raised hand, the other hand resting on the small story box at her hip",
+     "costume": "black lacquered leather and woven green-and-gold panels in a kente-like block pattern, gold filigree spun into web shapes on the shoulder pieces, a small carved story box hanging at her hip, thin silver thread rings on her fingers",
+     "colours": "black and emerald green, burnished gold, deep wine-red cloth, with accents of moon-white silk light.",
+     "colours_alt": {
+      "main": "emerald green",
+      "rest": "black lacquer and moon-white silk light",
+      "metal": "antique gold",
+      "accent": "deep wine-red",
+      "why": "1안 검정 주색을 에메랄드 초록으로, 윤낸 금 대신 옛 금, 달빛 흰 실빛은 둘째로 · 와인빛 빨강을 덧색으로"
+     },
+     "scene": "a high-fantasy forest kingdom: colossal ancient trees strung with glowing silver webs like bridges, a story-hall of carved wood and gold built among the roots, lanterns of woven silk hanging from the branches.",
+     "light": "warm golden light through the canopy, with cool silver light glowing along the webs and the cords of her bola.",
+     "top": "tips of her leg-blades",
+     "frame": "all four leg-blades and the whole bola fully inside the frame",
+     "head": "a gold circlet shaped like a spun web across her brow, a single dark jewel at its centre held by four tiny gold spider-leg prongs",
+     "worn": "a harness of four slim, jointed blades of black enamel and gold rising from her back like spider legs, two arching above her shoulders and two curving down beside her waist — enchanted armour, not part of her body",
+     "weapon": "a spider-silk bola — three small gold weights shaped like story boxes on long cords of glowing silver silk that fly out and wrap a foe like a net",
+     "look": {
+      "sil": "bard",
+      "hair": "back_braid",
+      "bangs": "side"
+     },
+     "alt": {
+      "sil": "duelist",
+      "hair": "pixie",
+      "bangs": "back"
+     },
+     "makeup": "a fine gold liner flick, a hint of silver shimmer on her lids, a soft rose-beige lip",
+     "hair_care": "thin gold cuffs on a few coils, linked by fine silver threads",
+     "skin_mark": "thin glowing silver web-lines tracing across her left shoulder",
+     "aura": "glowing silver threads spin out from her fingertips and weave a slowly turning web in the air behind her"
+    },
+    "steampunk": {
+     "person": {
+      "eye_color": "deep chestnut-brown",
+      "lip": "natural rose-beige",
+      "skin": "deep brown skin with a warm, lightly sun-touched glow",
+      "mark": "a few tiny freckles across her cheekbones",
+      "build": "light, nimble shoulders and quick hands",
+      "hair": {
+       "main": "dusty rose-pink",
+       "accent": "antique brass"
+      },
+      "face_shape": "round",
+      "eyes": "wide_set",
+      "brows": "lifted",
+      "nose": "pointed",
+      "lips": "small_bow",
+      "body": "wasp_waist"
+     },
+     "role": "a loom-engineer and storyteller of a steam-age trading city",
+     "held": "her spindle launcher held low in one hand, a line of fine steel wire trailing from its muzzle to her other fingertips",
+     "costume": "mustard and deep green waxed canvas, black leather with brass rivets, a woven sash in a kente-like block pattern, a tool belt of brass bobbins and spools of fine wire, fingerless gloves",
+     "colours": "mustard yellow and deep green, black leather, brass and copper, with accents of dusty rose pink.",
+     "colours_alt": {
+      "main": "deep green",
+      "rest": "black leather",
+      "metal": "copper",
+      "accent": "mustard yellow",
+      "why": "1안 겨자 노랑 주색을 짙은 초록으로, 놋쇠 대신 구리, 검은 가죽은 둘째로 · 장밋빛 덧색 대신 겨자 노랑"
+     },
+     "scene": "the loom-mill quarter of a steam-age trading city: tall brick halls of clattering steam-driven looms weaving long strips of patterned cloth, brass pipes and pulleys overhead, bolts of bright cloth hanging over iron galleries, a busy market on the cobbles outside.",
+     "light": "warm afternoon light through high mill windows, cut by drifting steam, glints on brass and a bright silver line along her wire.",
+     "top": "tips of her mechanical legs",
+     "frame": "all four mechanical legs and the whole wire fully inside the frame",
+     "head": "brass magnifying goggles pushed up on her hair, with four small extra lenses on swing-arms set in a ring like a spider's eyes",
+     "worn": "a brass-and-leather backpack rig with four slim jointed brass legs folding out behind her shoulders like a spider's, two raised and two lowered, small pistons hissing at each joint — equipment strapped to her, not part of her body",
+     "weapon": "a spindle launcher — a brass pistol-grip device built around a spinning bobbin that fires a weighted line of fine steel wire, snapping open into a net",
+     "look": {
+      "sil": "overalls",
+      "hair": "updo",
+      "bangs": "blunt"
+     },
+     "alt": {
+      "sil": "aviator",
+      "hair": "hime",
+      "bangs": "curtain"
+     },
+     "makeup": "a soft warm flush on her cheeks, a fine dark liner, a natural rose-beige lip",
+     "hair_care": "a brass bobbin-shaped clasp holding the hair back at one side",
+     "skin_mark": "a fine brass-ink spider-and-spool tattoo on her right forearm",
+     "aura": "drifting steam and fine silver wires glinting in the air around her spindle"
+    },
+    "cyberpunk": {
+     "person": {
+      "eye_color": "cyan-ringed dark brown",
+      "lip": "glossy soft beige",
+      "skin": "cool-toned deep brown skin",
+      "mark": "long dark lashes",
+      "build": "slim, nimble shoulders",
+      "hair": {
+       "main": "bright tangerine-orange",
+       "accent": "electric cyan"
+      },
+      "face_shape": "round",
+      "eyes": "double_lid",
+      "brows": "straight_thin",
+      "nose": "snub",
+      "lips": "small_bow",
+      "body": "pear"
+     },
+     "role": "a rumour-broker and netrunner of a neon megacity",
+     "held": "her filament gauntlet raised at her side, a glowing cyan thread arcing from it to her other hand",
+     "costume": "matte black technical fabric with orange-and-cyan block panels in a kente-like pattern, thin glowing cyan seams, a slim harness hung with small data-boxes, fingerless gloves",
+     "colours": "matte black and graphite, tangerine orange, cold white light, with electric cyan accents.",
+     "colours_alt": {
+      "main": "tangerine orange",
+      "rest": "matte graphite panels",
+      "accent": "cold white light",
+      "why": "1안 무광 검정 주색을 귤빛 주황으로, 흑연은 둘째로, 청록 덧색 대신 차가운 흰 빛(금속 없음 그대로)"
+     },
+     "scene": "a neon megacity data market at night: stacked stalls under tangled cables strung between the towers like webs, holographic patterns without readable text, rain on the walkways and a crowd under glowing umbrellas.",
+     "light": "orange and cyan neon from the stalls, wet walkways mirroring it, the glowing thread of her gauntlet throwing a thin cyan line across her face.",
+     "top": "tips of her drone legs",
+     "frame": "all four drone legs and the whole glowing thread fully inside the frame",
+     "head": "a slim black visor-band across her brow with a small cluster of eight tiny cyan lens-lights at one temple, like a spider's eyes",
+     "worn": "four slim carbon-fibre drone legs mounted on a spine harness, folding up over her shoulders and down beside her waist like a spider's, thin cyan light at each joint — equipment, not part of her body",
+     "weapon": "a filament gauntlet — a sleek black wrist gauntlet that spins out a monofilament line of glowing cyan light, able to snap into a net or lash like a whip",
+     "look": {
+      "sil": "asym_leg",
+      "hair": "bob",
+      "bangs": "blunt"
+     },
+     "alt": {
+      "sil": "jersey",
+      "hair": "chignon",
+      "bangs": "wispy"
+     },
+     "makeup": "graphic cyan liner, tiny light dots under her eyes, a glossy soft beige lip",
+     "hair_care": "a few coils clipped with small glowing cyan cuffs",
+     "skin_mark": "thin glowing cyan circuit-lines in a web pattern across her collarbones",
+     "aura": "glowing cyan threads of data spin around her in a loose web, flickering with abstract, unreadable patterns"
+    },
+    "mecha": {
+     "person": {
+      "eye_color": "green-flecked deep brown",
+      "lip": "light rose-beige",
+      "skin": "smooth deep brown skin",
+      "build": "light, poised shoulders",
+      "hair": {
+       "main": "bright saffron-blonde",
+       "accent": "emerald green"
+      },
+      "face_shape": "round",
+      "eyes": "double_lid",
+      "brows": "feathered",
+      "nose": "upturned",
+      "lips": "cat_mouth",
+      "body": "soft_plush"
+     },
+     "role": "a wall-climbing recon pilot-frame",
+     "held": "her tether launcher held at her hip in one hand, a silver cable coiled at its muzzle",
+     "costume": "matte black and emerald enamelled plates edged in gold, joint covers of segmented gold, small white sensor lights, a slim box-shaped data pod at her hip",
+     "colours": "matte black and emerald armour, gold joints, a deep red undersuit, with small white sensor lights.",
+     "colours_alt": {
+      "main": "emerald-green armour",
+      "rest": "matte black plates and a black undersuit",
+      "metal": "pale gold",
+      "accent": "red sensor light",
+      "why": "1안 무광 검정 갑주를 에메랄드 갑주로, 금 대신 옅은 금, 검정은 둘째로 · 흰 센서 빛 대신 빨간 센서 빛"
+     },
+     "scene": "a vertical hangar inside a sheer cliff-face base: frames hanging from gantries on cables, climbing rails running up the walls, green guide lights, a sleek black multi-legged frame clinging to the wall behind her.",
+     "light": "cool hangar light from above catching each facet of the armour, green guide lights rimming her from below.",
+     "top": "tips of her armoured legs",
+     "frame": "all four armoured legs fully inside the frame",
+     "head": "a slim armoured headpiece with a cluster of small round green sensor lenses at each temple, like a spider's eyes",
+     "worn": "a climbing pack on her back armour with four long segmented armoured legs, two raised above her shoulders and two lowered beside her hips, their gripping tips glowing green — armour parts, not part of her body",
+     "weapon": "a tether launcher — a compact armoured launcher on a pistol grip that fires a gold grapple on a silver cable, the cable able to spread into a capture net",
+     "look": {
+      "sil": "collar_mantle",
+      "hair": "lob",
+      "bangs": "curtain"
+     },
+     "alt": {
+      "sil": "slim_armour",
+      "hair": "wolf_cut",
+      "bangs": "back"
+     },
+     "makeup": "almost bare and matte, a thin gold stripe decal beside one eye",
+     "hair_care": "the coils gathered at the nape in a slim emerald clasp",
+     "skin_mark": "glowing green neural-link seams down the back of her neck",
+     "aura": "thin silver cables shoot out and anchor around her like a web of light lines"
+    },
+    "solarpunk": {
+     "person": {
+      "eye_color": "warm brown",
+      "lip": "soft rose-beige",
+      "skin": "deep brown skin with a sunlit glow",
+      "mark": "light freckles across her cheeks",
+      "build": "light, relaxed shoulders",
+      "hair": {
+       "main": "honey-blonde",
+       "accent": "leaf green"
+      },
+      "face_shape": "long",
+      "eyes": "double_lid",
+      "brows": "feathered",
+      "nose": "pointed",
+      "lips": "soft_medium",
+      "body": "tall_curvy"
+     },
+     "role": "a story-archivist and bio-silk engineer of a bright near-future rainforest city",
+     "held": "her spinner reel held up in one hand, a glinting thread of bio-silk running from it to her fingertips",
+     "costume": "sunflower-yellow technical knit with a kente-like block pattern, white composite panels, smooth dark-green mycelium leather, a slim belt with a small bio-resin story box, a thin gold earpiece",
+     "colours": "sunflower yellow and white, deep green, warm gold, with small accents of black.",
+     "colours_alt": {
+      "main": "deep green",
+      "rest": "crisp white",
+      "metal": "pale gold",
+      "accent": "sunflower yellow",
+      "why": "1안 해바라기 노랑 주색을 짙은 초록으로, 따뜻한 금 대신 옅은 금, 흰색은 둘째로 · 검정 덧색 대신 해바라기 노랑"
+     },
+     "scene": "a bright solarpunk rainforest city of the near future: towers of white composite and timber wrapped in greenery, silk-like shade sails stretched between them like webs, solar-glass canopies, a market garden of yams and cocoa trees, a clear river below.",
+     "light": "warm tropical sun filtered through the shade sails and leaves, bright glints on the solar panels of her legs and the thread of her reel.",
+     "top": "tips of her solar legs",
+     "frame": "all four solar legs fully inside the frame",
+     "head": "a slim white headset with a small arc of round honey-tinted bio-resin lenses at one temple, like a spider's eyes",
+     "worn": "four slim white composite legs on a light back frame, two arching over her shoulders and two lowered at her waist like a spider's, lined with thin photovoltaic strips — equipment, not part of her body",
+     "weapon": "a spinner reel — a white composite reel launcher that shoots weighted bio-silk lines, which spin open into a catching net",
+     "look": {
+      "sil": "pinafore",
+      "hair": "side_swept",
+      "bangs": "centre"
+     },
+     "alt": {
+      "sil": "tailored",
+      "hair": "hime",
+      "bangs": "side"
+     },
+     "makeup": "dewy sun-kissed skin, a soft gold sheen on her lids, a soft rose-beige lip",
+     "hair_care": "a few coils wrapped in thin green bio-fibre thread",
+     "skin_mark": "a delicate gold web-and-leaf line around her left wrist",
+     "aura": "fine glinting threads of bio-silk drift in the warm air around her, catching the sun like dew on a web"
+    }
+   }
+  },
+  {
+   "key": "baekho",
+   "ko": "백호",
+   "origin": "한국(고구려 사신도) · 중국",
+   "region": "east",
+   "people": "Korean",
+   "mood": [
+    "fierce",
+    "noble",
+    "warrior"
+   ],
+   "second": "tiger",
+   "avoid_face": "a tiger face, muzzle, whiskers or fangs",
+   "summary": "동서남북을 지키는 사방신 가운데 서쪽을 맡은 흰 범으로, 오행의 쇠(金)와 가을을 다스리고 싸움과 무예를 주관한다고 한다. 고구려 강서대묘의 사신도에 청룡 · 주작 · 현무와 함께 무덤 서쪽 벽을 지키는 모습으로 그려졌다.",
+   "sign": "환두대도 고리",
+   "src": [
+    "https://ko.wikipedia.org/wiki/백호",
+    "https://en.wikipedia.org/wiki/White_Tiger_(China)"
+   ],
+   "intro": "baekho, the White Tiger guardian of the west from the Four Symbols of the Goguryeo tomb murals",
+   "look": {
+    "age": "mid_20s"
+   },
+   "hair_feature": "{main} hair with fine, tiger-stripe streaks of {accent} running through its lengths",
+   "personality": "proud, steadfast and fiercely protective — she has already decided you are under her guard.",
+   "expression": "a steady, level gaze with a faint, confident set to her mouth",
+   "worlds": {
+    "lore": {
+     "person": {
+      "eye_color": "clear pale blue",
+      "lip": "soft rose",
+      "skin": "clear, fair skin with a cool undertone",
+      "mark": "a small beauty mark beneath her left eye",
+      "build": "straight, proud shoulders and a long neck",
+      "hair": {
+       "main": "russet-orange",
+       "accent": "ink-black"
+      },
+      "face_shape": "round",
+      "eyes": "cat",
+      "brows": "high_arch",
+      "nose": "snub",
+      "lips": "soft_full",
+      "body": "wasp_waist"
+     },
+     "role": "as she guards the mountain fortresses of Goguryeo's western frontier",
+     "held": "her ring-pommel sword held point-down at her side, the gilded ring at its pommel catching the light, her other hand on her belt",
+     "costume": "Goguryeo armoured dress after the mounted warriors of the tomb murals — a lamellar cuirass of small black-lacquered iron scales laced with red cord over a white hip-length wrap jacket, lamellar shoulder guards, a knee-length pleated skirt striped in white and deep red, lamellar greaves over soft leather boots; iron, leather, hemp and silk.",
+     "colours": "white and ash-grey, black-lacquered iron, deep red silk, with small accents of antique gold.",
+     "colours_alt": {
+      "main": "deep red silk",
+      "rest": "white and ash-grey",
+      "metal": "polished steel",
+      "accent": "black lacquer",
+      "why": "1안 흰 주색을 짙은 빨강 비단으로, 검게 옻칠한 쇠 대신 윤낸 강철, 흰 · 잿빛은 둘째로 · 옛 금 덧색 대신 검은 옻"
+     },
+     "exposure": "the jacket collar crossed low into a deep neckline with natural cleavage above the cuirass, the sleeves cut away to bare her arms below the shoulder guards, a bare band of midriff between the cuirass and the belted skirt, the pleated skirt slit high at one side above the greaves.",
+     "scene": "a Goguryeo mountain fortress at its western gate: a curved stone wall of fitted grey blocks following the ridge, a timber gate-tower with a dark tiled roof, red banners snapping in the autumn wind, maple-red mountains rolling away to the west.",
+     "light": "clear, cool autumn light low from the west, glinting on the iron scales and the gilded ring of her sword.",
+     "materials": "hard dark glints on lacquered iron scales, a soft sheen on silk, a crisp weave on hemp, soft highlights along white fur, and rough granite",
+     "top": "tips of her tiger ears",
+     "frame": "the full curve of her tail inside the frame",
+     "label": "GOGURYEO KOREA",
+     "traits_label": "Baekho traits",
+     "traits": "two rounded white tiger ears with black stripes and pale inner fur rising from her hair; one long white tiger's tail with black rings growing from her lower back, curving behind her down to her calves; faint grey-black tiger stripes along her outer forearms, blending into her skin. Her face stays entirely human.",
+     "sharp": "her eyes, her hands, the iron scales and the ring of her sword",
+     "constraint": "Goguryeo-era Korean clothing, armour, architecture and materials only — no later Joseon hanbok, no readable letters or symbols.",
+     "avoid": "a tiger face, muzzle, whiskers or fangs, tiger paws or claws, fur covering her body, horns or dragon scales, fox ears, extra or merged tails, a tail growing from anywhere but her lower back",
+     "anatomy": "the ears and tail are the only extra parts",
+     "look": {
+      "sil": "period_armour",
+      "hair": "high_pony",
+      "bangs": "wispy"
+     },
+     "alt": {
+      "costume": "a Goguryeo noblewoman's dress from the tomb murals — a hip-length deep red silk jacket wrapped right over left with wide sleeves and black bands at the collar, cuffs and hem, tied at the waist with a wide sash fastened by small steel plaques, over a long pleated skirt striped in white, deep red and ash-grey panels, soft leather shoes; silk, hemp, steel and leather",
+      "exposure": "the jacket wrapped loosely into a deep neckline with natural cleavage and slipped back off both shoulders, the sash cinched over a bare band of midriff, the pleated skirt parted at one side to the thigh as she walks",
+      "sil": "sash_robe",
+      "hair": "updo",
+      "bangs": "blunt"
+     },
+     "hair_note": "bound at the crown with a deep red cord",
+     "makeup": "a fine dark line at the outer eye corners, a light rose tint on her lips",
+     "hair_care": "a small gilt-bronze hairpin shaped like a tiger's claw",
+     "skin_mark": "two faint pale-grey tiger stripes on each cheekbone",
+     "aura": "a cold west wind swirls fallen maple leaves and glinting iron dust around her"
+    },
+    "fantasy": {
+     "person": {
+      "eye_color": "steel-blue",
+      "lip": "soft rose",
+      "skin": "fair skin with a cool, pearly glow",
+      "build": "straight, proud shoulders",
+      "hair": {
+       "main": "dark chestnut-brown",
+       "accent": "snow-white"
+      },
+      "face_shape": "petite",
+      "eyes": "monolid",
+      "brows": "high_arch",
+      "nose": "snub",
+      "lips": "soft_full",
+      "body": "voluptuous"
+     },
+     "role": "a white-tiger knight-warden of the western gate in a high-fantasy realm",
+     "held": "her ring-pommel greatsword held point-down before her, both hands resting on the great gilded ring of its pommel",
+     "costume": "white-enamelled steel and dark iron with black tiger-stripe inlay, tiger-head reliefs on the shoulder pieces, white fur at the collar, a deep red sash, glowing pale-blue rune-stones at her wrists",
+     "colours": "white enamel and dark iron, black stripes, deep red silk, with accents of pale-blue rune light.",
+     "colours_alt": {
+      "main": "deep red",
+      "rest": "black stripes",
+      "metal": "polished steel",
+      "accent": "snow-white fur",
+      "why": "1안 흰 법랑 주색을 짙은 빨강으로, 어두운 쇠 대신 윤낸 강철, 검은 줄은 둘째로 · 옅은 파랑 룬 빛 대신 눈빛 흰 털"
+     },
+     "scene": "the western gate of a high-fantasy mountain kingdom in autumn: a colossal white stone gate carved with tiger reliefs, red-leafed forests on the slopes, banners of white and red snapping in a strong west wind.",
+     "light": "low, clear autumn sun from the west, cold blue rune light glinting along the blade and the enamel.",
+     "frame": "the fur mantle and the whole greatsword fully inside the frame",
+     "head": "a white steel circlet with two small rounded tiger-ear crests striped in black enamel",
+     "worn": "a heavy mantle of white fur with black stripes clasped at her pauldrons, a long striped tassel-cord trailing behind her like a tiger's tail — a cloak, not part of her body",
+     "weapon": "a ring-pommel greatsword — a long, straight single-edged blade of pale steel with a great gilded ring at the pommel holding a small white tiger's head, cold blue light running along the edge",
+     "look": {
+      "sil": "full_plate",
+      "hair": "bob",
+      "bangs": "centre"
+     },
+     "alt": {
+      "sil": "gladiator",
+      "hair": "lob",
+      "bangs": "curtain"
+     },
+     "makeup": "a fine black liner flick, a hint of silver on her lids, a soft rose lip",
+     "hair_care": "a thin silver ring around one front lock",
+     "skin_mark": "thin glowing pale-blue tiger-stripe lines along her left forearm",
+     "aura": "a cold west wind of glittering silver-blue light swirls fallen red leaves around her blade"
+    },
+    "steampunk": {
+     "person": {
+      "eye_color": "pale grey-blue",
+      "lip": "natural rose",
+      "skin": "fair skin flushed warm by the furnace",
+      "mark": "a faint smudge of soot on one cheekbone",
+      "build": "straight, sturdy shoulders",
+      "hair": {
+       "main": "snow-white",
+       "accent": "soot-black"
+      },
+      "face_shape": "round",
+      "eyes": "almond",
+      "brows": "faint",
+      "nose": "snub",
+      "lips": "soft_full",
+      "body": "long_legged"
+     },
+     "role": "a foundry swordsmith of a steam-powered fortress city in the west",
+     "held": "her clawed gauntlet raised at her side, the steel claws half extended and venting a thin curl of steam",
+     "costume": "white canvas and black leather with brass buckles, tiger-stripe tooling on the leather, a deep red sash, a heavy leather apron panel at one hip, a ring-pommel short sword at her belt",
+     "colours": "white canvas and black leather, brass and iron, deep red, with ash-grey accents.",
+     "colours_alt": {
+      "main": "black leather",
+      "rest": "white canvas",
+      "metal": "iron",
+      "accent": "deep red",
+      "why": "1안 흰 캔버스 주색을 검은 가죽으로, 놋쇠 대신 쇠, 흰 캔버스는 둘째로 · 잿빛 덧색 대신 짙은 빨강"
+     },
+     "scene": "a steam-age foundry fortress in the western hills: a great ironworks inside stone walls, furnace chimneys pouring smoke, white-hot metal flowing into moulds, brass cranes and a tiger-crested iron gate.",
+     "light": "orange furnace glow from one side and cool autumn daylight from high windows, sparks drifting, warm glints on brass and steel.",
+     "frame": "the whole gauntlet and both arms fully inside the frame",
+     "head": "a brass-rimmed welding visor pushed up on a leather band fitted with two small rounded tiger-ear shells of white enamel",
+     "worn": "a heavy leather mantle quilted in white and black tiger stripes over one shoulder, its edge capped in brass",
+     "weapon": "a steam claw gauntlet — a heavy brass gauntlet on her right forearm with four curved steel tiger claws that spring out on pistons, a small gilded ring set at the wrist",
+     "look": {
+      "sil": "leg_brace",
+      "hair": "back_braid",
+      "bangs": "back"
+     },
+     "alt": {
+      "sil": "ironclad",
+      "hair": "side_swept",
+      "bangs": "side"
+     },
+     "makeup": "a warm flush on her cheeks, a fine dark liner, a natural rose lip",
+     "hair_care": "a leather tie with a small brass ring at the nape",
+     "skin_mark": "a small black-ink tiger-stripe tattoo around her right wrist",
+     "aura": "furnace sparks and drifting steam swirl around her claws in a hot west wind"
+    },
+    "cyberpunk": {
+     "person": {
+      "eye_color": "icy grey",
+      "lip": "glossy soft rose",
+      "skin": "cool, pale ivory skin",
+      "build": "level, braced shoulders",
+      "hair": {
+       "main": "cool graphite-grey",
+       "accent": "white"
+      },
+      "face_shape": "round",
+      "eyes": "cat",
+      "brows": "straight_thick",
+      "nose": "pointed",
+      "lips": "soft_full",
+      "body": "tall_curvy"
+     },
+     "role": "a bounty hunter of a neon megacity's western district",
+     "held": "her ring-pommel monoblade drawn and held low at her side, the gilded ring at its pommel glowing",
+     "costume": "glossy white technical fabric with black tiger-stripe panels, a deep red strap harness, small glowing white strips, armoured knee pads and tall tech boots",
+     "colours": "glossy white and black, deep red straps, with cold ice-blue light accents.",
+     "colours_alt": {
+      "main": "deep red",
+      "rest": "black panels",
+      "accent": "cold white light",
+      "why": "1안 윤나는 흰 주색을 짙은 빨강으로, 검정은 둘째로, 얼음 파랑 덧색 대신 차가운 흰 빛(금속 없음 그대로)"
+     },
+     "scene": "a neon megacity's western district at night: a wide wet boulevard between towers, a gate of white neon shaped like a tiger's arch, maglev lines overhead, signs without readable text glowing in the rain.",
+     "light": "cold white and ice-blue neon from the sides, a red glow from below, rain catching the light along her blade.",
+     "frame": "the whole monoblade fully inside the frame",
+     "head": "a slim white headset with two small rounded tiger-ear fins striped in black, a thin ice-blue light line along each",
+     "worn": "white armoured sleeves striped with black panels like a tiger's forelegs, small glowing claw-tips at the knuckles",
+     "weapon": "a ring-pommel monoblade — a long, straight single-edged blade of white ceramic with an edge of ice-blue hard light, a large gilded ring at the pommel holding a small glowing tiger head",
+     "look": {
+      "sil": "tactical",
+      "hair": "double_buns",
+      "bangs": "side"
+     },
+     "alt": {
+      "sil": "bodysuit",
+      "hair": "side_braid",
+      "bangs": "curtain"
+     },
+     "makeup": "a sharp black liner flick, a cold silver shimmer at the inner corners, a glossy soft rose lip",
+     "hair_care": "a white clip shaped like a tiger's claw at one temple",
+     "skin_mark": "thin glowing ice-blue tiger-stripe circuit lines across her shoulders",
+     "aura": "cold white light streaks and rain droplets whip around her blade in a sharp gust"
+    },
+    "mecha": {
+     "person": {
+      "eye_color": "pale steel-blue",
+      "lip": "pale rose",
+      "skin": "smooth fair skin",
+      "build": "squared, braced shoulders",
+      "hair": {
+       "main": "burnt orange",
+       "accent": "black"
+      },
+      "face_shape": "round",
+      "eyes": "cat",
+      "brows": "high_arch",
+      "nose": "upturned",
+      "lips": "small_bow",
+      "body": "busty_slender"
+     },
+     "role": "a white-tiger assault pilot-frame",
+     "held": "her ring-pommel beam sword held point-down at her side, her other clawed gauntlet flexed",
+     "costume": "white enamelled plates with black stripe inlays, gunmetal joints, burnt-orange trim lines, small red sensor lights",
+     "colours": "white armour, black stripe inlays, gunmetal joints, burnt-orange trim, with small red sensor lights.",
+     "colours_alt": {
+      "main": "black armour",
+      "rest": "white stripe inlays",
+      "metal": "chrome",
+      "accent": "burnt-orange sensor light",
+      "why": "1안 흰 갑주를 검은 갑주로 뒤집고, 건메탈 대신 크롬, 흰 줄을 둘째로 · 빨간 센서 빛 대신 번트 오렌지"
+     },
+     "scene": "a western frontier fortress base at sunset: a wide armoured launch apron beneath a mountain wall, autumn-red ridges beyond, a giant white tiger-striped frame crouched in its gantry behind her.",
+     "light": "low red-gold sunset from the west raking each armour facet, red sensor lights glowing.",
+     "frame": "the whole beam sword and both gauntlets fully inside the frame",
+     "head": "a slim armoured headpiece with two rounded tiger-ear sensor housings and black stripe decals",
+     "worn": "armoured gauntlets and greaves shaped like a tiger's forelegs, with retractable white claw-blades at the knuckles and black stripe panels along them — armour parts, not part of her body",
+     "weapon": "a ring-pommel beam sword — a long, straight single-edged blade of white alloy with a red energy edge, a heavy gilded ring at the pommel housing a glowing reactor",
+     "look": {
+      "sil": "shield_binder",
+      "hair": "hime",
+      "bangs": "back"
+     },
+     "alt": {
+      "sil": "heavy_frame",
+      "hair": "twin_tails",
+      "bangs": "blunt"
+     },
+     "makeup": "almost bare and matte, two thin black stripe decals at one cheekbone",
+     "hair_care": "the ends tucked into a slim white ceramic sleeve at the nape",
+     "skin_mark": "glowing red neural-link seams from her ears down to her nape",
+     "aura": "a red-gold energy wind roars off her blade in a sharp shockwave"
+    },
+    "solarpunk": {
+     "person": {
+      "eye_color": "soft grey-blue",
+      "lip": "light rose",
+      "skin": "fair skin with a light sun-warmth",
+      "mark": "a few light freckles across her nose",
+      "build": "straight, relaxed shoulders",
+      "hair": {
+       "main": "jet-black",
+       "accent": "white"
+      },
+      "face_shape": "soft_square",
+      "eyes": "cat",
+      "brows": "high_arch",
+      "nose": "snub",
+      "lips": "wide_smile",
+      "body": "pear"
+     },
+     "role": "a ranger-captain of the western forest preserve of a bright near-future city",
+     "held": "her solar-glass ring sword held lightly at her side, the ring at its pommel glinting",
+     "costume": "white technical knit with a fine black stripe weave, smooth grey mycelium leather, a slim deep red belt, a forearm guard with a soft green status light, a thin silver earpiece",
+     "colours": "white and soft grey, black stripes, deep red, with accents of leaf green.",
+     "colours_alt": {
+      "main": "soft grey",
+      "rest": "white and black stripes",
+      "accent": "deep red",
+      "why": "1안 흰 주색을 부드러운 회색으로, 흰 · 검은 줄은 둘째로, 잎 초록 덧색 대신 짙은 빨강(금속 없음 그대로)"
+     },
+     "scene": "a bright solarpunk mountain city in autumn: white composite and timber towers terraced along a ridge to the west, maple-red vertical forests, wind turbines turning, a glass bridge over a clear river.",
+     "light": "clear autumn afternoon sun from the west, red leaves glowing, bright glints on the solar glass of her blade.",
+     "frame": "the whole sword and the trailing sash fully inside the frame",
+     "head": "a slim white headset with two small rounded tiger-ear sensor shells striped in black bio-resin",
+     "worn": "a long striped sash of white and black technical knit tied at her hip, its end trailing behind her like a tiger's tail",
+     "weapon": "a ring-pommel sword of white grown composite with a straight blade of clear solar glass, a ring at the pommel holding a small green-lit turbine",
+     "look": {
+      "sil": "cape_dress",
+      "hair": "chignon",
+      "bangs": "centre"
+     },
+     "alt": {
+      "sil": "utility_kilt",
+      "hair": "wolf_cut",
+      "bangs": "wispy"
+     },
+     "makeup": "dewy skin, a soft rose flush on her cheeks and lips",
+     "hair_care": "a slim white band with a small green light at the nape",
+     "skin_mark": "a delicate black stripe-and-leaf line around her left forearm",
+     "aura": "a bright west wind sweeps red leaves and glinting light in a ring around her blade"
+    }
+   }
   }
  ]
 }

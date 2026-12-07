@@ -139,7 +139,7 @@ const server = http.createServer((req, res) => {
     assert.equal(await nav.locator('.recent-pic').count(), 2, '최근 7일 — 신수 · 세계 묶음 둘(옛 것 · 날짜 없는 것 빼고)');
     assert.equal(await nav.locator('.recent-pic').first().getAttribute('data-file'), fA, '오늘 묶음 먼저, 묶음 안은 세계 그림부터');
     assert.match(await nav.locator('.recent-h span').textContent(), /3장/);
-    assert.match(await nav.locator('#count').textContent(), /세계 그림 3\/60 · 일상컷 2/, '머리 진행 수');
+    assert.match(await nav.locator('#count').textContent(), new RegExp('세계 그림 3/' + D.creatures.length * D.world_order.length + ' · 일상컷 2'), '머리 진행 수(신수 × 세계)');
     // 목록 스크롤 — 신수를 열고 뒤로 단추로 돌아오면 그 자리
     const y0 = await nav.evaluate(() => { window.scrollTo(0, 500); return window.scrollY; });
     assert(y0 > 100, '스크롤할 만큼 길다');

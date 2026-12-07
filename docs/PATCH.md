@@ -8,6 +8,16 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-08 · claude · 새 신수 열(진 · 야크시니 · 나가 · 아세나 · 훌드라 · 루살카 · 요정 · 발람 · 아난시 · 백호) 설계 — 그림 없이
+- data/bestiary-design.json — 신수 스물. 여섯 세계 설계(전승 몸 특징 · 다섯 세계 세 표지 · 색 · 2안 색 · 화장 · 피부 표시 · 기운), 나이는 스물의 몫에 맞춰(ages 다시 돌려도 0). 얼굴 · 몸 · 실루엣 · 머리 · 앞머리는 look-spread 가 빈 칸만 채웠다 — 기존 열 신수 지시문 120장은 한 글자도 안 바뀌었다
+- data/bestiary-design.json — 전승 실루엣이 세 번 넘쳐(two_piece · draped · long_wrap 넷씩) 옷 글을 바꿨다: 아난시 1안 가슴 위 묶은 켄테 천 + 등 트인 조끼(high_waist), 요정 1안 레너 위 무거운 망토(cape_gown), 발람 2안 발목까지 긴 하이필(column)
+- tools/look-spread.py — PINS · LONG · LORE_V1 · LORE_V2 에 새 신수. 전승 얼굴도 다른 신수와 세 칸 넘게 같지 않게 · 홑꺼풀은 동쪽만, 어두운 피부엔 soft_full · heart 입술 없음(검사기와 같은 말), 치파오는 중국 · 기모노 갑옷은 일본 신수만(NATION_SIL)
+- data/bestiary-casual.json · data/casual-own.json — 새 신수 전승의 땅 여덟 곳 · 인물 사건 열 · 90번 여섯 세계, 고향 옷(heritage) 진 gulf · turkey, 야크시니 south_asia, 아세나 turkey, 루살카 eastern_europe, 발람 mexico, 아난시 west_africa, 백호 korea
+- data/bestiary-casual.json · lib/prompt-casual-bestiary.js — 전승 세계 장소를 지역(regions) 대신 신수(creatures)로 적는다. 지역으로 거르면 마야 발람에 북쪽 호숫가, 아칸 아난시에 나일강, 튀르크 아세나에 대나무 숲이 붙었다. 기존 신수가 받는 장소는 그대로
+- tests/casual-tables.cjs — 전승 장소 creatures 는 설계표 열쇠 / tests/screen.cjs — 머리 진행 수를 신수 × 세계로 셈(60 고정이었다)
+- tools/bestiary-design.py · lib/words.js · index.html — 지역에 중동(mideast) 더하고 south 는 「남아시아 · 동남아」(진 · 야크시니 · 나가), words.js?v=5
+- README.md — 신수 스물
+
 ## 2026-12-08 · gpt · 웬디고 판타지 2번과 일상컷 12장 등록
 - 그림 저장소 img/ · records/wendigo/fantasy* — 선택한 2번(ours1)과 같은 인물을 참고한 일상컷 1~11·90을 WebP 품질 90으로 추가했다. 생성본은 재생성·삭제 없이 보존하고 정사각형 2·7·9·90번은 등록용 사본만 비례 축소했다. 자유 설계·코스프레·참고 이미지 해시와 계획 대비 구도 차이를 기록했다.
 - .github/workflows/register-images.yml — 이미지 커밋 7a4dc36dd42b2e844d3439a63261ee819d9f3947의 도감·일상컷 색인 자동 등록을 요청한다. data/img.json은 직접 수정하지 않는다. 연결된 GitHub 기능으로 main을 강제 갱신 없이 전진시켰다.
