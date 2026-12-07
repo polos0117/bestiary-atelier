@@ -8,6 +8,12 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-07 · gpt · 코스튬 재단과 실제 의상 후보 연결
+- data/game-cosplay.json · data/anime-cosplay.json · data/casual-tree.json · data/casual-tree-v2.json — 활성 재단 21개·실제 의상 후보 65개와 특징 동기화. 일반 의상은 그대로, 이전 수영복 세 재단은 기존 기록에 유지.
+- lib/cosplay-outfits.js · lib/casual-tree-v2.js · tools/casual-plan.cjs — 실제 의상 먼저 선택해 자세·상황 검사, 씨앗과 사용 이력에 따른 후보 선택, 스냅샷 저장과 옛 기록 호환. 세계별 표현에 맞는 후보만 선택.
+- lib/prompt-casual-bestiary.js · tools/casual-index.cjs — 선택한 의상 모양을 프롬프트에 사용하고 원작 색·무늬·상징 소품을 유지. 기록에 의상 후보 표시.
+- tests/casual-plan.cjs · tests/casual-tables.cjs — 여섯 세계 계획과 일상컷 표 검사 통과.
+
 ## 2026-12-07 · gpt · 메두사 솔라펑크 보류 일상컷 5번 등록
 - 그림 저장소 img/ · records/medusa/ — 사용자 「5번 그냥 올려줘」에 따라 큰 뱀 머리장식이 남은 기존 코난 코스프레 5번을 그대로 등록했다. 원본 픽셀과 해시를 확인했고 수정·재생성하지 않았다. 기록에 이전 보류 사유와 사용자 승인을 함께 보존했다.
 - .github/workflows/register-images.yml — 기존 push 트리거로 도감과 일상컷 색인을 자동 갱신한다. 기존 11장과 다른 작업은 보존한다.
