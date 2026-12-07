@@ -8,6 +8,10 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-08 · gpt · 웬디고 사이버펑크 2번과 일상컷 12장 등록
+- 그림 저장소 img/ · records/wendigo/cyberpunk* — 선택한 2번(ours1)과 같은 인물을 참고한 일상컷 1~11·90을 WebP 품질 90으로 추가했다. 원본 재생성·삭제 없이 보존하고 자유 설계·코스프레·참고 이미지 해시와 계획 대비 동작·구도 차이를 기록했다. 정사각형 4·6·7·8번은 등록용 사본만 비례 축소했다.
+- .github/workflows/register-images.yml — 그림 커밋 4d0e74413cf097abe76d02e24f39631738d967f0의 도감·일상컷 색인 자동 등록을 요청한다. data/img.json은 직접 수정하지 않는다. 터미널 Git 인증이 없어 연결된 GitHub 기능으로 main을 강제 갱신 없이 전진시켰다.
+
 ## 2026-12-08 · gpt · 웬디고 스팀펑크 세계컷 3번과 일상컷 12장 등록
 - 그림 저장소 img/ · records/wendigo/steampunk* — 선택한 우리 2안 3번과 일상컷 1~11·90을 WebP 품질 90으로 추가했다. 기준 이미지 해시·자유 설계·코스프레 및 계획 대비 구도·소품·배경 차이를 기록했고 원본은 재생성하지 않고 보존했다. 정사각형 네 장은 등록용 사본만 비례 축소했다.
 - .github/workflows/register-images.yml — 이미지 커밋 2a6eedafacbabff3ddf6f4a395744b0a3a4a393c의 도감·일상컷 설명 자동 등록을 요청한다. data/img.json은 직접 수정하지 않는다. Git CLI 인증이 없어 연결된 GitHub 기능으로 main을 강제 갱신 없이 전진시켰다.
