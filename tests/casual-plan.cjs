@@ -44,12 +44,13 @@ assert.deepEqual(M.missingFor(card0, WORLDS), [], '구미호 표에 빈 곳이 �
   assert(!prompt.includes('a faithful cosplay of Frieren'));
 }
 
-let cutsSeen = 0;
+let cutsSeen = 0, colorCut = null;
 for (const [i, world] of WORLDS.entries()) {
   const card = { ...M.cardOf('gumiho'), world };
   const slots = Array.from({ length: 11 }, (_, k) => k + 1);
   const res = M.plan(card, slots, [], { seed: 101 + i, size: 11, cosplayUsed: [] });
   const cuts = res.cuts, at = 'gumiho ' + world;
+  if (!colorCut) { const c = cuts.find(c => c.color && !c.sfree && !M.isCosplay(c)); if (c) colorCut = { card, world, cut: c }; }   /* 여러 색 묶음 검사에 쓴다 */
   assert.equal(cuts.length, 11, at + ': 열한 장');
   assert.deepEqual(M.check(cuts, card, [], [], { size: 11 }), [], at + ': 묶음 규칙');
   /* 필수 갈래 — 신수 장소 · 노출 셋 · 코스프레 · 상황 · 자유 둘 */
@@ -249,6 +250,64 @@ assert.equal(lo('2=bold').status, 2, '올리기를 못 막음');
   assert(/frozen night sky/.test(cold), '맑고 찬 날 — 밤 글');
   const hat = M.PROPS.clothes.solarpunk.touches.find(x => x.key === 'sun_hat');
   assert(!P.touchOk(hat, { frame: 'full_body', time: 'night_out' }) && P.touchOk(hat, { frame: 'full_body', time: 'midday' }), '밤엔 해 가리개 모자 없음');
+}
+/* 여러 색 조합(2026-12-07, 명세 2판) — 새 묶음 넷(투톤 · 톤온톤 · 포인트 · 컬러 블록)은 multi · line · shade 표, 무늬도 multi(line · shade 없음).
+   계획기는 한 묶음 안 여러 색 · 단색 반반, 새 묶음 컷엔 shade 를 적고 조립은 {color} = shade en(계획에 없으면 hash 로 하나) */
+{
+  const colors = T.CASUAL.colors, by = k => colors.find(c => c.key === k), NEW = ['twotone', 'tonal', 'pop', 'block'];
+  assert.equal(colors.length, 16, '옷 색 묶음 열여섯(옛 열둘 + 새 넷)');
+  assert.deepEqual(colors.filter(c => c.multi).map(c => c.key), ['pattern', ...NEW], '여러 색 묶음 — 무늬 + 새 넷');
+  assert(!by('pattern').line && !by('pattern').shades, '무늬는 기존 colorLine · 묶음 en 그대로');
+  assert(colors.every(c => !('weight' in c)), 'weight 칸 없음(2판 — 갈래 먼저 반반)');
+  assert.deepEqual(NEW.map(k => by(k).shades.length), [8, 6, 7, 5], 'shade 수 — 8 · 6 · 7 · 5');
+  const HUES = ['pink', 'red', 'orange', 'yellow', 'green', 'teal', 'blue', 'purple', 'brown', 'black', 'white', 'grey'];
+  for (const k of NEW) for (const x of by(k).shades) assert(x.ko && x.en && x.hues.length && x.hues[0] === x.hue && x.hues.every(h => HUES.includes(h)), k + '.' + x.key + ' shade 칸');
+  for (const w of ['fantasy', 'steampunk', 'solarpunk', 'lore_old']) for (const k of NEW) assert(M.worldOk(w, by(k).en + ' ' + by(k).line), k + ' 묶음 글에 ' + w + ' 금지 낱말');
+  /* 계획기 — 한 묶음 안 multi · 단색 반반(색 붙는 컷 여덟이면 넷 · 넷), 다른 쪽 안에선 앞서 쓴 묶음 뒤로 */
+  const dummy = n => Array.from({ length: n }, (_, i) => ({ n: i + 1, outfit: 'a flowing dress' }));
+  for (let seed = 1; seed <= 20; seed++) {
+    let x = seed; const rc = () => (x = (x * 1103515245 + 12345) % 2147483648) / 2147483648;
+    const cuts = M.colorize(dummy(8), [], [], rc, 'cyberpunk'), m = cuts.filter(c => M.isMulti(c.color)).length;
+    assert.equal(m, 4, 'seed ' + seed + ': 여덟 중 multi 넷');
+    assert.equal(new Set(cuts.map(c => c.color)).size, 8, 'seed ' + seed + ': 한 묶음 안 같은 묶음 없음');
+  }
+  const usedM = ['pattern', 'twotone', 'tonal'].map(color => ({ color }));
+  for (let seed = 1; seed <= 10; seed++) { let x = seed; const rc = () => (x = (x * 69069 + 1) % 4294967296) / 4294967296;
+    const got = M.colorize(dummy(4), [], usedM, rc, 'cyberpunk').filter(c => M.isMulti(c.color)).map(c => c.color);
+    assert.deepEqual(got.sort(), ['block', 'pop'], '앞서 쓴 multi 묶음은 뒤로 — ' + got); }
+  /* (b) shade — 머리 갈래(hues)에 든 것 피함 · 그 세계 금지 낱말 shade 거름 · 한 묶음 안 같은 shade 없음 · shade 는 그 묶음 것 */
+  const cyb = { ...M.cardOf('gumiho'), world: 'cyberpunk' }, hair = P.hairHues(D, 'gumiho', 'cyberpunk');   /* silver-lilac → grey · purple */
+  assert.deepEqual(hair, ['grey', 'purple'], '머리 갈래 읽기');
+  const tn = M.shadeize(Array.from({ length: 4 }, (_, i) => ({ n: i + 1, color: 'tonal' })), cyb, 'cyberpunk', [], [], () => 0.3).map(c => c.shade);
+  assert.equal(new Set(tn).size, 4, '한 묶음 안 같은 shade 없음');
+  assert(!tn.includes('tonal_grey') && !tn.includes('tonal_purple'), '머리 갈래(grey · purple) shade 피함 — ' + tn);
+  const all6 = M.shadeize(Array.from({ length: 6 }, (_, i) => ({ n: i + 1, color: 'tonal' })), cyb, 'cyberpunk', [], [], () => 0.3).map(c => c.shade);
+  assert.equal(new Set(all6).size, 6, '머리 갈래를 다 피하면 남는 게 없을 때 안 피함');
+  const steam = { ...M.cardOf('gumiho'), world: 'steampunk' };
+  const bl = M.shadeize(Array.from({ length: 5 }, (_, i) => ({ n: i + 1, color: 'block' })), steam, 'steampunk', [], [], () => 0.5).map(c => c.shade);
+  assert(!bl.includes('block_mustard'), '스팀펑크 금지 낱말 rust 든 shade 거름 — ' + bl);
+  assert.deepEqual(M.shadeize([{ n: 1, color: 'pastel', shade: 'navy_white' }], cyb, 'cyberpunk')[0].shade, undefined, 'shade 표 없는 묶음엔 shade 없음');
+  assert(M.check([{ ...colorCut.cut, color: 'pastel', shade: 'navy_white' }], colorCut.card, []).some(e => /shade navy_white/.test(e)), '검사 — shade 는 그 묶음 것');
+  /* (a) 새 묶음은 line 글 + shade en, 말이 두 번 나오지 않음 · 옛 묶음은 colorLine + 묶음 en 그대로 */
+  assert(colorCut, '옷 색이 붙은 보통 컷이 있어야 한다');
+  const { card, world, cut } = colorCut, outfitOf = x => (M.record(card, world, { ...cut, ...x }).prompt.match(/^Outfit: .*$/m) || [''])[0];
+  for (const k of NEW) {
+    const [pre, post] = by(k).line.split('{color}'), core = pre.replace(/^ — (?:in )?/, '').replace(/[,;\s]+$/, '').trim();
+    for (const x of by(k).shades) {
+      const o = outfitOf({ color: k, shade: x.key });
+      assert(o.includes(pre + x.en) && o.includes(post), k + '.' + x.key + ' — line + shade en: ' + o);
+      assert(!o.includes(by(k).en) && !o.includes('the outfit colour reads clearly at first glance'), k + '.' + x.key + ' — 묶음 en · colorLine 없음');
+      if (core) { assert(!x.en.includes(core), k + '.' + x.key + ' — shade 안에 line 앞말'); assert.equal(o.split(core).length, 2, k + '.' + x.key + ' — line 앞말 한 번: ' + o); }
+    }
+    const h1 = outfitOf({ color: k, shade: undefined }), h2 = outfitOf({ color: k, shade: undefined });
+    assert(h1 === h2 && by(k).shades.some(x => h1.includes(pre + x.en)), k + ' — 계획에 shade 가 없으면 hash 로 늘 같은 shade');
+  }
+  for (const k of ['pastel', 'pattern']) assert(outfitOf({ color: k }).includes(' — in ' + by(k).en), k + ' — 기존 colorLine');
+  /* (c) 색이 박힌 옷(colorFixed)엔 안 붙는다 — 계획기도 조립기도 */
+  const fixed = { ...cut, outfit: 'a black slip dress', item: '', color: 'twotone', shade: 'navy_white' };
+  assert.equal(M.colorize([{ ...fixed }])[0].color, undefined, 'colorFixed 옷엔 계획기가 색을 안 단다');
+  const fo = (M.record(card, world, fixed).prompt.match(/^Outfit: .*$/m) || [''])[0];
+  assert(fo.startsWith('Outfit: a black slip dress') && !fo.includes('navy blue and crisp white') && !fo.includes('each on its own piece'), 'colorFixed 옷엔 색 줄 없음: ' + fo);
 }
 function trimS(s) { return String(s).replace(/\s+/g, ' ').trim(); }
 

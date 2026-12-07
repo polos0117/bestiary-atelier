@@ -8,6 +8,17 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-07 · claude · 일상컷 여러 색 조합 — 투톤 · 톤온톤 · 포인트 · 컬러 블록 묶음
+- 왜 — 사용자 「일상컷에 단색 의상이 많은데 이걸 여러 색상을 조합하는 것도 검토해줘」 → 「응 진행해줘」. 공통 명세(2026-12-07 여러 색 조합) 1 · 4절 + 5절(2판 — 2 · 3절보다 앞섬)
+- lib/casual-text.js — colors 끝에 새 묶음 넷(twotone 8 · tonal 6 · pop 7 · block 5 shade — 칸 key · ko · en · hue · hues, 묶음마다 `multi: true` · `line`), 무늬(pattern)에 `multi: true`(line · shade 없음 — colorLine · 묶음 en 그대로). weight 칸은 2판에서 안 써서 두지 않음. 기존 묶음 글은 한 글자도 안 바꿈. 이 파일은 손으로 고치는 원본(만드는 도구 없음)
+- lib/prompt-casual-bestiary.js — Outfit 줄 색 글: 묶음 `line` 이 있으면 그 글, 없으면 colorLine. {color} 는 옛 묶음 · 무늬 = 묶음 en(그대로), shade 표가 있는 새 묶음 = shade en(묶음 en 을 넣으면 「in two clearly contrasting colours, two clearly contrasting colours such as …」 로 말이 겹쳐서 — 명세 5-2). 계획에 `shade` 가 없으면 hash(신수|세계|번호) 로 하나(머리 갈래 · 그 세계 금지 낱말 피함, 다 피하면 안 피함). 머리 갈래는 `worlds.<세계>.person.hair.main` 글을 색 갈래 표(huesOf — bestiary-design.py HUES + blonde · gold · silver …)로 읽음. 장면 칸에 `shade`, 기록에 남김
+- tools/casual-plan.cjs — colorize(명세 5-1): 한 묶음 안 multi · 단색 반반(적은 쪽 먼저, 같으면 난수), 그 쪽 안에선 옛 규칙 「이미 쓴 묶음 뒤로」. shadeize: 그 세계 · 장소 금지 낱말 shade 거름(스팀펑크 · 솔라펑크 block_mustard 의 rust) → 묶음 안 같은 shade 없음 → 머리 갈래 hues 피함 → 앞 기록에서 덜 쓴 것 → 난수. check 에 「shade 는 그 묶음 것」. 새 묶음 en · line 은 세계 금지 낱말에 안 걸림
+- tools/casual-index.cjs — 색 한글에 shade 한글까지(「투톤 대비 · 네이비 · 화이트」). 지금 색인은 그대로(built 말고 같음)
+- 비율(그림 안 씀 · 파일 안 남김) — plan() 을 카드마다 세계 차례로(앞서 짠 묶음을 others 에 쌓아) 두 바퀴: 묶음 43 · 옷 색 컷 310 중 multi 49.4%, 짜는 순서별 45.5~50.0%(묶음별 40~57%). colorize 만 340 묶음: 50.1%, 순서별 49.6~50.6%. 1판 weight 2 는 지금 기록 위 첫 묶음에서 62%(새 묶음 넷이 「안 쓴 것」 이라 늘 먼저) → 반반 규칙으로 바꿈
+- 기존 기록 767 장을 지금 조립기로 다시 지은 지시문이 바꾸기 전과 글자 하나 안 다름(앞뒤 대조). 새 묶음 넷 × shade 26 의 Outfit 줄을 뽑아 말 겹침 없음 확인
+- tests/casual-plan.cjs — 묶음 16 · multi 다섯 · shade 수 · hues 갈래, 반반 · 쓴 multi 묶음 뒤로, (a) 새 묶음 line + shade en · 묶음 en 없음 · line 앞말 한 번 · shade 없으면 hash 로 늘 같은 글 · 옛 묶음 colorLine, (b) 머리 갈래 shade 피함(다 피하면 안 피함) · 금지 낱말 shade 거름 · 같은 shade 없음 · 검사, (c) colorFixed 옷엔 계획기 · 조립기 모두 색 없음
+- 화면 — index.html 이 읽는 js 는 안 바뀜(생성기 색 고르기 없음) → ?v= 그대로
+
 ## 2026-12-07 · claude · 2안 색 — 덧색이 2안 안에서 묻히지 않게
 - data/bestiary-design.json — 2안 colours_alt 17곳: 덧색이 2안 주색 · 둘째 색 · 금속과 같은 갈래였던 것(진홍 갑주에 짙은 빨강 센서, 흰 비단에 진주 흰 덧색 등)과 1안과 거의 같던 웬디고 메카(숯검정 갑주로 뒤집음) · 스핑크스 메카(1안 호박색 센서 그대로) 고침. 그림 있는 2안 · 1안은 안 건드림
 - tools/bestiary-design.py — check 에 2안 덧색 ∩ 2안 주색 · 둘째 색 · 금속 = 없음 규칙, 1안 덧색에 「accents」 마디와 끝 with 마디를 함께 넣음

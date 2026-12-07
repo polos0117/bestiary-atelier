@@ -47,7 +47,7 @@ const cardKo = k => ((D.creatures || []).find(c => c.key === k) || {}).ko || k;
 const worldKo = w => ((D.worlds || {})[w] || {}).ko || '';
 const famKo = k => { const f = k && (C2.family(T2, k) || CT.family(tree, k)); return (f && f.ko) || null; };
 const itemKo = (fam, k) => { const it = fam && k && (C2.item(T2, fam, k) || CT.item(tree, fam, k)); return (it && it.ko) || null; };
-const colorKo = k => (by((T.CASUAL || {}).colors, k) || {}).ko || null;
+const colorKo = (k, sh) => { const c = by((T.CASUAL || {}).colors, k) || {}, x = sh && by(c.shades || [], sh); return (x && x.ko ? (c.ko ? c.ko + ' · ' : '') + x.ko : c.ko) || null; };   /* 여러 색 묶음은 shade 한글까지(2026-12-07) */
 const situKo = k => head((by((T.CASUAL || {}).situations, k) || {}).ko || k);
 const placeKo = k => { if (!k) return ''; let p = null; try { p = C2.place(T2, k); } catch (e) { p = null; } return ko(p) || ko(by(tree.places, k)); };
 function characterKo(L, game, name) {
@@ -155,7 +155,7 @@ function rowOf(x) {
   } else {
     row.family = nz(s.ofam); row.familyKo = famKo(s.ofam);
     if (s.ofam === COS_FAM) row.cosplay = cosplayOf(r);
-    else { row.item = nz(s.item); row.itemKo = itemKo(s.ofam, s.item); row.shade = nz(s.color); row.shadeKo = row.shade ? colorKo(s.color) : null; }
+    else { row.item = nz(s.item); row.itemKo = itemKo(s.ofam, s.item); row.shade = nz(s.color); row.shadeKo = row.shade ? colorKo(s.color, s.shade) : null; }
   }
   const det = detail(s, r); if (det) row.s = det;
   return row;
