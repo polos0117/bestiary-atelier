@@ -8,6 +8,11 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-07 · gpt · 청룡 스팀펑크 세계컷 4번과 일상컷 12장 추가
+- 그림 저장소 img/ · records/qinglong/ — 선택한 4번(ours2) 세계컷과 bestiary_cine_gloss 일상컷 1~11·90번을 추가했다. 기존 작업과 생성 원본을 보존하고 재생성하지 않았다.
+- 생성 기록 — 13장 WebP 규격·12장 참고 이미지 및 원본 해시·자유 설계 두 장·콜롬비나 코스프레·일상컷 묶음 검사를 확인했다. 정사각형 1·7·9번은 원본을 보존하고 1024×1024로 비율 유지 축소했다. 계획과 다른 구도·손 배치·동작·시계 숫자 및 5번의 부족한 원작 의상 표지는 generation.review_notes에 기록했다.
+- .github/workflows/register-images.yml — 등록 요청 주석으로 기존 push 트리거를 실행해 도감과 일상컷 색인을 자동 갱신한다. data/img.json은 직접 수정하지 않는다.
+
 ## 2026-12-07 · gpt · 코스튬 재단과 실제 의상 후보 연결
 - data/game-cosplay.json · data/anime-cosplay.json · data/casual-tree.json · data/casual-tree-v2.json — 활성 재단 21개·실제 의상 후보 65개와 특징 동기화. 일반 의상은 그대로, 이전 수영복 세 재단은 기존 기록에 유지.
 - lib/cosplay-outfits.js · lib/casual-tree-v2.js · tools/casual-plan.cjs — 실제 의상 먼저 선택해 자세·상황 검사, 씨앗과 사용 이력에 따른 후보 선택, 스냅샷 저장과 옛 기록 호환. 세계별 표현에 맞는 후보만 선택.
