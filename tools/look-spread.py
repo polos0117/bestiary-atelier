@@ -2,6 +2,8 @@
 
     python3 -I -X utf8 tools/look-spread.py           비어 있는 칸만 채운다(이미 적힌 값은 건드리지 않는다)
     python3 -I -X utf8 tools/look-spread.py --check   쓰지 않고 몇 번씩 쓰였는지만 본다
+    python3 -I -X utf8 tools/look-spread.py --respread [--dry]   실루엣만 다시 나눈다 — 고른 그림이 있는 안(data/img.json design ours1 · ours2)은 그대로,
+                                                    나머지는 한 세계에서 한 번씩 쓰이도록(이미 홀로 쓰는 값은 둔다). 전승은 옷 글에 맞춘 LORE_V1 · LORE_V2 로
 
 낱말은 lib/look-bestiary.js 한 곳. 나누는 법:
 - 얼굴 다섯 칸(face_shape · eyes · brows · nose · lips) · 몸(body)은 세계마다(worlds.<세계>.person — 2026-12-06 사용자 「나이랑 머리특징,
@@ -28,11 +30,14 @@ PINS = {
 }
 # 갈기 · 긴 머리가 전설인 신수 — 짧은 머리(len short)는 주지 않는다
 LONG = {'unicorn', 'qinglong', 'sphinx', 'wendigo'}
-# 전승 1안 — 이미 쓴 옷(worlds.lore.costume)의 꼴
-LORE_V1 = {'gumiho': 'long_wrap', 'unicorn': 'fitted_gown', 'medusa': 'draped', 'siren': 'two_piece', 'qinglong': 'layered_robe',
-           'phoenix': 'column', 'sphinx': 'two_piece', 'tengu': 'short_tunic', 'wendigo': 'hunter', 'succubus': 'fitted_gown'}
-# 전승 2안 — 그 땅 옷으로 어색한 것만 손으로(텐구 기둥 드레스 → 겹옷, 스핑크스 겹옷 → 이집트 시스 드레스, 세이렌 겹옷 → 띠 두른 겉옷)
-LORE_V2 = {'tengu': 'layered_robe', 'sphinx': 'column', 'siren': 'sash_robe'}
+# 전승 1안 — 이미 쓴 옷(worlds.lore.costume)의 꼴. 2026-12-07 실루엣 표를 늘리며 옷 글에 더 맞는 새 꼴로: 청룡 당 유군(가슴 위 높은 허리) → high_waist,
+# 텐구 짧은 하카마 → pleated_divided(옷 글은 그대로)
+LORE_V1 = {'gumiho': 'long_wrap', 'unicorn': 'fitted_gown', 'medusa': 'draped', 'siren': 'two_piece', 'qinglong': 'high_waist',
+           'phoenix': 'column', 'sphinx': 'two_piece', 'tengu': 'pleated_divided', 'wendigo': 'hunter', 'succubus': 'fitted_gown'}
+# 전승 2안 — 그 땅 옷으로 어색한 것만 손으로(텐구 기둥 드레스 → 겹옷, 스핑크스 겹옷 → 이집트 시스 드레스, 세이렌 겹옷 → 띠 두른 겉옷).
+# 2026-12-07 — 전승 2안 옷 글(alt.costume)은 손으로 쓴 그 땅 옷이라 실루엣을 옷 글에 맞춰 모두 박는다(유니콘 옆 트인 서코트 → sideless_surcoat, 봉황 주름 감싼 옷 → pleated_wrap)
+LORE_V2 = {'gumiho': 'short_tunic', 'unicorn': 'sideless_surcoat', 'medusa': 'hunter', 'siren': 'sash_robe', 'qinglong': 'cape_gown',
+           'phoenix': 'pleated_wrap', 'sphinx': 'column', 'tengu': 'layered_robe', 'wendigo': 'cape_gown', 'succubus': 'sash_robe'}
 
 
 def vocab():
@@ -140,6 +145,99 @@ def spread(D, V):
                     bang_by_c[c['key']][x['bangs']] += 1
 
 
+def picked():
+    """data/img.json — 고른 그림이 있는 우리 안 {(신수, 세계, 'look'|'alt')} — 그 실루엣은 바꾸지 않는다(그림과 설계가 어긋난다)"""
+    try:
+        J = json.load(open(os.path.join(ROOT, 'data', 'img.json'), encoding='utf-8'))
+    except (OSError, ValueError):
+        return set()
+    out = set()
+    for key, c in (J.get('img') or {}).items():
+        for st in (c.get('byStyle') or {}).values():
+            for w, f in (st.get('byForm') or {}).items():
+                d = isinstance(f, dict) and f.get('design')
+                if d in ('ours1', 'ours2'):
+                    out.add((key, w, 'look' if d == 'ours1' else 'alt'))
+    return out
+
+
+def respread(D, V):
+    """실루엣 다시 나누기(2026-12-07 사용자 「신수쪽은 설계를 따로하는데 그 기준값을 두고 분배하는거 아니야? 그 기준값이 부족하지않아?」 — 표를 늘린 뒤).
+    고른 그림이 있는 안은 그대로, 전승은 LORE_V1 · LORE_V2(옷 글에 맞춘 꼴), 나머지는 ① 그 세계에서 아직 아무도 안 쓴 지금 값이면 두고
+    ② 아니면 가장 적게 쓰인 것 가운데 신수 결(mood)과 태그가 많이 겹치는 것. 같은 신수의 1안 · 2안은 다르게. 바뀐 칸 [(신수, 세계, 안, 옛, 새)]"""
+    cs = D['creatures']
+    order = sorted(cs, key=lambda c: h(c['key']))
+    keep = picked()
+    changed, skipped = [], []
+    for w in D['world_order']:
+        sils = V['SIL'][w]
+        used = collections.Counter()
+        free = []
+        for c in cs:
+            for slot in ('look', 'alt'):
+                x = c['worlds'][w][slot]
+                if (c['key'], w, slot) in keep:
+                    used[x['sil']] += 1
+                    skipped.append((c['key'], w, slot, x['sil']))
+                elif w == 'lore':
+                    new = (LORE_V1 if slot == 'look' else LORE_V2)[c['key']]
+                    if new != x['sil']:
+                        changed.append((c['key'], w, slot, x['sil'], new))
+                        x['sil'] = new
+                    used[new] += 1
+                else:
+                    free.append((c, slot))
+        free.sort(key=lambda t: (h(t[0]['key'] + w + t[1])))
+        later = []
+        for c, slot in free:   # ① 홀로 쓰는 지금 값은 둔다
+            x, other = c['worlds'][w][slot], c['worlds'][w]['alt' if slot == 'look' else 'look']
+            if x['sil'] in sils and used[x['sil']] == 0 and x['sil'] != other['sil']:
+                used[x['sil']] += 1
+            else:
+                later.append((c, slot))
+        # ② 남은 칸 — 덜 쓴 것부터 짝짓고, 그 뒤 고쳐 끼운다: 더 적게 쓰인 값으로 옮기거나(겹침이 줄면 늘, 같으면 결이 나을 때만),
+        #    두 칸을 맞바꿔 결(mood · 태그 겹침) 합이 커지면 바꾼다 — 차례 탓에 뒤 칸이 남은 것을 떠안지 않게
+        fit = lambda c, k: len(set(c.get('mood') or []) & set(sils[k]['tags']))
+        got = {}
+        def oth(c, slot):
+            o = 'alt' if slot == 'look' else 'look'
+            return got.get((c['key'], o), c['worlds'][w][o].get('sil'))
+        for c, slot in later:
+            k = pick([k for k in sils if k != oth(c, slot)], c['key'] + w + slot, lambda v: used[v], lambda v: -fit(c, v))
+            got[(c['key'], slot)] = k
+            used[k] += 1
+        byk = {c['key']: c for c, _ in later}
+        better = True
+        while better:
+            better = False
+            keys = sorted(got, key=lambda t: h(t[0] + w + t[1]))
+            for i, a in enumerate(keys):
+                ca = byk[a[0]]
+                for k in sorted(sils, key=lambda k: h(a[0] + w + a[1], k)):
+                    ka = got[a]
+                    if k == ka or k == oth(ca, a[1]):
+                        continue
+                    if used[k] < used[ka] - 1 or (used[k] == used[ka] - 1 and fit(ca, k) > fit(ca, ka)):
+                        used[ka] -= 1
+                        used[k] += 1
+                        got[a] = k
+                        better = True
+                for b in keys[i + 1:]:
+                    cb = byk[b[0]]
+                    ka, kb = got[a], got[b]
+                    if ka == kb or kb == oth(ca, a[1]) or ka == oth(cb, b[1]):
+                        continue
+                    if fit(ca, kb) + fit(cb, ka) > fit(ca, ka) + fit(cb, kb):
+                        got[a], got[b] = kb, ka
+                        better = True
+        for c, slot in later:
+            x, new = c['worlds'][w][slot], got[(c['key'], slot)]
+            if new != x['sil']:
+                changed.append((c['key'], w, slot, x['sil'], new))
+                x['sil'] = new
+    return changed, skipped
+
+
 def report(D, V):
     cs = D['creatures']
     out = []
@@ -164,6 +262,17 @@ def main(argv):
     V = vocab()
     if '--check' in argv:
         print(report(D, V))
+        return 0
+    if '--respread' in argv:
+        changed, skipped = respread(D, V)
+        for k, w, slot, a, b in changed:
+            print('바꿈 %-9s %-10s %s안 %s → %s' % (k, w, 1 if slot == 'look' else 2, a, b))
+        for k, w, slot, a in skipped:
+            print('그대로(고른 그림) %-9s %-10s %s안 %s' % (k, w, 1 if slot == 'look' else 2, a))
+        if '--dry' not in argv:
+            write(D)
+        print(report(D, V))
+        print('바꾼 칸 %d · 고른 그림이라 둔 칸 %d' % (len(changed), len(skipped)))
         return 0
     spread(D, V)
     write(D)

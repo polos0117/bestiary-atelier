@@ -227,7 +227,7 @@
      "worn": "a compact boiler pack on her back sends out nine large curved hoses of overlapping copper and brass bands that sweep out behind her like fox tails, each ending in a pale fur-tufted nozzle, thin wisps of steam venting from the couplings — equipment strapped to her, not part of her body",
      "weapon": "a long brass pressure pistol with her fox bead glowing amber inside a glass chamber at its centre, copper coils around the chamber",
      "look": {
-      "sil": "explorer",
+      "sil": "cage_crinoline",
       "hair": "lob",
       "bangs": "wispy"
      },
@@ -454,7 +454,7 @@
       "bangs": "back"
      },
      "alt": {
-      "sil": "long_wrap",
+      "sil": "sideless_surcoat",
       "hair": "side_swept",
       "bangs": "centre",
       "costume": "a late-medieval lady's dress — a long white silk kirtle wrapped and laced high under the bust, a short sideless surcoat of blue velvet edged in white fur over it, tiny millefleur flowers embroidered along the hem, a low girdle of silver links, soft slippers; silk, velvet, fur and silver",
@@ -496,7 +496,7 @@
      "worn": "her hair is gathered high into one very long, full ponytail falling past her knees like a horse's tail, threaded with strands of golden light; a white plume flows from the back of her pauldrons like a mane",
      "weapon": "a long knightly lance whose head is one great spiral horn of glowing crystal, as thick as her forearm at the base and tapering to a fine point — one straight, unbroken white-and-gold shaft with a single spiral head",
      "look": {
-      "sil": "priestess",
+      "sil": "shrine_maiden",
       "hair": "updo",
       "bangs": "side"
      },
@@ -552,7 +552,7 @@
       "bangs": "blunt"
      },
      "alt": {
-      "sil": "engineer",
+      "sil": "riding_habit",
       "hair": "long_loose",
       "bangs": "back"
      },
@@ -604,7 +604,7 @@
       "bangs": "curtain"
      },
      "alt": {
-      "sil": "corp_suit",
+      "sil": "medic",
       "hair": "back_braid",
       "bangs": "centre"
      },
@@ -808,7 +808,7 @@
      "worn": "her hair is woven into many long, slim braids bound with coiled gold snake cuffs, each ending in a small gold snake-head clasp, falling over her shoulders like a crown of serpents",
      "weapon": "a great round mirror shield of polished silver-steel rimmed in gold, a stylised relief of coiling snake-hair circling its bright, flawless centre",
      "look": {
-      "sil": "duelist",
+      "sil": "hooded_cloak",
       "hair": "pixie",
       "bangs": "centre"
      },
@@ -892,7 +892,7 @@
      "worn": "a cluster of slim glowing fibre-optic locks clipped among her waves, each ending in a tiny snake-head light",
      "weapon": "a round hard-light shield projected from her gauntlet emitter — a disc of mirror-bright green-silver light with a rippling snake-hair pattern circling its rim and a blinding white flare at its centre",
      "look": {
-      "sil": "long_coat",
+      "sil": "hooded_cloak",
       "hair": "side_braid",
       "bangs": "side"
      },
@@ -933,7 +933,7 @@
      "worn": "a cluster of slim segmented sensor cables flows from the back of her crown and over her shoulders like living snakes — armour parts, not part of her body",
      "weapon": "a large round reflector shield of mirror-polished silver ceramic, a stylised snake-coil relief around a central green lens that can flash a paralysing beam",
      "look": {
-      "sil": "heavy_frame",
+      "sil": "binder_long",
       "hair": "back_braid",
       "bangs": "blunt"
      },
@@ -974,7 +974,7 @@
      "worn": "her hair is twisted into several slim coiled locks wound with fine green photovoltaic thread that glints like scales",
      "weapon": "a round heliostat shield — a disc of bright mirrored solar glass on a white composite frame, fine snake-like tendrils of living vine curling around its rim, focusing sunlight into a dazzling point",
      "look": {
-      "sil": "tailored",
+      "sil": "corset_cargo",
       "hair": "long_loose",
       "bangs": "wispy"
      },
@@ -1206,7 +1206,7 @@
      "worn": "a clear holographic choker and matching bands at her wrists and ankles, each projecting thin translucent fins of aqua light",
      "weapon": "a sonic harp — a spiral conch-shaped body of pearl-white polymer with strings of laser light rising from its mouth, faint rings of visible sound pulsing from it",
      "look": {
-      "sil": "hoodie",
+      "sil": "puffer",
       "hair": "updo",
       "bangs": "centre"
      },
@@ -1249,7 +1249,7 @@
      "worn": "small translucent aqua stabiliser fins mounted on her wrist and ankle armour, flaring outward — armour parts, not part of her body",
      "weapon": "a sonic cannon built like a conch harp — a spiral shell-shaped emitter of white ceramic plating with a row of glowing aqua resonance strings across its mouth",
      "look": {
-      "sil": "pilot_suit",
+      "sil": "asym_frame",
       "hair": "bob",
       "bangs": "side"
      },
@@ -1304,7 +1304,7 @@
       "bangs": "side"
      },
      "alt": {
-      "sil": "harness_two",
+      "sil": "tiered_skirt",
       "hair": "lob",
       "bangs": "back"
      },
@@ -1384,7 +1384,7 @@
      "avoid": "a dragon snout or reptile eyes, wings, claws instead of hands, extra or merged tails, a tail growing from anywhere but her lower back, a whole dragon beside her",
      "anatomy": "the horns, the cheek and forearm scales and the tail are the only extra parts",
      "look": {
-      "sil": "layered_robe",
+      "sil": "high_waist",
       "hair": "low_pony",
       "bangs": "side"
      },
@@ -1478,7 +1478,7 @@
      "worn": "a long segmented hose of azure-enamelled copper bands coils from a small boiler at her back around her waist and trails behind her like a dragon's body — equipment strapped to her, not part of her body",
      "weapon": "a brass gauntlet on her right forearm whose copper dragon claws close around her pearl — a sphere of glowing blue glass with a tiny storm swirling inside, steam pipes feeding its cuff",
      "look": {
-      "sil": "bustle_gown",
+      "sil": "mourning_gown",
       "hair": "updo",
       "bangs": "centre"
      },
@@ -1574,7 +1574,7 @@
       "bangs": "wispy"
      },
      "alt": {
-      "sil": "lamellar",
+      "sil": "thruster_skirt",
       "hair": "side_braid",
       "bangs": "centre"
      },
@@ -1618,7 +1618,7 @@
      "worn": "a long flowing scarf of azure photovoltaic silk winds around her arms and trails behind her like a dragon's body, its fine solar-cell grid glinting like scales",
      "weapon": "a slim staff of grown bamboo composite crowned with her pearl — a sphere of clear solar glass holding swirling water and light, a fine mist of rain drifting from it",
      "look": {
-      "sil": "overcoat",
+      "sil": "asym_drape",
       "hair": "back_braid",
       "bangs": "curtain"
      },
@@ -1709,7 +1709,7 @@
       "bangs": "wispy"
      },
      "alt": {
-      "sil": "draped",
+      "sil": "pleated_wrap",
       "hair": "double_buns",
       "bangs": "side",
       "costume": "a New Kingdom Egyptian festival dress — a robe of finely pleated white linen draped around her body and knotted beneath the bust, a long red-and-gold sash, a broad collar of gold and carnelian, gold armlets, gold sandals; linen, gold and carnelian",
@@ -1757,12 +1757,12 @@
      "worn": "a pair of great wing-shaped mantles of overlapping gold and crimson feather-plates mounted on the back of her pauldrons and spread out behind her, their edges glowing with flowing flame magic — armour parts, not part of her body",
      "weapon": "a great flame-feather war-fan — one huge crimson feather of living fire set on a gold handle, its broad vane edged with flame like a blade",
      "look": {
-      "sil": "queen_armour",
+      "sil": "gladiator",
       "hair": "back_braid",
       "bangs": "back"
      },
      "alt": {
-      "sil": "blade_dancer",
+      "sil": "general_armour",
       "hair": "lob",
       "bangs": "blunt"
      },
@@ -1807,7 +1807,7 @@
      "worn": "a pair of folding glider wings of riveted copper ribs and crimson oiled-silk vanes strapped to a harness on her back and spread wide behind her, small burner jets glowing at their roots — equipment strapped to her, not part of her body",
      "weapon": "a short brass flare carbine whose stock and barrel shroud are forged as one great copper flame feather, a glowing ember chamber at its heart",
      "look": {
-      "sil": "aviator",
+      "sil": "gunslinger",
       "hair": "pixie",
       "bangs": "curtain"
      },
@@ -1857,7 +1857,7 @@
      "worn": "two folded wing-shaped light panels on the back of her racing jacket flare open into spread wings of orange-red holographic light",
      "weapon": "a flame-feather blade — one long curved feather-shaped blade of glowing orange plasma with a black grip, sparks trailing from its edge",
      "look": {
-      "sil": "idol",
+      "sil": "bubble_skirt",
       "hair": "half_up",
       "bangs": "back"
      },
@@ -2095,7 +2095,7 @@
       "bangs": "side"
      },
      "alt": {
-      "sil": "archmage",
+      "sil": "ballgown",
       "hair": "low_pony",
       "bangs": "centre"
      },
@@ -2145,7 +2145,7 @@
       "bangs": "wispy"
      },
      "alt": {
-      "sil": "officer",
+      "sil": "trouser_suit",
       "hair": "side_braid",
       "bangs": "side"
      },
@@ -2245,7 +2245,7 @@
       "bangs": "back"
      },
      "alt": {
-      "sil": "knight_frame",
+      "sil": "shield_binder",
       "hair": "chignon",
       "bangs": "curtain"
      },
@@ -2295,7 +2295,7 @@
       "bangs": "blunt"
      },
      "alt": {
-      "sil": "field_suit",
+      "sil": "coat_dress",
       "hair": "back_braid",
       "bangs": "side"
      },
@@ -2374,7 +2374,7 @@
      "avoid": "a long red nose, a beak or a tengu mask over her face, a crow head, talons or bird feet, extra wings, wings growing from anywhere but her back",
      "anatomy": "the wings are the only extra parts",
      "look": {
-      "sil": "short_tunic",
+      "sil": "pleated_divided",
       "hair": "bob",
       "bangs": "side"
      },
@@ -2426,12 +2426,12 @@
      "worn": "a great cape of layered black feathers falls from her pauldrons and splits behind her into two wide, wing-shaped trains edged in gold — a cloak, not wings growing from her body",
      "weapon": "a great war-fan — a hauchiwa of black and gold steel feathers as wide as her shoulders on a long lacquered handle, each feather edged like a blade, storm-wind glowing between them",
      "look": {
-      "sil": "mail_dress",
+      "sil": "monk",
       "hair": "side_braid",
       "bangs": "curtain"
      },
      "alt": {
-      "sil": "huntress",
+      "sil": "asym_armour",
       "hair": "chignon",
       "bangs": "blunt"
      },
@@ -2481,7 +2481,7 @@
       "bangs": "blunt"
      },
      "alt": {
-      "sil": "ironclad",
+      "sil": "leg_brace",
       "hair": "wolf_cut",
       "bangs": "back"
      },
@@ -2524,12 +2524,12 @@
      "worn": "long feather-cut black panels flare from the back of her jacket like folded crow wings, and a small red lacquered tengu mask is clipped at her hip",
      "weapon": "a fan-shaped drone array — a black handle from which seven blade-thin feather drones fan out in a half circle, each edge glowing red, ready to fly apart",
      "look": {
-      "sil": "tactical",
+      "sil": "biker",
       "hair": "lob",
       "bangs": "back"
      },
      "alt": {
-      "sil": "cropped_harness",
+      "sil": "jersey",
       "hair": "pixie",
       "bangs": "wispy"
      },
@@ -2574,12 +2574,12 @@
      "worn": "a flight pack mounted on her back armour with two large folding wings of segmented black armour plates, half-spread like crow wings, small red thruster lights at the tips — armour parts, not part of her body",
      "weapon": "a bladed war-fan — a hauchiwa of interlocking black alloy feather blades on a short armoured grip, red energy running along every edge",
      "look": {
-      "sil": "deep_sea",
+      "sil": "wide_leg_frame",
       "hair": "half_up",
       "bangs": "curtain"
      },
      "alt": {
-      "sil": "work_frame",
+      "sil": "tank_frame",
       "hair": "double_buns",
       "bangs": "wispy"
      },
@@ -2629,7 +2629,7 @@
       "bangs": "centre"
      },
      "alt": {
-      "sil": "cape_dress",
+      "sil": "utility_kilt",
       "hair": "high_pony",
       "bangs": "side"
      },
@@ -2817,7 +2817,7 @@
       "bangs": "side"
      },
      "alt": {
-      "sil": "gauntlets",
+      "sil": "alchemist",
       "hair": "half_up",
       "bangs": "wispy"
      },
@@ -2866,7 +2866,7 @@
       "bangs": "wispy"
      },
      "alt": {
-      "sil": "netrunner",
+      "sil": "poncho_cape",
       "hair": "high_pony",
       "bangs": "centre"
      },
@@ -2910,7 +2910,7 @@
      "worn": "a heat-sink pack on her back with two rows of pale, rib-like fins venting cold mist",
      "weapon": "a long spear of bone-white ceramic plates with a narrow pale-blue energy blade, cryo-vents along the shaft breathing frost",
      "look": {
-      "sil": "armour_coat",
+      "sil": "stealth_frame",
       "hair": "hime",
       "bangs": "blunt"
      },
@@ -2960,12 +2960,12 @@
      "worn": "a slim back harness with two upright panels of frosted bio-resin etched like ice ferns, glowing faintly white — equipment, not part of her body",
      "weapon": "a slim spear of bone-white grown composite, its blade of clear solar glass veined like an ice fern, a soft white glow along the edge",
      "look": {
-      "sil": "jumpsuit",
+      "sil": "cycle_suit",
       "hair": "double_buns",
       "bangs": "back"
      },
      "alt": {
-      "sil": "wrap_dress",
+      "sil": "solar_poncho",
       "hair": "low_pony",
       "bangs": "curtain"
      },
@@ -3148,12 +3148,12 @@
      "worn": "a compact clockwork rig on her back unfolds two bat-wing-shaped fans of wine-red leather stretched over brass ribs, half-spread behind her — equipment, not part of her body",
      "weapon": "a long brass hourglass pistol whose barrel passes through a chamber of thick glass shaped like an hourglass, violet-glowing sand falling inside it, copper coils and a small pressure gauge around the chamber",
      "look": {
-      "sil": "tailcoat",
+      "sil": "bloomers",
       "hair": "hime",
       "bangs": "side"
      },
      "alt": {
-      "sil": "duster",
+      "sil": "brass_tutu",
       "hair": "back_braid",
       "bangs": "centre"
      },
@@ -3197,7 +3197,7 @@
      "worn": "two long, scalloped back panels of translucent wine-red film hang from her jacket like folded bat wings, and a slim black cable with a glowing arrow-shaped tip swings from her belt",
      "weapon": "an hourglass gun — a sleek black pistol with a clear glass hourglass core in its frame, violet light falling through it like sand",
      "look": {
-      "sil": "vinyl_dress",
+      "sil": "shirt_dress",
       "hair": "side_swept",
       "bangs": "blunt"
      },
@@ -3247,12 +3247,12 @@
      "worn": "a flight pack on her back armour with two scalloped, bat-wing-shaped stealth vanes of segmented black plates, half-spread, and a slim segmented cable with an arrow-shaped tip hanging from her hip armour — armour parts, not part of her body",
      "weapon": "a long armoured scythe whose shaft holds a sealed hourglass reactor of clear glass with violet light falling inside, its curved blade lined with violet energy",
      "look": {
-      "sil": "idol_unit",
+      "sil": "minimal_plate",
       "hair": "twin_tails",
       "bangs": "back"
      },
      "alt": {
-      "sil": "slim_armour",
+      "sil": "long_plate_skirt",
       "hair": "chignon",
       "bangs": "wispy"
      },
@@ -3296,12 +3296,12 @@
      "worn": "a light shade-wing pack on her back — two scalloped, bat-wing-shaped canopies of translucent wine-red photovoltaic film on slim white ribs, half-spread — equipment, not part of her body",
      "weapon": "a slim white composite staff holding a large hourglass of clear solar glass at its head, fine glowing violet-gold sand falling inside, a crescent of hard light curving over it like a scythe blade",
      "look": {
-      "sil": "halter_skirt",
+      "sil": "petal_skirt",
       "hair": "side_braid",
       "bangs": "blunt"
      },
      "alt": {
-      "sil": "light_gown",
+      "sil": "romper",
       "hair": "wolf_cut",
       "bangs": "curtain"
      },
