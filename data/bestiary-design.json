@@ -1575,7 +1575,7 @@
    },
    "hair_feature": "thick {main} hair in loose, airy curls, deepening to {accent} at the roots",
    "personality": "radiant, bold and warm-hearted — she has burned and risen many times and fears nothing.",
-   "expression": "a bright, confident open smile",
+   "expression": "a small, closed-lip smile, her teeth hidden",
    "worlds": {
     "lore": {
      "person": {
@@ -1583,11 +1583,11 @@
       "eyes": "cat",
       "brows": "lifted",
       "nose": "pointed",
-      "lips": "soft_full",
+      "lips": "soft_medium",
       "body": "hourglass",
       "eye_color": "bright garnet-red",
-      "lip": "soft warm pink",
-      "skin": "warm deep-brown skin",
+      "lip": "pale rose-beige",
+      "skin": "light skin sun-tanned to a warm golden-beige, one even tan on her face and body, with a subtle champagne sheen on her shoulders, collarbones and thighs",
       "mark": "thick dark lashes",
       "build": "relaxed, open shoulders",
       "hair": {
@@ -1601,7 +1601,7 @@
      "colours": "white linen, gold, crimson and flame orange, with small accents of lapis blue and turquoise.",
      "exposure": "the sheath cut into a deep neckline with natural cleavage beneath the broad collar, bare shoulders and arms, the linen parted by a high side slit along its full length — it shows the side line of one leg as she stands, no leg pushed out for it.",
      "scene": "the sun temple of Heliopolis at sunrise: a tall obelisk with a gilded tip, massive sandstone columns with lotus capitals and carved reliefs of suns and lotuses, palm trees and the Nile beyond, the sun rising red over the desert.",
-     "light": "the red-gold sunrise from behind her and to one side, her wings lit from within, a warm firelight glow on her skin and the gold.",
+     "light": "the red-gold sunrise from behind her and to one side, her wings lit from within, a warm glow on the gold while her skin keeps its even golden-beige tan.",
      "materials": "a crisp matte pleat on linen, warm glints on hammered gold, glassy carnelian and lapis, feathers glowing from within like living flame, and warm, sun-bleached sandstone",
      "top": "tips of her raised wings",
      "frame": "her wings and tail plumes fully inside the frame",
@@ -1625,7 +1625,7 @@
       "exposure": "the draped robe knotted low into a deep neckline with natural cleavage, bare shoulders and arms, the folds opening at the front over bare legs to the thigh"
      },
      "hair_note": "crowned with a thin gold band",
-     "makeup": "a fine kohl line with a gold wing, gold shimmer on her lids, a soft coral lip",
+     "makeup": "a thin dark eyeliner and only a faint warm sheen on her lids, a pale rose-beige lip with softly blurred edges",
      "hair_care": "a few small gold beads threaded on loose curls",
      "skin_mark": "faint gold feather-pattern lines on her shoulders, glowing warmly",
      "aura": "small embers and sparks of living flame drift up from her wingtips"
@@ -1876,17 +1876,17 @@
    "worlds": {
     "lore": {
      "person": {
-      "face_shape": "round",
+      "face_shape": "oval",
       "eyes": "almond",
       "brows": "high_arch",
       "nose": "petite_straight",
       "lips": "thin_bow",
-      "body": "petite_curvy",
+      "body": "tall_curvy",
       "eye_color": "deep gold",
       "lip": "soft rose-beige",
       "skin": "warm bronze-brown skin",
-      "mark": "a fine dark line of kohl at the outer eye corners",
-      "build": "a long neck and poised, level shoulders",
+      "mark": "long dark lashes",
+      "build": "a long neck, a small, elegant head and poised, level shoulders",
       "hair": {
        "main": "black",
        "accent": "lapis-blue"
@@ -1904,7 +1904,7 @@
      "frame": "the full curve of her tail inside the frame",
      "label": "ANCIENT EGYPT",
      "traits_label": "Sphinx traits",
-     "traits": "two rounded tawny lion ears with pale inner fur rising from her hair; one long lion's tail growing from her lower back, sleek golden-tawny fur ending in a dark brown tuft, curving behind her down to her calves; short bands of golden-tawny fur at her wrists and ankles, blending into her skin; thick black kohl winged out from her eyes toward the temples.",
+     "traits": "two rounded tawny lion ears with pale inner fur rising from her hair; one long lion's tail growing from her lower back, sleek golden-tawny fur ending in a dark brown tuft, curving behind her down to her calves; short bands of golden-tawny fur at her wrists and ankles, blending into her skin.",
      "sharp": "her eyes, her hands and the carved glyphs of her tablet",
      "constraint": "Ancient Egyptian clothing, architecture and materials only — abstract spiral and star carvings, never readable letters or hieroglyphs.",
      "avoid": "a lion face or muzzle, a lion body or paws, wings, extra or merged tails, a tail growing from anywhere but her lower back",
@@ -1922,8 +1922,8 @@
       "exposure": "the straps framing a deep neckline with natural cleavage, bare shoulders and arms, a high side slit up the column to the hip"
      },
      "hair_note": "the ends threaded with gold tubes and lapis beads",
-     "makeup": "a bold kohl wing with a fine lapis line, gold powder on her lids, a soft terracotta lip",
-     "hair_care": "cut in a sharp blunt line just below her jaw at the front",
+     "makeup": "a fine kohl line at the outer corners, a soft warm-bronze wash on her lids, a soft rose-beige lip",
+     "hair_care": "two slim front locks falling past her collarbones, lying close to her face",
      "skin_mark": "faint gold-dust shimmer across her shoulders and collarbones",
      "aura": "fine golden sand swirls slowly around her feet like a breath of the desert"
     },

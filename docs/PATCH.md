@@ -7,6 +7,12 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-07 · claude · 피닉스 · 스핑크스 전승 설계 손질(얼굴 · 화장 · 피부 · 체형 균형)
+- 사용자 전승 세계컷 1–6 을 보고 「피닉스는 입술 옅은 로즈베이지 · 윤곽 부드럽게, 이 안 보이는 작은 미소, 금빛 줄이고 얇은 아이라인 … 밝은 피부를 햇볕에 태운 골든베이지 · 어깨 · 쇄골 · 허벅지 샴페인빛 윤기 · 얼굴도 같은 톤」, 「스핑크스는 얼굴은 크게 나오고 화장도 진한데 체형은 작아」
+- data/bestiary-design.json 피닉스 — expression 「a small, closed-lip smile, her teeth hidden」(모든 세계), 전승 person.lips soft_full → soft_medium · lip pale rose-beige · skin 골든베이지 태닝(얼굴 · 몸 한 톤 · 샴페인 윤기), makeup 얇은 아이라인 · 옅은 눈두덩 · 부드러운 입술 윤곽, light 「피부에 불빛」 → 피부는 골든베이지 그대로
+- data/bestiary-design.json 스핑크스 전승 — body petite_curvy → tall_curvy, face_shape round → oval, build 에 작고 단정한 머리, mark 콜 → long dark lashes, makeup 가는 콜 · 은은한 브론즈, traits 의 「관자놀이까지 굵은 콜」 뺌, hair_care 턱선 일자 앞머리 → 쇄골 아래 가는 앞 가닥
+- 검사: bestiary-design check 통과, 전승 1 · 2안 지시문을 뽑아 새 글 확인. 그린 그림은 그대로(다시 그리기는 사용자가 정한다)
+
 ## 2026-12-07 · gpt · 웬디고 전승 세계컷 6번과 일상컷 12장 추가
 - 그림 저장소 img/ · records/wendigo/ — 선택 6번(gpt2) 세계컷과 일상컷 1~11·90번을 추가했다. 기존 그림과 다른 작업은 보존했고 생성 후 재생성하지 않았다.
 - 생성 기록 — 참고 이미지 해시·규격·자유 설계 두 장·멀린 코스프레·일상컷 묶음 검사를 확인했다. 정사각형 두 장은 원본을 보존하고 비율 유지로 1024×1024로 축소했다. 계획 대비 구도·체형·의상·동작 차이를 generation.review_notes에 기록했다.
