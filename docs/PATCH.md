@@ -8,6 +8,10 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-08 · gpt · 텐구 스팀펑크 세계컷 2번과 일상컷 12장 등록
+- 그림 저장소 img/ · records/tengu/steampunk* — 선택한 우리 1안 2번과 일상컷 1~11·90을 WebP 품질 90으로 추가했다. 기준 이미지 해시, 자유 설계·코스프레와 계획 대비 생성 차이를 기록했다. 생성본은 보존하고 정사각형 두 장은 등록용 사본만 비례 축소했다.
+- .github/workflows/register-images.yml — 도감과 일상컷 설명 자동 등록을 요청한다. data/img.json은 직접 수정하지 않는다.
+
 ## 2026-12-08 · gpt · 텐구 판타지 2번과 일상컷 12장 등록
 - 그림 저장소 img/ · records/tengu/fantasy* — 선택한 2번(ours1)과 일상컷 1~11·90을 추가했다. 생성 결과를 보존하고 규격 축소와 계획 대비 구도·소품 차이를 기록했다.
 - .github/workflows/register-images.yml — 원격 그림 저장소를 읽는 자동 도감 등록을 요청했다. data/img.json은 워크플로가 작성한다.
