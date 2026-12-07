@@ -8,6 +8,11 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-07 · gpt · 청룡 메카 일상컷 90번 팔 오류 수정과 등록
+- 그림 저장소 img/ · records/qinglong/mecha-casual90.bestiary_cine_gloss-ui.json — 사용자 요청에 따라 보류 원본의 여분 팔과 난간 위 손만 제거하는 이미지 편집을 했다. 귀에 댄 팔·얼굴·의상·배경을 유지하고 수정 지시문·원본 해시를 기록했다. 기존 파일 삭제 없이 새 90번을 추가해 일상컷 1~11·90번을 완성했다.
+- .github/workflows/register-images.yml — 기존 push 트리거로 도감과 일상컷 색인을 갱신한다. data/img.json은 직접 수정하지 않는다.
+
+
 ## 2026-12-07 · claude · 일상컷 여러 색 조합 — 투톤 · 톤온톤 · 포인트 · 컬러 블록 묶음
 - 왜 — 사용자 「일상컷에 단색 의상이 많은데 이걸 여러 색상을 조합하는 것도 검토해줘」 → 「응 진행해줘」. 공통 명세(2026-12-07 여러 색 조합) 1 · 4절 + 5절(2판 — 2 · 3절보다 앞섬)
 - lib/casual-text.js — colors 끝에 새 묶음 넷(twotone 8 · tonal 6 · pop 7 · block 5 shade — 칸 key · ko · en · hue · hues, 묶음마다 `multi: true` · `line`), 무늬(pattern)에 `multi: true`(line · shade 없음 — colorLine · 묶음 en 그대로). weight 칸은 2판에서 안 써서 두지 않음. 기존 묶음 글은 한 글자도 안 바꿈. 이 파일은 손으로 고치는 원본(만드는 도구 없음)
