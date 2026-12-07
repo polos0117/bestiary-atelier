@@ -164,6 +164,22 @@ assert(gearPlace, '판타지 세계 목록에 무기 손질 장소가 있어야 
   assert(!M.BPLACES.some(k => k.startsWith('wd_lore_') && (M.T2.v2.places[k] || []).includes('b_gear')), '전승 세계 목록엔 손질 장소가 없다');
 }
 
+/* 셋째 판(2026-12-07 — 구미호 2 · 메두사 1 · 2 · 청룡 2 · 세이렌 2 가 넷째 · 다섯째 세계에서 「규칙을 다 지키는 묶음을 못 찾았다」 로 멈춘 것):
+   tests/casual-plan-fill.json 은 구미호 `--fresh --seed 2` 메카 세계가 받던 다른 세계 · 묶음 컷 110 장(그림 저장소 기록 + 앞 네 세계 계획) — 첫 판 · 둘째 판(옛 그대로)은 이 위에서 800 번을 다 버린다(80 초쯤이라 여기선 안 돌린다).
+   셋째 판(막히는 칸 먼저 · 추천이 남은 곳만 · 막히면 그 칸만 다시)만 돌려(startPhase) 규칙을 다 지키는 묶음 · 인물 사건(다른 세계가 다 쓴 구미호 사건) 한 장 · 숨기 한 장을 본다 */
+{
+  const FX = require('./casual-plan-fill.json'), card = { ...M.cardOf(FX.card), world: FX.world }, others = FX.others;
+  const res = M.plan(card, Array.from({ length: 11 }, (_, i) => i + 1), [], { seed: FX.seed, size: 11, others, cosplayUsed: others.filter(c => c.cosplay).map(c => ({ ...c.cosplay })), startPhase: 2 });
+  assert(res.fill && res.prune, '셋째 판으로 짜야 한다');
+  assert.deepEqual(M.check(res.cuts, card, [], others, { size: 11 }), [], '셋째 판 묶음 규칙');
+  const ch = res.cuts.filter(M.isCharEvent);
+  assert.equal(ch.length, 1, '셋째 판: 인물 사건 하나');
+  assert(G.events.some(e => e.key === ch[0].event) && !ch[0].hide && !ch[0].situ, '셋째 판: 인물 사건은 구미호 사건 · 숨기 · 상황 컷이 아닌 컷');
+  assert.equal(res.cuts.filter(c => c.hide).length, 1, '셋째 판: 숨기 하나');
+  assert.equal(res.cuts.filter(c => c.situ).length, 1, '셋째 판: 상황 노출 하나');
+  assert(!res.cuts.some(c => !c.sfree && others.some(o => o.preset === c.preset)), '셋째 판: 다른 세계가 쓴 자세 추천은 안 쓴다');
+}
+
 /* 열 신수 모두 표가 찼다(2026-12-05) · 유니콘도 여섯 세계가 짜진다 */
 for (const c of D.creatures) assert.deepEqual(M.missingFor(M.cardOf(c.key), WORLDS), [], c.key + ' 표에 빈 곳');
 const run = cp.spawnSync(process.execPath, [path.join(ROOT, 'tools/casual-plan.cjs'), 'unicorn', '--world', 'all', '--usage', 'none', '--cosplay-usage', 'none'], { env: { ...process.env }, encoding: 'utf8' });
