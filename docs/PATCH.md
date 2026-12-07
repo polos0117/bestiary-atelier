@@ -8,6 +8,15 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-07 · claude · 세계컷 2안 색 구성을 1안과 다르게(같은 계열 안에서)
+
+- 왜 — 사용자 「세계컷 설계 1,2 안의 색상 구성을 다르게 해줘. 삼국공방처럼」 → 「같은 계열 안에서 바꾸기」. 1 · 2안이 같은 `colours` 글을 써서 실루엣만 다르고 색이 같았다
+- data/bestiary-design.json — 41 세계에 `worlds.<세계>.colours_alt` {main · rest · metal · accent · why}: 1안 색 계열 안에서 주색 · 금속 · 덧색을 모두 바꿨다(예 봉황 메카 진홍 · 금 갑주 → 흰 갑주 · 진홍 판 · 옅은 금 · 짙은 빨강 센서 빛). 우리 2안이 고른 그림인 19 세계(구미호 다섯 · 유니콘 셋 · 메두사 여섯 · 세이렌 둘 · 청룡 둘 · 스핑크스 전승)는 비워 두어 2안 그대로
+- lib/prompt-bestiary.js — `coloursOf(W, 안)` 한 곳에서 2안 색 줄을 짓는다. 1안 지시문 60장은 글자 하나 안 바뀜(앞뒤 대조), 2안은 Colours 줄만 바뀜. index.html `?v=9`
+- tools/bestiary-design.py — check 가 2안 색 구성을 본다: 주색 · 덧색 갈래가 1안과 겹치지 않음 · 금속 낱말이 다름 · 모든 색 · 금속 갈래가 1안 글 안 · 빈 칸은 고른 2안 그림이 있는 세계만
+- tests/prompt-bestiary.cjs · tests/design.cjs — 1안 색 글 그대로 · 2안 색 줄 꼴, 망가뜨린 표 여섯 가지(빈 칸 · 같은 주색 · 같은 금속 · 같은 덧색 · 계열 밖 색 · 계열 밖 금속)
+- AGENTS.md · IMAGE_RULES.md — 2안 색 구성 규칙
+
 ## 2026-12-07 · claude · 세계 의상 변형 · 일상컷 의상 꾸밈 되돌림
 
 - lib/prompt-bestiary.js · lib/dex.js · tools/prompt-pack.cjs · index.html · IMAGE_RULES.md — 세계 화면 의상 변형 고르기 칸 빼기, data/casual-tree-v2.json · lib/casual-tree-v2.js · lib/prompt-casual-bestiary.js — 옛 꾸밈으로

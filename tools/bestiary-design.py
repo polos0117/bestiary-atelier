@@ -5,7 +5,8 @@
 열쇠 꼴 · 근거 주소 · 얼굴 · 머리 겹침 · 금지 낱말(어린 · 알몸) · 글자 그리기 말 · 실사로 끄는 얼굴 말 · 진한 입술 ·
 외형 · 실루엣 열쇠가 lib/look-bestiary.js 에 있나 · 얼굴이 고르게 갈렸나(한 세계 안 두 신수는 얼굴 다섯 칸 가운데 셋 이상 달라야) ·
 세계마다 그 사람(worlds.<세계>.person — 얼굴 · 몸 · 눈색 · 입술 · 피부 · 표 · 체격 · 머리색 둘)이 있나 · 전승 밖 다섯 세계가 전승과 다른가 ·
-세계마다 1안 · 2안 실루엣이 다른가 · 한 실루엣을 세 번 넘게 쓰지 않았나.
+세계마다 1안 · 2안 실루엣이 다른가 · 한 실루엣을 세 번 넘게 쓰지 않았나 ·
+2안 색 구성(worlds.<세계>.colours_alt)이 1안 색 계열 안에서 주색 · 금속 · 덧색 세 칸 모두 1안과 다른가(우리 2안이 고른 그림인 세계만 비워 둔다).
 """
 import collections, json, os, re, subprocess, sys
 
@@ -26,7 +27,7 @@ PERSON = ['face_shape', 'eyes', 'brows', 'nose', 'lips', 'body', 'eye_color', 'l
 PERSON_OPT = {'mark'}
 LORE = ['exposure', 'label', 'traits_label', 'traits', 'materials', 'sharp', 'top', 'constraint', 'avoid']
 SIGNS = ['head', 'worn', 'weapon']
-OPTIONAL = {'materials', 'frame', 'top', 'anatomy', 'hair_note', 'makeup', 'hair_care', 'skin_mark', 'aura'}   # 세계마다 조금 다른 그 사람(2026-12-06)
+OPTIONAL = {'materials', 'frame', 'top', 'anatomy', 'hair_note', 'makeup', 'hair_care', 'skin_mark', 'aura', 'colours_alt'}   # 세계마다 조금 다른 그 사람(2026-12-06) · 2안 색 구성(2026-12-07)
 REGIONS = {'east', 'west', 'south', 'africa', 'americas', 'oceania'}
 BANNED = re.compile(r'\b(girl|girls|teen|teenage|young girl|loli|child|children|kid|schoolgirl|nude|naked|nipples?|topless|bottomless)\b', re.I)
 TEXTY = re.compile(r'\b(reading|spelling out|the words?|inscribed with the name)\b', re.I)
@@ -39,6 +40,123 @@ DARK_LIP = re.compile(r'\b(plum|burgundy|wine|oxblood|maroon|bronze|brown|deep r
 DARK_SKIN = re.compile(r'\b(deep[- ]brown|dark[- ]brown|bronze|ebony|umber|mahogany|espresso|chocolate)\b', re.I)
 DARK_NO_LIPS = ('soft_full', 'heart')
 RED_LIP = re.compile(r'\b(red|crimson|scarlet|cherry|ruby|coral|vermilion|berry|wine|plum|burgundy)\b', re.I)
+
+
+# 2안 색 구성(2026-12-07 사용자 「세계컷 설계 1,2 안의 색상 구성을 다르게 해줘. 삼국공방처럼」 → 「같은 계열 안에서 바꾸기」).
+# 삼국 공방 palette_personal 처럼 세 칸 — 주색(main) · 금속(metal) · 덧색(accent) — 이 모두 1안과 달라야 하고, 쓰는 색은 1안 색 글(colours)의 갈래 안에서만.
+# 1안 글을 쉼표 · and 로 나눠: 맨 앞 낱말이 주색, 「accent」 가 든 마디(없으면 마지막 with 마디부터 끝까지)가 덧색, 처음 나오는 금속이 금속.
+COLOUR_ALT = ('main', 'rest', 'metal', 'accent', 'why')
+METAL = re.compile(r'\b((?:(?:polished|burnished|antique|pale|warm|dark|metallic|iridescent|moonlit|brushed|aged|bright|old|cool|rose|sun)[\s-]+)*)'
+                   r'(gold|golden|gilt|brass|silver|chrome|steel|gunmetal|iron|platinum|pewter|aluminium|aluminum|copper|bronze)\b', re.I)
+METAL_FAMILY = {'gold': 'gold', 'golden': 'gold', 'gilt': 'gold', 'brass': 'gold', 'copper': 'copper', 'bronze': 'copper'}   # 나머지는 silver
+HUES = {
+    'white': r'white|ivory|cream|pearl|foam|bone|snow|bleached|alabaster',
+    'black': r'black|graphite|charcoal|jet|ink|onyx|obsidian|raven|ebony',
+    'grey': r'grey|gray|ash|slate|soot|smoke|smoky',
+    'red': r'red|vermilion|crimson|scarlet|garnet|carnelian|oxblood|wine|burgundy|cinnabar|ruby|maroon|claret',
+    'orange': r'orange|flame|amber|terracotta|rust|persimmon|coral|apricot|tangerine',
+    'yellow': r'yellow|saffron|honey|ochre|mustard|lemon|citrine',
+    'brown': r'brown|tan|khaki|beige|sand|tawny|umber|chestnut|sepia|camel|taupe',
+    'green': r'green|jade|emerald|sage|spruce|moss|leaf|olive|succulent|pine|verdant|forest|malachite|celadon|mint',
+    'teal': r'teal|aqua|aquamarine|turquoise|cyan|seafoam',
+    'blue': r'blue|azure|sapphire|lapis|midnight|navy|cobalt|indigo|cerulean|ultramarine',
+    'purple': r'violet|lilac|lavender|plum|purple|amethyst|orchid|mauve',
+    'pink': r'pink|rose|magenta|blush|fuchsia|peony',
+}
+HUES = {k: re.compile(r'\b(' + v + r')\b', re.I) for k, v in HUES.items()}
+
+
+def metals(t):
+    """글 속 금속 [(낱말 그대로, 갈래)] — rose gold 는 구리 갈래"""
+    out = []
+    for m in METAL.finditer(str(t)):
+        base = m.group(2).lower()
+        fam = 'copper' if base == 'gold' and 'rose' in m.group(1).lower() else METAL_FAMILY.get(base, 'silver')
+        out.append((re.sub(r'[\s-]+', ' ', m.group(0).lower()).strip(), fam))
+    return out
+
+
+def hues(t):
+    """색 갈래 — 금속 낱말을 뺀 나머지에서. 금속은 metal:<갈래>"""
+    t = str(t)
+    g = {'metal:' + f for _, f in metals(t)}
+    rest = METAL.sub(' ', t)
+    return g | {k for k, r in HUES.items() if r.search(rest)}
+
+
+def colour_terms(t):
+    return [x.strip() for part in re.split(r',', str(t)) for x in re.split(r'\band\b', part) if x.strip()]
+
+
+def colours_one(t):
+    """1안 색 글 → 주색 · 덧색 · 금속 · 계열"""
+    t = str(t).strip().rstrip('.')
+    clauses = [c.strip() for c in t.split(',') if c.strip()]
+    lead = re.split(r'\band\b', clauses[0])[0] if clauses else ''
+    acc = [c for c in clauses if re.search(r'\baccents?\b', c)]
+    if not acc:
+        wi = [i for i, c in enumerate(clauses) if re.match(r'with\b', c)]
+        acc = [', '.join(clauses[wi[-1]:])] if wi else clauses[-1:]
+    ms = metals(t)
+    return {'lead': hues(lead), 'accent': hues(acc[0]) if acc else set(), 'accent_text': acc[0] if acc else '',
+            'metal': ms[0][0] if ms else '', 'metal_families': {f for _, f in ms}, 'family': hues(t)}
+
+
+def colours_alt_errors(colours, A):
+    """2안 색 구성 — 같은 계열 안에서 세 칸 모두 1안과 다르게"""
+    err = []
+    if not isinstance(A, dict):
+        return ['colours_alt 는 {' + ' · '.join(COLOUR_ALT) + '}']
+    ex = set(A) - set(COLOUR_ALT)
+    if ex:
+        err.append('colours_alt 모르는 칸 ' + ' · '.join(sorted(ex)))
+    one = colours_one(colours)
+    for f in ('main', 'rest', 'accent', 'why'):
+        if not str(A.get(f, '')).strip():
+            err.append(f'colours_alt.{f} 비었다')
+    if err:
+        return err
+    main, acc, metal = str(A['main']), str(A['accent']), str(A.get('metal', '') or '')
+    gm, ga = hues(main), hues(acc)
+    if metals(main) or not gm:
+        err.append(f'colours_alt.main 은 금속이 아닌 색 하나 — {main!r}')
+    elif gm & one['lead']:
+        err.append(f'colours_alt.main 이 1안 주색과 같은 갈래({" · ".join(sorted(gm & one["lead"]))}) — 주색을 바꾼다')
+    if one['metal']:
+        mm = metals(metal)
+        if len(mm) != 1 or METAL.sub('', metal).strip():
+            err.append(f'colours_alt.metal 은 금속 하나 — {metal!r}(1안 {one["metal"]})')
+        elif mm[0][0] == one['metal']:
+            err.append(f'colours_alt.metal 이 1안 금속({one["metal"]})과 같다')
+    elif metal:
+        err.append(f'colours_alt.metal — 1안에 금속이 없어 비워 둔다({metal!r})')
+    if not ga:
+        err.append(f'colours_alt.accent 에 색이 안 보인다 — {acc!r}')
+    elif ga & one['accent']:
+        err.append(f'colours_alt.accent 가 1안 덧색({one["accent_text"]})과 같은 갈래({" · ".join(sorted(ga & one["accent"]))}) — 덧색을 바꾼다')
+    for t in colour_terms(A['rest']):
+        if not hues(t):
+            err.append(f'colours_alt.rest 「{t}」 에 색이 안 보인다')
+    used = gm | ga | hues(A['rest']) | hues(metal)
+    out = sorted(g for g in used if (g[6:] not in one['metal_families'] if g.startswith('metal:') else g not in one['family']))
+    if out:
+        err.append('colours_alt 가 1안 색 계열 밖이다: ' + ' · '.join(out) + f' (1안 {colours})')
+    return err
+
+
+def ours2_picked():
+    """data/img.json — 우리 2안이 고른 그림인 (신수, 세계). 그 2안은 바꾸지 않는다(colours_alt 를 비워 둔다)"""
+    try:
+        J = json.load(open(os.path.join(ROOT, 'data', 'img.json'), encoding='utf-8'))
+    except (OSError, ValueError):
+        return set()
+    out = set()
+    for key, c in (J.get('img') or {}).items():
+        for st in (c.get('byStyle') or {}).values():
+            for w, f in (st.get('byForm') or {}).items():
+                if isinstance(f, dict) and f.get('design') == 'ours2':
+                    out.add((key, w))
+    return out
 
 
 def check(D, V=None):
@@ -57,6 +175,7 @@ def check(D, V=None):
     faces, hairs = collections.defaultdict(dict), collections.defaultdict(dict)
     bodies = collections.defaultdict(collections.Counter)
     sil_use = collections.defaultdict(collections.Counter)
+    picked2 = ours2_picked()
     for c in D.get('creatures') or []:
         key = c.get('key', '?')
         at = f'[{key}]'
@@ -167,6 +286,11 @@ def check(D, V=None):
             a, b = x.get('look') or {}, x.get('alt') or {}
             if a.get('sil') and a.get('sil') == b.get('sil'):
                 err.append(f'{wat} 1안 · 2안 실루엣이 같다: {a.get("sil")}')
+            if 'colours_alt' in x:
+                for e in colours_alt_errors(x.get('colours', ''), x['colours_alt']):
+                    err.append(f'{wat} {e}')
+            elif (key, w) not in picked2:
+                err.append(f'{wat}.colours_alt 비었다 — 2안 색 구성은 1안 계열 안에서 주색 · 금속 · 덧색을 모두 다르게(우리 2안이 고른 그림인 세계만 비운다)')
             if w == 'lore':
                 for f in ('costume', 'exposure'):
                     if not b.get(f):

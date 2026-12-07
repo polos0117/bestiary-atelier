@@ -350,6 +350,13 @@
      "held": "her fox-bead staff held upright in one hand beside her",
      "costume": "white photovoltaic fabric with a fine woven grid of solar cells, sage-green technical knit and smooth mycelium leather, a slim harness with bio-resin pods of living moss, a thin gold earpiece",
      "colours": "bright white and sage green, warm gold, with small accents of vermilion.",
+     "colours_alt": {
+      "main": "deep sage green",
+      "rest": "vermilion panels",
+      "metal": "pale gold",
+      "accent": "bright white",
+      "why": "1안 흰 바탕 · 세이지를 세이지 주색으로 뒤집고, 덧색이던 주홍을 판으로 키우고 흰색을 덧색으로"
+     },
      "scene": "a bright solarpunk city of the near future: tall towers wrapped in vertical forests, solar-glass canopies and slim wind turbines on the roofs, an elevated light-rail tram gliding between sky gardens, small pollinator drones over flowerbeds, a clean canal below.",
      "light": "warm, clear midday sun filtered through leaves and solar-glass canopies, dappled light on her skin and the glowing leaf-panels of the solar array.",
      "frame": "the solar array fully inside the frame",
@@ -421,6 +428,13 @@
      "held": "one hand resting lightly on the rim of the stone well",
      "costume": "a late-medieval noble gown — a fitted white velvet bodice laced with silver cord, long hanging sleeves lined in deep blue silk, a flowing white silk skirt embroidered along the hem with tiny millefleur flowers, a low-slung girdle of silver links with a small pomander, soft slippers; velvet, silk, silver and pearls.",
      "colours": "white and ivory, deep midnight blue, silver, with small accents of rose and spring green.",
+     "colours_alt": {
+      "main": "deep midnight blue",
+      "rest": "white and ivory silk, soft rose and spring-green embroidery",
+      "metal": "moonlit silver",
+      "accent": "pearl white",
+      "why": "1안 흰 · 상아 바탕을 밤하늘 남색 주색으로, 장미 · 봄풀색은 수로 물리고 진주 흰색을 덧색으로"
+     },
      "exposure": "the laced bodice cut into a deep square neckline with natural cleavage and bare shoulders, the hanging sleeves open from the shoulder, the skirt parted by a high side slit along its full length — it shows the side line of one leg as she stands, no leg pushed out for it.",
      "scene": "an enchanted medieval forest: a quiet glade with an old stone well and a clear spring, ancient oaks, a carpet of small wildflowers, a distant castle tower in the mist.",
      "light": "soft morning sunlight in slanting beams through the oak canopy, a little mist catching the light, cool reflections from the spring.",
@@ -518,6 +532,13 @@
      "held": "her spiral-barrelled rifle held upright in one hand beside her, its butt resting on the floor",
      "costume": "cream and tan leather with polished brass buttons, a belt of small tools and a brass pocket watch, leather gloves, a little brass horseshoe charm",
      "colours": "cream and tan leather, deep burgundy, brass and copper, with small accents of white.",
+     "colours_alt": {
+      "main": "deep burgundy leather",
+      "rest": "cream linen and tan leather",
+      "metal": "copper",
+      "accent": "dark tan stitching",
+      "why": "1안 크림 주색을 짙은 버건디로, 놋쇠 대신 구리, 흰 덧색 대신 짙은 황갈 바늘땀"
+     },
      "scene": "the stable deck of a great steam airship dock: riveted iron girders, brass mechanical horses being serviced, gauges and chains, airships moored beyond tall windows.",
      "light": "shafts of sunlight through tall windows, cut by drifting steam, warm highlights on brass and leather.",
      "materials": "a waxy sheen on worn leather, warm specular glints on brass and copper, cool glass lenses, and haze where steam drifts",
@@ -562,6 +583,13 @@
      "held": "the spiral crystal rapier held point-down in one hand at her side",
      "costume": "iridescent pearl-white technical fabric shifting pastel pink and lilac, small glowing strips at the seams, chunky platform footwear, a spiral-horn logo shape without letters",
      "colours": "pearl white and iridescent silver, with pastel pink, lilac and cyan light.",
+     "colours_alt": {
+      "main": "soft lilac",
+      "rest": "pearl white panels, pastel pink and cyan light",
+      "metal": "chrome",
+      "accent": "bright white light",
+      "why": "1안 진주 흰색 주색을 연보라로, 무지갯빛 은 대신 크롬, 파스텔 빛은 판 사이로 물리고 흰 빛을 덧색으로"
+     },
      "scene": "a dense neon megacity street at night: stacked signs and billboards without readable text, cables overhead, steam from vents, puddles.",
      "light": "neon light from the signs, wet ground reflecting pink and cyan, her crystal rapier and hair extensions casting their own soft glow on her skin.",
      "materials": "a slick reflective sheen on technical fabric, matte synthetic panels, translucent light, and wet asphalt mirroring colour",
@@ -1011,6 +1039,13 @@
      "held": "her conch lyre resting in the crook of one arm, the fingers of her other hand on its strings",
      "costume": "an ancient Greek sea-priestess's dress — a sleeveless chiton of soft sea-blue linen pinned at the shoulders with gold shell brooches, a girdle of braided gold cord crossed beneath the bust and tied at the hips, a short white wool himation knotted at one hip, gold spiral bangles, a fine pearl necklace, bare feet; linen, wool, gold, pearl and shell.",
      "colours": "sea blue and foam white, gold, with pearl and pale coral accents.",
+     "colours_alt": {
+      "main": "foam white",
+      "rest": "pale coral and pearl",
+      "metal": "pale gold",
+      "accent": "deep sea blue",
+      "why": "1안 바다 파랑 주색을 물거품 흰색으로 뒤집고 산호 · 진주를 둘째 색으로, 바다 파랑은 덧색으로"
+     },
      "exposure": "the chiton pinned low into a deep neckline with natural cleavage and bare shoulders, the skirt slit high on both sides over bare upper thighs so the pearly scales at her hips show through the slits.",
      "scene": "the sea cliffs of a Greek island at sunset: a dark rock ledge above crashing white surf, sea spray in the air, sunlit cliffs with a small white shrine on the headland, the wine-dark sea stretching to the horizon.",
      "light": "low golden sunset from the side, sea spray catching the light, nacre glints along her scales and the edges of her fins.",
@@ -1064,6 +1099,13 @@
      "held": "her conch harp held against her hip in one hand, the other hand resting on its strings",
      "costume": "pearl-white and aquamarine enamel with gold wave filigree, scallop-shell shapes on the shoulder pieces, small pearls edging every hem, sea-green silk",
      "colours": "pearl white and aquamarine, gold, sea-green cloth, with soft turquoise magic light.",
+     "colours_alt": {
+      "main": "deep sea-green cloth",
+      "rest": "pearl white and aquamarine silk",
+      "metal": "antique gold",
+      "accent": "pearl-white magic light",
+      "why": "1안 진주 흰색 주색을 짙은 바다 녹색 천으로, 청록 마법 빛 대신 진주빛 흰 빛"
+     },
      "scene": "a sea-palace of a high-fantasy realm risen above the waves: coral-encrusted white arches, a great curving staircase descending into turquoise water, waterfalls spilling from the terraces, floating bubbles of rune-light.",
      "light": "bright daylight, with rippling turquoise light reflected from the water dancing over the armour and her skin.",
      "frame": "the trailing ribbons and the whole harp fully inside the frame",
@@ -1107,6 +1149,13 @@
      "held": "her brass conch harp held against her hip in one hand",
      "costume": "deep teal leather and oiled canvas with brass buckles, a brass diving-weight belt, fingerless leather gloves, copper toe caps",
      "colours": "deep teal and tan leather, brass and copper, cream linen, with small accents of coral red.",
+     "colours_alt": {
+      "main": "tan leather",
+      "rest": "cream linen and coral-red silk",
+      "metal": "copper",
+      "accent": "deep teal",
+      "why": "1안 짙은 청록 주색을 황갈 가죽으로, 놋쇠 대신 구리, 산호 덧색은 비단으로 키우고 청록을 덧색으로"
+     },
      "scene": "a steam-age submarine dock: a riveted brass submersible hanging from chains over green harbour water, iron cranes, copper pipes along the stone quay, a lighthouse beyond the open sea doors.",
      "light": "sunlight slanting through the dock's open sea doors, green light rippling up from the water, drifting steam, warm glints on brass.",
      "frame": "the whole harp fully inside the frame",
@@ -1236,6 +1285,13 @@
      "held": "her conch harp held against her hip in one hand",
      "costume": "pearl-white photovoltaic fabric with a fine solar-cell grid and sea-blue technical knit, a slim harness with a bio-resin pod of living seagrass",
      "colours": "bright white and sea blue, sand beige, with small accents of coral and silver.",
+     "colours_alt": {
+      "main": "soft sea blue",
+      "rest": "bright white and coral",
+      "metal": "brushed aluminium",
+      "accent": "sand beige",
+      "why": "1안 흰 주색을 바다 파랑으로, 은 대신 솔질한 알루미늄, 산호는 둘째 색으로 · 모래 베이지를 덧색으로"
+     },
      "scene": "a bright solarpunk seaside city of the near future: white terraced towers covered in gardens stepping down to a clear turquoise lagoon, floating solar-glass pavilions, tidal turbines and kelp farms, a sleek electric ferry at the pier.",
      "light": "clear morning sun on the sea, glittering reflections from the water and the solar glass dappling her skin.",
      "frame": "the whole harp fully inside the frame",
@@ -1307,6 +1363,13 @@
      "held": "the wish-granting pearl glowing softly in her open palm at chest height",
      "costume": "Tang-dynasty court dress — a high-waisted azure silk ruqun skirt tied above the bust with a long silver sash, a short open jacket of white silk with wide sleeves embroidered with cloud and wave patterns, a long pale-blue silk pibo shawl draped over her arms, jade pendants at her waist, embroidered cloud-toe shoes; silk, jade and silver.",
      "colours": "azure and deep blue, white, silver, with small accents of jade green and plum.",
+     "colours_alt": {
+      "main": "moon white",
+      "rest": "azure and jade green",
+      "metal": "pale silver",
+      "accent": "deep blue",
+      "why": "1안 하늘 파랑 주색을 달빛 흰색으로 뒤집고, 비취를 둘째 색으로, 짙은 파랑을 덧색으로"
+     },
      "exposure": "the skirt tied high above the bust into a deep neckline with natural cleavage, the jacket slipped back to bare her shoulders, the skirt parted by a high side slit along its full length — it shows the side line of one leg as she stands, no leg pushed out for it.",
      "scene": "a sacred eastern mountain of classical China at dawn: a marble terrace and a red-pillared pavilion on a cliff above a sea of clouds, twisted pines, a waterfall falling into mist.",
      "light": "clear rose-gold dawn light from the east catching the azure scales, cool blue mist softening the shadows.",
@@ -1359,6 +1422,13 @@
      "held": "her dragon glaive held upright in one hand beside her, its butt resting on the ground",
      "costume": "azure lacquer and silver with dragon-head shapes and silver manes on the shoulder pieces, overlapping scale plates, cloud filigree, white and deep blue silk",
      "colours": "azure and deep sapphire, silver, white cloth, with jade-green magic light.",
+     "colours_alt": {
+      "main": "jade green",
+      "rest": "white cloth and deep sapphire",
+      "metal": "burnished silver",
+      "accent": "azure magic light",
+      "why": "1안 하늘 · 사파이어 주색을 비취 녹색으로, 비취 마법 빛 대신 하늘색 빛을 덧색으로"
+     },
      "scene": "a floating mountain monastery of a high-fantasy realm: tiered pagoda roofs on islands of rock above the clouds, long chain bridges, waterfalls pouring off the edges into the sky, glowing lanterns of rune-light.",
      "light": "bright high daylight, with a cool jade-blue glow from the pearl catching the silver filigree and the scaled sash.",
      "frame": "the whole glaive and the trailing sash fully inside the frame",
@@ -1485,6 +1555,13 @@
      "held": "her beam spear held upright in one hand beside her, its lower blade just above the floor",
      "costume": "azure and white enamelled plates layered like scales, silver trim, small jade-green sensor lights",
      "colours": "azure and white armour, silver trim, black undersuit, with small jade-green sensor lights.",
+     "colours_alt": {
+      "main": "white armour",
+      "rest": "jade-green panel lines and a black undersuit",
+      "metal": "chrome",
+      "accent": "azure sensor light",
+      "why": "1안 하늘색 갑주를 흰 갑주로, 은 대신 크롬, 비취 센서 빛은 판 선으로 · 하늘색 센서 빛을 덧색으로"
+     },
      "scene": "a mountainside launch catapult at dawn: a long steel rail running out of a hangar mouth cut into the cliff, signal lights along it, a sea of clouds below, a giant azure dragon-headed frame being readied behind her.",
      "light": "cool dawn light from the open launch mouth, warm hangar light from behind, sharp highlights on every plate edge.",
      "frame": "the whole spear and the tail-stabiliser fully inside the frame",
@@ -1527,6 +1604,13 @@
      "held": "her rain staff held upright in one hand beside her",
      "costume": "azure technical knit and pale photovoltaic fabric, a mandarin-collar line, a structured waist cincher of mycelium leather, a slim bio-resin wrist band with a soft green status light",
      "colours": "azure and jade green, bright white, with small accents of silver.",
+     "colours_alt": {
+      "main": "bright white",
+      "rest": "jade green",
+      "metal": "brushed aluminium",
+      "accent": "azure",
+      "why": "1안 하늘 파랑 주색을 밝은 흰색으로, 은 덧색 대신 솔질한 알루미늄 테 · 하늘색 덧색"
+     },
      "scene": "a terraced vertical-forest city of the near future in a spring shower: sky-garden terraces stepping down white towers, solar-glass rain canopies channelling water into clean canals, a light-rail bridge through blossoming trees.",
      "light": "bright sun breaking through a light spring shower, a faint rainbow, fresh droplets sparkling on leaves and solar glass, clean soft light on her skin.",
      "frame": "the flowing scarf fully inside the frame",
@@ -1599,6 +1683,13 @@
      "held": "one hand lifted at her side, holding a single glowing flame feather between her fingers",
      "costume": "an ancient Egyptian temple dress — a fitted sheath of fine pleated white linen on two narrow straps, a wide beaded broad collar of gold, carnelian and lapis over her shoulders, a gold girdle with a long red sash hanging at the front, gold armlets and wrist cuffs, gold sandals; linen, gold, carnelian, lapis and faience.",
      "colours": "white linen, gold, crimson and flame orange, with small accents of lapis blue and turquoise.",
+     "colours_alt": {
+      "main": "crimson",
+      "rest": "white linen and lapis-blue borders",
+      "metal": "antique gold",
+      "accent": "flame orange",
+      "why": "1안 흰 아마 주색을 진홍으로, 청금석 덧색은 단 둘레로 키우고 불꽃 주황을 덧색으로"
+     },
      "exposure": "the sheath cut into a deep neckline with natural cleavage beneath the broad collar, bare shoulders and arms, the linen parted by a high side slit along its full length — it shows the side line of one leg as she stands, no leg pushed out for it.",
      "scene": "the sun temple of Heliopolis at sunrise: a tall obelisk with a gilded tip, massive sandstone columns with lotus capitals and carved reliefs of suns and lotuses, palm trees and the Nile beyond, the sun rising red over the desert.",
      "light": "the red-gold sunrise from behind her and to one side, her wings lit from within, a warm glow on the gold while her skin keeps its even golden-beige tan.",
@@ -1652,6 +1743,13 @@
      "held": "her flame-feather war-fan held open and lowered at her side in one hand",
      "costume": "crimson enamel and burnished gold with sunburst filigree, folded-wing shapes on the shoulder pieces, feather-shaped plates and scarlet-and-orange silk like tail plumes",
      "colours": "crimson and burnished gold, flame orange, ivory cloth, with warm fire-magic light.",
+     "colours_alt": {
+      "main": "flame orange",
+      "rest": "ivory cloth",
+      "metal": "pale gold",
+      "accent": "deep crimson",
+      "why": "1안 진홍 주색을 불꽃 주황으로, 윤낸 금 대신 옅은 금, 진홍을 덧색으로"
+     },
      "scene": "a volcanic sun-temple of a high-fantasy realm: a vast stepped pyramid of red stone above a glowing river of lava, golden fire-basins along a long stair, a colossal sculpted firebird spreading its stone wings over the gate.",
      "light": "bright sunlight from above, with warm orange light rising from the lava and her fan, a glowing rim of light along the gold.",
      "frame": "the wing mantles and the layered capes fully inside the frame",
@@ -1695,6 +1793,13 @@
      "held": "her flame-feather carbine held low in one hand, pointed at the ground",
      "costume": "brown leather with a fleece trim, a crimson laced panel, buckled straps, a holster belt and leather gloves",
      "colours": "brown and tan leather, crimson, brass and copper, with small accents of flame orange.",
+     "colours_alt": {
+      "main": "crimson leather",
+      "rest": "flame-orange lining and dark brown leather",
+      "metal": "copper",
+      "accent": "tan stitching",
+      "why": "1안 갈색 가죽 주색을 진홍 가죽으로, 놋쇠 대신 구리, 주황 덧색은 안감으로 · 황갈 바늘땀을 덧색으로"
+     },
      "scene": "a clifftop glider launch ramp of timber and iron above a red canyon at sunset: hot-air balloons drifting in the distance, a workshop with brass chimneys venting steam, wind socks snapping on iron poles.",
      "light": "warm low sunset from the side, the glider vanes glowing crimson where the light passes through, steam and heat haze.",
      "frame": "the spread glider wings fully inside the frame",
@@ -1738,6 +1843,13 @@
      "held": "her flame-feather blade held point-down in one hand at her side",
      "costume": "glossy black-and-red synthetic with flame-orange panels and reflective stripes, chrome buckles, red high-top footwear",
      "colours": "black and crimson, flame orange, chrome, with hot magenta light accents.",
+     "colours_alt": {
+      "main": "glossy crimson",
+      "rest": "black panels and hot magenta light",
+      "metal": "gunmetal",
+      "accent": "flame-orange light",
+      "why": "1안 검정 주색을 윤나는 진홍으로, 크롬 대신 건메탈, 자홍 빛은 둘째로 · 불꽃 주황 빛을 덧색으로"
+     },
      "scene": "a neon megacity overpass at night: a low-slung motorbike with glowing red lines parked beside her, highway lanes of light trails below, giant signs without readable text, drifting smoke and heat shimmer.",
      "light": "red and orange neon with magenta accents, the plasma blade and the light-wings throwing warm light on the gold, her skin keeping its golden-beige tone, wet asphalt mirroring colour.",
      "frame": "the spread light-wings fully inside the frame",
@@ -1781,6 +1893,13 @@
      "held": "her feather bow held lowered in one hand at her side, no arrow drawn",
      "costume": "crimson and gold enamelled plates with feather-edged flares at the shoulders, white trim, small orange sensor lights",
      "colours": "crimson and gold armour, white trim, black undersuit, with small orange sensor lights.",
+     "colours_alt": {
+      "main": "white armour",
+      "rest": "crimson plates and a black undersuit",
+      "metal": "pale gold",
+      "accent": "deep red sensor light",
+      "why": "1안 진홍 · 금 갑주를 흰 갑주로, 진홍은 판으로 물리고, 주황 센서 빛 대신 짙은 빨강"
+     },
      "scene": "the open flight deck of a carrier at sunset: lines of launch lights along the deck, a catapult track and raised blast deflectors, a giant crimson firebird-frame standing ready behind her, the sea burning orange to the horizon.",
      "light": "low sunset from the side lighting every plate edge, warm thruster glow from her back.",
      "frame": "the spread wing-thrusters and the whole bow fully inside the frame",
@@ -1824,6 +1943,13 @@
      "held": "her feather staff held upright in one hand beside her",
      "costume": "flame-orange technical knit, white photovoltaic fabric with a fine solar-cell grid and terracotta mycelium leather, a slim bio-resin belt holding small seed pods",
      "colours": "bright white and flame orange, terracotta, warm gold, with small accents of leaf green.",
+     "colours_alt": {
+      "main": "flame orange",
+      "rest": "terracotta and leaf green",
+      "metal": "pale gold",
+      "accent": "bright white",
+      "why": "1안 흰 주색을 불꽃 주황으로, 잎 녹색 덧색은 둘째 색으로 · 흰색을 덧색으로"
+     },
      "scene": "a desert solarpunk city of the near future: white sculpted towers draped in hanging gardens rising from a green oasis, a vast field of solar mirrors around a glowing solar tower on the horizon, shaded canals lined with palms.",
      "light": "bright golden desert sun, warm reflections from the solar mirrors, dappled palm shade on her skin.",
      "frame": "the feather cape fully inside the frame",
@@ -1949,6 +2075,13 @@
      "held": "her glyph-shield raised on her forearm at her side, its carved face turned toward the viewer",
      "costume": "burnished gold and lapis enamel, mane-like fluting on the shoulder pieces, bleached white cloth, bracers set with glowing carnelian rune-stones",
      "colours": "burnished gold and deep lapis blue, bleached white cloth, with carnelian red and warm sun-gold magic light.",
+     "colours_alt": {
+      "main": "deep lapis blue",
+      "rest": "bleached white cloth and carnelian red",
+      "metal": "antique gold",
+      "accent": "pale blue magic light",
+      "why": "1안 윤낸 금 주색을 짙은 청금석 파랑으로, 옛 금 테, 홍옥수 · 해금빛 덧색 대신 옅은 파랑 마법 빛"
+     },
      "scene": "a vast desert sanctum of a high-fantasy realm: a sunken sandstone amphitheatre ringed by colossal hooded guardian statues, great rings of floating glyphs turning in the air, a golden sea of dunes beyond.",
      "light": "bright desert sun from above, with warm gold light rising from the turning glyphs and catching the filigree and the rim of her shield.",
      "materials": "hard specular glints on gilded plate and lapis enamel, a soft sheen on layered cloth, the glow of flowing magic, and rough, sun-warmed sandstone",
@@ -1993,6 +2126,13 @@
      "held": "her glyph projector held low in one hand, its lens throwing rings of warm light onto the sand beside her",
      "costume": "khaki canvas and tan leather with brass buttons, a wide tool belt with brass cipher wheels and gauges, fingerless gloves",
      "colours": "khaki and tan leather, brass and copper, with deep lapis blue and soot-grey accents.",
+     "colours_alt": {
+      "main": "deep lapis blue",
+      "rest": "khaki leather and soot-grey canvas",
+      "metal": "copper",
+      "accent": "tan stitching",
+      "why": "1안 카키 주색을 청금석 파랑으로 뒤집고, 놋쇠 대신 구리, 황갈 바늘땀을 덧색으로"
+     },
      "scene": "the excavation hall of a steam-age archaeological expedition: a half-uncovered colossal sandstone gate with blank carved panels, iron scaffolds and a steam crane, brass pumps, crates and lanterns under a canvas roof.",
      "light": "hot desert sun slanting through gaps in the canvas roof, cut by drifting steam and dust, warm highlights on brass and leather.",
      "frame": "the hanging tail-cord fully inside the frame",
@@ -2036,6 +2176,13 @@
      "held": "her data-slate held up in one hand at her side, its glowing face toward the viewer",
      "costume": "glossy black technical fabric with a gold zip and thin glowing gold strips, a slim harness, high-heeled tech footwear",
      "colours": "black and gunmetal, metallic gold, with lapis blue and hot amber light.",
+     "colours_alt": {
+      "main": "deep lapis blue",
+      "rest": "black panels and hot amber light",
+      "metal": "metallic gold",
+      "accent": "gunmetal",
+      "why": "1안 검정 · 건메탈 주색을 청금석 파랑으로, 금속은 금으로, 건메탈을 덧색으로"
+     },
      "scene": "a neon megacity data bazaar at night: a crowded market beneath an elevated railway, stalls of glowing screens and hanging cables, holographic glyph signs without readable text, rain on the stone steps.",
      "light": "gold and lapis-blue neon from the stalls, wet steps mirroring it, the glyphs of her data-slate casting warm moving light on her face and hands.",
      "top": "top of her head and visor-band",
@@ -2079,6 +2226,13 @@
      "held": "her glyph-shield braced on her forearm at her side, its face turned toward the viewer",
      "costume": "sand-white and gold enamelled plates with mane-like fins at the shoulders, lapis-blue accents, clawed toe-caps, small amber sensor lights",
      "colours": "sand-white and gold armour, lapis-blue accents, black undersuit, with small amber sensor lights.",
+     "colours_alt": {
+      "main": "deep lapis-blue armour",
+      "rest": "sand-white plates and a black undersuit",
+      "metal": "pale gold",
+      "accent": "amber sensor light",
+      "why": "1안 모래 흰 갑주를 청금석 파랑 갑주로, 옅은 금 테, 파랑 덧색 대신 호박색 센서 빛"
+     },
      "scene": "a desert launch deck: a vast launch platform cut into sandstone cliffs, heat haze shimmering over the rails, a giant sand-white guardian frame kneeling in its gantry behind her.",
      "light": "hard desert sunlight from the side revealing each facet of the armour, warm bounce light from the sand, amber glow from the glyphs of her shield.",
      "frame": "the whole stabiliser tail fully inside the frame",
@@ -2122,6 +2276,13 @@
      "held": "her projector tablet held up on one forearm, its glass face toward the viewer",
      "costume": "sand-white photovoltaic fabric with a fine grid of solar cells, terracotta mycelium leather, a slim belt of honey-tinted bio-resin panels holding living succulents, a thin gold earpiece",
      "colours": "sand white and terracotta, warm gold, with small accents of lapis blue and succulent green.",
+     "colours_alt": {
+      "main": "terracotta",
+      "rest": "lapis blue and succulent green",
+      "metal": "pale gold",
+      "accent": "sand white",
+      "why": "1안 모래 흰 주색을 테라코타로, 파랑 · 다육 녹색은 둘째 색으로 · 모래 흰색을 덧색으로"
+     },
      "scene": "a bright solarpunk desert city of the near future: terraced sand-coloured towers draped in greenery, heliostat mirror fields and solar-glass domes, a palm-lined canal, misting towers over sky gardens.",
      "light": "clear, warm desert sun softened by solar-glass canopies and palm shade, bright reflections from the canal on her skin and the glass of her tablet.",
      "frame": "the hanging tail-cord fully inside the frame",
@@ -2193,6 +2354,12 @@
      "held": "her hauchiwa fan of glossy black feathers on a red-lacquered handle held open at shoulder height, the other hand at the knot of her sash",
      "costume": "a yamabushi-inspired mountain ascetic's dress of the Edo period — a short white hemp jacket with wide sleeves tied back by red cords, a yuigesa sash with six white-and-red pompoms, a short pleated indigo hakama above the knee, white leg wraps and straw sandals, a small black lacquered tokin cap on her brow, a small red mask hanging at her hip; hemp, silk, lacquer and straw.",
      "colours": "white hemp, deep indigo, black lacquer and feathers, with vermilion accents.",
+     "colours_alt": {
+      "main": "deep indigo",
+      "rest": "white hemp, vermilion cords",
+      "accent": "black lacquer",
+      "why": "1안 흰 삼베 주색을 짙은 쪽빛으로, 주홍 덧색은 끈으로 · 검은 옻을 덧색으로(금속 없음 그대로)"
+     },
      "exposure": "the jacket opened at the collar into a deep neckline with natural cleavage, both shoulders bare with the sleeves hanging from her upper arms, a bare midriff above the hakama ties, the short hakama over bare upper thighs above the leg wraps.",
      "scene": "an Edo-period Japanese mountain shrine: a vermilion torii and mossy stone steps among towering cedars, a misty waterfall, distant ridges above a sea of clouds.",
      "light": "cool mountain light through cedars and mist, a low warm sunbeam catching the blue-black sheen of her feathers and the vermilion lacquer.",
@@ -2245,6 +2412,13 @@
      "held": "her war-fan held open in one hand at her side, its bladed edge turned toward the viewer",
      "costume": "black lacquer and crimson with gold cloud filigree, feather-layered shapes on the shoulder pieces, long tasselled crimson cords, glowing sky-blue wind gems at her wrists",
      "colours": "black lacquer and crimson, burnished gold, with silver-white storm light.",
+     "colours_alt": {
+      "main": "deep crimson",
+      "rest": "silver-white storm light",
+      "metal": "antique gold",
+      "accent": "black lacquer",
+      "why": "1안 검은 옻 주색을 짙은 진홍으로, 윤낸 금 대신 옛 금, 은빛 폭풍 빛은 둘째로 · 검은 옻을 덧색으로"
+     },
      "scene": "a high-fantasy sky temple on a needle-thin mountain peak: tiered pagoda roofs of black and gold, rope bridges strung between cliffs, storm clouds rolling far below, wind lanterns glowing.",
      "light": "bright, broken light through racing storm clouds from above, with silver-white wind magic streaming from the fan and catching the gold filigree.",
      "frame": "the feather cape and the whole fan fully inside the frame",
@@ -2287,6 +2461,13 @@
      "held": "her brass war-fan held open in one hand at her side",
      "costume": "black and oxblood leather with brass buckles and a shearling trim, a wide belt with a brass compass and messenger tubes, leather gauntlets",
      "colours": "black and oxblood leather, brass and copper, with crimson and cream accents.",
+     "colours_alt": {
+      "main": "oxblood leather",
+      "rest": "cream linen and crimson piping",
+      "metal": "copper",
+      "accent": "black buckles",
+      "why": "1안 검정 주색을 소피 빛 가죽으로, 놋쇠 대신 구리, 진홍 · 크림 덧색은 둘째로 · 검은 버클을 덧색으로"
+     },
      "scene": "the summit mooring tower of a steam-age mountain town: an iron landing platform above a sea of clouds, brass airships tethered by chains, a pagoda-roofed signal house, smokestacks steaming far below.",
      "light": "crisp high-altitude sunlight, wind tearing the steam into streaks, warm glints on brass and cold reflections from the clouds below.",
      "top": "tips of her glider wings",
@@ -2330,6 +2511,12 @@
      "held": "the handle of her drone fan held up in one hand, the feather drones spread open beside her shoulder",
      "costume": "matte black technical fabric with a glossy crimson cross-strap, small glowing red strips, thigh pouches, split-toe tech boots",
      "colours": "matte black and graphite, glossy crimson, with cold white and red light.",
+     "colours_alt": {
+      "main": "glossy crimson",
+      "rest": "matte black, cold white light",
+      "accent": "graphite",
+      "why": "1안 무광 검정 주색을 윤나는 진홍으로, 흰 · 빨강 빛 대신 흑연색 덧색(금속 없음 그대로)"
+     },
      "scene": "a neon megacity rooftop at night in the rain: antenna masts and humming vents, a torii-shaped gate of red neon over the roof edge, towers and signs without readable text glowing far below.",
      "light": "red and cold white neon from below and behind, rain catching the light, the red edges of the feather drones casting thin lines of light across her face.",
      "frame": "the jacket panels and the whole drone fan fully inside the frame",
@@ -2372,6 +2559,13 @@
      "held": "her bladed war-fan held open in one hand at her side, its blades fanned toward the viewer",
      "costume": "gloss black and crimson enamelled plates layered like overlapping feathers, gunmetal joints, split-toe soles, small white sensor lights",
      "colours": "gloss black and crimson armour, gunmetal joints, black undersuit, with small white sensor lights.",
+     "colours_alt": {
+      "main": "crimson armour",
+      "rest": "gloss black plates and a black undersuit",
+      "metal": "chrome",
+      "accent": "deep red sensor light",
+      "why": "1안 검정 갑주를 진홍 갑주로, 건메탈 대신 크롬, 흰 센서 빛 대신 짙은 빨강"
+     },
      "scene": "a mountain-top launch deck: a catapult runway cut into a cliff above the clouds, red guide lights along the rails, a sleek black winged frame waiting in the gantry behind her.",
      "light": "cold dawn light from the side catching each facet of the armour, red guide lights rimming her from below.",
      "top": "tips of her flight wings",
@@ -2415,6 +2609,13 @@
      "held": "her solar-glass fan held open in one hand at shoulder height",
      "costume": "crisp white technical knit and smooth charcoal mycelium leather, a slim crimson belt, fingerless gloves with a soft green status light, a thin silver earpiece",
      "colours": "crisp white and charcoal, deep crimson, with accents of moss green and silver.",
+     "colours_alt": {
+      "main": "charcoal",
+      "rest": "crisp white and moss green",
+      "metal": "brushed aluminium",
+      "accent": "deep crimson",
+      "why": "1안 흰 주색을 숯빛으로, 은 대신 솔질한 알루미늄, 진홍을 덧색으로"
+     },
      "scene": "a bright solarpunk mountain city of the near future: terraced towers of white composite and cedar on a forested slope, slim wind turbines along the ridges, a cable car gliding over sky gardens, a clear waterfall feeding canals.",
      "light": "clear morning sun in a strong breeze, glinting on her solar wings and dappling through the cedar terraces.",
      "top": "tips of her wing pack",
@@ -2487,6 +2688,12 @@
      "held": "a long spear of pale, polished bone held upright in one hand, its butt planted in the snow",
      "costume": "a frontier-era northern winter outfit — a short fitted coat of smoked hide with a deep collar of grey wolf fur, worn open, a fitted bodice of charcoal wool, a wide leather belt, a short layered skirt of heavy wool and hide, grey fur leg wraps, tall laced hide winter boots, a pair of wooden snowshoes strapped to her back; hide, fur and wool.",
      "colours": "frost white and ash grey, smoked tan hide, charcoal wool, with small accents of deep red and icy blue.",
+     "colours_alt": {
+      "main": "charcoal wool",
+      "rest": "frost white fur, smoked tan hide, icy blue beads",
+      "accent": "ash grey",
+      "why": "1안 서리 흰색 주색을 숯빛 모직으로, 붉은 · 얼음 파랑 덧색 대신 잿빛 덧색(금속 없음 그대로)"
+     },
      "exposure": "the coat worn open off her bare shoulders, the wool bodice cut into a deep neckline with natural cleavage, a bare midriff above the belt, the short skirt over bare upper thighs above the fur leg wraps.",
      "scene": "a deep winter boreal forest at dusk: tall black spruce heavy with snow, a frozen lake behind her, drifting snow and fog between the trunks, her own footprints the only tracks in the snow.",
      "light": "cold blue dusk with a last thin band of pale gold on the horizon; snow throws cool light up into her face and glimmers in the frost patterns on her skin.",
@@ -2539,6 +2746,13 @@
      "held": "her frost spear held upright in one hand beside her, its butt resting on the frozen ground",
      "costume": "frost-enamelled silver with ice-fern filigree, small icicle spikes along the shoulder edges, grey fur and white cloth, bracers set with glowing pale-blue rune-stones",
      "colours": "frost white and moonlit silver, ash-grey fur, with deep midnight blue and pale ice-blue magic light.",
+     "colours_alt": {
+      "main": "deep midnight blue",
+      "rest": "ash-grey fur and pale ice-blue magic light",
+      "metal": "pale silver",
+      "accent": "frost-white magic light",
+      "why": "1안 서리 흰색 주색을 한밤 남색으로, 달빛 은 대신 옅은 은, 서리 흰 빛을 덧색으로"
+     },
      "scene": "a frozen high-fantasy citadel deep in a winter forest: towering ice-glazed walls and gates carved with branching antler shapes, giant snow-laden pines, an aurora rippling across the night sky.",
      "light": "moonlight and green-blue aurora from above, with pale ice-blue light rising from her spear blade and frosting the silver filigree.",
      "materials": "hard specular glints on frosted silver plate, a soft sheen on layered cloth, broken highlights along fur, the cold glow of flowing magic, and glittering ice",
@@ -2583,6 +2797,13 @@
      "held": "her harpoon spear held upright in one hand beside her, its butt planted in the snow",
      "costume": "slate-grey leather and waxed canvas with fur trim, a wide belt with brass thermometers and a small lantern, wool leg warmers below the knee",
      "colours": "frost white and slate grey, tan leather, brass and copper, with small accents of deep red.",
+     "colours_alt": {
+      "main": "slate grey",
+      "rest": "tan leather and deep red lining",
+      "metal": "copper",
+      "accent": "frost white",
+      "why": "1안 서리 흰색 주색을 청회색으로, 놋쇠 대신 구리, 짙은 빨강은 안감으로 · 서리 흰색을 덧색으로"
+     },
      "scene": "a snowbound steam-age railway outpost in a northern forest: a frost-covered locomotive with a great snowplough, a timber water tower hung with icicles, dark spruce and falling snow.",
      "light": "cold grey snowlight with a warm orange glow from the locomotive's firebox and lanterns, steam freezing into a glittering haze.",
      "top": "tips of her antler antennae",
@@ -2626,6 +2847,12 @@
      "held": "her ceramic spear held at an angle in one hand, its glowing blade pointed down beside her",
      "costume": "quilted white technical fabric and pale grey synthetic, small glowing ice-blue strips, thigh straps, tall white tech boots",
      "colours": "white and pale grey, black, with ice-blue and violet light.",
+     "colours_alt": {
+      "main": "matte black",
+      "rest": "pale grey panels, ice-blue and violet light",
+      "accent": "stark white",
+      "why": "1안 흰 주색을 무광 검정으로 뒤집고, 얼음 파랑 · 보라 빛은 둘째로 · 흰색을 덧색으로(금속 없음 그대로)"
+     },
      "scene": "a frozen neon megacity at night in falling snow: a deserted overpass above stalled traffic, cooling towers venting vapour, glowing signs without readable text blurred by the snow, ice on the railings.",
      "light": "ice-blue and violet neon diffused through falling snow, the spear's pale blade lighting her face from below, vapour glowing around her.",
      "top": "tips of her antler fins",
@@ -2669,6 +2896,12 @@
      "held": "her ceramic spear held upright in one hand beside her, its butt resting on the deck",
      "costume": "bone-white and frost-grey enamelled plates, long dark claw-tips on the gauntlets, snow cleats on the boots, small ice-blue sensor lights",
      "colours": "bone-white and frost-grey armour, charcoal undersuit, with small ice-blue sensor lights.",
+     "colours_alt": {
+      "main": "frost-grey armour",
+      "rest": "a charcoal undersuit, ice-blue sensor lights",
+      "accent": "bone white",
+      "why": "1안 뼈 흰 갑주를 서리 회색 갑주로, 뼈 흰색을 덧색으로(금속 없음 그대로)"
+     },
      "scene": "an arctic launch deck at night: an open steel platform dusted with snow, floodlights cutting through a blizzard, a towering white antlered frame being de-iced in its gantry behind her.",
      "light": "hard white floodlight from the side revealing each facet of the armour, blowing snow glittering, cold blue fill from the night.",
      "top": "tips of her antler sensors",
@@ -2712,6 +2945,13 @@
      "held": "her solar-glass spear held upright in one hand beside her",
      "costume": "quilted white photovoltaic fabric and pale grey technical knit, smooth mycelium leather, a forearm brace with a soft green status light, a thin silver earpiece",
      "colours": "snow white and pale grey, spruce green, with small accents of ice blue and warm copper.",
+     "colours_alt": {
+      "main": "spruce green",
+      "rest": "pale grey and ice blue",
+      "metal": "brushed copper",
+      "accent": "snow white",
+      "why": "1안 눈 흰색 주색을 가문비 녹색으로, 따뜻한 구리 대신 솔질한 구리, 눈 흰색을 덧색으로"
+     },
      "scene": "a bright solarpunk city of the far north in early winter: timber-and-glass towers wrapped in evergreen vertical forests, solar-glass domes over greenhouses, a clean canal steaming gently in the cold, a light-rail tram crossing a snowy park.",
      "light": "low, clear winter sun with long golden rays across fresh snow, bright reflections from the solar glass, cool blue in the shadows.",
      "top": "tips of her antler antennae",
@@ -2784,6 +3024,13 @@
      "held": "a small dream hourglass of dark gold and glass held up loosely in one hand at shoulder height, faintly glowing violet sand falling inside it",
      "costume": "a gothic noble gown of the late Middle Ages — a fitted black velvet bodice laced with dark-gold cord, long hanging sleeves lined in deep crimson silk, a full skirt of black and crimson silk, a low girdle of dark-gold links set with garnets, soft velvet slippers; velvet, silk, dark gold and garnet.",
      "colours": "black and deep crimson, dark gold, with small accents of violet dream-light.",
+     "colours_alt": {
+      "main": "deep crimson",
+      "rest": "black silk and violet dream-light",
+      "metal": "antique gold",
+      "accent": "dark garnet",
+      "why": "1안 검정 주색을 짙은 진홍으로, 짙은 금 대신 옛 금, 보라 꿈빛은 둘째로 · 짙은 석류석을 덧색으로"
+     },
      "exposure": "the laced bodice cut into a deep sweetheart neckline with natural cleavage and bare shoulders, the hanging sleeves open from the shoulder, the skirt parted by a high side slit along its full length — it shows the side line of one leg as she stands, no leg pushed out for it.",
      "scene": "a medieval cathedral town at night: a cobbled square beneath a towering gothic cathedral with flying buttresses and a faintly glowing rose window, crooked timber houses, a full moon in drifting clouds, a thin violet dream-mist over the stones.",
      "light": "cool moonlight from behind outlining her wings, soft violet light from the hourglass and warm candle glow on the velvet and gold.",
@@ -2836,6 +3083,13 @@
      "held": "her hourglass scythe held upright in one hand beside her, its butt resting on the floor",
      "costume": "black lacquer and plum enamel with dark-gold filigree in thorned rose patterns, wine-red velvet, gauntlets set with glowing violet dream-stones",
      "colours": "black and deep wine red, dark gold, with violet and rose-pink dream light.",
+     "colours_alt": {
+      "main": "deep wine red",
+      "rest": "violet and rose-pink dream light",
+      "metal": "antique gold",
+      "accent": "black lace",
+      "why": "1안 검정 주색을 짙은 와인 빨강으로, 옛 금 테, 보라 · 장미 꿈빛은 둘째로 · 검은 레이스를 덧색으로"
+     },
      "scene": "a high-fantasy palace of dreams floating in a night sky: black marble terraces and gothic arches drifting among violet clouds, broken staircases rising into the stars, two giant pale moons.",
      "light": "silver light from the great moons above, with violet dream-light spilling from the hourglass and catching the gold filigree and the velvet.",
      "top": "top of her head or the tip of her scythe",
@@ -2879,6 +3133,13 @@
      "held": "her hourglass pistol held low in one hand, pointed at the ground",
      "costume": "black satin and wine-red leather with brass buttons, a belt of tiny tools and a chain of brass pocket watches, long fingerless gloves",
      "colours": "black and wine red, brass and copper, with glowing violet accents.",
+     "colours_alt": {
+      "main": "wine red leather",
+      "rest": "black leather and glowing violet glass",
+      "metal": "copper",
+      "accent": "black stitching",
+      "why": "1안 검정 주색을 와인 빨강 가죽으로, 놋쇠 대신 구리, 보라는 유리로 · 검은 바늘땀을 덧색으로"
+     },
      "scene": "inside a great steam-age clock tower at night: huge turning brass gears and pendulums, iron catwalks, the back of an enormous glowing clock face with no numbers, moonlit city roofs beyond.",
      "light": "cool moonlight through the clock face, warm lamp glow on brass gears, violet light from the hourglass chamber on her hands, drifting steam.",
      "top": "tips of her fan-wings",
@@ -2922,6 +3183,13 @@
      "held": "her hourglass gun held loosely in one hand at her side, pointed at the ground",
      "costume": "glossy black vinyl and wine-red technical fabric with buckled straps, small violet glowing strips, heeled tech boots",
      "colours": "black and deep wine red, chrome, with violet and hot-pink light.",
+     "colours_alt": {
+      "main": "deep wine red",
+      "rest": "violet and hot-pink light",
+      "metal": "gunmetal",
+      "accent": "glossy black",
+      "why": "1안 검정 주색을 짙은 와인 빨강으로, 크롬 대신 건메탈, 윤나는 검정을 덧색으로"
+     },
      "scene": "a neon megacity night district seen from a high glass skybridge: walls of tiny capsule-hotel windows, giant holographic moths and crescent moons drifting between the towers, signs without readable text, rain streaks on the glass.",
      "light": "violet and hot-pink neon through rain-streaked glass, cool reflections on her skin, the hourglass core casting a soft violet glow over her hand.",
      "frame": "the jacket panels and the swinging cable fully inside the frame",
@@ -2964,6 +3232,13 @@
      "held": "her hourglass scythe held upright in one hand beside her, its butt resting on the deck",
      "costume": "gloss black and deep wine-red enamelled plates with dark-gold trim, a sweetheart-shaped chest edge, small violet sensor lights",
      "colours": "gloss black and deep wine-red armour, dark-gold trim, black undersuit, with small violet sensor lights.",
+     "colours_alt": {
+      "main": "deep wine-red armour",
+      "rest": "gloss black plates and a black undersuit",
+      "metal": "antique gold",
+      "accent": "deep red sensor light",
+      "why": "1안 검정 갑주를 와인 빨강 갑주로, 짙은 금 대신 옛 금, 보라 센서 빛 대신 짙은 빨강"
+     },
      "scene": "a carrier launch deck at night: wet steel plating, violet guide lights along the catapult rails, a dark winged frame waiting under a gantry, a huge moon over the sea.",
      "light": "cold moonlight from above and violet guide lights from below, rim light tracing the armour edges and the vanes.",
      "top": "top of her head or the tip of her scythe",
@@ -3007,6 +3282,13 @@
      "held": "her hourglass staff held upright in one hand beside her",
      "costume": "wine-red photovoltaic fabric with a fine solar-cell grid and light plum technical fabric, a slim belt of bio-resin panels holding tiny night-blooming flowers, a thin gold earpiece",
      "colours": "white and deep wine red, soft plum, with accents of warm gold and leaf green.",
+     "colours_alt": {
+      "main": "deep wine red",
+      "rest": "white and leaf green",
+      "metal": "pale gold",
+      "accent": "soft plum",
+      "why": "1안 흰 주색을 짙은 와인 빨강으로, 따뜻한 금 대신 옅은 금, 자두빛을 덧색으로"
+     },
      "scene": "a bright solarpunk garden district of the near future: white towers terraced with hanging gardens and flowering vines, a translucent solar-glass greenhouse dome, slow pollinator drones over lily-covered canals, a slender footbridge.",
      "light": "warm late-afternoon sun through the solar-glass dome, rose-gold light on her skin, the wing canopies glowing wine red where the light passes through.",
      "frame": "both wing canopies fully inside the frame",

@@ -36,7 +36,19 @@ const bad = [
   ['실사 얼굴 말', t => { t.creatures[0].worlds.fantasy.person.mark = 'an angular jaw'; }, /실사로 끄는 말: angular/],
   ['진한 입술', t => { t.creatures[1].worlds.cyberpunk.person.lip = 'deep plum'; }, /입술 색이 진하다/],
   ['없는 몸', t => { t.creatures[0].worlds.lore.person.body = 'muscular'; }, /person\.body 가 낱말 표에 없다/],
-  ['모르는 칸', t => { t.creatures[0].worlds.cyberpunk.wings = 'x'; }, /모르는 칸/]
+  ['모르는 칸', t => { t.creatures[0].worlds.cyberpunk.wings = 'x'; }, /모르는 칸/],
+  /* 2안 색 구성(2026-12-07) — 같은 계열 안에서 주색 · 금속 · 덧색 세 칸 모두 1안과 다르게 */
+  ...(() => {
+    const at = D => D.creatures.find(c => c.key === 'phoenix').worlds.mecha;
+    return [
+      ['2안 색 빈 칸', t => { delete at(t).colours_alt; }, /mecha\.colours_alt 비었다/],
+      ['2안 주색이 1안과 같은 갈래', t => { at(t).colours_alt.main = 'scarlet armour'; }, /main 이 1안 주색과 같은 갈래/],
+      ['2안 금속이 1안과 같다', t => { at(t).colours_alt.metal = 'gold'; }, /metal 이 1안 금속\(gold\)과 같다/],
+      ['2안 덧색이 1안과 같은 갈래', t => { at(t).colours_alt.accent = 'amber sensor light'; }, /accent 가 1안 덧색/],
+      ['2안 색이 계열 밖', t => { at(t).colours_alt.rest = 'teal plates and a black undersuit'; }, /1안 색 계열 밖이다: teal/],
+      ['2안 금속이 계열 밖', t => { at(t).colours_alt.metal = 'silver'; }, /계열 밖이다: metal:silver/]
+    ];
+  })()
 ];
 for (const [name, edit, re] of bad) {
   const t = JSON.parse(JSON.stringify(D));

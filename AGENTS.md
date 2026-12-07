@@ -46,6 +46,7 @@
 - 얼굴 다섯 칸(얼굴형 · 눈 · 눈썹 · 코 · 입술)과 몸은 세계마다 `worlds.<세계>.person` 에(홑꺼풀 `monolid` 는 동쪽 신수만), 세계마다 두 안 — 1안 `worlds.<세계>.look` · 2안 `worlds.<세계>.alt` 에 실루엣(`sil`) · 머리 모양(`hair`) · 앞머리(`bangs`). 낱말은 `lib/look-bestiary.js` 한 곳, 손으로 문장을 쓰지 않는다.
 - 값은 `tools/look-spread.py` 가 나눈다 — 가장 적게 쓰인 것, 실루엣은 신수 결(`mood`)과 태그가 맞는 것. 전설이 정한 값만 PINS · LORE_V1 · LORE_V2 · LONG 으로 박는다. 새 신수를 더하면 빈 칸만 채운다.
 - 다섯 세계의 노출은 실루엣이 정한다(낱말 표 `exposure`) — 세계 칸 `costume` 은 꼴 없는 세부(재질 · 문양 · 장신구)만. 전승은 그 땅 옷이라 1안 `costume` · `exposure`, 2안 `alt.costume` · `alt.exposure` 를 따로 쓴다.
+- **2안 색 구성**(2026-12-07 사용자 「세계컷 설계 1,2 안의 색상 구성을 다르게 해줘. 삼국공방처럼」 → 「같은 계열 안에서 바꾸기」): 1안은 `colours` 글 그대로, 2안은 `worlds.<세계>.colours_alt` = {main, rest, metal, accent, why} — 조립기 `coloursOf` 가 「<main> as the dominant colour, with <rest>, <metal> trim and small accents of <accent>」 로 싣는다. 삼국 공방 palette_personal 처럼 세 칸(주색 · 금속 · 덧색)이 모두 1안과 다르고(주색 · 덧색은 색 갈래가, 금속은 낱말이), 쓰는 색 · 금속 갈래는 1안 `colours` 글 안에서만(그 신수 · 세계로 읽히게). 1안에 금속이 없으면 metal 도 없다. 우리 2안이 고른 그림인 세계(`data/img.json` design ours2)는 비워 둔다 — 그 2안은 바꾸지 않는다. 그 밖에 비면 검사기가 막는다.
 - 검사기가 막는 것: 낱말 표에 없는 열쇠, 한 세계 안에서 얼굴 다섯 칸 가운데 셋 넘게 같은 두 신수 · 같은 머리색, 얼굴 · 몸이 전승과 똑같은 세계, 신수 칸에 남은 옛 꼴(`eye_color` · `hair` …), 한 세계의 1안 · 2안 같은 실루엣, 한 실루엣 네 번 이상, 다섯 세계의 `exposure` 칸.
 
 ### 2. 전승은 몸, 다섯 세계는 세 표지

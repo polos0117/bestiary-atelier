@@ -29,6 +29,12 @@ for (const c of D.creatures) {
     assert(!/ ,|,,|;;|; ;/.test(t), at + ': 쉼표 · 쌍반점 꼴');
     if (w !== 'lore') assert(t.includes('Exposure (bold): ' + L.SIL[w][X.sil].exposure), at + ': 다섯 세계 노출은 실루엣에서');
     if (w === 'lore' && v === 2) assert(t.includes('Costume: ' + c.worlds.lore.alt.costume), at + ': 전승 2안 옷');
+    /* 2안 색 구성(2026-12-07) — 1안은 colours 글 그대로, 2안은 colours_alt 가 있으면 주색 · 금속 · 덧색 꼴 */
+    const Wc = c.worlds[w], A = v === 2 && Wc.colours_alt;
+    if (A) {
+      assert(t.includes('Colours: ' + A.main + ' as the dominant colour, with ' + A.rest + (A.metal ? ', ' + A.metal + ' trim' : '') + ' and small accents of ' + A.accent + '.\n'), at + ': 2안 색 구성');
+      assert(!t.includes('Colours: ' + Wc.colours), at + ': 2안이 1안 색 글을 쓴다');
+    } else assert(t.includes('Colours: ' + Wc.colours + '\n'), at + ': 1안 색 글 그대로');
     if (w === 'lore') {
       assert(/, part of her own body: /.test(t), at + ': 전승은 몸 특징 줄');
       assert(!/Creature motif/.test(t), at + ': 전승엔 세 표지 줄이 없다');
