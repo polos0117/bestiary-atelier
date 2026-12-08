@@ -7,9 +7,6 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
-## 2026-12-08 · gpt · 아난시 판타지 태닝 버전과 일상컷 등록 요청
-- .github/workflows/register-images.yml — 사용자가 선택한 한국인 얼굴·브론즈 태닝 피부 시험 그림과 일상컷 1~11·90 자동 등록 요청. 이미지 커밋 571e1232237b991cabe7ce73f7c6fb7b779343a4. 원래 설계표는 보존하고 사용자 지정 변형과 생성 차이는 이미지 기록에 명시.
-
 ## 2026-12-09 · claude · 아난시 전승 한국인 얼굴 줄을 피부 줄로 옮겨 2안 · GPT 설계에도
 - data/bestiary-design.json — 사용자 「2안이랑 gpt도 같은 줄 넣어줘」. GPT 주문 틀은 mark 를 빼고 skin 만 남기므로, 1안 mark 에 넣었던 한국인 얼굴 말을 lore.person.skin 앞(「soft, fine Korean features and sun-kissed golden-tan skin with a warm glow」)으로 옮겼다 — 2안(skin 물려받음) · GPT 틀에 같이 들어간다. 1안 mark 는 원래대로
 
@@ -120,6 +117,9 @@
 
 ## 2026-12-09 · gpt · 스핑크스 전승 r2 — 세계컷 5번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 이미지 main b5dd9451758fb208c8b9ec7bc7732c26851710f5의 GPT 설계 1 세계컷과 일상컷 1~11·90 자동 등록 요청. 기존 화풍·이미지는 보존.
+
+## 2026-12-08 · gpt · 아난시 판타지 태닝 버전과 일상컷 등록 요청
+- .github/workflows/register-images.yml — 사용자가 선택한 한국인 얼굴·브론즈 태닝 피부 시험 그림과 일상컷 1~11·90 자동 등록 요청. 이미지 커밋 571e1232237b991cabe7ce73f7c6fb7b779343a4. 원래 설계표는 보존하고 사용자 지정 변형과 생성 차이는 이미지 기록에 명시.
 
 ## 2026-12-08 · gpt · 아난시 전승 세계컷 4번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 선택 4번(우리 2안)과 일상컷 1~11·90의 도감 자동 등록 실행. 그림 저장소 커밋 4d49911edf0b5f18472892cdb90ae1b6576211d4. 자유 설계는 책방 앞 돌풍과 저녁 그림자극 연습 장면.
