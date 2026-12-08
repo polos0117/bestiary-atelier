@@ -31,6 +31,9 @@
 ## 2026-12-09 · gpt · 스핑크스 전승 r2 — 세계컷 5번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 이미지 main b5dd9451758fb208c8b9ec7bc7732c26851710f5의 GPT 설계 1 세계컷과 일상컷 1~11·90 자동 등록 요청. 기존 화풍·이미지는 보존.
 
+## 2026-12-08 · gpt · 야크시니 전승 r2 등록 요청
+- .github/workflows/register-images.yml — 세계컷 4번(ours2)과 일상컷 1·3~11·90 총 11장 자동 등록 요청. 일상 2번은 생성 차단으로 비워 두고 기존 이미지는 보존.
+
 ## 2026-12-08 · gpt · 진 전승 r2 — 4번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 우리 2안 세계컷과 일상컷 1~11·90 자동 등록 요청. 기존 이미지 보존, 재생성 및 노출 변경 없음.
 
