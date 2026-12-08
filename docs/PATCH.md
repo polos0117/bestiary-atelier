@@ -8,6 +8,14 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-08 · claude · 2.5 API 판 화풍 열쇠 bestiary_api25
+
+- 왜 — 사용자 「신수공방에 구미호 전승을 2.5 api로 만들어 줄 수 있어?」 → 「구미호는 올릴려면 새로 키 만들고 올려야 될거 같아」. 2.5 모델 그림을 지금 판(2.6) 열쇠와 섞지 않는다
+- lib/prompt-bestiary.js — API_KEY = bestiary_api25, STYLES 에 지금 판 다음으로. 지시문 글은 지금 판 그대로. ?v=11
+- tools/register-images.py — STYLES 에 bestiary_api25(등록이 그 이름을 받는다)
+- tools/api-draw.cjs — stage --style: 기본 모델이 아닌 그림은 열쇠를 꼭 주고, 지금 판 열쇠로는 안 올린다. 기록 style 도 그 열쇠
+- lib/words.js — 화풍 이름 「시네 광택 · 2.5 API」. ?v=7
+- AGENTS.md 3절 · IMAGE_RULES.md 2절 — 2.5 API 판 한 줄
 ## 2026-12-08 · claude · 2안 · GPT 설계를 다른 사람으로, 화풍 판 올림(bestiary_cine_gloss_r2)
 - data/bestiary-design.json — 120칸 모두 2안 사람(alt.person — 얼굴 다섯 칸 · 몸 · 눈색 · 머리색 · 입술색, 일부 표)과 2안 화장(alt.makeup). 판을 올려 잠금이 풀린 19칸에 2안 색 구성(colours_alt). 구미호 판타지 1안 색 글에 vermilion cords 한 마디(2안 덧색 갈래가 없어서)
 - lib/prompt-bestiary.js — STYLE_KEY bestiary_cine_gloss_r2(글 그대로), personOf · makeupOf · faceLine · hairOf 가 안을 받는다(2안 = alt.person 을 1안 위에)

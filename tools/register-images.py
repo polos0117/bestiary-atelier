@@ -16,7 +16,7 @@ GPT 설계면 그 화장(makeup) · 머리 주색(hair)도 — 일상컷이 고�
 import argparse, datetime, json, os, re, struct, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-STYLES = ['bestiary_cine_gloss_r2', 'bestiary_cine_gloss', 'bestiary_paint_gloss']   # 새 판(2026-12-08 · 2판)부터 — 옛 판 그림도 그대로 등록(lib/prompt-bestiary.js STYLES 와 같게)
+STYLES = ['bestiary_cine_gloss_r2', 'bestiary_api25', 'bestiary_cine_gloss', 'bestiary_paint_gloss']   # 새 판(2026-12-08 · 2판)부터 — 옛 판 그림도 그대로 등록(lib/prompt-bestiary.js STYLES 와 같게)
 SIZE = (1024, 1536)
 PAT = re.compile(r'^([a-z0-9_]+)_f(?:_casual(\d+))?\.webp$')
 CASUAL_SIZES = [(1024, 1536), (1024, 1024), (1536, 1024)]

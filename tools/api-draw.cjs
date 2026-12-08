@@ -9,11 +9,12 @@
    node tools/api-draw.cjs free  <신수> <세계> --text <글 파일> --tag gpt1 --out <폴더> [--other <글 파일>]
                                                                                 GPT 설계 한 장 → <세계>-gpt1.png(틀을 안 지키면 그리지 않는다)
    node tools/api-draw.cjs sheet <out.jpg> <그림>… [--labels 1,2,3,4]           붙여 보기 — 1 · 2 우리 설계, 3 · 4 GPT 설계
-   node tools/api-draw.cjs stage <신수> [--img ../bestiary-atelier-img] <png>=<세계>…
+   node tools/api-draw.cjs stage <신수> [--img ../bestiary-atelier-img] [--style bestiary_api25] <png>=<세계>…
                                                                                 고른 그림 → 그림 저장소 img/ 에 webp(품질 90) + records/<신수>/<세계>.<화풍>-ui.json,
                                                                                 그리고 data/img.json 을 다시 쓴다(tools/register-images.py). 같은 이름이 있으면 멈춘다(덮지 않는다)
    node tools/api-draw.cjs usage <폴더>                                         호출 · 토큰 합계
    공통: [--model gpt-image-2.6-sunburst] [--quality medium]
+   2.5 API(--model gpt-image-2.5-sunburst)로 그린 것은 stage --style bestiary_api25 로 올린다(파일 · 기록 이름이 그 열쇠, 2026-12-08)
    막히면 같은 지시문으로 한 번 더, 또 막히면 그 자리를 건너뛰고 끝에 알린다(종료 코드 3). */
 'use strict';
 const fs = require('node:fs'), path = require('node:path'), crypto = require('node:crypto'), cp = require('node:child_process');
@@ -128,8 +129,14 @@ function cmdStage(o) {
     const recFile = png.replace(/\.png$/, '_record.json'); if (!fs.existsSync(recFile)) throw new Error('기록이 없다: ' + recFile);
     const rec = JSON.parse(fs.readFileSync(recFile, 'utf8'));
     if (rec.creature !== card || rec.world !== world) throw new Error('기록의 신수 · 세계(' + rec.creature + ' · ' + rec.world + ')가 자리와 다르다: ' + x);
-    const file = card + '_' + world + '_' + P.STYLE_KEY + '_f.webp';
-    const dst = path.join(img, 'img', file), recDst = path.join(img, 'records', card, world + '.' + P.STYLE_KEY + '-ui.json');
+    /* 화풍 열쇠 — 기본 모델(MODEL)로 그린 것은 P.STYLE_KEY, 다른 모델(2.5 API)로 그린 것은 --style 로 그 열쇠(P.API_KEY)를 꼭 준다(2026-12-08) */
+    const model = (rec.generation || {}).model, style = o.style || (model === MODEL ? P.STYLE_KEY : null);
+    if (!style) throw new Error(model + ' 로 그린 그림이다 — --style ' + P.API_KEY + ' 처럼 화풍 열쇠를 준다: ' + x);
+    if (P.STYLES.indexOf(style) < 0) throw new Error('화풍 열쇠가 아니다: ' + style + ' (' + P.STYLES.join(' · ') + ')');
+    if (style === P.STYLE_KEY && model !== MODEL) throw new Error(model + ' 그림을 ' + style + ' 로 올리지 않는다 — --style ' + P.API_KEY);
+    rec.style = style;
+    const file = card + '_' + world + '_' + style + '_f.webp';
+    const dst = path.join(img, 'img', file), recDst = path.join(img, 'records', card, world + '.' + style + '-ui.json');
     const hit = [dst, recDst].find(f => fs.existsSync(f)); if (hit) throw new Error('이미 있다 — 덮지 않는다: ' + hit);
     py(`import sys
 from PIL import Image
