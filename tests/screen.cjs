@@ -117,9 +117,10 @@ const server = http.createServer((req, res) => {
     const k1 = D.creatures[1].key, CS = 'bestiary_cine_gloss_r2', PS = 'bestiary_cine_gloss';   // 지금 판 · 옛 판(2026-12-08 판 올림 — 기본 보기는 지금 판만)
     const fA = k0 + '_lore_' + CS + '_f.webp', fA1 = k0 + '_lore_' + CS + '_f_casual1.webp', fB = k0 + '_lore_' + PS + '_f.webp';
     const fC = k0 + '_fantasy_' + CS + '_f.webp', fC1 = k0 + '_fantasy_' + CS + '_f_casual1.webp', fE = k1 + '_lore_' + CS + '_f.webp';
+    const AS = 'bestiary_api25', fG = k1 + '_lore_' + AS + '_f.webp';   // 2.5 API 판(2026-12-08 — 열쇠에 숫자가 있어 고르개가 「지금 판」 으로 되돌아갔다)
     const reg = { img: {
       [k0]: { byStyle: { [CS]: { byForm: { lore: { f: fA, casual: [fA1] }, fantasy: { f: fC, casual: [fC1] } } }, [PS]: { byForm: { lore: { f: fB } } } } },
-      [k1]: { byStyle: { [CS]: { byForm: { lore: { f: fE } } } } } },
+      [k1]: { byStyle: { [CS]: { byForm: { lore: { f: fE } } }, [AS]: { byForm: { lore: { f: fG } } } } } },
       added: { [fA]: day(3), [fA1]: day(0), [fC]: day(1), [fE]: '2025-01-01' } };
     const mk = async (w, h) => {
       const p = await browser.newPage({ viewport: { width: w || 1200, height: h || 700 } });
@@ -132,6 +133,11 @@ const server = http.createServer((req, res) => {
       return p;
     };
     const nav = await mk();
+    await nav.goto(base + '?st=' + AS);
+    await nav.waitForSelector('.card');
+    assert.equal(await nav.locator('select[data-k="st"]').inputValue(), AS, '숫자 든 화풍 열쇠도 고른 채로');
+    assert.match(await nav.locator('.card[data-c="' + k1 + '"] img.pic').getAttribute('src'), new RegExp(fG), '그 판 그림이 목록에');
+    await nav.evaluate(() => localStorage.clear());
     await nav.goto(base);
     await nav.waitForSelector('.card');
     assert.equal(await nav.locator('.card[data-c="' + k0 + '"] .new-badge').textContent(), '새 2', '새 그림 둘(오늘 · 어제)');
