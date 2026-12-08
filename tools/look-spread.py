@@ -29,7 +29,7 @@ PINS = {
     'succubus': {'eyes': 'droopy'},
     'yakshini': {'body': 'hourglass'},
     'balam': {'eyes': 'cat'},
-    'anansi': {'lips': 'small_bow'},
+    'anansi': {'lips': 'soft_medium'},   # 2026-12-08 사용자 「흑인이라도 예쁜 흑인」 — 작은 활 입술 대신 보통 입술
     'baekho': {'eyes': 'cat'},
 }
 # 갈기 · 긴 머리가 전설인 신수 — 짧은 머리(len short)는 주지 않는다

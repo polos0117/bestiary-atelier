@@ -7759,26 +7759,26 @@
    "look": {
     "age": "nineteen"
    },
-   "hair_feature": "{main} hair with a soft, springy coiled texture and a few fine strands of {accent} wound through it like spun thread",
+   "hair_feature": "{main} hair in soft, glossy defined curls, with a few fine strands of {accent} wound through it like spun thread",
    "personality": "quick-witted, teasing and endlessly curious — she is already spinning a story about you.",
-   "expression": "a sly, sidelong half-smile with bright, amused eyes",
+   "expression": "a warm, playful smile with bright, amused eyes, as if she is about to let you in on a secret",
    "worlds": {
     "lore": {
      "person": {
       "eye_color": "warm dark brown",
-      "lip": "soft rose-beige",
-      "skin": "deep brown skin with a warm, glowing undertone",
-      "mark": "long dark lashes",
+      "lip": "warm caramel-rose",
+      "skin": "rich deep brown skin with a warm, glowing golden undertone",
+      "mark": "softly lifted cheekbones and long dark lashes",
       "build": "light, nimble shoulders and long, graceful arms",
       "hair": {
-       "main": "deep aubergine-black",
+       "main": "glossy jet-black",
        "accent": "gold"
       },
-      "face_shape": "round",
-      "eyes": "double_lid",
-      "brows": "feathered",
-      "nose": "pointed",
-      "lips": "small_bow",
+      "face_shape": "oval",
+      "eyes": "almond",
+      "brows": "soft_arch",
+      "nose": "slim",
+      "lips": "soft_medium",
       "body": "busty_slender"
      },
      "role": "as she appears in the old Akan tales told in the forest market towns of the Asante kingdom",
@@ -7808,7 +7808,7 @@
      "look": {
       "sil": "high_waist",
       "hair": "side_braid",
-      "bangs": "wispy"
+      "bangs": "back"
      },
      "alt": {
       "costume": "a forest storyteller's dress of the Asante kingdom era — a short sleeveless wrap tunic of hand-woven strip cloth in a kente-like pattern of green, black and saffron blocks, belted at the waist with a braided leather cord hung with a small carved wooden box, strands of glass beads at her neck, brass bangles, leather sandals laced up her calves; hand-woven cotton, leather, glass beads and brass",
@@ -7817,43 +7817,44 @@
       "hair": "long_loose",
       "bangs": "centre",
       "person": {
+       "face_shape": "heart",
+       "eyes": "doe",
+       "brows": "high_arch",
+       "nose": "slim",
+       "lips": "wide_smile",
+       "body": "hourglass",
        "eye_color": "bright honey-amber",
        "hair": {
-        "main": "deep auburn-brown",
+        "main": "deep chestnut-brown",
         "accent": "brass"
        },
-       "eyes": "upturned",
-       "brows": "faint",
-       "nose": "button",
-       "face_shape": "round",
-       "lips": "small_bow",
-       "body": "hourglass",
-       "lip": "soft beige-rose"
+       "lip": "soft rosy-pink",
+       "mark": "a soft glow along her cheekbones"
       },
-      "makeup": "a fine gold liner flick, a soft bronze sheen on her lids, a soft beige-rose lip"
+      "makeup": "a soft bronze sheen on her lids, long dark lashes, a soft rosy-pink gloss"
      },
      "hair_note": "small brass beads at the ends of a few coils",
-     "makeup": "a fine dark liner at the outer corners, a soft gold sheen on her lids, a soft rose-beige lip",
+     "makeup": "a soft gold sheen on her lids, a fine dark liner along the lash line, a warm caramel-rose lip",
      "hair_care": "a narrow band of strip cloth tied around her hairline",
      "skin_mark": "a fine, silvery web-like shimmer across her shoulders and collarbones",
      "aura": "fine silver threads drift and glint in the air around her, slowly weaving themselves into the shape of a web"
     },
     "fantasy": {
      "person": {
-      "eye_color": "bright silver-grey",
-      "lip": "pale rose-beige",
+      "eye_color": "luminous silver-grey",
+      "lip": "warm mauve-rose",
       "skin": "deep brown skin with a soft golden sheen",
       "mark": "long dark lashes",
       "build": "nimble, gently sloping shoulders",
       "hair": {
-       "main": "glossy jet-black",
+       "main": "deep blue-black",
        "accent": "moonlit silver"
       },
       "face_shape": "oval",
-      "eyes": "phoenix",
-      "brows": "feathered",
-      "nose": "pointed",
-      "lips": "small_bow",
+      "eyes": "almond",
+      "brows": "soft_arch",
+      "nose": "slim",
+      "lips": "soft_medium",
       "body": "petite_curvy"
      },
      "role": "a web-weaving trickster of a high-fantasy realm",
@@ -7881,25 +7882,25 @@
      },
      "alt": {
       "sil": "duelist",
-      "hair": "pixie",
+      "hair": "lob",
       "bangs": "back",
       "person": {
+       "face_shape": "heart",
+       "eyes": "upturned",
+       "brows": "high_arch",
+       "nose": "petite_straight",
+       "lips": "soft_medium",
+       "body": "voluptuous",
        "eye_color": "warm amber",
        "hair": {
-        "main": "deep indigo-blue",
-        "accent": "silver"
+        "main": "pearl-white",
+        "accent": "gold"
        },
-       "nose": "button",
-       "eyes": "almond",
-       "brows": "high_arch",
-       "face_shape": "oval",
-       "lips": "small_bow",
-       "body": "voluptuous",
-       "lip": "soft beige"
+       "lip": "warm peach-pink"
       },
-      "makeup": "a fine silver liner, a soft gold sheen on her lids, a soft beige lip"
+      "makeup": "a soft champagne shimmer on her lids, a fine dark liner, a warm peach-pink lip"
      },
-     "makeup": "a fine gold liner flick, a hint of silver shimmer on her lids, a soft rose-beige lip",
+     "makeup": "a fine gold liner, a hint of silver shimmer on her lids, a warm mauve-rose lip",
      "hair_care": "thin gold cuffs on a few coils, linked by fine silver threads",
      "skin_mark": "thin glowing silver web-lines tracing across her left shoulder",
      "aura": "glowing silver threads spin out from her fingertips and weave a slowly turning web in the air behind her"
@@ -7907,19 +7908,19 @@
     "steampunk": {
      "person": {
       "eye_color": "deep chestnut-brown",
-      "lip": "natural rose-beige",
-      "skin": "deep brown skin with a warm, lightly sun-touched glow",
-      "mark": "a few tiny freckles across her cheekbones",
+      "lip": "warm toffee-rose",
+      "skin": "deep brown skin with a warm, honeyed glow",
+      "mark": "softly lifted cheekbones",
       "build": "light, nimble shoulders and quick hands",
       "hair": {
-       "main": "dusty rose-pink",
+       "main": "rich copper-auburn",
        "accent": "antique brass"
       },
-      "face_shape": "round",
-      "eyes": "wide_set",
-      "brows": "lifted",
-      "nose": "pointed",
-      "lips": "small_bow",
+      "face_shape": "oval",
+      "eyes": "almond",
+      "brows": "feathered",
+      "nose": "petite_straight",
+      "lips": "wide_smile",
       "body": "wasp_waist"
      },
      "role": "a loom-engineer and storyteller of a steam-age trading city",
@@ -7943,29 +7944,30 @@
      "look": {
       "sil": "overalls",
       "hair": "updo",
-      "bangs": "blunt"
+      "bangs": "side"
      },
      "alt": {
       "sil": "aviator",
-      "hair": "hime",
+      "hair": "high_pony",
       "bangs": "curtain",
       "person": {
+       "face_shape": "diamond",
+       "eyes": "doe",
+       "brows": "straight_thick",
+       "nose": "petite_straight",
+       "lips": "cat_mouth",
+       "body": "willowy",
        "eye_color": "bright amber-hazel",
        "hair": {
         "main": "deep espresso-black",
         "accent": "brass"
        },
-       "nose": "slim",
-       "face_shape": "heart",
-       "eyes": "droopy",
-       "lips": "small_bow",
-       "brows": "lifted",
-       "body": "willowy",
-       "lip": "natural beige-rose"
+       "lip": "soft caramel-pink",
+       "mark": "long dark lashes"
       },
-      "makeup": "a fine dark liner flick, a brass shimmer on her lids, a natural beige-rose lip"
+      "makeup": "a fine dark liner flick, a brass shimmer on her lids, a soft caramel-pink lip"
      },
-     "makeup": "a soft warm flush on her cheeks, a fine dark liner, a natural rose-beige lip",
+     "makeup": "a soft warm flush on her cheeks, a fine dark liner, a warm toffee-rose lip",
      "hair_care": "a brass bobbin-shaped clasp holding the hair back at one side",
      "skin_mark": "a fine brass-ink spider-and-spool tattoo on her right forearm",
      "aura": "drifting steam and fine silver wires glinting in the air around her spindle"
@@ -7973,19 +7975,19 @@
     "cyberpunk": {
      "person": {
       "eye_color": "cyan-ringed dark brown",
-      "lip": "glossy soft beige",
-      "skin": "cool-toned deep brown skin",
+      "lip": "glossy rose-pink",
+      "skin": "smooth deep brown skin with a cool, satin sheen",
       "mark": "long dark lashes",
       "build": "slim, nimble shoulders",
       "hair": {
-       "main": "bright tangerine-orange",
+       "main": "glossy black",
        "accent": "electric cyan"
       },
-      "face_shape": "round",
-      "eyes": "double_lid",
-      "brows": "straight_thin",
-      "nose": "snub",
-      "lips": "small_bow",
+      "face_shape": "diamond",
+      "eyes": "upturned",
+      "brows": "feathered",
+      "nose": "slim",
+      "lips": "soft_medium",
       "body": "pear"
      },
      "role": "a rumour-broker and netrunner of a neon megacity",
@@ -8008,29 +8010,29 @@
      "look": {
       "sil": "asym_leg",
       "hair": "bob",
-      "bangs": "blunt"
+      "bangs": "side"
      },
      "alt": {
       "sil": "jersey",
       "hair": "chignon",
       "bangs": "wispy",
       "person": {
+       "face_shape": "v_line",
+       "eyes": "wide_set",
+       "brows": "soft_arch",
+       "nose": "slim",
+       "lips": "wide_smile",
+       "body": "statuesque",
        "eye_color": "gold-ringed amber",
        "hair": {
-        "main": "electric lime-green",
-        "accent": "tangerine"
+        "main": "soft lavender-violet",
+        "accent": "silver"
        },
-       "nose": "slim",
-       "brows": "soft_arch",
-       "face_shape": "v_line",
-       "eyes": "double_lid",
-       "lips": "small_bow",
-       "body": "statuesque",
-       "lip": "sheer glossy beige"
+       "lip": "sheer glossy mauve"
       },
-      "makeup": "a sharp silver liner flick, a chrome highlight on her cheekbones, a sheer beige gloss"
+      "makeup": "a fine silver liner flick, a chrome highlight on her cheekbones, a sheer mauve gloss"
      },
-     "makeup": "graphic cyan liner, tiny light dots under her eyes, a glossy soft beige lip",
+     "makeup": "a fine cyan liner flick, tiny light dots under her eyes, a glossy rose-pink lip",
      "hair_care": "a few coils clipped with small glowing cyan cuffs",
      "skin_mark": "thin glowing cyan circuit-lines in a web pattern across her collarbones",
      "aura": "glowing cyan threads of data spin around her in a loose web, flickering with abstract, unreadable patterns"
@@ -8038,19 +8040,20 @@
     "mecha": {
      "person": {
       "eye_color": "green-flecked deep brown",
-      "lip": "light rose-beige",
+      "lip": "dusty rose",
       "skin": "smooth deep brown skin",
       "build": "light, poised shoulders",
       "hair": {
-       "main": "bright saffron-blonde",
+       "main": "deep black",
        "accent": "emerald green"
       },
-      "face_shape": "round",
-      "eyes": "double_lid",
-      "brows": "feathered",
-      "nose": "upturned",
-      "lips": "cat_mouth",
-      "body": "soft_plush"
+      "face_shape": "heart",
+      "eyes": "doe",
+      "brows": "lifted",
+      "nose": "petite_straight",
+      "lips": "soft_medium",
+      "body": "soft_plush",
+      "mark": "softly lifted cheekbones"
      },
      "role": "a wall-climbing recon pilot-frame",
      "held": "her tether launcher held at her hip in one hand, a silver cable coiled at its muzzle",
@@ -8080,17 +8083,19 @@
       "hair": "wolf_cut",
       "bangs": "back",
       "person": {
+       "face_shape": "long",
+       "eyes": "round_large",
+       "brows": "high_arch",
+       "nose": "petite_straight",
+       "lips": "cat_mouth",
+       "body": "hourglass",
        "eye_color": "bright gold",
        "hair": {
-        "main": "deep silver-grey",
+        "main": "warm honey-caramel",
         "accent": "emerald green"
        },
-       "eyes": "upturned",
-       "brows": "soft_arch",
-       "lips": "soft_medium",
-       "nose": "upturned",
-       "face_shape": "round",
-       "body": "hourglass"
+       "lip": "soft caramel-rose",
+       "mark": "long dark lashes"
       },
       "makeup": "almost bare and matte, a thin silver stripe decal beside one eye"
      },
@@ -8102,19 +8107,19 @@
     "solarpunk": {
      "person": {
       "eye_color": "warm brown",
-      "lip": "soft rose-beige",
+      "lip": "soft peach-pink",
       "skin": "deep brown skin with a sunlit glow",
-      "mark": "light freckles across her cheeks",
+      "mark": "a soft sun-kissed glow on her cheekbones",
       "build": "light, relaxed shoulders",
       "hair": {
        "main": "honey-blonde",
        "accent": "leaf green"
       },
-      "face_shape": "long",
-      "eyes": "double_lid",
-      "brows": "feathered",
-      "nose": "pointed",
-      "lips": "soft_medium",
+      "face_shape": "oval",
+      "eyes": "almond",
+      "brows": "straight_thick",
+      "nose": "slim",
+      "lips": "wide_smile",
       "body": "tall_curvy"
      },
      "role": "a story-archivist and bio-silk engineer of a bright near-future rainforest city",
@@ -8138,29 +8143,29 @@
      "look": {
       "sil": "pinafore",
       "hair": "side_swept",
-      "bangs": "centre"
+      "bangs": "back"
      },
      "alt": {
       "sil": "tailored",
-      "hair": "hime",
+      "hair": "half_up",
       "bangs": "side",
       "person": {
+       "face_shape": "v_line",
+       "eyes": "wide_set",
+       "brows": "soft_arch",
+       "nose": "slim",
+       "lips": "cat_mouth",
+       "body": "hourglass",
        "eye_color": "clear hazel-green",
        "hair": {
         "main": "deep copper-brown",
         "accent": "leaf green"
        },
-       "nose": "button",
-       "lips": "thin_bow",
-       "eyes": "doe",
-       "brows": "feathered",
-       "face_shape": "long",
-       "body": "hourglass",
-       "lip": "soft beige-rose"
+       "lip": "soft rose-pink"
       },
-      "makeup": "dewy sun-kissed skin, a fine dark liner, a soft beige-rose lip"
+      "makeup": "dewy sun-kissed skin, a fine dark liner, a soft rose-pink lip"
      },
-     "makeup": "dewy sun-kissed skin, a soft gold sheen on her lids, a soft rose-beige lip",
+     "makeup": "dewy sun-kissed skin, a soft gold sheen on her lids, a soft peach-pink lip",
      "hair_care": "a few coils wrapped in thin green bio-fibre thread",
      "skin_mark": "a delicate gold web-and-leaf line around her left wrist",
      "aura": "fine glinting threads of bio-silk drift in the warm air around her, catching the sun like dew on a web"
