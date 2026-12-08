@@ -7,6 +7,11 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-09 · claude · 아난시 전승 2.5 API(bestiary_api25) — 새 설계로 세계컷 · 일상컷 13장 바꿔 올림
+
+- 왜 — 사용자 「아난시 전승 설계가 바뀌어서 다시 만들어줘」 → 「1」. 옛 13장(같은 이름)을 그림 저장소에서 지우고 새 1안 1번과 일상컷 12장을 올렸다
+- .github/workflows/register-images.yml — 그림 저장소 등록 요청 한 줄. 자유 칸 10(자정 넘은 빨래방 — 거미 다리가 빨래를 개고 책 읽음) · 11(벚꽃 축제 끝 새벽 강변 — 은실로 꽃잎 모으다 돌풍)
+
 ## 2026-12-09 · claude · 아난시 전승 한국인 얼굴 줄을 피부 줄로 옮겨 2안 · GPT 설계에도
 - data/bestiary-design.json — 사용자 「2안이랑 gpt도 같은 줄 넣어줘」. GPT 주문 틀은 mark 를 빼고 skin 만 남기므로, 1안 mark 에 넣었던 한국인 얼굴 말을 lore.person.skin 앞(「soft, fine Korean features and sun-kissed golden-tan skin with a warm glow」)으로 옮겼다 — 2안(skin 물려받음) · GPT 틀에 같이 들어간다. 1안 mark 는 원래대로
 
