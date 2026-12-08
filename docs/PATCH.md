@@ -10,6 +10,11 @@
 
 
 
+## 2026-12-08 · claude · 청룡 전승 2.5 API(bestiary_api25) — 세계컷 GPT 설계 5번
+
+- 왜 — 사용자 「청룡 전승 만들어줘」 → 「5」. 세계 6장(우리 1안 · 2안 · GPT 설계 둘) 가운데 5번(gpt1 — 봄비 내리는 호수 돌다리, 하늘색 겹옷 · 종이우산)
+- .github/workflows/register-images.yml — 그림 저장소 등록 요청 한 줄
+
 ## 2026-12-08 · gpt · 유니콘 전승 r2 — 세계컷 3번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 이미지 main 커밋 f8d7df650b010b15403ba6bc6b58e7241ca7d1f5의 세계컷(우리 2안)·일상컷 1~11·90을 자동 등록하도록 실행 요청. 기존 화풍과 이미지는 보존.
 
