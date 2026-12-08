@@ -78,6 +78,9 @@
 ## 2026-12-09 · gpt · 스핑크스 전승 r2 — 세계컷 5번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 이미지 main b5dd9451758fb208c8b9ec7bc7732c26851710f5의 GPT 설계 1 세계컷과 일상컷 1~11·90 자동 등록 요청. 기존 화풍·이미지는 보존.
 
+## 2026-12-08 · gpt · 아난시 전승 세계컷 4번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 선택 4번(우리 2안)과 일상컷 1~11·90의 도감 자동 등록 실행. 그림 저장소 커밋 4d49911edf0b5f18472892cdb90ae1b6576211d4. 자유 설계는 책방 앞 돌풍과 저녁 그림자극 연습 장면.
+
 ## 2026-12-08 · gpt · 요정 전승 r2 — 6번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — GPT 2안 세계컷과 일상컷 1~11·90 자동 등록 요청. 2번은 bold 두 차례 차단 후 moderate 성공. 일부 자세·의상 차이는 기록하고 생성 원본을 보존.
 
