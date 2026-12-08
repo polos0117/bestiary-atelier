@@ -7758,7 +7758,7 @@
    "look": {
     "age": "nineteen"
    },
-   "hair_feature": "{main} hair in soft, glossy defined curls, with a few fine strands of {accent} wound through it like spun thread",
+   "hair_feature": "{main} hair in soft, glossy loose waves, with a few fine strands of {accent} wound through it like spun thread",
    "personality": "quick-witted, teasing and endlessly curious — she is already spinning a story about you.",
    "expression": "a warm, playful smile with bright, amused eyes, as if she is about to let you in on a secret",
    "worlds": {
@@ -7766,7 +7766,7 @@
      "person": {
       "eye_color": "warm dark brown",
       "lip": "warm caramel-rose",
-      "skin": "warm caramel skin with a soft golden glow",
+      "skin": "sun-kissed golden-tan skin with a warm glow",
       "mark": "softly lifted cheekbones and long dark lashes",
       "build": "light, nimble shoulders and long, graceful arms",
       "hair": {
@@ -7832,7 +7832,7 @@
       },
       "makeup": "a soft bronze sheen on her lids, long dark lashes, a soft rosy-pink gloss"
      },
-     "hair_note": "small brass beads at the ends of a few coils",
+     "hair_note": "small brass beads at the ends of a few strands",
      "makeup": "a soft gold sheen on her lids, a fine dark liner along the lash line, a warm caramel-rose lip",
      "hair_care": "a narrow band of strip cloth tied around her hairline",
      "skin_mark": "a fine, silvery web-like shimmer across her shoulders and collarbones",
@@ -7842,7 +7842,7 @@
      "person": {
       "eye_color": "luminous silver-grey",
       "lip": "warm mauve-rose",
-      "skin": "light caramel skin with a soft golden sheen",
+      "skin": "lightly tanned golden skin with a soft sheen",
       "mark": "long dark lashes",
       "build": "nimble, gently sloping shoulders",
       "hair": {
@@ -7900,7 +7900,7 @@
       "makeup": "a soft champagne shimmer on her lids, a fine dark liner, a warm peach-pink lip"
      },
      "makeup": "a fine gold liner, a hint of silver shimmer on her lids, a warm mauve-rose lip",
-     "hair_care": "thin gold cuffs on a few coils, linked by fine silver threads",
+     "hair_care": "thin gold cuffs on a few strands, linked by fine silver threads",
      "skin_mark": "thin glowing silver web-lines tracing across her left shoulder",
      "aura": "glowing silver threads spin out from her fingertips and weave a slowly turning web in the air behind her"
     },
@@ -7908,7 +7908,7 @@
      "person": {
       "eye_color": "deep chestnut-brown",
       "lip": "warm toffee-rose",
-      "skin": "warm honey-caramel skin with a lightly sun-touched glow",
+      "skin": "warm honey-tan skin with a lightly sun-touched glow",
       "mark": "softly lifted cheekbones",
       "build": "light, nimble shoulders and quick hands",
       "hair": {
@@ -7975,7 +7975,7 @@
      "person": {
       "eye_color": "cyan-ringed dark brown",
       "lip": "glossy rose-pink",
-      "skin": "smooth light caramel skin with a cool, satin sheen",
+      "skin": "smooth golden-tan skin with a cool, satin sheen",
       "mark": "long dark lashes",
       "build": "slim, nimble shoulders",
       "hair": {
@@ -8032,7 +8032,7 @@
       "makeup": "a fine silver liner flick, a chrome highlight on her cheekbones, a sheer mauve gloss"
      },
      "makeup": "a fine cyan liner flick, tiny light dots under her eyes, a glossy rose-pink lip",
-     "hair_care": "a few coils clipped with small glowing cyan cuffs",
+     "hair_care": "a few strands clipped with small glowing cyan cuffs",
      "skin_mark": "thin glowing cyan circuit-lines in a web pattern across her collarbones",
      "aura": "glowing cyan threads of data spin around her in a loose web, flickering with abstract, unreadable patterns"
     },
@@ -8040,7 +8040,7 @@
      "person": {
       "eye_color": "green-flecked deep brown",
       "lip": "dusty rose",
-      "skin": "smooth warm caramel skin",
+      "skin": "smooth light golden-tan skin",
       "build": "light, poised shoulders",
       "hair": {
        "main": "deep black",
@@ -8099,7 +8099,7 @@
       "makeup": "almost bare and matte, a thin silver stripe decal beside one eye"
      },
      "makeup": "almost bare and matte, a thin gold stripe decal beside one eye",
-     "hair_care": "the coils gathered at the nape in a slim emerald clasp",
+     "hair_care": "the hair gathered at the nape in a slim emerald clasp",
      "skin_mark": "glowing green neural-link seams down the back of her neck",
      "aura": "thin silver cables shoot out and anchor around her like a web of light lines"
     },
@@ -8107,7 +8107,7 @@
      "person": {
       "eye_color": "warm brown",
       "lip": "soft peach-pink",
-      "skin": "golden caramel skin with a sunlit glow",
+      "skin": "deep golden-tan skin with a sunlit glow",
       "mark": "a soft sun-kissed glow on her cheekbones",
       "build": "light, relaxed shoulders",
       "hair": {
@@ -8165,11 +8165,12 @@
       "makeup": "dewy sun-kissed skin, a fine dark liner, a soft rose-pink lip"
      },
      "makeup": "dewy sun-kissed skin, a soft gold sheen on her lids, a soft peach-pink lip",
-     "hair_care": "a few coils wrapped in thin green bio-fibre thread",
+     "hair_care": "a few strands wrapped in thin green bio-fibre thread",
      "skin_mark": "a delicate gold web-and-leaf line around her left wrist",
      "aura": "fine glinting threads of bio-silk drift in the warm air around her, catching the sun like dew on a web"
     }
-   }
+   },
+   "people": "Korean"
   },
   {
    "key": "baekho",
