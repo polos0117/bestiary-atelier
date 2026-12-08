@@ -7,6 +7,9 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-09 · claude · 아난시 전승 한국인 얼굴 줄을 피부 줄로 옮겨 2안 · GPT 설계에도
+- data/bestiary-design.json — 사용자 「2안이랑 gpt도 같은 줄 넣어줘」. GPT 주문 틀은 mark 를 빼고 skin 만 남기므로, 1안 mark 에 넣었던 한국인 얼굴 말을 lore.person.skin 앞(「soft, fine Korean features and sun-kissed golden-tan skin with a warm glow」)으로 옮겼다 — 2안(skin 물려받음) · GPT 틀에 같이 들어간다. 1안 mark 는 원래대로
+
 ## 2026-12-09 · claude · 아난시 전승 1안 얼굴에 「한국인 얼굴」 한 줄
 - data/bestiary-design.json — 사용자 「1안은 바뀐띠가 안나네」. 얼굴을 태닝한 한국인으로 바꾼 뒤에도 전승 1안(아샨티 장터 · 켄테)은 서아프리카 얼굴로 끌려서, lore.person.mark 를 「a soft Korean face with smooth, fine features, gently lifted cheekbones and long dark lashes」로. 2.5 API 로 두 장 다시 뽑아 보니 한국인 쪽으로 옮겨 감
 
