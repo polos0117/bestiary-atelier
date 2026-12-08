@@ -8,6 +8,9 @@
    (GPT 설계 주문 · 검사는 tools/prompt-pack.cjs build · check — 이 도구는 API 로 그릴 때만. 사용자가 허락한 신수 · 세계 · 장수만)
    node tools/api-draw.cjs free  <신수> <세계> --text <글 파일> --tag gpt1 --out <폴더> [--other <글 파일>]
                                                                                 GPT 설계 한 장 → <세계>-gpt1.png(틀을 안 지키면 그리지 않는다)
+   node tools/api-draw.cjs casual <계획 폴더> --world <세계> --out <폴더> [--slots 1,2] [--free N=<채운 지시문>] [--ref-size 768|0]
+                                                                                일상컷(images/edits, 참고 그림 = 계획의 ref 세계 그림) → <세계>-casualN.png + -casualN_generation.json
+                                                                                (화풍은 BESTIARY_STYLE · --style — 계획을 짠 화풍, 올리기는 prompt-pack stage-casual --generation)
    node tools/api-draw.cjs sheet <out.jpg> <그림>… [--labels 1,2,3,4]           붙여 보기 — 1 · 2 우리 설계, 3 · 4 GPT 설계
    node tools/api-draw.cjs stage <신수> [--img ../bestiary-atelier-img] [--style bestiary_api25] <png>=<세계>…
                                                                                 고른 그림 → 그림 저장소 img/ 에 webp(품질 90) + records/<신수>/<세계>.<화풍>-ui.json,
@@ -31,6 +34,7 @@ function parse(argv) {
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (!a.startsWith('--')) { o._.push(a); continue; }
+    if (a === '--free') { (o.free = o.free || []).push(argv[i + 1]); i++; continue; }   /* 일상컷 자유 칸 — 여러 번 */
     o[a.slice(2)] = argv[i + 1]; i++;
   }
   return o;
@@ -44,9 +48,9 @@ function need(card, world) {
   if (P.WORLDS.indexOf(world) < 0) throw new Error('세계는 ' + P.WORLDS.join(' · '));
 }
 
-async function call(url, body) {
+async function call(url, body, isForm) {
   const key = process.env.OPENAI_API_KEY; if (!key) throw new Error('OPENAI_API_KEY 가 없다');
-  const r = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + key }, body: JSON.stringify(body) });
+  const r = await fetch(url, { method: 'POST', headers: isForm ? { Authorization: 'Bearer ' + key } : { 'Content-Type': 'application/json', Authorization: 'Bearer ' + key }, body: isForm ? body : JSON.stringify(body) });
   const t = await r.text(); let j = null; try { j = JSON.parse(t); } catch (e) { /* 글 그대로 */ }
   if (!r.ok) { const e = new Error((j && j.error && j.error.message) || t.slice(0, 300)); e.status = r.status; e.safety = /safety|rejected/i.test(e.message); throw e; }
   return j;
@@ -105,6 +109,53 @@ async function cmdFree(o) {
     summary: ((/^SUMMARY:\s*(.+)$/m.exec(text) || [])[1] || '').trim(), free_by: o.by || 'claude' }));
   return [];
 }
+/* 일상컷(2026-12-08 사용자 「일상컷도 2.5로 이어서 만들어서 같은 키로 올려줘」) — 계획 기록(casual-plan --out)의 지시문 그대로, 참고 그림은 그림 저장소의 그 세계 그림.
+   자유 칸(「…」 이 남은 지시문)은 --free N=<채운 지시문> 이 없으면 그리지 않는다. 막히면 같은 글로 한 번 더 — 그래도 막히면 끝에 알린다(노출 낮추기는 casual-plan --lower) */
+const CASUAL_SIZE = { '2:3': '1024x1536', '1:1': '1024x1024', '3:2': '1536x1024' };
+async function cmdCasual(o) {
+  const dir = o._[0], world = o.world; if (!dir || P.WORLDS.indexOf(world) < 0) throw new Error('casual <계획 폴더> --world <세계>');
+  const style = o.style || process.env.BESTIARY_STYLE || P.STYLE_KEY; if (P.STYLES.indexOf(style) < 0) throw new Error('화풍 열쇠가 아니다: ' + style);
+  fs.mkdirSync(o.out, { recursive: true });
+  const re = new RegExp('^' + world + '-casual(\\d+)\\.' + style + '-ui\\.json$'), free = {};
+  [].concat(o.free || []).forEach(x => { const i = x.indexOf('='); free[Number(x.slice(0, i))] = x.slice(i + 1); });
+  const want = o.slots ? String(o.slots).split(',').map(Number) : null, blocked = [];
+  const recs = fs.readdirSync(dir).map(f => [re.exec(f), f]).filter(([m]) => m).map(([m, f]) => [Number(m[1]), f]).filter(([n]) => !want || want.includes(n)).sort((a, b) => a[0] - b[0]);
+  if (!recs.length) throw new Error('계획 기록이 없다(' + style + '): ' + dir);
+  const img = path.resolve(o.img || IMG_DEFAULT), refSize = o['ref-size'] == null ? 768 : Number(o['ref-size']);
+  for (const [n, f] of recs) {
+    const rec = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')), name = world + '-casual' + n;
+    const prompt = free[n] ? fs.readFileSync(free[n], 'utf8').trim() : rec.prompt;
+    if (/: …/.test(prompt)) { console.log(name + ' — 자유 칸이 비었다(--free ' + n + '=<채운 지시문>) · 건너뜀'); blocked.push(name); continue; }
+    const ref = path.join(img, 'img', rec.ref || ''); if (!rec.ref || !fs.existsSync(ref)) throw new Error('참고 그림이 그림 저장소에 없다: ' + rec.ref);
+    let sent = ref;
+    if (refSize) { sent = path.join(o.out, '.ref-' + refSize + '-' + path.basename(ref, '.webp') + '.png');
+      if (!fs.existsSync(sent)) py(`import sys\nfrom PIL import Image\nImage.open(sys.argv[1]).convert('RGB').resize((int(sys.argv[3]),int(sys.argv[4])),Image.LANCZOS).save(sys.argv[2])`, [ref, sent, String(refSize), String(Math.round(refSize * 1.5))]); }
+    const size = CASUAL_SIZE[(rec.scene || {}).aspect] || CASUAL_SIZE['2:3'], retries = [];
+    let gen = null;
+    for (let k = 1; k <= 2 && !gen; k++) {
+      const t0 = Date.now();
+      try {
+        const fd = new FormData();
+        fd.append('model', o.model); fd.append('prompt', prompt); fd.append('size', size); fd.append('quality', o.quality); fd.append('n', '1');
+        fd.append('image[]', new Blob([fs.readFileSync(sent)], { type: 'image/png' }), path.basename(sent));
+        const j = await call(BASE + '/images/edits', fd, true), png = Buffer.from(j.data[0].b64_json, 'base64');
+        fs.writeFileSync(path.join(o.out, name + '.png'), png); retries.push({ n: k, status: 'ok' });
+        gen = { tool: 'tools/api-draw.cjs', model: o.model, endpoint: 'images/edits', size: size.split('x').map(Number), quality: o.quality, usage: j.usage || null,
+          seconds: (Date.now() - t0) / 1000, png_sha256: sha(png), prompt_sha256: sha(prompt), ref_sent: sent === ref ? null : { size: [refSize, Math.round(refSize * 1.5)], sha256: sha(fs.readFileSync(sent)) }, retries, date: today() };
+        if (free[n]) gen.free_prompt = prompt;
+        logUsage(o.out, { name, model: o.model, endpoint: 'images/edits', output_tokens: (j.usage || {}).output_tokens || null, input_tokens: (j.usage || {}).input_tokens || null, seconds: gen.seconds, at: new Date().toISOString() });
+        console.log(name + ' 받았다 ' + gen.seconds.toFixed(1) + '초');
+      } catch (e) {
+        retries.push({ n: k, status: e.safety ? 'safety' : 'error ' + (e.status || '') });
+        logUsage(o.out, { name, model: o.model, blocked: !!e.safety, error: e.message.slice(0, 160), at: new Date().toISOString() });
+        console.log(name + ' 막힘(' + k + ') — ' + e.message.slice(0, 140));
+      }
+    }
+    if (!gen) { blocked.push(name); continue; }
+    fs.writeFileSync(path.join(o.out, name + '_generation.json'), JSON.stringify(gen, null, 1) + '\n');
+  }
+  return blocked;
+}
 function cmdSheet(o) {
   const [outFile, ...files] = o._;
   py(`import sys
@@ -162,7 +213,7 @@ async function main() {
   if (cmd === 'sheet') { cmdSheet(o); return 0; }
   if (cmd === 'stage') { cmdStage(o); return 0; }
   if (cmd === 'usage') { cmdUsage(o); return 0; }
-  const fn = { world: cmdWorld, free: cmdFree }[cmd];
+  const fn = { world: cmdWorld, free: cmdFree, casual: cmdCasual }[cmd];
   if (!fn) { console.error(fs.readFileSync(__filename, 'utf8').split('\n').slice(0, 20).join('\n')); return 2; }
   if (!o.out) throw new Error('--out <폴더> 가 필요하다');
   const blocked = await fn(o);

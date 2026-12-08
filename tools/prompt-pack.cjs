@@ -326,7 +326,11 @@ function cmdStageCasual(o) {
   if (!o.plan) throw new Error('--plan <계획 폴더>(casual-plan --out 의 plan-<세계> 또는 그 폴더)가 필요하다');
   const img = path.resolve(o.img || path.join(ROOT, '..', 'bestiary-atelier-img'));
   if (!fs.existsSync(path.join(img, 'img'))) throw new Error('--img <그림 저장소> 가 아니다: ' + img);
-  const name = world + '-casual' + n + '.' + P.STYLE_KEY + '-ui.json';
+  /* 화풍 — 기본 지금 판, 2.5 API 로 그린 것은 --style bestiary_api25(계획도 BESTIARY_STYLE=bestiary_api25 로 짠 것, 2026-12-08) */
+  const style = o.style || process.env.BESTIARY_STYLE || P.STYLE_KEY;
+  if (P.STYLES.indexOf(style) < 0) throw new Error('화풍 열쇠가 아니다: ' + style);
+  if (style === P.STYLE_KEY && /2\.5/.test(o.model || '')) throw new Error(o.model + ' 그림을 ' + style + ' 로 올리지 않는다 — --style ' + P.API_KEY);
+  const name = world + '-casual' + n + '.' + style + '-ui.json';
   const src = [path.join(o.plan, name), path.join(o.plan, 'plan-' + world, name)].find(f => fs.existsSync(f));
   if (!src) throw new Error('계획 기록이 없다: ' + path.join(o.plan, name));
   const rec = JSON.parse(fs.readFileSync(src, 'utf8'));
@@ -336,7 +340,7 @@ function cmdStageCasual(o) {
   const refSha = crypto.createHash('sha256').update(fs.readFileSync(refPath)).digest('hex');
   if (rec.ref_sha256 && rec.ref_sha256 !== refSha) throw new Error('계획 때 참고 그림과 지금 세계 그림이 다르다(ref_sha256) — 계획을 다시 짠다');
   const size = CASUAL_SIZE[(rec.scene || {}).aspect] || CASUAL_SIZE['2:3'];
-  const file = card + '_' + world + '_' + P.STYLE_KEY + '_f_casual' + n + '.webp';
+  const file = card + '_' + world + '_' + style + '_f_casual' + n + '.webp';
   if (rec.file && rec.file !== file) throw new Error('계획 기록의 파일 이름이 다르다: ' + rec.file);
   const dst = path.join(img, 'img', file), recDst = path.join(img, 'records', card, name);
   const hit = [dst, recDst].find(f => fs.existsSync(f)); if (hit) throw new Error('이미 있다 — 덮지 않는다: ' + hit);

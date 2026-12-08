@@ -26,7 +26,7 @@
 - 여섯 장을 시트로 보이고 멈춘다. 사람이 고른 한 장만 `prompt-pack stage … --design ours1|ours2|gpt1|gpt2` 로 올린다.
 - 막히면 같은 글로 한 번 더, 또 막히면 비우고 알린다 — 노출을 낮추는 것은 사람이 정한다.
 
-API 로 그릴 때(사용자가 말했을 때만): `api-draw.cjs world … [--variant 2]` · `free --text <채운 글> --tag gpt1`(검사는 `prompt-pack` 과 같다) · `sheet` · `stage`. 모델 `gpt-image-2.6-sunburst`, 키는 `OPENAI_API_KEY` 로만, 값을 찍거나 적지 않는다. 사용자가 「2.5 API 로」 라 하면 `--model gpt-image-2.5-sunburst` 로 그리고 `stage … --style bestiary_api25` 로 올린다 — 파일 `<신수>_<세계>_bestiary_api25_f.webp` · 기록 `<세계>.bestiary_api25-ui.json`(지시문은 지금 판 글 그대로, 2026-12-08).
+API 로 그릴 때(사용자가 말했을 때만): `api-draw.cjs world … [--variant 2]` · `free --text <채운 글> --tag gpt1`(검사는 `prompt-pack` 과 같다) · `sheet` · `stage`. 모델 `gpt-image-2.6-sunburst`, 키는 `OPENAI_API_KEY` 로만, 값을 찍거나 적지 않는다. 사용자가 「2.5 API 로」 라 하면 `--model gpt-image-2.5-sunburst` 로 그리고 `stage … --style bestiary_api25` 로 올린다 — 파일 `<신수>_<세계>_bestiary_api25_f.webp` · 기록 `<세계>.bestiary_api25-ui.json`(지시문은 지금 판 글 그대로, 2026-12-08). 그 세계 일상컷도 같은 열쇠로: `BESTIARY_STYLE=bestiary_api25` 를 붙여 `casual-plan.cjs … --out <계획>` → `api-draw.cjs casual <계획> --world <세계> --out <폴더> --model gpt-image-2.5-sunburst [--free N=<채운 지시문>]`(참고 그림 = 그 판 세계 그림, images/edits) → `prompt-pack.cjs stage-casual … --style bestiary_api25 --generation <폴더>/<세계>-casualN_generation.json`(자유 칸은 그 json 에 `free_design` 을 더해서, 코스프레 칸은 `cosplay`).
 
 ## 3. 파일 이름 · 올리기
 

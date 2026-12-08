@@ -8,6 +8,16 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+
+## 2026-12-08 · claude · 구미호 전승 2.5 API 판 — 세계컷 · 일상컷 12장, 일상컷 길도 그 열쇠로
+
+- 왜 — 사용자 「전승 5 올려줘. 일상컷도 2.5로 이어서 만들어서 같은 키로 올려줘」
+- 그림 저장소 — gumiho_lore_bestiary_api25_f.webp(GPT 설계 1 — 고려 궁녀로 꾸민 여우) · 일상컷 1~11 · 90번, 기록 bestiary_api25. 계획 검사 통과(11 장 묶음)
+- lib/prompt-casual-bestiary.js — node 에서 BESTIARY_STYLE 가 있으면 그 화풍으로 짠다(세계 그림 · 파일 · 기록 이름). 화풍 열쇠가 아니면 멈춘다. 화면은 그대로(지금 판)
+- tools/prompt-pack.cjs — stage-casual --style(또는 BESTIARY_STYLE). 2.5 모델 그림은 지금 판 열쇠로 안 올린다
+- tools/api-draw.cjs — casual 명령: 계획 기록 지시문 그대로 images/edits(참고 그림 768 로 줄여), 자유 칸은 --free N=<채운 지시문>, -casualN_generation.json 을 stage-casual --generation 에 준다
+- IMAGE_RULES.md 2절 — 2.5 API 일상컷 차례 한 줄
+
 ## 2026-12-08 · claude · 2.5 API 판 화풍 열쇠 bestiary_api25
 
 - 왜 — 사용자 「신수공방에 구미호 전승을 2.5 api로 만들어 줄 수 있어?」 → 「구미호는 올릴려면 새로 키 만들고 올려야 될거 같아」. 2.5 모델 그림을 지금 판(2.6) 열쇠와 섞지 않는다
