@@ -6,7 +6,10 @@
 외형 · 실루엣 열쇠가 lib/look-bestiary.js 에 있나 · 얼굴이 고르게 갈렸나(한 세계 안 두 신수는 얼굴 다섯 칸 가운데 셋 이상 달라야) ·
 세계마다 그 사람(worlds.<세계>.person — 얼굴 · 몸 · 눈색 · 입술 · 피부 · 표 · 체격 · 머리색 둘)이 있나 · 전승 밖 다섯 세계가 전승과 다른가 ·
 세계마다 1안 · 2안 실루엣이 다른가 · 한 실루엣을 세 번 넘게 쓰지 않았나 ·
-2안 색 구성(worlds.<세계>.colours_alt)이 1안 색 계열 안에서 주색 · 금속 · 덧색 세 칸 모두 1안과 다른가(우리 2안이 고른 그림인 세계만 비워 둔다).
+2안 색 구성(worlds.<세계>.colours_alt)이 1안 색 계열 안에서 주색 · 금속 · 덧색 세 칸 모두 1안과 다른가(우리 2안이 고른 그림인 세계만 비워 둔다) ·
+2안 사람(worlds.<세계>.alt.person · alt.makeup — 2026-12-08 「2안 = 다른 얼굴 · 몸」 「머리색도 안마다 다르게」)이 1안과 얼굴 셋 이상 · 몸 · 눈색 갈래 · 머리 주색 갈래 · 화장이 다른가,
+같은 세계 다른 신수 1안 · 2안 얼굴과 셋 이상 다른가, 머리색 짝이 겹치지 않나, 화장에 입술색이 있으면 얼굴 줄 입술색(alt.person.lip)도 있나.
+「고른 그림」 은 지금 화풍 열쇠(lib/prompt-bestiary.js STYLE_KEY) 그림만 센다 — 옛 판 그림은 설계를 잠그지 않는다.
 """
 import collections, json, os, re, subprocess, sys
 
@@ -151,15 +154,23 @@ def colours_alt_errors(colours, A):
     return err
 
 
+def style_key():
+    """지금 화풍 열쇠(lib/prompt-bestiary.js STYLE_KEY) — 2026-12-08 판을 올렸다(bestiary_cine_gloss_r2). 옛 판 그림은 설계를 잠그지 않는다"""
+    m = re.search(r"var STYLE_KEY = '([a-z0-9_]+)'", open(os.path.join(ROOT, 'lib', 'prompt-bestiary.js'), encoding='utf-8').read())
+    return m.group(1)
+
+
 def ours2_picked():
-    """data/img.json — 우리 2안이 고른 그림인 (신수, 세계). 그 2안은 바꾸지 않는다(colours_alt 를 비워 둔다)"""
+    """data/img.json — 지금 판(style_key)에서 우리 2안이 고른 그림인 (신수, 세계). 그 2안은 바꾸지 않는다(colours_alt · alt.person 을 비워 둔다)"""
     try:
         J = json.load(open(os.path.join(ROOT, 'data', 'img.json'), encoding='utf-8'))
     except (OSError, ValueError):
         return set()
-    out = set()
+    out, sk = set(), style_key()
     for key, c in (J.get('img') or {}).items():
-        for st in (c.get('byStyle') or {}).values():
+        for s, st in (c.get('byStyle') or {}).items():
+            if s != sk:
+                continue
             for w, f in (st.get('byForm') or {}).items():
                 if isinstance(f, dict) and f.get('design') == 'ours2':
                     out.add((key, w))
@@ -322,6 +333,7 @@ def check(D, V=None):
         for f in ('intro', 'hair_feature', 'personality', 'expression'):
             if BANNED.search(str(c.get(f, ''))):
                 err.append(f'{at}.{f} 금지 낱말')
+    alt_person_errors(D, V, picked2, err)
     for w, n in sil_use.items():
         for k, v in n.items():
             if v > 3:
@@ -331,6 +343,99 @@ def check(D, V=None):
             if v > 2:
                 warn.append(f'{w} 몸 {k} 를 {v} 신수가 쓴다')
     return err, warn
+
+
+# 우리 2안은 다른 사람(2026-12-08 사용자 「신수공방 케릭터 설계 우리쪽 1,2안, gpt 1,2 안 해서 총 6장 만드는데 케릭터 차이가 많이 안보여」
+# → 「2안 = 다른 얼굴 · 몸」 · 「머리색도 안마다 다르게」). worlds.<세계>.alt.person 이 1안 person 위에 덮이고(lib/prompt-bestiary.js personOf), alt.makeup 이 화장.
+# 얼굴 다섯 칸 가운데 셋 이상 · 몸 · 눈색 갈래 · 머리색 갈래가 1안과 다르고, 그 세계 다른 신수의 1안 · 2안과 얼굴 셋 넘게 같지 않고 머리색 둘이 똑같지 않다.
+ALT_PERSON = ['face_shape', 'eyes', 'brows', 'nose', 'lips', 'body', 'eye_color', 'hair']
+ALT_PERSON_OPT = {'lip', 'mark'}
+
+
+def alt_person_errors(D, V, picked2, err):
+    F = V['FACE_FIELDS']
+    faces = collections.defaultdict(list)   # 세계 → [(신수, 안, 얼굴)]
+    hairs = collections.defaultdict(list)
+    for c in D.get('creatures') or []:
+        for w, x in (c.get('worlds') or {}).items():
+            P = x.get('person') or {}
+            faces[w].append((c['key'], '1안', P))
+            hairs[w].append((c['key'], '1안', json.dumps(P.get('hair') or {}, sort_keys=True).lower()))
+    for c in D.get('creatures') or []:
+        key, hf = c['key'], str(c.get('hair_feature', ''))
+        for w, x in (c.get('worlds') or {}).items():
+            wat = f'[{key}] {w}.alt'
+            b, P = x.get('alt') or {}, x.get('person') or {}
+            A = b.get('person')
+            if A is None:
+                if (key, w) not in picked2:
+                    err.append(f'{wat}.person 비었다 — 우리 2안은 다른 사람(얼굴 · 몸 · 눈색 · 머리색, 2026-12-08)')
+                continue
+            if (key, w) in picked2:
+                err.append(f'{wat}.person — 우리 2안이 고른 그림인 세계는 2안을 바꾸지 않는다')
+            ex = set(A) - set(ALT_PERSON) - ALT_PERSON_OPT
+            if ex:
+                err.append(f'{wat}.person 모르는 칸 ' + ' · '.join(sorted(ex)))
+            for f in ALT_PERSON:
+                if f == 'hair':
+                    hh = A.get('hair') or {}
+                    if not hh.get('main'):
+                        err.append(f'{wat}.person.hair.main 비었다')
+                    if '{accent}' in hf and not hh.get('accent'):
+                        err.append(f'{wat}.person.hair.accent 비었다')
+                elif not A.get(f):
+                    err.append(f'{wat}.person.{f} 비었다')
+            for f in F + ['body']:
+                table = V['BODY'] if f == 'body' else V['FACE'][f]
+                if A.get(f) and A.get(f) not in table:
+                    err.append(f'{wat}.person.{f} 가 낱말 표에 없다: {A.get(f)}')
+            diff = [f for f in F if A.get(f) and A.get(f) != P.get(f)]
+            if len(diff) < 3:
+                err.append(f'{wat}.person 얼굴이 1안과 {5 - len(diff)} 칸 같다 — 셋 이상 다르게')
+            if A.get('body') and A.get('body') == P.get('body'):
+                err.append(f'{wat}.person.body 가 1안과 같다')
+            if A.get('eye_color') and hues(A['eye_color']) == hues(P.get('eye_color', '')):
+                err.append(f'{wat}.person.eye_color 가 1안 눈색과 같은 갈래({A["eye_color"]} · {P.get("eye_color")})')
+            hm = (A.get('hair') or {}).get('main', '')
+            if hm and (not hues(hm) or hues(hm) == hues((P.get('hair') or {}).get('main', ''))):
+                err.append(f'{wat}.person.hair.main 이 1안 머리색과 같은 갈래({hm} · {(P.get("hair") or {}).get("main")})')
+            if A.get('eyes') == 'monolid' and c.get('region') != 'east':
+                err.append(f'{wat}.person.eyes monolid 는 동쪽 신수만')
+            skin, lip = P.get('skin', ''), A.get('lip', P.get('lip', ''))
+            m = DARK_LIP.search(str(lip) + ' lips')
+            if m:
+                err.append(f'{wat}.person 입술 색이 진하다: {m.group(0)}')
+            if DARK_SKIN.search(str(skin)):
+                if A.get('lips') in DARK_NO_LIPS:
+                    err.append(f'{wat}.person 어두운 피부에 도톰한 입술({A.get("lips")}) — 보통 · 얇은 입술로')
+                lipw = str(lip) + ' ' + ' '.join(y for y in re.split(r'[,;]', str(b.get('makeup', ''))) if re.search(r'\blips?\b', y))
+                m = RED_LIP.search(lipw)
+                if m:
+                    err.append(f'{wat} 어두운 피부에 붉은 입술 말({m.group(0)})')
+            for f in ('eye_color', 'lip', 'mark'):
+                t = str(A.get(f, ''))
+                if REAL_FACE.search(t) or BANNED.search(t):
+                    err.append(f'{wat}.person.{f} 에 막힌 말: {t}')
+            if not b.get('makeup'):
+                err.append(f'{wat}.makeup 비었다 — 2안 화장')
+            elif b.get('makeup') == x.get('makeup'):
+                err.append(f'{wat}.makeup 이 1안 화장과 같다')
+            elif BANNED.search(str(b['makeup'])):
+                err.append(f'{wat}.makeup 금지 낱말')
+            elif re.search(r'\blips?\b|\bgloss\b', str(b['makeup'])) and not A.get('lip'):
+                err.append(f'{wat}.person.lip 비었다 — 2안 화장에 입술색이 있으면 얼굴 줄 입술색도 같이(1안 입술색과 엇갈리지 않게)')
+            for other, slot, OP in faces[w]:
+                if other == key:
+                    continue
+                same = [f for f in F if A.get(f) == OP.get(f)]
+                if len(same) > 2:
+                    err.append(f'{wat} 얼굴이 {other} {slot} 와 너무 닮았다(같은 칸 {" · ".join(same)})')
+            hk = json.dumps(A.get('hair') or {}, sort_keys=True).lower()
+            for other, slot, ok in hairs[w]:
+                if ok == hk and other != key:
+                    err.append(f'{wat} 머리색이 {other} {slot} 와 같다')
+            faces[w].append((key, '2안', A))
+            hairs[w].append((key, '2안', hk))
 
 
 # 나이 나누기(2026-12-06 사용자 「설계표에 19세랑 동안 값도 같이 넣고 기존 이미지 있는것도 포함해서 재분배」 · 「나머지는 자동값에 맡길게」).

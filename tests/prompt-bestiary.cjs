@@ -10,16 +10,18 @@ for (const c of D.creatures) {
   for (const w of P.WORLDS) for (const v of [1, 2]) {
     const at = c.key + ' ' + w + ' ' + v + '안';
     const r = P.build(D, c.key, w, v);
-    const X = c.worlds[w][v === 2 ? 'alt' : 'look'], L = P.LOOK;
+    const X = c.worlds[w][v === 2 ? 'alt' : 'look'], L = P.LOOK, Pn = P.personOf(c, w, v);   /* 2안은 다른 사람(2026-12-08 — alt.person 을 1안 위에 얹는다) */
     assert.deepEqual(r.missing, [], at + ': 빈 칸 ' + r.missing.join(','));
     const t = r.text;
     assert.match(t, /^A full-body character image, vertical 2:3 \(1024×1536\): the .+, reimagined as an adult woman — .+\.\n\n1\. STYLE\n/, at + ': 머리 줄');
     for (const h of ['1. STYLE', '2. CHARACTER', '3. COSTUME AND EQUIPMENT — ', '4. SCENE', '5. CONSTRAINTS']) assert(t.includes(h), at + ': 칸 ' + h);
-    for (const s of [P.STYLE_HEAD, P.faceStyle(c.people), P.SKIN, L.BODY[c.worlds[w].person.body].en + L.BODY_TAIL]) assert(t.includes(s), at + ': 화풍 · 몸 글이 빠졌다');
+    for (const s of [P.STYLE_HEAD, P.faceStyle(c.people), P.SKIN, L.BODY[Pn.body].en + L.BODY_TAIL]) assert(t.includes(s), at + ': 화풍 · 몸 글이 빠졌다');
     assert(t.includes('Silhouette: ' + L.SIL[w][X.sil].en), at + ': 그 안의 실루엣');
     assert(t.includes(L.HAIR[X.hair].en + ', ' + L.BANGS[X.bangs].en), at + ': 그 안의 머리 · 앞머리');
-    assert(t.includes(L.FACE.face_shape[c.worlds[w].person.face_shape].en + '; '), at + ': 얼굴형(그 세계의 그 사람)');
-    assert(t.includes(P.hairOf(c, w)), at + ': 그 세계 머리색');
+    assert(t.includes('Face: ' + P.faceLine(c, w, v)), at + ': 얼굴 줄(그 안의 그 사람)');
+    assert(t.includes(L.FACE.face_shape[Pn.face_shape].en + '; '), at + ': 얼굴형(그 안의 그 사람)');
+    assert(t.includes(P.hairOf(c, w, v)), at + ': 그 안의 머리색');
+    if (P.makeupOf(c, w, v)) assert(t.includes('Makeup: ' + P.makeupOf(c, w, v).replace(/\.?$/, '.')), at + ': 그 안의 화장');
     assert(/fully open with the iris clearly visible/.test(t), at + ': 눈 뜸');
     assert(!/\{c\}/.test(t), at + ': 색 자리가 안 채워졌다');
     assert(!/delicately drawn eyelids/.test(t), at + ': 눈꺼풀 말은 뺐다');
@@ -56,4 +58,17 @@ assert.deepEqual(P.build(cut, cut.creatures[0].key, 'mecha').missing, ['mecha.we
 const a1 = P.build(D, 'gumiho', 'fantasy', 1).text, a2 = P.build(D, 'gumiho', 'fantasy', 2).text;
 assert.notEqual(a1, a2, '1안 · 2안이 같다');
 assert.equal(P.build(D, 'gumiho', 'fantasy').text, a1, '안을 안 주면 1안');
+/* 2안 = 다른 사람(2026-12-08) — 모든 세계에서 얼굴 줄 · 화장 · 머리색 · 몸이 1안과 다르다. 피부 · 체격은 같다 */
+for (const c of D.creatures) for (const w of P.WORLDS) {
+  const at = c.key + ' ' + w, p1 = P.personOf(c, w, 1), p2 = P.personOf(c, w, 2);
+  assert.notEqual(P.faceLine(c, w, 2), P.faceLine(c, w, 1), at + ': 2안 얼굴이 1안과 같다');
+  assert.notEqual(P.makeupOf(c, w, 2), P.makeupOf(c, w, 1), at + ': 2안 화장이 1안과 같다');
+  assert.notEqual(P.hairOf(c, w, 2), P.hairOf(c, w, 1), at + ': 2안 머리색이 1안과 같다');
+  assert.notEqual(p2.body, p1.body, at + ': 2안 몸이 1안과 같다');
+  assert.equal(p2.skin, p1.skin, at + ': 피부는 같은 신수');
+  assert.equal(p2.build, p1.build, at + ': 체격 글은 같은 신수');
+  assert.equal(c.worlds[w].person.face_shape, p1.face_shape, at + ': personOf 가 설계표를 바꿨다');
+}
+const noAlt = JSON.parse(JSON.stringify(D)); delete noAlt.creatures[0].worlds.lore.alt.person; delete noAlt.creatures[0].worlds.lore.alt.makeup;
+assert.equal(P.faceLine(noAlt.creatures[0], 'lore', 2), P.faceLine(noAlt.creatures[0], 'lore', 1), 'alt.person 이 없으면 2안도 1안 사람(고른 2안 그림 칸)');
 console.log('PASS 조립기: ' + n + '장(신수 ' + D.creatures.length + ' × 세계 ' + P.WORLDS.length + ' × 두 안) · 가장 긴 것 ' + most + ' 낱말');

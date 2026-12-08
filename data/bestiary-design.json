@@ -146,13 +146,36 @@
       "hair": "half_up",
       "bangs": "curtain",
       "costume": "a Joseon-era mountain outfit — a short ivory silk jeogori under a knee-length sleeveless vermilion kwaeja vest belted with a deep red sash, plum blossoms embroidered along the hems, fitted white silk baji trousers cut high and wrapped at the calf with red cloth bands, a jade norigae with a red silk tassel at her waist, embroidered silk kkotsin shoes; silk, ramie and jade",
-      "exposure": "the jeogori opened into a deep neckline with natural cleavage and bare shoulders, a band of bare waist below it, the vest split high at both sides and the cut-high baji leaving her upper thighs bare above the wrapped calves"
+      "exposure": "the jeogori opened into a deep neckline with natural cleavage and bare shoulders, a band of bare waist below it, the vest split high at both sides and the cut-high baji leaving her upper thighs bare above the wrapped calves",
+      "person": {
+       "eye_color": "dark honey-brown",
+       "hair": {
+        "main": "deep chestnut-brown",
+        "accent": "ivory-white"
+       },
+       "face_shape": "soft_square",
+       "lips": "thin_bow",
+       "brows": "straight_thick",
+       "nose": "upturned",
+       "eyes": "fox",
+       "body": "tall_curvy",
+       "mark": "a few faint freckles across her nose",
+       "lip": "sheer coral"
+      },
+      "makeup": "a faint peach powder, her eye corners drawn long in a soft rose-brown, a sheer coral tint on her lips"
      },
      "hair_note": "a long red ribbon tied in it",
      "makeup": "sheer pale powder, a rose-red tint only at the centre of her lips, her crimson eye corners drawn longer",
      "hair_care": "a pearl-tipped silver hairpin",
      "skin_mark": "faint pale-gold fox-fire lines along one collarbone and her left forearm",
-     "aura": "four small blue-white fox-fire flames float around her waist, glowing on the snow"
+     "aura": "four small blue-white fox-fire flames float around her waist, glowing on the snow",
+     "colours_alt": {
+      "main": "deep red",
+      "rest": "jade green embroidery",
+      "metal": "pale gold",
+      "accent": "ivory fur trim",
+      "why": "1안 상아 주색을 짙은 빨강으로, 옥색은 수로, 금은 옅은 금으로, 상아 털을 덧색으로"
+     }
     },
     "fantasy": {
      "person": {
@@ -175,7 +198,7 @@
      "role": "a fox-spirited illusionist of a high-fantasy realm",
      "held": "her fox-bead staff held upright in one hand beside her",
      "costume": "lacquered plates and cloth trimmed with gilded filigree, fox-head reliefs on the shoulder pieces, layered sashes in her colours, glowing azure rune-stones set in her bracers",
-     "colours": "lapis blue and burnished gold, ivory cloth, with azure magic light.",
+     "colours": "lapis blue and burnished gold, ivory cloth, vermilion cords, with azure magic light.",
      "scene": "a colossal stone citadel of a high-fantasy realm: towering carved gates, banners of blue and gold, floating rune-lights over a sunlit courtyard.",
      "light": "bright daylight from above, with cool azure reflected light from the magic catching the gold trim and the glowing sashes.",
      "materials": "hard specular glints on enamelled plate, a soft sheen on layered cloth, fur lit from within by flowing magic, and rough, sun-warmed stone",
@@ -191,12 +214,35 @@
      "alt": {
       "sil": "duelist",
       "hair": "hime",
-      "bangs": "back"
+      "bangs": "back",
+      "person": {
+       "eye_color": "clear rose-brown",
+       "hair": {
+        "main": "rose-pink blonde",
+        "accent": "silver-white"
+       },
+       "brows": "feathered",
+       "eyes": "cat",
+       "nose": "button",
+       "lips": "heart",
+       "face_shape": "petite",
+       "body": "hourglass",
+       "mark": "long dark lashes",
+       "lip": "soft peach"
+      },
+      "makeup": "a sheer pink-gold wash on her lids, a fine rose liner lifting at the outer corners, a soft peach lip"
      },
      "makeup": "a tiny azure crystal tear beneath each eye, gold shimmer on her lids",
      "hair_care": "fine gold chains and azure beads woven through it",
      "skin_mark": "thin glowing azure fox-rune lines down her left arm and one collarbone",
-     "aura": "small azure spirit foxes of flame circle her staff, trailing glowing motes"
+     "aura": "small azure spirit foxes of flame circle her staff, trailing glowing motes",
+     "colours_alt": {
+      "main": "ivory cloth",
+      "rest": "lapis blue panels",
+      "metal": "pale gold",
+      "accent": "vermilion cords",
+      "why": "1안 청금 주색을 상아 천으로 뒤집고, 청금은 판으로, 금은 옅은 금으로, 주홍 끈을 덧색으로"
+     }
     },
     "steampunk": {
      "person": {
@@ -234,12 +280,35 @@
      "alt": {
       "sil": "aviator",
       "hair": "low_pony",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "person": {
+       "eye_color": "smoky grey-blue",
+       "hair": {
+        "main": "deep plum-brown",
+        "accent": "rose-gold"
+       },
+       "eyes": "upturned",
+       "face_shape": "v_line",
+       "brows": "straight_thick",
+       "lips": "heart",
+       "nose": "upturned",
+       "body": "petite_curvy",
+       "mark": "a few faint freckles across her cheekbones",
+       "lip": "soft rose-beige"
+      },
+      "makeup": "a fine black liner flick, a dusty mauve shadow, a soft rose-beige lip"
      },
      "makeup": "smoky kohl eyes, rosy rouge high on her cheeks, a soft rose lip",
      "hair_care": "tiny brass gear hairpins",
      "skin_mark": "a fine copper-ink fox-and-gauge guild tattoo on her upper right arm, warm freckles across her nose",
-     "aura": "her copper hoses vent soft steam lit amber from within, small orange sparks drifting around her"
+     "aura": "her copper hoses vent soft steam lit amber from within, small orange sparks drifting around her",
+     "colours_alt": {
+      "main": "soot-grey wool",
+      "rest": "vermilion trim",
+      "metal": "brass",
+      "accent": "tan leather straps",
+      "why": "1안 황갈 가죽 주색을 그을음 회색 모직으로, 주홍은 테두리로, 구리 대신 놋쇠, 황갈 가죽끈을 덧색으로"
+     }
     },
     "cyberpunk": {
      "person": {
@@ -278,12 +347,35 @@
      "alt": {
       "sil": "racer",
       "hair": "wolf_cut",
-      "bangs": "back"
+      "bangs": "back",
+      "person": {
+       "eye_color": "neon-ringed violet",
+       "hair": {
+        "main": "jet-black",
+        "accent": "electric scarlet"
+       },
+       "lips": "cat_mouth",
+       "brows": "straight_thin",
+       "face_shape": "oval",
+       "eyes": "fox",
+       "nose": "snub",
+       "body": "tall_curvy",
+       "mark": "long lashes tipped in silver",
+       "lip": "glossy pale-pink"
+      },
+      "makeup": "chrome-silver liner in a sharp fox flick, a frosted lilac highlight, a glossy pale-pink lip"
      },
      "makeup": "graphic eyeliner extending her crimson eye corners into a neon-red wing, three tiny glowing dots on her left cheekbone",
      "hair_care": "two chrome cuffs on her forelock",
      "skin_mark": "thin red-white glowing circuit lines from her neck down one arm, chrome-tipped nails",
-     "aura": "translucent holographic flames and glitch-fox silhouettes flicker around her, scattering pixel sparks"
+     "aura": "translucent holographic flames and glitch-fox silhouettes flicker around her, scattering pixel sparks",
+     "colours_alt": {
+      "main": "deep magenta",
+      "rest": "cyan light",
+      "metal": "chrome",
+      "accent": "jet-black trim",
+      "why": "1안 검정 주색을 짙은 자홍으로, 청록 빛은 둘째로, 무지갯빛 은 대신 크롬, 검정을 덧색으로"
+     }
     },
     "mecha": {
      "person": {
@@ -321,12 +413,35 @@
      "alt": {
       "sil": "deep_sea",
       "hair": "pixie",
-      "bangs": "side"
+      "bangs": "side",
+      "person": {
+       "eye_color": "cool grey-green",
+       "hair": {
+        "main": "deep wine-red",
+        "accent": "pale silver"
+       },
+       "nose": "petite_straight",
+       "face_shape": "diamond",
+       "brows": "straight_thin",
+       "eyes": "fox",
+       "lips": "small_bow",
+       "body": "hourglass",
+       "mark": "",
+       "lip": "sheer peach"
+      },
+      "makeup": "almost bare, a thin white flight-stripe decal along one cheekbone, a sheer peach lip"
      },
      "makeup": "almost bare and matte, a thin vermilion flight-stripe decal on her right cheekbone",
      "hair_care": "passed through a slim white interface band at the nape",
      "skin_mark": "thin glowing vermilion neural-link seams from behind her ears down her neck to a small port at her nape",
-     "aura": "pale vermilion plasma and heat haze stream from the tips of her stabiliser fins"
+     "aura": "pale vermilion plasma and heat haze stream from the tips of her stabiliser fins",
+     "colours_alt": {
+      "main": "vermilion armour",
+      "rest": "white panels",
+      "metal": "pale gold",
+      "accent": "black undersuit",
+      "why": "1안 흰 갑옷을 주홍 갑옷으로 뒤집고, 흰색은 판으로, 금은 옅은 금으로, 검은 속옷을 덧색으로"
+     }
     },
     "solarpunk": {
      "person": {
@@ -371,7 +486,23 @@
      "alt": {
       "sil": "jumpsuit",
       "hair": "pixie",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "person": {
+       "eye_color": "clear leaf-green",
+       "hair": {
+        "main": "soft ash-blonde",
+        "accent": "peach-pink"
+       },
+       "face_shape": "diamond",
+       "lips": "thin_bow",
+       "eyes": "monolid",
+       "nose": "upturned",
+       "brows": "soft_arch",
+       "body": "hourglass",
+       "mark": "a light dusting of freckles across her shoulders",
+       "lip": "glossy apricot"
+      },
+      "makeup": "dewy skin, a sun-peach flush across her nose, a glossy apricot lip"
      },
      "makeup": "dewy skin, a flower-pigment flush on her cheeks and lips, light freckles",
      "hair_care": "small living white flowers woven in",
@@ -458,7 +589,23 @@
       "hair": "side_swept",
       "bangs": "centre",
       "costume": "a late-medieval lady's dress — a long white silk kirtle wrapped and laced high under the bust, a short sideless surcoat of blue velvet edged in white fur over it, tiny millefleur flowers embroidered along the hem, a low girdle of silver links, soft slippers; silk, velvet, fur and silver",
-      "exposure": "the kirtle laced low into a deep neckline with natural cleavage and bare shoulders, the surcoat open at the sides, the skirt parted by a high front slit to the thigh"
+      "exposure": "the kirtle laced low into a deep neckline with natural cleavage and bare shoulders, the surcoat open at the sides, the skirt parted by a high front slit to the thigh",
+      "person": {
+       "eye_color": "soft silver-grey",
+       "hair": {
+        "main": "pale champagne-gold",
+        "accent": "rose"
+       },
+       "nose": "petite_straight",
+       "lips": "small_bow",
+       "face_shape": "petite",
+       "eyes": "wide_set",
+       "brows": "faint",
+       "body": "willowy",
+       "mark": "pale gold brows and long pale lashes",
+       "lip": "soft peach"
+      },
+      "makeup": "a whisper of champagne shimmer on her lids, a soft peach lip, pale golden lashes"
      },
      "hair_note": "crowned with a thin circlet of silver and white flowers",
      "makeup": "sheer pearl powder, a soft rose tint on her lips, silver-white lashes",
@@ -503,12 +650,35 @@
      "alt": {
       "sil": "battle_mage",
       "hair": "high_pony",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "person": {
+       "eye_color": "clear sea-blue",
+       "hair": {
+        "main": "pale lavender-silver",
+        "accent": "soft gold"
+       },
+       "nose": "upturned",
+       "brows": "lifted",
+       "lips": "thin_bow",
+       "face_shape": "oval",
+       "eyes": "round_large",
+       "body": "petite_curvy",
+       "mark": "pale silver brows and long pale lashes",
+       "lip": "pale rose"
+      },
+      "makeup": "a fine silver-white liner, a lilac pearl wash on her lids, a pale rose lip"
      },
      "makeup": "a fine line of gold leaf along her upper lids, a warm rose lip",
      "hair_care": "fine silver chains with tiny white crystals woven through the lengths",
      "skin_mark": "a small glowing gold sunburst sigil on her left collarbone",
-     "aura": "soft rings of holy gold light ripple outward from her lance tip"
+     "aura": "soft rings of holy gold light ripple outward from her lance tip",
+     "colours_alt": {
+      "main": "soft sky-blue",
+      "rest": "silver embroidery",
+      "metal": "gold",
+      "accent": "pearl white",
+      "why": "1안 은 · 흰 주색을 하늘색으로, 은은 수로, 금속은 금으로, 진주 흰색을 덧색으로"
+     }
     },
     "steampunk": {
      "person": {
@@ -554,7 +724,23 @@
      "alt": {
       "sil": "riding_habit",
       "hair": "long_loose",
-      "bangs": "back"
+      "bangs": "back",
+      "person": {
+       "eye_color": "warm hazel-brown",
+       "hair": {
+        "main": "dusty rose-blonde",
+        "accent": "pearl-white"
+       },
+       "eyes": "fox",
+       "brows": "straight_thin",
+       "lips": "thin_bow",
+       "face_shape": "diamond",
+       "nose": "snub",
+       "body": "tall_curvy",
+       "mark": "fair brows and long pale lashes",
+       "lip": "warm peach"
+      },
+      "makeup": "a fine brown liner, a dusting of bronze on her lids, a warm peach lip"
      },
      "makeup": "rosy rouge high on her cheeks, a natural peach lip, brushed brows",
      "hair_care": "tied low at the nape with a burgundy riding ribbon",
@@ -606,7 +792,23 @@
      "alt": {
       "sil": "medic",
       "hair": "back_braid",
-      "bangs": "centre"
+      "bangs": "centre",
+      "person": {
+       "eye_color": "pale mint-green",
+       "hair": {
+        "main": "pastel lavender",
+        "accent": "cyan"
+       },
+       "brows": "straight_thick",
+       "eyes": "doe",
+       "nose": "slim",
+       "lips": "wide_smile",
+       "face_shape": "diamond",
+       "body": "busty_slender",
+       "mark": "pale lilac brows and long lashes tipped in white",
+       "lip": "glossy peach"
+      },
+      "makeup": "pearl-white graphic liner, a chrome-silver highlight, a glossy peach lip"
      },
      "makeup": "iridescent pearl highlighter, a glossy pastel-pink lip, tiny crystal gems at her eye corners",
      "hair_care": "a scatter of tiny pearl gems clipped along one side",
@@ -650,12 +852,34 @@
      "alt": {
       "sil": "idol_unit",
       "hair": "long_loose",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "person": {
+       "eye_color": "pale silver-grey",
+       "hair": {
+        "main": "soft blush-pink",
+        "accent": "white"
+       },
+       "lips": "small_bow",
+       "face_shape": "petite",
+       "eyes": "droopy",
+       "brows": "faint",
+       "nose": "pointed",
+       "body": "soft_plush",
+       "mark": "pale pink-blonde brows"
+      },
+      "makeup": "almost bare, a thin pale-gold stripe decal under her right eye"
      },
      "makeup": "almost bare, a thin lavender stripe decal under her left eye",
      "hair_care": "gathered at the nape in a slim white ceramic clasp",
      "skin_mark": "a slim silver interface seam running from behind her ear down her neck",
-     "aura": "a faint lavender energy haze spirals along her drill-lance"
+     "aura": "a faint lavender energy haze spirals along her drill-lance",
+     "colours_alt": {
+      "main": "lavender armour",
+      "rest": "pale silver panels and black undersuit",
+      "metal": "chrome",
+      "accent": "white sensor lights",
+      "why": "1안 흰 갑옷을 연보라 갑옷으로, 은 대신 크롬, 옅은 파랑 대신 흰 센서 빛"
+     }
     },
     "solarpunk": {
      "person": {
@@ -693,12 +917,35 @@
      "alt": {
       "sil": "overcoat",
       "hair": "twin_tails",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "person": {
+       "eye_color": "warm honey-brown",
+       "hair": {
+        "main": "soft wheat-gold",
+        "accent": "pale mint"
+       },
+       "eyes": "almond",
+       "brows": "straight_thin",
+       "lips": "heart",
+       "nose": "snub",
+       "face_shape": "soft_square",
+       "body": "tall_curvy",
+       "mark": "pale gold brows and long fair lashes",
+       "lip": "glossy petal pink"
+      },
+      "makeup": "dewy skin, a sunny apricot flush, a sheer gloss on her lips"
      },
      "makeup": "dewy skin, a soft petal-pink flush on her cheeks and lips",
      "hair_care": "a few small white blossoms tucked behind one ear",
      "skin_mark": "a delicate pale-gold vine-and-blossom line along her left collarbone",
-     "aura": "tiny white blossoms and glittering pollen drift in a spiral around her staff"
+     "aura": "tiny white blossoms and glittering pollen drift in a spiral around her staff",
+     "colours_alt": {
+      "main": "deep sage green",
+      "rest": "warm gold embroidery",
+      "metal": "pale gold",
+      "accent": "bright white",
+      "why": "1안 흰 주색을 짙은 세이지로, 금은 수와 옅은 금으로, 연보라 대신 흰색을 덧색으로"
+     }
     }
    }
   },
@@ -772,13 +1019,34 @@
       "hair": "updo",
       "bangs": "wispy",
       "costume": "an archaic Greek huntress's dress — a short ivory linen chiton belted at the waist and hip, a deep emerald wool chlamys cloak pinned at one shoulder with a gold serpent fibula, a quiver strap across her chest, gold snake armlets, laced leather hunting boots to the calf; linen, wool, gold and leather",
-      "exposure": "the chiton pinned loosely into a deep neckline with natural cleavage, bare shoulders and arms, the short skirt over bare thighs above the boots"
+      "exposure": "the chiton pinned loosely into a deep neckline with natural cleavage, bare shoulders and arms, the short skirt over bare thighs above the boots",
+      "person": {
+       "eye_color": "warm amber-gold",
+       "hair": {
+        "main": "jet-black"
+       },
+       "face_shape": "heart",
+       "brows": "feathered",
+       "eyes": "fox",
+       "nose": "slim",
+       "lips": "cat_mouth",
+       "body": "pear",
+       "lip": "warm rose"
+      },
+      "makeup": "kohl drawn long at the outer corners, a soft gold wash on her lids, a warm rose lip"
      },
      "hair_note": "bound at the brow with a thin gold fillet",
      "makeup": "a fine bronze line along her lids, a soft terracotta tint on her lips",
      "hair_care": "a few thin bronze rings threaded on loose strands",
      "skin_mark": "a faint scatter of emerald scale-like shimmer at her temples and wrists",
-     "aura": "a cool green glint flickers in her eyes, faint stone-dust drifting at her feet"
+     "aura": "a cool green glint flickers in her eyes, faint stone-dust drifting at her feet",
+     "colours_alt": {
+      "main": "deep emerald",
+      "rest": "terracotta red borders",
+      "metal": "gold",
+      "accent": "ivory",
+      "why": "1안 상아 리넨 주색을 짙은 에메랄드로, 테라코타는 테두리로, 청동 대신 금, 상아를 덧색으로"
+     }
     },
     "fantasy": {
      "person": {
@@ -815,12 +1083,33 @@
      "alt": {
       "sil": "queen_armour",
       "hair": "chignon",
-      "bangs": "side"
+      "bangs": "side",
+      "person": {
+       "eye_color": "deep violet-grey",
+       "hair": {
+        "main": "deep copper-red"
+       },
+       "lips": "soft_medium",
+       "brows": "lifted",
+       "eyes": "wide_set",
+       "face_shape": "soft_square",
+       "nose": "slim",
+       "body": "statuesque",
+       "lip": "soft rose-beige"
+      },
+      "makeup": "a smoky plum shadow, a fine black wing, a soft rose-beige lip"
      },
      "makeup": "emerald shimmer on her lids, a fine gold wing at each eye corner",
      "hair_care": "thin gold cuffs shaped like tiny coiled snakes on two locks",
      "skin_mark": "thin glowing green serpent-rune lines coiling around her left forearm",
-     "aura": "emerald runes and small green light-serpents circle the rim of her shield"
+     "aura": "emerald runes and small green light-serpents circle the rim of her shield",
+     "colours_alt": {
+      "main": "ivory cloth",
+      "rest": "deep emerald panels",
+      "metal": "pale gold",
+      "accent": "bronze",
+      "why": "1안 에메랄드 주색을 상아 천으로, 에메랄드는 판으로, 금은 옅은 금으로, 청동을 덧색으로"
+     }
     },
     "steampunk": {
      "person": {
@@ -857,12 +1146,33 @@
      "alt": {
       "sil": "bustle_gown",
       "hair": "wolf_cut",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "person": {
+       "eye_color": "smoky amber",
+       "hair": {
+        "main": "deep ink-black"
+       },
+       "face_shape": "diamond",
+       "brows": "high_arch",
+       "eyes": "droopy",
+       "nose": "slim",
+       "lips": "cat_mouth",
+       "body": "statuesque",
+       "lip": "natural peach"
+      },
+      "makeup": "a fine black liner, a soft gold wash on her lids, a natural peach lip"
      },
      "makeup": "smoky bronze lids, a soft warm-rose lip, rosy cheeks",
      "hair_care": "pinned back on one side with a copper snake-shaped comb",
      "skin_mark": "a fine green-ink serpent-and-gear tattoo coiling around her right upper arm",
-     "aura": "thin steam curls from her gauntlet vents, lit green from within"
+     "aura": "thin steam curls from her gauntlet vents, lit green from within",
+     "colours_alt": {
+      "main": "cream linen",
+      "rest": "soot-grey wool",
+      "metal": "copper",
+      "accent": "deep green leather straps",
+      "why": "1안 초록 가죽 주색을 크림 리넨으로, 놋쇠 대신 구리, 초록 가죽끈을 덧색으로"
+     }
     },
     "cyberpunk": {
      "person": {
@@ -899,12 +1209,33 @@
      "alt": {
       "sil": "tactical",
       "hair": "low_pony",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "person": {
+       "eye_color": "neon-ringed pale gold",
+       "hair": {
+        "main": "deep electric-purple"
+       },
+       "face_shape": "oval",
+       "lips": "soft_medium",
+       "brows": "feathered",
+       "eyes": "round_large",
+       "nose": "pointed",
+       "body": "hourglass",
+       "lip": "glossy rose"
+      },
+      "makeup": "graphic violet liner in a long snake-flick, a chrome highlight, a glossy rose lip"
      },
      "makeup": "graphic acid-green liner flicked into a sharp wing, a soft dusty-rose lip",
      "hair_care": "two emerald-tinted chrome cuffs on a side lock",
      "skin_mark": "thin emerald glowing circuit lines in a scale pattern across her shoulder",
-     "aura": "green hex-scale glitches and serpent-shaped light trails flicker around her shield"
+     "aura": "green hex-scale glitches and serpent-shaped light trails flicker around her shield",
+     "colours_alt": {
+      "main": "deep emerald",
+      "rest": "gunmetal panels",
+      "metal": "chrome",
+      "accent": "jet-black trim",
+      "why": "1안 검정 주색을 짙은 에메랄드로, 건메탈은 판으로, 크롬을 금속으로, 보라 대신 검정을 덧색으로"
+     }
     },
     "mecha": {
      "person": {
@@ -940,12 +1271,32 @@
      "alt": {
       "sil": "armour_coat",
       "hair": "lob",
-      "bangs": "back"
+      "bangs": "back",
+      "person": {
+       "eye_color": "pale honey-amber",
+       "hair": {
+        "main": "dark olive-green"
+       },
+       "nose": "upturned",
+       "brows": "lifted",
+       "face_shape": "diamond",
+       "eyes": "round_large",
+       "lips": "soft_full",
+       "body": "pear"
+      },
+      "makeup": "almost bare and matte, a thin gold stripe decal along one temple"
      },
      "makeup": "matte and almost bare, a thin emerald stripe decal across one cheekbone",
      "hair_care": "gathered at the nape in a gunmetal clasp with a green indicator light",
      "skin_mark": "glowing green neural-link seams in a fine scale pattern at her nape",
-     "aura": "a pale green optic glow pulses from her shield, a soft heat haze around it"
+     "aura": "a pale green optic glow pulses from her shield, a soft heat haze around it",
+     "colours_alt": {
+      "main": "emerald armour",
+      "rest": "gunmetal panels",
+      "metal": "chrome",
+      "accent": "black undersuit",
+      "why": "1안 건메탈 주색을 에메랄드 갑옷으로, 건메탈은 판으로, 크롬을 금속으로, 초록 센서 대신 검은 속옷을 덧색으로"
+     }
     },
     "solarpunk": {
      "person": {
@@ -981,12 +1332,33 @@
      "alt": {
       "sil": "halter_skirt",
       "hair": "bob",
-      "bangs": "centre"
+      "bangs": "centre",
+      "person": {
+       "eye_color": "warm tawny-brown",
+       "hair": {
+        "main": "sun-streaked honey-brown"
+       },
+       "nose": "petite_straight",
+       "brows": "feathered",
+       "lips": "wide_smile",
+       "eyes": "round_large",
+       "face_shape": "long",
+       "body": "busty_slender",
+       "lip": "soft peach"
+      },
+      "makeup": "dewy skin, a bronze glow on her cheekbones, a soft peach lip"
      },
      "makeup": "dewy skin, a sun-warmed glow on her cheeks, a soft coral lip",
      "hair_care": "a slim green vine braided through one side",
      "skin_mark": "a delicate emerald leaf-and-serpent vine line around her left wrist and ankle",
-     "aura": "small bright mirror-glints and sun flecks dance in a ring around her"
+     "aura": "small bright mirror-glints and sun flecks dance in a ring around her",
+     "colours_alt": {
+      "main": "emerald",
+      "rest": "terracotta trim",
+      "metal": "chrome",
+      "accent": "bright white",
+      "why": "1안 흰 주색을 에메랄드로, 테라코타는 테두리로, 은 대신 크롬, 흰색을 덧색으로"
+     }
     }
    }
   },
@@ -1069,7 +1441,22 @@
       "bangs": "blunt",
       "sil": "sash_robe",
       "costume": "an ancient Greek shore robe — a long wrapped himation of soft sea-green linen cinched at the waist by a wide sash of gold-embroidered blue wool, gold shell clasps at the shoulders, gold spiral bangles, a fine pearl necklace, bare feet; linen, wool, gold, pearl and shell",
-      "exposure": "the wrapped robe crossed low into a deep neckline with natural cleavage and bare shoulders, the skirt split for walking up to the hip so the pearly scales at her hip show at the opening"
+      "exposure": "the wrapped robe crossed low into a deep neckline with natural cleavage and bare shoulders, the skirt split for walking up to the hip so the pearly scales at her hip show at the opening",
+      "person": {
+       "eye_color": "soft sea-grey",
+       "hair": {
+        "main": "deep sapphire-blue",
+        "accent": "pearl-white"
+       },
+       "nose": "upturned",
+       "lips": "heart",
+       "eyes": "droopy",
+       "face_shape": "oval",
+       "brows": "straight_thin",
+       "body": "statuesque",
+       "lip": "soft pink"
+      },
+      "makeup": "a pearl-white shimmer at the inner corners, a fine silver liner, a soft pink lip"
      },
      "hair_note": "threaded with tiny shells and a strand of pearls",
      "makeup": "pearly sheen on her lids and cheekbones, a soft coral lip",
@@ -1120,7 +1507,22 @@
      "alt": {
       "sil": "priestess",
       "hair": "lob",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "person": {
+       "eye_color": "deep violet-blue",
+       "hair": {
+        "main": "pale pearl-blonde",
+        "accent": "aquamarine"
+       },
+       "eyes": "round_large",
+       "brows": "straight_thick",
+       "nose": "petite_straight",
+       "face_shape": "round",
+       "lips": "small_bow",
+       "body": "voluptuous",
+       "lip": "soft rose"
+      },
+      "makeup": "a lilac pearl wash on her lids, tiny silver scales at her eye corners, a soft rose lip"
      },
      "makeup": "aquamarine shimmer on her lids, tiny pearls set at her eye corners",
      "hair_care": "a fine net of tiny pearls draped over the back of her hair",
@@ -1170,7 +1572,22 @@
      "alt": {
       "sil": "explorer",
       "hair": "pixie",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "person": {
+       "eye_color": "warm amber-brown",
+       "hair": {
+        "main": "deep burgundy-red",
+        "accent": "sea-green"
+       },
+       "eyes": "round_large",
+       "nose": "button",
+       "lips": "wide_smile",
+       "brows": "faint",
+       "face_shape": "oval",
+       "body": "willowy",
+       "lip": "natural rose"
+      },
+      "makeup": "a soft brown liner, a copper shimmer on her lids, a natural rose lip"
      },
      "makeup": "rosy cheeks, a soft coral lip, warm brown liner",
      "hair_care": "a braid at one side tied with a coral-red ribbon",
@@ -1213,12 +1630,34 @@
      "alt": {
       "sil": "idol",
       "hair": "low_pony",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "person": {
+       "eye_color": "bright violet",
+       "hair": {
+        "main": "deep electric-blue",
+        "accent": "silver"
+       },
+       "brows": "lifted",
+       "eyes": "upturned",
+       "nose": "slim",
+       "face_shape": "oval",
+       "lips": "small_bow",
+       "body": "voluptuous",
+       "mark": "long lashes tipped in silver",
+       "lip": "glossy pale-pink"
+      },
+      "makeup": "chrome liner, a holographic violet highlight, a glossy pale-pink lip"
      },
      "makeup": "iridescent aqua liner, holographic pearl highlight, a glossy coral-pink lip",
      "hair_care": "the ends glossed like wet vinyl",
      "skin_mark": "thin aqua glowing sound-wave lines across her collarbones",
-     "aura": "visible aqua sound-wave rings and bubbles of light pulse out from her harp"
+     "aura": "visible aqua sound-wave rings and bubbles of light pulse out from her harp",
+     "colours_alt": {
+      "main": "aqua",
+      "rest": "pearl white",
+      "accent": "iridescent pink light",
+      "why": "1안 진주 흰 주색을 청록으로, 진주 흰색은 둘째로, 검정 · 파랑 대신 무지갯빛 분홍을 덧색으로"
+     }
     },
     "mecha": {
      "person": {
@@ -1256,12 +1695,32 @@
      "alt": {
       "sil": "aerial",
       "hair": "side_braid",
-      "bangs": "centre"
+      "bangs": "centre",
+      "person": {
+       "eye_color": "pale sea-green",
+       "hair": {
+        "main": "pale silver-blonde",
+        "accent": "deep teal"
+       },
+       "brows": "straight_thick",
+       "lips": "heart",
+       "face_shape": "v_line",
+       "nose": "petite_straight",
+       "eyes": "phoenix",
+       "body": "willowy"
+      },
+      "makeup": "almost bare, a thin white sonar-stripe decal across the bridge of her nose"
      },
      "makeup": "almost bare, a thin aqua sonar-stripe decal along one cheekbone",
      "hair_care": "gathered at the nape in a pearl-white clasp",
      "skin_mark": "thin glowing aqua interface seams behind her ears down to her nape",
-     "aura": "pale aqua sonar rings ripple outward from her cannon through the air"
+     "aura": "pale aqua sonar rings ripple outward from her cannon through the air",
+     "colours_alt": {
+      "main": "deep sea-blue armour",
+      "rest": "black undersuit",
+      "accent": "pearl-white sensor lights",
+      "why": "1안 진주 흰 갑옷을 짙은 바다 남색 갑옷으로, 청록 센서 대신 진주 흰 센서 빛"
+     }
     },
     "solarpunk": {
      "person": {
@@ -1306,7 +1765,22 @@
      "alt": {
       "sil": "tiered_skirt",
       "hair": "lob",
-      "bangs": "back"
+      "bangs": "back",
+      "person": {
+       "eye_color": "soft golden-brown",
+       "hair": {
+        "main": "sun-bleached coral-pink",
+        "accent": "sandy gold"
+       },
+       "nose": "button",
+       "brows": "lifted",
+       "eyes": "upturned",
+       "face_shape": "heart",
+       "lips": "thin_bow",
+       "body": "voluptuous",
+       "lip": "glossy pink"
+      },
+      "makeup": "dewy skin, a sun-peach flush, a glossy pink lip, light freckles"
      },
      "makeup": "dewy skin, a light sea-salt glow, coral-tinted cheeks and lips",
      "hair_care": "small polished sea-glass beads threaded on a few strands",
@@ -1393,7 +1867,22 @@
       "hair": "half_up",
       "bangs": "wispy",
       "costume": "Tang-dynasty court dress with a shoulder cape — a long azure silk ruqun gown tied high above the bust with a silver sash, a heavy white brocade cape embroidered with silver clouds and waves falling to her calves, jade pendants at her waist, cloud-toe shoes; silk, brocade, jade and silver",
-      "exposure": "the gown tied high into a deep neckline with natural cleavage, the cape resting low on her upper arms to bare her shoulders, the skirt parted by a high front slit to the thigh"
+      "exposure": "the gown tied high into a deep neckline with natural cleavage, the cape resting low on her upper arms to bare her shoulders, the skirt parted by a high front slit to the thigh",
+      "person": {
+       "eye_color": "dark jade-brown",
+       "hair": {
+        "main": "deep jade-black",
+        "accent": "silver"
+       },
+       "eyes": "droopy",
+       "lips": "soft_full",
+       "brows": "straight_thin",
+       "nose": "petite_straight",
+       "face_shape": "soft_square",
+       "body": "voluptuous",
+       "lip": "soft peach"
+      },
+      "makeup": "sheer pale powder, a soft peach centre on her lips, a fine jade line at the outer eye corners"
      },
      "hair_note": "held with jade hairpins",
      "makeup": "sheer pale powder, a soft plum-rose centre on her lips, a fine azure line at the outer eye corners",
@@ -1443,7 +1932,22 @@
      "alt": {
       "sil": "ranger",
       "hair": "double_buns",
-      "bangs": "back"
+      "bangs": "back",
+      "person": {
+       "eye_color": "clear azure",
+       "hair": {
+        "main": "silver-white",
+        "accent": "azure"
+       },
+       "eyes": "droopy",
+       "brows": "high_arch",
+       "lips": "wide_smile",
+       "nose": "petite_straight",
+       "face_shape": "diamond",
+       "body": "pear",
+       "lip": "soft peach"
+      },
+      "makeup": "a fine azure line at the outer corners, a pearly shimmer on her lids, a soft peach lip"
      },
      "makeup": "a fine jade-green line at the outer eye corners, a soft rose lip",
      "hair_care": "thin silver cuffs shaped like dragon scales on two long locks",
@@ -1485,12 +1989,34 @@
      "alt": {
       "sil": "gauntlets",
       "hair": "twin_tails",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "person": {
+       "eye_color": "warm brown",
+       "hair": {
+        "main": "deep ink-black",
+        "accent": "verdigris green"
+       },
+       "face_shape": "heart",
+       "eyes": "monolid",
+       "nose": "snub",
+       "lips": "soft_medium",
+       "brows": "soft_arch",
+       "body": "pear",
+       "lip": "natural peach"
+      },
+      "makeup": "a fine dark liner, a soft copper shimmer on her lids, a natural peach lip"
      },
      "makeup": "rosy rouge, soft brown liner, a natural rose lip",
      "hair_care": "tied high with a deep-azure cord and a small brass ring",
      "skin_mark": "a fine blue-ink cloud-and-dragon tattoo across her right shoulder blade",
-     "aura": "small crackling blue sparks and storm steam wreathe her brass gauntlet"
+     "aura": "small crackling blue sparks and storm steam wreathe her brass gauntlet",
+     "colours_alt": {
+      "main": "tan leather",
+      "rest": "soot-grey wool",
+      "metal": "copper",
+      "accent": "deep azure",
+      "why": "1안 하늘 남색 주색을 황갈 가죽으로, 놋쇠 대신 구리, 하늘 남색을 덧색으로"
+     }
     },
     "cyberpunk": {
      "person": {
@@ -1527,12 +2053,34 @@
      "alt": {
       "sil": "racer",
       "hair": "high_pony",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "person": {
+       "eye_color": "jade-ringed black",
+       "hair": {
+        "main": "pale jade-mint",
+        "accent": "white"
+       },
+       "nose": "button",
+       "eyes": "round_large",
+       "lips": "soft_full",
+       "brows": "lifted",
+       "face_shape": "soft_square",
+       "body": "pear",
+       "lip": "glossy peach"
+      },
+      "makeup": "graphic azure liner, a pearl highlight, a glossy peach lip, tiny jade gems at her temples"
      },
      "makeup": "graphic jade-green liner, a glossy rose lip, tiny azure gems at her temples",
      "hair_care": "two azure-lit chrome rings on a long side lock",
      "skin_mark": "thin azure glowing scale-circuit lines along her neck and right arm",
-     "aura": "azure holo-clouds and a dragon-shaped light trail circle her pearl drone"
+     "aura": "azure holo-clouds and a dragon-shaped light trail circle her pearl drone",
+     "colours_alt": {
+      "main": "midnight blue",
+      "rest": "jade-green light",
+      "metal": "gunmetal",
+      "accent": "jet-black trim",
+      "why": "1안 검정 주색을 한밤 남색으로, 옥색 빛은 둘째로, 크롬 대신 건메탈, 검정을 덧색으로"
+     }
     },
     "mecha": {
      "person": {
@@ -1576,7 +2124,21 @@
      "alt": {
       "sil": "thruster_skirt",
       "hair": "side_braid",
-      "bangs": "centre"
+      "bangs": "centre",
+      "person": {
+       "eye_color": "pale jade-green",
+       "hair": {
+        "main": "jet-black",
+        "accent": "jade-green"
+       },
+       "nose": "button",
+       "lips": "soft_full",
+       "brows": "high_arch",
+       "eyes": "monolid",
+       "face_shape": "soft_square",
+       "body": "long_legged"
+      },
+      "makeup": "almost bare and matte, a thin azure stripe decal along one cheekbone"
      },
      "makeup": "almost bare and matte, a thin jade stripe decal under one eye",
      "hair_care": "gathered at the nape in a white clasp with a small jade light",
@@ -1625,7 +2187,22 @@
      "alt": {
       "sil": "dive_suit",
       "hair": "half_up",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "person": {
+       "eye_color": "warm tea-brown",
+       "hair": {
+        "main": "soft silver-grey",
+        "accent": "jade-green"
+       },
+       "eyes": "doe",
+       "lips": "soft_full",
+       "face_shape": "heart",
+       "nose": "petite_straight",
+       "brows": "feathered",
+       "body": "pear",
+       "lip": "soft peach"
+      },
+      "makeup": "dewy skin, a soft peach flush on her cheeks and lips"
      },
      "makeup": "dewy skin, a soft rain-fresh flush on her cheeks and lips",
      "hair_care": "a few slim bamboo-composite pins along one side",
@@ -1713,7 +2290,22 @@
       "hair": "double_buns",
       "bangs": "side",
       "costume": "a New Kingdom Egyptian festival dress — a robe of finely pleated white linen draped around her body and knotted beneath the bust, a long red-and-gold sash, a broad collar of gold and carnelian, gold armlets, gold sandals; linen, gold and carnelian",
-      "exposure": "the draped robe knotted low into a deep neckline with natural cleavage, bare shoulders and arms, the folds opening at the front over bare legs to the thigh"
+      "exposure": "the draped robe knotted low into a deep neckline with natural cleavage, bare shoulders and arms, the folds opening at the front over bare legs to the thigh",
+      "person": {
+       "eye_color": "deep amber",
+       "hair": {
+        "main": "deep copper-orange",
+        "accent": "dark umber"
+       },
+       "eyes": "almond",
+       "face_shape": "round",
+       "brows": "high_arch",
+       "nose": "pointed",
+       "lips": "soft_medium",
+       "body": "soft_plush",
+       "lip": "pale peach-beige"
+      },
+      "makeup": "a thin dark liner, a warm copper sheen on her lids, a pale peach-beige lip"
      },
      "hair_note": "crowned with a thin gold band",
      "makeup": "a thin dark eyeliner and only a faint warm sheen on her lids, a pale rose-beige lip with softly blurred edges",
@@ -1764,7 +2356,23 @@
      "alt": {
       "sil": "general_armour",
       "hair": "lob",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "person": {
+       "eye_color": "bright gold",
+       "hair": {
+        "main": "pale golden-blonde",
+        "accent": "flame-red"
+       },
+       "nose": "snub",
+       "eyes": "almond",
+       "face_shape": "round",
+       "brows": "lifted",
+       "lips": "soft_medium",
+       "body": "pear",
+       "mark": "thick golden lashes",
+       "lip": "soft peach"
+      },
+      "makeup": "a gold shimmer on her lids, a fine bronze liner, a soft peach lip"
      },
      "makeup": "a thin dark liner, only a faint warm sheen on her lids, a pale rose-beige lip with softly blurred edges",
      "hair_care": "tiny gold flame-shaped clips scattered through the curls",
@@ -1814,7 +2422,22 @@
      "alt": {
       "sil": "tailcoat",
       "hair": "bob",
-      "bangs": "centre"
+      "bangs": "centre",
+      "person": {
+       "eye_color": "warm amber-hazel",
+       "hair": {
+        "main": "deep chocolate-brown",
+        "accent": "copper"
+       },
+       "eyes": "wide_set",
+       "brows": "high_arch",
+       "lips": "wide_smile",
+       "nose": "pointed",
+       "face_shape": "heart",
+       "body": "soft_plush",
+       "lip": "natural rose-beige"
+      },
+      "makeup": "a fine dark liner, a bronze smudge at her temples, a natural rose-beige lip"
      },
      "makeup": "soot-smudged goggle lines at her temples, a thin dark liner, a natural rose-beige lip with soft edges",
      "hair_care": "tied back with a crimson silk scarf knotted at the nape",
@@ -1864,7 +2487,22 @@
      "alt": {
       "sil": "vinyl_dress",
       "hair": "twin_tails",
-      "bangs": "side"
+      "bangs": "side",
+      "person": {
+       "eye_color": "electric orange",
+       "hair": {
+        "main": "bright flame-orange",
+        "accent": "magenta"
+       },
+       "lips": "small_bow",
+       "nose": "upturned",
+       "eyes": "wide_set",
+       "face_shape": "heart",
+       "brows": "soft_arch",
+       "body": "voluptuous",
+       "lip": "sheer glossy peach"
+      },
+      "makeup": "graphic gold liner in a flame flick, a sheer peach gloss, tiny orange gems at her temples"
      },
      "makeup": "a thin dark liner with one fine flame-orange flick, a sheer rose-beige gloss, tiny magenta gems at her eye corners",
      "hair_care": "the curls glossed to a wet-look shine",
@@ -1914,7 +2552,21 @@
      "alt": {
       "sil": "pilot_suit",
       "hair": "wolf_cut",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "person": {
+       "eye_color": "pale gold",
+       "hair": {
+        "main": "deep amber-orange",
+        "accent": "soot-black"
+       },
+       "face_shape": "soft_square",
+       "eyes": "almond",
+       "brows": "straight_thick",
+       "lips": "thin_bow",
+       "nose": "slim",
+       "body": "voluptuous"
+      },
+      "makeup": "almost bare, a thin gold flight-stripe decal across one cheekbone"
      },
      "makeup": "almost bare, a thin orange flight-stripe decal across one cheekbone",
      "hair_care": "gathered at the nape in a gold ceramic clasp",
@@ -1964,7 +2616,22 @@
      "alt": {
       "sil": "tailored",
       "hair": "side_swept",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "person": {
+       "eye_color": "warm hazel-green",
+       "hair": {
+        "main": "deep sunset-red",
+        "accent": "honey-gold"
+       },
+       "face_shape": "v_line",
+       "eyes": "fox",
+       "nose": "snub",
+       "brows": "lifted",
+       "lips": "soft_medium",
+       "body": "wasp_waist",
+       "lip": "sheer peach"
+      },
+      "makeup": "dewy skin, light freckles, a gold flush on her cheekbones, a sheer peach lip"
      },
      "makeup": "dewy sun-warmed skin, a thin dark liner, a pale rose-beige lip, light freckles",
      "hair_care": "a single small orange feather clipped behind one ear",
@@ -2045,13 +2712,35 @@
       "hair": "high_pony",
       "bangs": "back",
       "costume": "an Egyptian royal sheath dress — a fitted column of fine white linen on two wide straps under a beaded net of lapis and blue faience, a broad wesekh collar of gold and carnelian, gold cuffs on her upper arms, gilded leather sandals; linen, gold, faience and lapis lazuli",
-      "exposure": "the straps framing a deep neckline with natural cleavage, bare shoulders and arms, a high side slit up the column to the hip"
+      "exposure": "the straps framing a deep neckline with natural cleavage, bare shoulders and arms, a high side slit up the column to the hip",
+      "person": {
+       "eye_color": "dark amber-brown",
+       "hair": {
+        "main": "deep espresso-brown",
+        "accent": "gold"
+       },
+       "eyes": "double_lid",
+       "lips": "small_bow",
+       "face_shape": "heart",
+       "nose": "petite_straight",
+       "brows": "high_arch",
+       "body": "wasp_waist",
+       "lip": "soft rose-beige"
+      },
+      "makeup": "kohl drawn long toward her temples, a soft lapis wash on her lids, a soft rose-beige lip"
      },
      "hair_note": "the ends threaded with gold tubes and lapis beads",
      "makeup": "a fine kohl line at the outer corners, a soft warm-bronze wash on her lids, a soft rose-beige lip",
      "hair_care": "two slim front locks falling past her collarbones, lying close to her face",
      "skin_mark": "faint gold-dust shimmer across her shoulders and collarbones",
-     "aura": "fine golden sand swirls slowly around her feet like a breath of the desert"
+     "aura": "fine golden sand swirls slowly around her feet like a breath of the desert",
+     "colours_alt": {
+      "main": "lapis blue",
+      "rest": "bleached white linen",
+      "metal": "pale gold",
+      "accent": "carnelian red",
+      "why": "1안 흰 리넨 주색을 청금으로, 흰 리넨은 둘째로, 금은 옅은 금으로, 홍옥수 빨강을 덧색으로"
+     }
     },
     "fantasy": {
      "person": {
@@ -2097,7 +2786,22 @@
      "alt": {
       "sil": "ballgown",
       "hair": "low_pony",
-      "bangs": "centre"
+      "bangs": "centre",
+      "person": {
+       "eye_color": "deep lapis-blue",
+       "hair": {
+        "main": "glossy raven-black",
+        "accent": "turquoise"
+       },
+       "brows": "soft_arch",
+       "eyes": "double_lid",
+       "nose": "snub",
+       "lips": "thin_bow",
+       "face_shape": "v_line",
+       "body": "wasp_waist",
+       "lip": "soft beige-rose"
+      },
+      "makeup": "a fine kohl wing, a turquoise shimmer on her lids, a soft beige-rose lip"
      },
      "makeup": "a fine kohl line, a hint of lapis shimmer on her upper lids, a soft rose lip",
      "hair_care": "thin gold coils wrapped around two front locks",
@@ -2147,7 +2851,22 @@
      "alt": {
       "sil": "trouser_suit",
       "hair": "side_braid",
-      "bangs": "side"
+      "bangs": "side",
+      "person": {
+       "eye_color": "warm amber-gold",
+       "hair": {
+        "main": "deep black-brown",
+        "accent": "copper"
+       },
+       "eyes": "doe",
+       "lips": "small_bow",
+       "brows": "lifted",
+       "face_shape": "long",
+       "nose": "petite_straight",
+       "body": "wasp_waist",
+       "lip": "natural rose-beige"
+      },
+      "makeup": "a fine kohl line, a soft copper wash on her lids, a natural rose-beige lip"
      },
      "makeup": "a fine kohl line, a soft bronze wash on her lids, a natural rose lip",
      "hair_care": "a long braid at one side tied with a brass bead",
@@ -2198,7 +2917,22 @@
      "alt": {
       "sil": "long_coat",
       "hair": "long_loose",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "person": {
+       "eye_color": "lapis-ringed bright amber",
+       "hair": {
+        "main": "electric lapis-blue",
+        "accent": "gold"
+       },
+       "eyes": "double_lid",
+       "nose": "pointed",
+       "brows": "soft_arch",
+       "lips": "thin_bow",
+       "face_shape": "diamond",
+       "body": "long_legged",
+       "lip": "sheer glossy beige"
+      },
+      "makeup": "graphic lapis liner, a gold highlight on her cheekbones, a sheer beige gloss"
      },
      "makeup": "a thin gold liner flick, a sheer rose-beige gloss, tiny gold dots at her temples",
      "hair_care": "a slim gold cuff on one front lock",
@@ -2247,7 +2981,21 @@
      "alt": {
       "sil": "shield_binder",
       "hair": "chignon",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "person": {
+       "eye_color": "pale lapis-grey",
+       "hair": {
+        "main": "jet-black",
+        "accent": "pale gold"
+       },
+       "nose": "petite_straight",
+       "eyes": "doe",
+       "face_shape": "round",
+       "lips": "wide_smile",
+       "brows": "high_arch",
+       "body": "busty_slender"
+      },
+      "makeup": "almost bare, a thin lapis stripe decal beneath one eye"
      },
      "makeup": "almost bare, a thin gold stripe decal beneath one eye",
      "hair_care": "the ends tucked into a slim gold ceramic sleeve at the nape",
@@ -2297,7 +3045,22 @@
      "alt": {
       "sil": "coat_dress",
       "hair": "back_braid",
-      "bangs": "side"
+      "bangs": "side",
+      "person": {
+       "eye_color": "clear olive-green",
+       "hair": {
+        "main": "deep walnut-brown",
+        "accent": "honey-gold"
+       },
+       "brows": "soft_arch",
+       "face_shape": "long",
+       "nose": "pointed",
+       "eyes": "almond",
+       "lips": "cat_mouth",
+       "body": "long_legged",
+       "lip": "soft rose-beige"
+      },
+      "makeup": "dewy skin, a warm bronze glow on her cheekbones, a soft rose-beige lip"
      },
      "makeup": "dewy sun-kissed skin, a soft terracotta flush on her cheeks and lips",
      "hair_care": "small terracotta beads on a few fine braids",
@@ -2383,7 +3146,22 @@
       "hair": "long_loose",
       "bangs": "centre",
       "costume": "a mountain ascetic's layered robes of the Edo period — a white hemp outer robe with wide open sleeves tied back by red cords over layered crimson and indigo under-robes, a yuigesa sash with six white-and-red pompoms, a small black lacquered tokin cap on her brow, straw sandals; hemp, silk, lacquer and straw",
-      "exposure": "the robes opened at the collar into a deep neckline with natural cleavage and slipped back off her shoulders, the under-robes parted at the front over bare legs to the thigh"
+      "exposure": "the robes opened at the collar into a deep neckline with natural cleavage and slipped back off her shoulders, the under-robes parted at the front over bare legs to the thigh",
+      "person": {
+       "eye_color": "dark amber-brown",
+       "hair": {
+        "main": "deep smoke-grey",
+        "accent": "crimson"
+       },
+       "eyes": "almond",
+       "brows": "faint",
+       "lips": "cat_mouth",
+       "nose": "upturned",
+       "face_shape": "petite",
+       "body": "long_legged",
+       "lip": "soft rose-beige"
+      },
+      "makeup": "a fine crimson line at the outer eye corners, sheer pale powder, a soft rose-beige lip"
      },
      "hair_note": "tied with a braided red-and-white cord",
      "makeup": "a fine vermilion line at the outer eye corners, a soft red tint at the centre of her lips",
@@ -2433,7 +3211,22 @@
      "alt": {
       "sil": "asym_armour",
       "hair": "chignon",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "person": {
+       "eye_color": "deep crimson-brown",
+       "hair": {
+        "main": "raven-black",
+        "accent": "storm-silver"
+       },
+       "eyes": "round_large",
+       "lips": "cat_mouth",
+       "face_shape": "soft_square",
+       "nose": "upturned",
+       "brows": "straight_thick",
+       "body": "long_legged",
+       "lip": "soft rose"
+      },
+      "makeup": "a fine black wing liner, a crimson shimmer at the outer corners, a soft rose lip"
      },
      "makeup": "a fine crimson wing liner, silver shimmer on her lids, a soft rose lip",
      "hair_care": "thin gold rings on two sharp side locks",
@@ -2483,7 +3276,22 @@
      "alt": {
       "sil": "leg_brace",
       "hair": "wolf_cut",
-      "bangs": "back"
+      "bangs": "back",
+      "person": {
+       "eye_color": "warm amber",
+       "hair": {
+        "main": "deep oxblood-red",
+        "accent": "soot-black"
+       },
+       "brows": "straight_thin",
+       "nose": "petite_straight",
+       "lips": "cat_mouth",
+       "eyes": "round_large",
+       "face_shape": "petite",
+       "body": "soft_plush",
+       "lip": "natural rose"
+      },
+      "makeup": "a fine dark liner, a brass-gold shimmer on her lids, a natural rose lip"
      },
      "makeup": "wind-flushed cheeks, a natural rose lip, goggle marks at her temples",
      "hair_care": "a brass-buckled leather tie at the nape",
@@ -2531,7 +3339,22 @@
      "alt": {
       "sil": "jersey",
       "hair": "pixie",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "person": {
+       "eye_color": "white-ringed ice-blue",
+       "hair": {
+        "main": "neon crimson-red",
+        "accent": "white"
+       },
+       "eyes": "droopy",
+       "brows": "soft_arch",
+       "face_shape": "v_line",
+       "nose": "pointed",
+       "lips": "soft_medium",
+       "body": "voluptuous",
+       "lip": "glossy pale-pink"
+      },
+      "makeup": "graphic black liner wings, a chrome highlight, a glossy pale-pink lip"
      },
      "makeup": "graphic crimson liner wings, a glossy rose lip, tiny white light dots at her temples",
      "hair_care": "the hidden underlayer flashing at the sides",
@@ -2581,7 +3404,21 @@
      "alt": {
       "sil": "tank_frame",
       "hair": "double_buns",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "person": {
+       "eye_color": "pale crimson-brown",
+       "hair": {
+        "main": "silver-white",
+        "accent": "crimson"
+       },
+       "eyes": "almond",
+       "face_shape": "long",
+       "brows": "faint",
+       "nose": "slim",
+       "lips": "small_bow",
+       "body": "tall_curvy"
+      },
+      "makeup": "almost bare and matte, a thin black stripe decal across the bridge of her nose"
      },
      "makeup": "almost bare and matte, a thin crimson stripe decal across one cheekbone",
      "hair_care": "gathered at the nape in a gloss-black clasp",
@@ -2631,7 +3468,22 @@
      "alt": {
       "sil": "utility_kilt",
       "hair": "high_pony",
-      "bangs": "side"
+      "bangs": "side",
+      "person": {
+       "eye_color": "warm brown",
+       "hair": {
+        "main": "deep moss-green",
+        "accent": "silver"
+       },
+       "brows": "faint",
+       "eyes": "almond",
+       "nose": "petite_straight",
+       "lips": "wide_smile",
+       "face_shape": "round",
+       "body": "willowy",
+       "lip": "soft peach"
+      },
+      "makeup": "dewy skin, a soft peach flush on her cheeks and lips, a fine dark liner"
      },
      "makeup": "dewy skin, a wind-flushed rose on her cheeks and lips",
      "hair_care": "a slim moss-green cord braided through one side",
@@ -2717,7 +3569,22 @@
       "hair": "back_braid",
       "bangs": "curtain",
       "costume": "a frontier-era northern winter gown — a long fitted dress of charcoal wool with a laced bodice, a heavy shoulder cape of grey wolf fur and smoked hide reaching her waist, a wide leather belt, tall laced hide winter boots; wool, fur and hide",
-      "exposure": "the laced bodice cut into a deep neckline with natural cleavage, the fur cape resting low off her bare shoulders, the skirt parted by a high front slit over bare legs above the boots"
+      "exposure": "the laced bodice cut into a deep neckline with natural cleavage, the fur cape resting low off her bare shoulders, the skirt parted by a high front slit over bare legs above the boots",
+      "person": {
+       "eye_color": "pale silver-grey",
+       "hair": {
+        "main": "deep raven-black",
+        "accent": "frost-white"
+       },
+       "face_shape": "long",
+       "lips": "soft_medium",
+       "brows": "lifted",
+       "nose": "button",
+       "eyes": "upturned",
+       "body": "long_legged",
+       "lip": "sheer cool-pink"
+      },
+      "makeup": "a cold pale powder, a fine grey liner, a sheer cool-pink lip"
      },
      "hair_note": "frost crystals caught in the strands",
      "makeup": "frost-pale powder, a cool rose tint on her lips, frosted pale lashes",
@@ -2769,7 +3636,22 @@
      "alt": {
       "sil": "mail_dress",
       "hair": "twin_tails",
-      "bangs": "back"
+      "bangs": "back",
+      "person": {
+       "eye_color": "pale lilac-grey",
+       "hair": {
+        "main": "frost-silver white",
+        "accent": "midnight blue"
+       },
+       "lips": "cat_mouth",
+       "eyes": "fox",
+       "brows": "faint",
+       "face_shape": "diamond",
+       "nose": "button",
+       "body": "busty_slender",
+       "lip": "pale cool-pink"
+      },
+      "makeup": "a frosted lilac shimmer on her lids, a fine silver liner, a pale cool-pink lip"
      },
      "makeup": "silver frost shimmer on her lids, a soft cool-rose lip",
      "hair_care": "fine silver chains with tiny ice-blue crystals at the ends",
@@ -2819,7 +3701,22 @@
      "alt": {
       "sil": "alchemist",
       "hair": "half_up",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "person": {
+       "eye_color": "pale green-grey",
+       "hair": {
+        "main": "ash-blonde",
+        "accent": "deep burgundy"
+       },
+       "lips": "soft_medium",
+       "nose": "upturned",
+       "eyes": "almond",
+       "brows": "straight_thin",
+       "face_shape": "v_line",
+       "body": "busty_slender",
+       "lip": "soft cool-pink"
+      },
+      "makeup": "a smoky grey liner, frost on her lashes, a soft cool-pink lip"
      },
      "makeup": "cold-flushed cheeks, a natural rose lip, frost on her lashes",
      "hair_care": "tied low with a strip of tan leather and a brass bead",
@@ -2868,7 +3765,22 @@
      "alt": {
       "sil": "poncho_cape",
       "hair": "high_pony",
-      "bangs": "centre"
+      "bangs": "centre",
+      "person": {
+       "eye_color": "pale ice-white",
+       "hair": {
+        "main": "deep violet-black",
+        "accent": "ice-blue"
+       },
+       "brows": "straight_thick",
+       "eyes": "droopy",
+       "lips": "thin_bow",
+       "face_shape": "v_line",
+       "nose": "petite_straight",
+       "body": "petite_curvy",
+       "lip": "glossy pale-lilac"
+      },
+      "makeup": "graphic white liner, a frosted silver highlight, a glossy pale-lilac lip"
      },
      "makeup": "graphic violet liner, frosted silver highlight, a glossy cool-pink lip",
      "hair_care": "the ends frosted with a faint glitter",
@@ -2917,7 +3829,21 @@
      "alt": {
       "sil": "heavy_frame",
       "hair": "updo",
-      "bangs": "side"
+      "bangs": "side",
+      "person": {
+       "eye_color": "pale ice-blue",
+       "hair": {
+        "main": "frost-white",
+        "accent": "ice-blue"
+       },
+       "eyes": "fox",
+       "face_shape": "heart",
+       "lips": "cat_mouth",
+       "nose": "snub",
+       "brows": "soft_arch",
+       "body": "petite_curvy"
+      },
+      "makeup": "almost bare, a thin white frost-stripe decal along one cheekbone"
      },
      "makeup": "almost bare, a thin ice-blue stripe decal under one eye",
      "hair_care": "gathered at the nape in a bone-white clasp",
@@ -2967,7 +3893,22 @@
      "alt": {
       "sil": "solar_poncho",
       "hair": "low_pony",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "person": {
+       "eye_color": "warm hazel-brown",
+       "hair": {
+        "main": "pale ash-silver",
+        "accent": "frost-blue"
+       },
+       "nose": "upturned",
+       "brows": "faint",
+       "eyes": "round_large",
+       "lips": "small_bow",
+       "face_shape": "round",
+       "body": "petite_curvy",
+       "lip": "sheer pink"
+      },
+      "makeup": "dewy cold-rosy cheeks, a sheer pink lip, frost-pale lashes"
      },
      "makeup": "dewy cold-rosy cheeks, a soft berry-pink lip, light freckles",
      "hair_care": "a small sprig of spruce tucked behind one ear",
@@ -3054,7 +3995,21 @@
       "hair": "long_loose",
       "bangs": "back",
       "costume": "a late-medieval noblewoman's evening robe — a long black velvet robe with wide crimson-lined sleeves, wrapped and cinched by a wide dark-gold brocade sash set with garnets, soft velvet slippers; velvet, silk, brocade and garnet",
-      "exposure": "the robe wrapped low into a deep neckline with natural cleavage and slipping off both shoulders, the skirt split for walking up to the hip"
+      "exposure": "the robe wrapped low into a deep neckline with natural cleavage and slipping off both shoulders, the skirt split for walking up to the hip",
+      "person": {
+       "eye_color": "warm amber-brown",
+       "hair": {
+        "main": "glossy raven-black"
+       },
+       "face_shape": "oval",
+       "brows": "high_arch",
+       "lips": "wide_smile",
+       "nose": "button",
+       "eyes": "droopy",
+       "body": "busty_slender",
+       "lip": "soft rose"
+      },
+      "makeup": "a smoky plum-brown shadow, a fine black wing, a soft rose lip"
      },
      "hair_note": "a thin dark-gold chain with a single garnet resting on her brow",
      "makeup": "a smoky wine-rose shadow on her lids, a soft rose lip, long dark lashes",
@@ -3105,7 +4060,21 @@
      "alt": {
       "sil": "valkyrie",
       "hair": "bob",
-      "bangs": "centre"
+      "bangs": "centre",
+      "person": {
+       "eye_color": "deep amber-gold",
+       "hair": {
+        "main": "deep wine-red"
+       },
+       "face_shape": "long",
+       "nose": "pointed",
+       "eyes": "doe",
+       "lips": "small_bow",
+       "brows": "straight_thick",
+       "body": "long_legged",
+       "lip": "soft rose"
+      },
+      "makeup": "a smoky rose-gold shadow, a fine black wing liner, a soft rose lip"
      },
      "makeup": "violet shimmer on her lids, a fine gold wing liner, a soft rose-pink lip",
      "hair_care": "thin dark-gold chains with small garnet drops woven through the waves",
@@ -3155,7 +4124,22 @@
      "alt": {
       "sil": "brass_tutu",
       "hair": "back_braid",
-      "bangs": "centre"
+      "bangs": "centre",
+      "person": {
+       "eye_color": "cool grey-green",
+       "hair": {
+        "main": "dusky rose-brown"
+       },
+       "lips": "cat_mouth",
+       "nose": "snub",
+       "brows": "faint",
+       "face_shape": "petite",
+       "eyes": "cat",
+       "body": "long_legged",
+       "mark": "heavy dark lashes",
+       "lip": "soft rose"
+      },
+      "makeup": "a fine black liner flick, a rose-gold shimmer on her lids, a soft rose lip"
      },
      "makeup": "smoky lids, rosy rouge, a natural rose lip",
      "hair_care": "pinned on one side with a black lace ribbon",
@@ -3204,7 +4188,21 @@
      "alt": {
       "sil": "hoodie",
       "hair": "pixie",
-      "bangs": "side"
+      "bangs": "side",
+      "person": {
+       "eye_color": "neon-ringed hot pink",
+       "hair": {
+        "main": "glossy jet-black"
+       },
+       "face_shape": "long",
+       "nose": "snub",
+       "brows": "soft_arch",
+       "lips": "small_bow",
+       "eyes": "droopy",
+       "body": "wasp_waist",
+       "lip": "glossy pale-pink"
+      },
+      "makeup": "graphic hot-pink liner, a chrome highlight, a glossy pale-pink lip"
      },
      "makeup": "graphic violet liner, a glossy pink lip, tiny glowing gems at her temples",
      "hair_care": "glossy ends and a small chrome clip at one side",
@@ -3254,7 +4252,20 @@
      "alt": {
       "sil": "long_plate_skirt",
       "hair": "chignon",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "person": {
+       "eye_color": "pale rose-amber",
+       "hair": {
+        "main": "deep violet-black"
+       },
+       "brows": "straight_thin",
+       "eyes": "wide_set",
+       "nose": "snub",
+       "face_shape": "petite",
+       "lips": "cat_mouth",
+       "body": "wasp_waist"
+      },
+      "makeup": "almost bare, a thin rose stripe decal beneath one eye"
      },
      "makeup": "almost bare, a thin violet stripe decal beneath one eye",
      "hair_care": "gathered at the nape in a wine-red clasp",
@@ -3303,7 +4314,21 @@
      "alt": {
       "sil": "romper",
       "hair": "wolf_cut",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "person": {
+       "eye_color": "warm honey-brown",
+       "hair": {
+        "main": "sunlit honey-blonde"
+       },
+       "nose": "upturned",
+       "lips": "cat_mouth",
+       "eyes": "wide_set",
+       "face_shape": "diamond",
+       "brows": "straight_thick",
+       "body": "wasp_waist",
+       "lip": "sunny peach"
+      },
+      "makeup": "dewy skin, a sunny peach flush on her cheeks and lips"
      },
      "makeup": "dewy skin, a soft plum flush on her cheeks and lips",
      "hair_care": "a small plum-tinted flower clip at one side",
@@ -3390,7 +4415,23 @@
       "exposure": "the robe open above the clasp over the short bodice with a deep neckline and natural cleavage, slipping off her bare shoulders, a bare midriff between bodice and trousers, the robe parting below the waist",
       "sil": "kaftan",
       "hair": "chignon",
-      "bangs": "side"
+      "bangs": "side",
+      "person": {
+       "eye_color": "smoky turquoise",
+       "hair": {
+        "main": "smoky black",
+        "accent": "brass-gold"
+       },
+       "face_shape": "diamond",
+       "nose": "petite_straight",
+       "lips": "cat_mouth",
+       "eyes": "double_lid",
+       "brows": "soft_arch",
+       "body": "pear",
+       "mark": "long dark lashes",
+       "lip": "soft rose-beige"
+      },
+      "makeup": "kohl smudged soft and smoky, a turquoise shimmer at the inner corners, a soft rose-beige lip"
      },
      "makeup": "long winged kohl, a brass-gold shimmer on her lids, a soft rose-beige lip",
      "hair_care": "a fine chain of tiny brass coins across her crown",
@@ -3440,7 +4481,23 @@
      "alt": {
       "sil": "blade_dancer",
       "hair": "updo",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "person": {
+       "eye_color": "warm amber",
+       "hair": {
+        "main": "deep sapphire-violet",
+        "accent": "silver"
+       },
+       "brows": "faint",
+       "eyes": "fox",
+       "lips": "small_bow",
+       "face_shape": "soft_square",
+       "nose": "upturned",
+       "body": "busty_slender",
+       "mark": "long dark lashes and a small beauty mark beneath her right eye",
+       "lip": "soft rose-beige"
+      },
+      "makeup": "a long gold-flecked kohl wing, a soft violet wash on her lids, a soft rose-beige lip"
      },
      "makeup": "long winged kohl with a fleck of turquoise at the inner corners, a soft rose-beige lip",
      "hair_care": "slim brass rings stacked along a few front strands",
@@ -3490,7 +4547,23 @@
      "alt": {
       "sil": "corset_shorts",
       "hair": "twin_tails",
-      "bangs": "centre"
+      "bangs": "centre",
+      "person": {
+       "eye_color": "warm copper-brown",
+       "hair": {
+        "main": "deep aubergine-purple",
+        "accent": "copper"
+       },
+       "eyes": "round_large",
+       "brows": "feathered",
+       "face_shape": "oval",
+       "lips": "soft_full",
+       "nose": "upturned",
+       "body": "hourglass",
+       "mark": "a few faint freckles",
+       "lip": "warm rose-beige"
+      },
+      "makeup": "a smoky brown kohl, a brass shimmer on her lids, a warm rose-beige lip"
      },
      "makeup": "smoky kohl liner, a warm copper shimmer on her lids, a soft rose-beige lip",
      "hair_care": "a brass comb shaped like a lamp spout tucked in at one side",
@@ -3540,7 +4613,23 @@
      "alt": {
       "sil": "idol",
       "hair": "back_braid",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "person": {
+       "eye_color": "neon amber",
+       "hair": {
+        "main": "electric smoke-violet",
+        "accent": "citrine"
+       },
+       "brows": "high_arch",
+       "lips": "cat_mouth",
+       "eyes": "almond",
+       "nose": "snub",
+       "face_shape": "heart",
+       "body": "petite_curvy",
+       "mark": "long lashes",
+       "lip": "sheer glossy peach"
+      },
+      "makeup": "graphic brass-gold liner, tiny turquoise studs along one brow, a sheer peach gloss"
      },
      "makeup": "graphic winged liner in turquoise, a sheer rose-beige gloss, tiny brass studs along one brow",
      "hair_care": "a slim glowing ring around one long front strand",
@@ -3589,7 +4678,21 @@
      "alt": {
       "sil": "pilot_suit",
       "hair": "double_buns",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "person": {
+       "eye_color": "pale turquoise",
+       "hair": {
+        "main": "smoke-grey",
+        "accent": "ember-orange"
+       },
+       "eyes": "droopy",
+       "nose": "pointed",
+       "lips": "heart",
+       "brows": "soft_arch",
+       "face_shape": "heart",
+       "body": "petite_curvy"
+      },
+      "makeup": "almost bare, a small gold dot decal at the outer corner of each eye"
      },
      "makeup": "a sheer gloss, a small turquoise dot decal at the outer corner of each eye",
      "hair_care": "the ends gathered into a slim brass ring clip",
@@ -3639,7 +4742,23 @@
      "alt": {
       "sil": "romper",
       "hair": "low_pony",
-      "bangs": "back"
+      "bangs": "back",
+      "person": {
+       "eye_color": "clear turquoise-green",
+       "hair": {
+        "main": "deep blue-black",
+        "accent": "gold"
+       },
+       "eyes": "droopy",
+       "nose": "snub",
+       "brows": "high_arch",
+       "face_shape": "petite",
+       "lips": "soft_medium",
+       "body": "busty_slender",
+       "mark": "light freckles across her nose",
+       "lip": "soft rose-beige"
+      },
+      "makeup": "dewy skin, a soft turquoise liner at her lower lashes, a soft rose-beige lip"
      },
      "makeup": "dewy skin, a soft gold shimmer at the inner corners of her eyes, a soft rose lip",
      "hair_care": "a fresh jasmine sprig tucked behind one ear",
@@ -3726,7 +4845,22 @@
       "exposure": "the drape crossing into a deep neckline over the breast band with natural cleavage, one shoulder and both arms bare, a high side slit along one leg",
       "sil": "draped",
       "hair": "hime",
-      "bangs": "side"
+      "bangs": "side",
+      "person": {
+       "eye_color": "dark leaf-green",
+       "hair": {
+        "main": "glossy blue-black",
+        "accent": "gold"
+       },
+       "lips": "cat_mouth",
+       "nose": "button",
+       "brows": "straight_thick",
+       "face_shape": "soft_square",
+       "eyes": "phoenix",
+       "body": "wasp_waist",
+       "lip": "warm peach"
+      },
+      "makeup": "a fine kohl line drawn long, a soft gold wash on her lids, a warm peach lip"
      },
      "makeup": "a fine kohl line, rose-gold shimmer on her lids, a soft rose-pink lip",
      "hair_care": "small gold beads looped through her hair at the crown",
@@ -3776,7 +4910,22 @@
      "alt": {
       "sil": "queen_armour",
       "hair": "chignon",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "person": {
+       "eye_color": "warm amber",
+       "hair": {
+        "main": "deep jade-black",
+        "accent": "rose-gold"
+       },
+       "face_shape": "petite",
+       "brows": "soft_arch",
+       "nose": "petite_straight",
+       "eyes": "doe",
+       "lips": "thin_bow",
+       "body": "soft_plush",
+       "lip": "soft rose"
+      },
+      "makeup": "a fine gold liner, a petal-pink shimmer on her lids, a soft rose lip"
      },
      "makeup": "a soft gold shimmer on her lids, a fine kohl line, a soft peach-rose lip",
      "hair_care": "fine gold leaf-shaped pins along one side",
@@ -3826,7 +4975,22 @@
      "alt": {
       "sil": "officer",
       "hair": "low_pony",
-      "bangs": "back"
+      "bangs": "back",
+      "person": {
+       "eye_color": "clear moss-green",
+       "hair": {
+        "main": "deep copper-red",
+        "accent": "leaf-green"
+       },
+       "brows": "soft_arch",
+       "eyes": "upturned",
+       "nose": "upturned",
+       "face_shape": "soft_square",
+       "lips": "thin_bow",
+       "body": "busty_slender",
+       "lip": "natural peach"
+      },
+      "makeup": "a fine kohl line, a soft bronze shimmer on her lids, a natural peach lip"
      },
      "makeup": "a soft copper shimmer on her lids, a natural rose lip",
      "hair_care": "a brass clip shaped like a leaf holding back one side",
@@ -3876,7 +5040,22 @@
      "alt": {
       "sil": "hoodie",
       "hair": "half_up",
-      "bangs": "centre"
+      "bangs": "centre",
+      "person": {
+       "eye_color": "neon-ringed amber",
+       "hair": {
+        "main": "electric jade-green",
+        "accent": "magenta"
+       },
+       "nose": "button",
+       "brows": "feathered",
+       "face_shape": "long",
+       "eyes": "phoenix",
+       "lips": "thin_bow",
+       "body": "busty_slender",
+       "lip": "sheer glossy rose"
+      },
+      "makeup": "graphic magenta liner, tiny glowing dots along her cheekbones, a sheer rose gloss"
      },
      "makeup": "graphic green liner, a sheer peach gloss, tiny glowing dots along her cheekbones",
      "hair_care": "a few braided strands threaded with tiny glowing flower beads",
@@ -3925,7 +5104,21 @@
      "alt": {
       "sil": "asym_frame",
       "hair": "back_braid",
-      "bangs": "back"
+      "bangs": "back",
+      "person": {
+       "eye_color": "warm amber-brown",
+       "hair": {
+        "main": "deep leaf-green",
+        "accent": "honey-gold"
+       },
+       "face_shape": "heart",
+       "nose": "button",
+       "lips": "soft_full",
+       "brows": "feathered",
+       "eyes": "phoenix",
+       "body": "wasp_waist"
+      },
+      "makeup": "almost bare, a thin gold leaf-shaped decal at one eye corner"
      },
      "makeup": "almost bare, a thin leaf-shaped green decal at the outer corner of one eye",
      "hair_care": "a slim white ceramic band holding the hair at the nape",
@@ -3975,7 +5168,22 @@
      "alt": {
       "sil": "wrap_dress",
       "hair": "double_buns",
-      "bangs": "back"
+      "bangs": "back",
+      "person": {
+       "eye_color": "clear sage-green",
+       "hair": {
+        "main": "deep plum-black",
+        "accent": "blossom-pink"
+       },
+       "brows": "soft_arch",
+       "face_shape": "round",
+       "lips": "wide_smile",
+       "nose": "pointed",
+       "eyes": "phoenix",
+       "body": "pear",
+       "lip": "soft peach"
+      },
+      "makeup": "dewy skin, a soft gold sheen on her lids, a soft peach lip"
      },
      "makeup": "dewy skin, a soft rose flush on her cheeks and lips",
      "hair_care": "a fresh ashoka blossom tucked behind one ear",
@@ -4062,7 +5270,22 @@
       "exposure": "the robe wrapped low into a deep neckline with natural cleavage above the knot, bare shoulders beside the shawl, the pleated skirt opened by a long front slit over bare legs to the thigh",
       "sil": "pleated_wrap",
       "hair": "side_braid",
-      "bangs": "back"
+      "bangs": "back",
+      "person": {
+       "eye_color": "deep gold",
+       "hair": {
+        "main": "glossy ink-black",
+        "accent": "jade-green"
+       },
+       "brows": "soft_arch",
+       "eyes": "round_large",
+       "nose": "button",
+       "lips": "heart",
+       "face_shape": "diamond",
+       "body": "soft_plush",
+       "lip": "soft rose-beige"
+      },
+      "makeup": "a fine gold liner drawn long, a pearly sheen on her lids, a soft rose-beige lip"
      },
      "hair_note": "a few white jasmine buds tucked behind one ear",
      "makeup": "a fine dark liner drawn long toward her temples, a touch of gold on her lids, a soft rose-beige lip",
@@ -4113,7 +5336,22 @@
      "alt": {
       "sil": "priestess",
       "hair": "updo",
-      "bangs": "side"
+      "bangs": "side",
+      "person": {
+       "eye_color": "warm amber-gold",
+       "hair": {
+        "main": "deep sea-teal",
+        "accent": "pearl-white"
+       },
+       "face_shape": "oval",
+       "nose": "upturned",
+       "eyes": "phoenix",
+       "lips": "heart",
+       "brows": "high_arch",
+       "body": "soft_plush",
+       "lip": "soft rose-beige"
+      },
+      "makeup": "a fine dark liner drawn long, a gold sheen on her lids, a soft rose-beige lip"
      },
      "makeup": "a shimmer of sea-green on her lids, a fine gold liner, a soft pearl-pink lip",
      "hair_care": "small gold scale-shaped clasps along one side",
@@ -4163,7 +5401,22 @@
      "alt": {
       "sil": "diver",
       "hair": "chignon",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "person": {
+       "eye_color": "clear sea-green",
+       "hair": {
+        "main": "deep verdigris-teal",
+        "accent": "copper"
+       },
+       "face_shape": "soft_square",
+       "eyes": "cat",
+       "brows": "faint",
+       "nose": "slim",
+       "lips": "heart",
+       "body": "soft_plush",
+       "lip": "natural rose-beige"
+      },
+      "makeup": "a fine dark liner, a verdigris shimmer at the outer corners, a natural rose-beige lip"
      },
      "makeup": "a light copper shimmer on her lids, a faint flush on her cheeks, a soft rose-beige lip",
      "hair_care": "a small brass serpent clip above one ear",
@@ -4212,7 +5465,22 @@
      "alt": {
       "sil": "long_coat",
       "hair": "hime",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "person": {
+       "eye_color": "pink-ringed gold",
+       "hair": {
+        "main": "hot magenta-pink",
+        "accent": "electric teal"
+       },
+       "nose": "pointed",
+       "eyes": "fox",
+       "face_shape": "heart",
+       "brows": "lifted",
+       "lips": "heart",
+       "body": "soft_plush",
+       "lip": "glossy rose-beige"
+      },
+      "makeup": "graphic pink liner, an iridescent scale-shimmer on her cheekbones, a glossy rose-beige lip"
      },
      "makeup": "graphic teal liner, an iridescent highlight on her cheekbones, a glossy rose-beige lip",
      "hair_care": "small chrome scale-cuffs on a few strands",
@@ -4261,7 +5529,21 @@
      "alt": {
       "sil": "deep_sea",
       "hair": "bob",
-      "bangs": "centre"
+      "bangs": "centre",
+      "person": {
+       "eye_color": "pale amber",
+       "hair": {
+        "main": "deep ocean-blue",
+        "accent": "pale mint"
+       },
+       "brows": "soft_arch",
+       "eyes": "round_large",
+       "lips": "wide_smile",
+       "nose": "petite_straight",
+       "face_shape": "diamond",
+       "body": "tall_curvy"
+      },
+      "makeup": "almost bare, a thin teal scale-pattern decal at the outer corner of one eye"
      },
      "makeup": "almost bare, a pearl highlight on her cheekbones, a pale rose lip",
      "hair_care": "a slim white clip with a small blue-green light above one ear",
@@ -4311,7 +5593,22 @@
      "alt": {
       "sil": "tiered_skirt",
       "hair": "bob",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "person": {
+       "eye_color": "clear jade-green",
+       "hair": {
+        "main": "warm caramel-brown",
+        "accent": "jade-green"
+       },
+       "brows": "straight_thick",
+       "lips": "small_bow",
+       "eyes": "droopy",
+       "nose": "slim",
+       "face_shape": "petite",
+       "body": "soft_plush",
+       "lip": "sheer peach"
+      },
+      "makeup": "dewy skin, a soft gold sheen on her lids, a sheer peach lip"
      },
      "makeup": "dewy skin, a sheer peach-pink cheek, a soft rose-beige lip",
      "hair_care": "a slim sea-green cord with a tiny water-jewel bead woven through one side",
@@ -4398,7 +5695,22 @@
       "exposure": "the short cuirass ending below the bust and cut into a deep neckline with natural cleavage, bare shoulders between the shoulder plates, a bare midriff above the gold belt, the robe split high at both sides over bare thighs",
       "sil": "period_armour",
       "hair": "bob",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "person": {
+       "eye_color": "pale amber-gold",
+       "hair": {
+        "main": "raven-black",
+        "accent": "silver-grey"
+       },
+       "lips": "soft_full",
+       "eyes": "monolid",
+       "face_shape": "diamond",
+       "nose": "pointed",
+       "brows": "straight_thick",
+       "body": "long_legged",
+       "lip": "soft peach"
+      },
+      "makeup": "a fine dark liner drawn long, wind-flushed cheeks, a soft peach lip"
      },
      "hair_note": "two thin braids at her temples bound with gold rings",
      "makeup": "wind-flushed cheeks, a fine dark line along her upper lids, a natural rose lip",
@@ -4449,7 +5761,22 @@
      "alt": {
       "sil": "ranger",
       "hair": "high_pony",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "person": {
+       "eye_color": "pale wolf-amber",
+       "hair": {
+        "main": "pale ash-grey",
+        "accent": "black"
+       },
+       "face_shape": "heart",
+       "nose": "petite_straight",
+       "lips": "heart",
+       "brows": "straight_thick",
+       "eyes": "droopy",
+       "body": "wasp_waist",
+       "lip": "natural peach"
+      },
+      "makeup": "a fine black wing liner, a soft gold shimmer on her lids, a natural peach lip"
      },
      "makeup": "smoky grey liner, a frost-silver shimmer at the inner corners of her eyes, a cool rose lip",
      "hair_care": "a few silver rings on thin braids at her temple",
@@ -4499,7 +5826,22 @@
      "alt": {
       "sil": "duster",
       "hair": "updo",
-      "bangs": "side"
+      "bangs": "side",
+      "person": {
+       "eye_color": "warm amber-brown",
+       "hair": {
+        "main": "dark ash-brown",
+        "accent": "silver"
+       },
+       "lips": "soft_full",
+       "eyes": "fox",
+       "nose": "petite_straight",
+       "brows": "high_arch",
+       "face_shape": "long",
+       "body": "wasp_waist",
+       "lip": "warm peach"
+      },
+      "makeup": "a smudge of soot at one temple, a fine dark liner, a warm peach lip"
      },
      "makeup": "cold-flushed cheeks, a smudge of soot on one cheekbone, a soft rose lip",
      "hair_care": "a brass wolf-tooth clasp holding back one side",
@@ -4548,7 +5890,22 @@
      "alt": {
       "sil": "hooded_cloak",
       "hair": "double_buns",
-      "bangs": "centre"
+      "bangs": "centre",
+      "person": {
+       "eye_color": "amber-ringed grey",
+       "hair": {
+        "main": "cool steel-blue",
+        "accent": "ember-orange"
+       },
+       "face_shape": "soft_square",
+       "eyes": "double_lid",
+       "nose": "petite_straight",
+       "brows": "lifted",
+       "lips": "cat_mouth",
+       "body": "pear",
+       "lip": "soft peach-rose"
+      },
+      "makeup": "graphic silver liner flicked sharp, matte skin, a soft peach-rose lip"
      },
      "makeup": "graphic ember-orange liner flicked sharp, cool matte skin, a soft dusty-rose lip",
      "hair_care": "a few chrome cuffs shaped like wolf teeth on a side lock",
@@ -4598,7 +5955,21 @@
      "alt": {
       "sil": "wide_leg_frame",
       "hair": "long_loose",
-      "bangs": "side"
+      "bangs": "side",
+      "person": {
+       "eye_color": "pale gold",
+       "hair": {
+        "main": "silver-grey",
+        "accent": "black"
+       },
+       "lips": "wide_smile",
+       "nose": "button",
+       "brows": "feathered",
+       "eyes": "doe",
+       "face_shape": "long",
+       "body": "busty_slender"
+      },
+      "makeup": "almost bare, a thin grey wolf-stripe decal along one cheekbone"
      },
      "makeup": "almost bare, a cold-flushed nose and cheeks, a pale beige-pink lip",
      "hair_care": "a small grey magnetic clip above one ear",
@@ -4647,7 +6018,22 @@
      "alt": {
       "sil": "jumpsuit",
       "hair": "chignon",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "person": {
+       "eye_color": "warm honey-amber",
+       "hair": {
+        "main": "deep chestnut-brown",
+        "accent": "silver"
+       },
+       "lips": "soft_full",
+       "nose": "snub",
+       "face_shape": "petite",
+       "eyes": "doe",
+       "brows": "straight_thick",
+       "body": "long_legged",
+       "lip": "sheer peach"
+      },
+      "makeup": "dewy skin, a sun-flushed nose and cheeks, a sheer peach lip"
      },
      "makeup": "dewy skin, a wind-flushed cheek, a soft rose lip",
      "hair_care": "a slim grey cord with a tiny white wolf-tooth bead braided through one side",
@@ -4729,7 +6115,22 @@
       "exposure": "the mantle falling open at the front, the laced dress cut into a deep neckline with natural cleavage, short sleeves over bare arms, the skirt parted by a high front slit over bare legs to the thigh, the mantle always covering her back",
       "sil": "veil_mantle",
       "hair": "half_up",
-      "bangs": "back"
+      "bangs": "back",
+      "person": {
+       "eye_color": "clear cornflower-blue",
+       "hair": {
+        "main": "deep auburn-brown",
+        "accent": "moss-green"
+       },
+       "face_shape": "v_line",
+       "eyes": "phoenix",
+       "lips": "wide_smile",
+       "brows": "lifted",
+       "nose": "petite_straight",
+       "body": "hourglass",
+       "lip": "natural rose"
+      },
+      "makeup": "bare-looking skin, a soft peach flush across her nose, a natural rose lip"
      },
      "makeup": "bare-looking skin, a rosy flush on her cheeks, a natural pink lip",
      "hair_care": "a few harebells and buttercups tucked into her hair at the temple",
@@ -4780,7 +6181,22 @@
      "alt": {
       "sil": "druid",
       "hair": "long_loose",
-      "bangs": "centre"
+      "bangs": "centre",
+      "person": {
+       "eye_color": "warm hazel-brown",
+       "hair": {
+        "main": "pale silver-blonde",
+        "accent": "moss-green"
+       },
+       "lips": "soft_full",
+       "face_shape": "heart",
+       "brows": "straight_thin",
+       "eyes": "wide_set",
+       "nose": "petite_straight",
+       "body": "tall_curvy",
+       "lip": "natural pink"
+      },
+      "makeup": "a soft green shimmer on her lids, a fine brown liner, a natural pink lip"
      },
      "look": {
       "sil": "hooded_cloak",
@@ -4830,7 +6246,22 @@
      "alt": {
       "sil": "explorer",
       "hair": "side_braid",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "person": {
+       "eye_color": "warm moss-green",
+       "hair": {
+        "main": "honey-blonde",
+        "accent": "lilac"
+       },
+       "eyes": "phoenix",
+       "nose": "pointed",
+       "lips": "soft_full",
+       "brows": "soft_arch",
+       "face_shape": "petite",
+       "body": "hourglass",
+       "lip": "soft peach"
+      },
+      "makeup": "a soot-smudged cheek, a fine brown liner, a soft peach lip"
      },
      "look": {
       "sil": "cage_crinoline",
@@ -4878,7 +6309,22 @@
      "alt": {
       "sil": "medic",
       "hair": "side_swept",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "person": {
+       "eye_color": "ice-ringed pale blue",
+       "hair": {
+        "main": "glossy plum-purple",
+        "accent": "mint"
+       },
+       "nose": "petite_straight",
+       "brows": "faint",
+       "eyes": "almond",
+       "face_shape": "petite",
+       "lips": "heart",
+       "body": "willowy",
+       "lip": "glossy pale-pink"
+      },
+      "makeup": "graphic violet liner, a glossy pale-pink lip, a chrome highlight on her cheekbones"
      },
      "look": {
       "sil": "netrunner",
@@ -4926,7 +6372,21 @@
      "alt": {
       "sil": "work_frame",
       "hair": "chignon",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "person": {
+       "eye_color": "pale sky-blue",
+       "hair": {
+        "main": "pale ash-blonde",
+        "accent": "pine-green"
+       },
+       "brows": "feathered",
+       "lips": "soft_medium",
+       "nose": "pointed",
+       "face_shape": "petite",
+       "eyes": "round_large",
+       "body": "voluptuous"
+      },
+      "makeup": "almost bare, a thin white line decal at one eye corner"
      },
      "look": {
       "sil": "stealth_frame",
@@ -4975,7 +6435,22 @@
      "alt": {
       "sil": "asym_drape",
       "hair": "half_up",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "person": {
+       "eye_color": "warm moss-green",
+       "hair": {
+        "main": "deep auburn-red",
+        "accent": "flaxen-gold"
+       },
+       "face_shape": "oval",
+       "eyes": "phoenix",
+       "lips": "soft_medium",
+       "nose": "petite_straight",
+       "brows": "lifted",
+       "body": "willowy",
+       "lip": "soft peach"
+      },
+      "makeup": "dewy skin, light freckles, a soft peach lip"
      },
      "look": {
       "sil": "solar_poncho",
@@ -5061,7 +6536,23 @@
       "exposure": "the shift gathered low at the shoulders into a deep neckline with natural cleavage, both arms and shoulders bare, the folds slit at one side to the upper thigh, the damp linen clinging softly at the hem",
       "sil": "draped",
       "hair": "half_up",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "person": {
+       "eye_color": "pale grey-blue",
+       "hair": {
+        "main": "glossy black",
+        "accent": "pale willow-green"
+       },
+       "lips": "heart",
+       "face_shape": "long",
+       "nose": "snub",
+       "brows": "faint",
+       "eyes": "upturned",
+       "body": "voluptuous",
+       "mark": "long, dewy dark lashes",
+       "lip": "pale peach"
+      },
+      "makeup": "dewy, water-bright skin, a fine silver liner, a pale peach lip"
      },
      "makeup": "dewy, water-bright skin and a cool pink lip",
      "hair_care": "a wreath of white water lilies and willow leaves crowning her head",
@@ -5112,7 +6603,22 @@
      "alt": {
       "sil": "sorceress_gown",
       "hair": "side_swept",
-      "bangs": "centre"
+      "bangs": "centre",
+      "person": {
+       "eye_color": "pale violet",
+       "hair": {
+        "main": "pale moon-silver",
+        "accent": "aqua"
+       },
+       "face_shape": "round",
+       "lips": "heart",
+       "eyes": "upturned",
+       "brows": "faint",
+       "nose": "slim",
+       "body": "tall_curvy",
+       "lip": "pale pink"
+      },
+      "makeup": "a water-bright pearl sheen on her cheekbones, a fine violet liner, a pale pink lip"
      },
      "look": {
       "sil": "assassin",
@@ -5162,7 +6668,22 @@
      "alt": {
       "sil": "alchemist",
       "hair": "hime",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "person": {
+       "eye_color": "pale aqua-blue",
+       "hair": {
+        "main": "deep duckweed-green",
+        "accent": "pearl-silver"
+       },
+       "brows": "lifted",
+       "face_shape": "round",
+       "nose": "upturned",
+       "eyes": "fox",
+       "lips": "wide_smile",
+       "body": "tall_curvy",
+       "lip": "pale peach"
+      },
+      "makeup": "a dewy flush, a fine grey liner, a pale peach lip"
      },
      "look": {
       "sil": "riding_habit",
@@ -5211,7 +6732,22 @@
      "alt": {
       "sil": "poncho_cape",
       "hair": "updo",
-      "bangs": "back"
+      "bangs": "back",
+      "person": {
+       "eye_color": "pale pink-violet",
+       "hair": {
+        "main": "deep aqua-teal",
+        "accent": "pale pink"
+       },
+       "face_shape": "v_line",
+       "eyes": "phoenix",
+       "nose": "upturned",
+       "brows": "high_arch",
+       "lips": "wide_smile",
+       "body": "tall_curvy",
+       "lip": "glossy peach"
+      },
+      "makeup": "glossy violet liner, a dewy glass-skin sheen, a glossy peach lip"
      },
      "look": {
       "sil": "fishtail_gown",
@@ -5259,7 +6795,21 @@
      "alt": {
       "sil": "long_plate_skirt",
       "hair": "low_pony",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "person": {
+       "eye_color": "pale aqua-green",
+       "hair": {
+        "main": "pale pearl-white",
+        "accent": "aqua"
+       },
+       "nose": "upturned",
+       "eyes": "phoenix",
+       "lips": "small_bow",
+       "brows": "faint",
+       "face_shape": "soft_square",
+       "body": "petite_curvy"
+      },
+      "makeup": "almost bare, a thin aqua line decal under one eye"
      },
      "look": {
       "sil": "binder_long",
@@ -5307,7 +6857,22 @@
      "alt": {
       "sil": "light_gown",
       "hair": "high_pony",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "person": {
+       "eye_color": "soft grey-violet",
+       "hair": {
+        "main": "pale silver-green",
+        "accent": "pale aqua"
+       },
+       "brows": "straight_thin",
+       "nose": "petite_straight",
+       "face_shape": "oval",
+       "eyes": "upturned",
+       "lips": "thin_bow",
+       "body": "busty_slender",
+       "lip": "soft peach"
+      },
+      "makeup": "dewy skin, a soft peach lip, a water-bright shimmer on her cheekbones"
      },
      "look": {
       "sil": "palazzo",
@@ -5400,7 +6965,22 @@
       "exposure": "the underdress cut into a deep scooped neckline with natural cleavage and held on thin shoulder cords, the sheer mantle open at the front and falling back behind her bare shoulders, a high slit in the underdress to the upper thigh",
       "sil": "veil_mantle",
       "hair": "low_pony",
-      "bangs": "centre"
+      "bangs": "centre",
+      "person": {
+       "eye_color": "bright violet-blue",
+       "hair": {
+        "main": "pale silver-white",
+        "accent": "pale gold"
+       },
+       "nose": "pointed",
+       "face_shape": "v_line",
+       "lips": "thin_bow",
+       "brows": "straight_thin",
+       "eyes": "fox",
+       "body": "pear",
+       "lip": "soft pink"
+      },
+      "makeup": "a fine silver liner, a lilac shimmer on her lids, a soft pink lip"
      },
      "makeup": "a soft pearly shimmer on her lids, a flush of petal pink on her cheeks and lips",
      "hair_care": "two fine braids at her temples tied with green silk thread",
@@ -5453,7 +7033,22 @@
      "alt": {
       "sil": "assassin",
       "hair": "wolf_cut",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "person": {
+       "eye_color": "clear violet",
+       "hair": {
+        "main": "deep raven-black",
+        "accent": "silver-green"
+       },
+       "brows": "straight_thick",
+       "eyes": "upturned",
+       "lips": "thin_bow",
+       "nose": "slim",
+       "face_shape": "diamond",
+       "body": "willowy",
+       "lip": "soft peach"
+      },
+      "makeup": "a fine gold liner, a moth-dust shimmer on her cheekbones, a soft peach lip"
      }
     },
     "steampunk": {
@@ -5504,7 +7099,22 @@
      "alt": {
       "sil": "sailor",
       "hair": "long_loose",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "person": {
+       "eye_color": "bright leaf-green",
+       "hair": {
+        "main": "warm copper-red",
+        "accent": "pale gold"
+       },
+       "eyes": "double_lid",
+       "nose": "pointed",
+       "lips": "cat_mouth",
+       "face_shape": "oval",
+       "brows": "soft_arch",
+       "body": "pear",
+       "lip": "natural peach"
+      },
+      "makeup": "a fine brown liner flick, a gold shimmer on her lids, a natural peach lip"
      }
     },
     "cyberpunk": {
@@ -5553,7 +7163,22 @@
      "alt": {
       "sil": "puffer",
       "hair": "hime",
-      "bangs": "back"
+      "bangs": "back",
+      "person": {
+       "eye_color": "pink-ringed pale grey",
+       "hair": {
+        "main": "electric mint-white",
+        "accent": "cherry-red"
+       },
+       "brows": "faint",
+       "nose": "petite_straight",
+       "eyes": "wide_set",
+       "face_shape": "oval",
+       "lips": "wide_smile",
+       "body": "willowy",
+       "lip": "glossy peach"
+      },
+      "makeup": "iridescent violet liner, small gold dots at her temples, a glossy peach lip"
      }
     },
     "mecha": {
@@ -5603,7 +7228,21 @@
      "alt": {
       "sil": "lamellar",
       "hair": "lob",
-      "bangs": "side"
+      "bangs": "side",
+      "person": {
+       "eye_color": "pale violet-blue",
+       "hair": {
+        "main": "pale silver-green",
+        "accent": "blush-pink"
+       },
+       "face_shape": "long",
+       "lips": "thin_bow",
+       "brows": "faint",
+       "eyes": "fox",
+       "nose": "snub",
+       "body": "tall_curvy"
+      },
+      "makeup": "almost bare and dewy, a thin violet line decal at the outer corner of one eye"
      }
     },
     "solarpunk": {
@@ -5653,7 +7292,22 @@
      "alt": {
       "sil": "pinafore",
       "hair": "back_braid",
-      "bangs": "centre"
+      "bangs": "centre",
+      "person": {
+       "eye_color": "clear violet-grey",
+       "hair": {
+        "main": "warm apricot-blonde",
+        "accent": "spring-green"
+       },
+       "face_shape": "soft_square",
+       "eyes": "upturned",
+       "nose": "pointed",
+       "brows": "straight_thin",
+       "lips": "small_bow",
+       "body": "tall_curvy",
+       "lip": "soft pink"
+      },
+      "makeup": "dewy skin, a lilac shimmer on her lids, a soft pink lip, light freckles"
      }
     }
    }
@@ -5736,7 +7390,22 @@
       "exposure": "the huipil cut into a deep square neckline with natural cleavage, sleeveless with bare shoulders and arms, slit up one side to the upper thigh as she steps",
       "sil": "column",
       "hair": "side_swept",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "person": {
+       "eye_color": "dark jade-green",
+       "hair": {
+        "main": "glossy jet-black",
+        "accent": "tawny gold"
+       },
+       "nose": "upturned",
+       "eyes": "doe",
+       "lips": "soft_full",
+       "face_shape": "round",
+       "brows": "lifted",
+       "body": "petite_curvy",
+       "lip": "warm rose-beige"
+      },
+      "makeup": "a fine black liner drawn out, a jade-green dot at each inner eye corner, a warm rose-beige lip"
      },
      "hair_note": "the ends wrapped with small jade beads",
      "makeup": "a fine dark line drawn out at the outer corners of her eyes, a warm rose lip",
@@ -5791,7 +7460,22 @@
      "alt": {
       "sil": "general_armour",
       "hair": "hime",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "person": {
+       "eye_color": "bright amber-gold",
+       "hair": {
+        "main": "deep tawny-brown",
+        "accent": "jade-green"
+       },
+       "nose": "slim",
+       "lips": "wide_smile",
+       "eyes": "fox",
+       "face_shape": "long",
+       "brows": "lifted",
+       "body": "long_legged",
+       "lip": "soft rose-beige"
+      },
+      "makeup": "a fine gold liner flick, a bronze wash on her lids, a soft rose-beige lip"
      }
     },
     "steampunk": {
@@ -5840,7 +7524,22 @@
      "alt": {
       "sil": "bloomers",
       "hair": "back_braid",
-      "bangs": "back"
+      "bangs": "back",
+      "person": {
+       "eye_color": "bright amber",
+       "hair": {
+        "main": "dark espresso-black",
+        "accent": "bronze"
+       },
+       "eyes": "round_large",
+       "lips": "soft_medium",
+       "nose": "slim",
+       "brows": "straight_thick",
+       "face_shape": "round",
+       "body": "voluptuous",
+       "lip": "natural rose-beige"
+      },
+      "makeup": "a fine black liner, a jade shimmer at the outer corners, a natural rose-beige lip"
      }
     },
     "cyberpunk": {
@@ -5889,7 +7588,22 @@
      "alt": {
       "sil": "biker",
       "hair": "chignon",
-      "bangs": "side"
+      "bangs": "side",
+      "person": {
+       "eye_color": "jade-ringed amber",
+       "hair": {
+        "main": "glossy black",
+        "accent": "neon jade"
+       },
+       "lips": "wide_smile",
+       "eyes": "fox",
+       "face_shape": "heart",
+       "brows": "high_arch",
+       "nose": "petite_straight",
+       "body": "petite_curvy",
+       "lip": "sheer glossy peach"
+      },
+      "makeup": "graphic jade liner flick, small gold dots at her temples, a sheer peach gloss"
      }
     },
     "mecha": {
@@ -5938,7 +7652,21 @@
      "alt": {
       "sil": "knight_frame",
       "hair": "updo",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "person": {
+       "eye_color": "pale amber-gold",
+       "hair": {
+        "main": "dark tawny-brown",
+        "accent": "black"
+       },
+       "eyes": "double_lid",
+       "brows": "high_arch",
+       "face_shape": "oval",
+       "nose": "pointed",
+       "lips": "heart",
+       "body": "soft_plush"
+      },
+      "makeup": "almost bare and matte, a thin gold stripe decal under one eye"
      }
     },
     "solarpunk": {
@@ -5988,7 +7716,22 @@
      "alt": {
       "sil": "overcoat",
       "hair": "twin_tails",
-      "bangs": "centre"
+      "bangs": "centre",
+      "person": {
+       "eye_color": "warm honey-gold",
+       "hair": {
+        "main": "glossy blue-black",
+        "accent": "jade-green"
+       },
+       "lips": "soft_full",
+       "brows": "faint",
+       "face_shape": "v_line",
+       "eyes": "cat",
+       "nose": "button",
+       "body": "soft_plush",
+       "lip": "warm rose-beige"
+      },
+      "makeup": "dewy skin, a fine black liner drawn out, a warm rose-beige lip"
      }
     }
    }
@@ -6072,7 +7815,22 @@
       "exposure": "the tunic wrapped into a deep neckline with natural cleavage, bare shoulders and arms, cut short over bare upper thighs and slit at one side to the hip",
       "sil": "short_tunic",
       "hair": "long_loose",
-      "bangs": "centre"
+      "bangs": "centre",
+      "person": {
+       "eye_color": "bright honey-amber",
+       "hair": {
+        "main": "deep auburn-brown",
+        "accent": "brass"
+       },
+       "eyes": "upturned",
+       "brows": "faint",
+       "nose": "button",
+       "face_shape": "round",
+       "lips": "small_bow",
+       "body": "hourglass",
+       "lip": "soft beige-rose"
+      },
+      "makeup": "a fine gold liner flick, a soft bronze sheen on her lids, a soft beige-rose lip"
      },
      "hair_note": "small brass beads at the ends of a few coils",
      "makeup": "a fine dark liner at the outer corners, a soft gold sheen on her lids, a soft rose-beige lip",
@@ -6124,7 +7882,22 @@
      "alt": {
       "sil": "duelist",
       "hair": "pixie",
-      "bangs": "back"
+      "bangs": "back",
+      "person": {
+       "eye_color": "warm amber",
+       "hair": {
+        "main": "deep indigo-blue",
+        "accent": "silver"
+       },
+       "nose": "button",
+       "eyes": "almond",
+       "brows": "high_arch",
+       "face_shape": "oval",
+       "lips": "small_bow",
+       "body": "voluptuous",
+       "lip": "soft beige"
+      },
+      "makeup": "a fine silver liner, a soft gold sheen on her lids, a soft beige lip"
      },
      "makeup": "a fine gold liner flick, a hint of silver shimmer on her lids, a soft rose-beige lip",
      "hair_care": "thin gold cuffs on a few coils, linked by fine silver threads",
@@ -6175,7 +7948,22 @@
      "alt": {
       "sil": "aviator",
       "hair": "hime",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "person": {
+       "eye_color": "bright amber-hazel",
+       "hair": {
+        "main": "deep espresso-black",
+        "accent": "brass"
+       },
+       "nose": "slim",
+       "face_shape": "heart",
+       "eyes": "droopy",
+       "lips": "small_bow",
+       "brows": "lifted",
+       "body": "willowy",
+       "lip": "natural beige-rose"
+      },
+      "makeup": "a fine dark liner flick, a brass shimmer on her lids, a natural beige-rose lip"
      },
      "makeup": "a soft warm flush on her cheeks, a fine dark liner, a natural rose-beige lip",
      "hair_care": "a brass bobbin-shaped clasp holding the hair back at one side",
@@ -6225,7 +8013,22 @@
      "alt": {
       "sil": "jersey",
       "hair": "chignon",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "person": {
+       "eye_color": "gold-ringed amber",
+       "hair": {
+        "main": "electric lime-green",
+        "accent": "tangerine"
+       },
+       "nose": "slim",
+       "brows": "soft_arch",
+       "face_shape": "v_line",
+       "eyes": "double_lid",
+       "lips": "small_bow",
+       "body": "statuesque",
+       "lip": "sheer glossy beige"
+      },
+      "makeup": "a sharp silver liner flick, a chrome highlight on her cheekbones, a sheer beige gloss"
      },
      "makeup": "graphic cyan liner, tiny light dots under her eyes, a glossy soft beige lip",
      "hair_care": "a few coils clipped with small glowing cyan cuffs",
@@ -6275,7 +8078,21 @@
      "alt": {
       "sil": "slim_armour",
       "hair": "wolf_cut",
-      "bangs": "back"
+      "bangs": "back",
+      "person": {
+       "eye_color": "bright gold",
+       "hair": {
+        "main": "deep silver-grey",
+        "accent": "emerald green"
+       },
+       "eyes": "upturned",
+       "brows": "soft_arch",
+       "lips": "soft_medium",
+       "nose": "upturned",
+       "face_shape": "round",
+       "body": "hourglass"
+      },
+      "makeup": "almost bare and matte, a thin silver stripe decal beside one eye"
      },
      "makeup": "almost bare and matte, a thin gold stripe decal beside one eye",
      "hair_care": "the coils gathered at the nape in a slim emerald clasp",
@@ -6326,7 +8143,22 @@
      "alt": {
       "sil": "tailored",
       "hair": "hime",
-      "bangs": "side"
+      "bangs": "side",
+      "person": {
+       "eye_color": "clear hazel-green",
+       "hair": {
+        "main": "deep copper-brown",
+        "accent": "leaf green"
+       },
+       "nose": "button",
+       "lips": "thin_bow",
+       "eyes": "doe",
+       "brows": "feathered",
+       "face_shape": "long",
+       "body": "hourglass",
+       "lip": "soft beige-rose"
+      },
+      "makeup": "dewy sun-kissed skin, a fine dark liner, a soft beige-rose lip"
      },
      "makeup": "dewy sun-kissed skin, a soft gold sheen on her lids, a soft rose-beige lip",
      "hair_care": "a few coils wrapped in thin green bio-fibre thread",
@@ -6414,7 +8246,23 @@
       "exposure": "the jacket wrapped loosely into a deep neckline with natural cleavage and slipped back off both shoulders, the sash cinched over a bare band of midriff, the pleated skirt parted at one side to the thigh as she walks",
       "sil": "sash_robe",
       "hair": "updo",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "person": {
+       "eye_color": "pale amber-gold",
+       "hair": {
+        "main": "snow-white",
+        "accent": "ink-black"
+       },
+       "brows": "faint",
+       "nose": "slim",
+       "lips": "soft_medium",
+       "face_shape": "round",
+       "eyes": "cat",
+       "body": "petite_curvy",
+       "mark": "",
+       "lip": "soft peach"
+      },
+      "makeup": "sheer pale powder, a fine black line at the outer eye corners, a soft peach lip"
      },
      "hair_note": "bound at the crown with a deep red cord",
      "makeup": "a fine dark line at the outer eye corners, a light rose tint on her lips",
@@ -6464,7 +8312,22 @@
      "alt": {
       "sil": "gladiator",
       "hair": "lob",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "person": {
+       "eye_color": "warm amber",
+       "hair": {
+        "main": "snow-white",
+        "accent": "smoke-grey"
+       },
+       "brows": "straight_thin",
+       "face_shape": "oval",
+       "nose": "slim",
+       "eyes": "monolid",
+       "lips": "soft_full",
+       "body": "willowy",
+       "lip": "natural peach"
+      },
+      "makeup": "a fine black liner flick, a gold shimmer on her lids, a natural peach lip"
      },
      "makeup": "a fine black liner flick, a hint of silver on her lids, a soft rose lip",
      "hair_care": "a thin silver ring around one front lock",
@@ -6514,7 +8377,22 @@
      "alt": {
       "sil": "ironclad",
       "hair": "side_swept",
-      "bangs": "side"
+      "bangs": "side",
+      "person": {
+       "eye_color": "warm amber-brown",
+       "hair": {
+        "main": "russet-orange",
+        "accent": "soot-black"
+       },
+       "nose": "button",
+       "lips": "heart",
+       "brows": "feathered",
+       "face_shape": "round",
+       "eyes": "almond",
+       "body": "voluptuous",
+       "lip": "warm peach"
+      },
+      "makeup": "soot at one temple, a fine dark liner, a warm peach lip"
      },
      "makeup": "a warm flush on her cheeks, a fine dark liner, a natural rose lip",
      "hair_care": "a leather tie with a small brass ring at the nape",
@@ -6562,7 +8440,22 @@
      "alt": {
       "sil": "bodysuit",
       "hair": "side_braid",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "person": {
+       "eye_color": "amber-ringed gold",
+       "hair": {
+        "main": "bright tiger-orange",
+        "accent": "black"
+       },
+       "nose": "button",
+       "brows": "straight_thin",
+       "eyes": "monolid",
+       "face_shape": "round",
+       "lips": "soft_full",
+       "body": "statuesque",
+       "lip": "glossy peach"
+      },
+      "makeup": "a sharp gold liner flick, a chrome highlight, a glossy peach lip"
      },
      "makeup": "a sharp black liner flick, a cold silver shimmer at the inner corners, a glossy soft rose lip",
      "hair_care": "a white clip shaped like a tiger's claw at one temple",
@@ -6611,7 +8504,21 @@
      "alt": {
       "sil": "heavy_frame",
       "hair": "twin_tails",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "person": {
+       "eye_color": "pale gold-amber",
+       "hair": {
+        "main": "snow-white",
+        "accent": "black"
+       },
+       "brows": "faint",
+       "lips": "thin_bow",
+       "face_shape": "v_line",
+       "eyes": "cat",
+       "nose": "upturned",
+       "body": "statuesque"
+      },
+      "makeup": "almost bare and matte, two thin orange stripe decals at one cheekbone"
      },
      "makeup": "almost bare and matte, two thin black stripe decals at one cheekbone",
      "hair_care": "the ends tucked into a slim white ceramic sleeve at the nape",
@@ -6660,7 +8567,22 @@
      "alt": {
       "sil": "utility_kilt",
       "hair": "wolf_cut",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "person": {
+       "eye_color": "clear honey-amber",
+       "hair": {
+        "main": "warm russet-orange",
+        "accent": "white"
+       },
+       "eyes": "double_lid",
+       "brows": "feathered",
+       "nose": "slim",
+       "lips": "wide_smile",
+       "face_shape": "soft_square",
+       "body": "statuesque",
+       "lip": "soft rose"
+      },
+      "makeup": "dewy skin, a sun-peach flush, a soft rose lip"
      },
      "makeup": "dewy skin, a soft rose flush on her cheeks and lips",
      "hair_care": "a slim white band with a small green light at the nape",

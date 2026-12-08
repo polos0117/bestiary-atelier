@@ -28,9 +28,9 @@ const server = http.createServer((req, res) => {
     page.on('console', m => { if (m.type() === 'error' && !/fonts\.g/.test(m.text())) errors.push(m.text()); });
     await page.route(/fonts\.(googleapis|gstatic)\.com/, r => r.fulfill({ status: 200, contentType: 'text/css', body: '' }));
     // 등록된 그림 하나(구미호 전승)를 흉내 — 그림 저장소 주소는 1×1 그림으로 받는다
-    const k0 = D.creatures[0].key, f0 = k0 + '_lore_bestiary_paint_gloss_f.webp';
+    const k0 = D.creatures[0].key, f0 = k0 + '_lore_bestiary_cine_gloss_r2_f.webp';
     await page.route(/data\/img\.json/, r => r.fulfill({ status: 200, contentType: 'application/json',
-      body: JSON.stringify({ img: { [k0]: { byStyle: { bestiary_paint_gloss: { byForm: { lore: { f: f0 } } } } } }, added: {} }) }));
+      body: JSON.stringify({ img: { [k0]: { byStyle: { bestiary_cine_gloss_r2: { byForm: { lore: { f: f0 } } } } } }, added: {} }) }));
     await page.route(/bestiary-atelier-img/, r => r.fulfill({ status: 200, contentType: 'image/gif',
       body: Buffer.from('R0lGODlhAQABAAAAACw=', 'base64') }));
     await page.goto(base);
@@ -68,11 +68,11 @@ const server = http.createServer((req, res) => {
     const box = await browser.newPage({ viewport: { width: 1200, height: 900 } });
     box.on('pageerror', e => errors.push(e.message));
     await box.route(/fonts\.(googleapis|gstatic)\.com/, r => r.fulfill({ status: 200, contentType: 'text/css', body: '' }));
-    const c1 = k0 + '_lore_bestiary_paint_gloss_f_casual1.webp', c90 = k0 + '_lore_bestiary_paint_gloss_f_casual90.webp';
+    const c1 = k0 + '_lore_bestiary_cine_gloss_r2_f_casual1.webp', c90 = k0 + '_lore_bestiary_cine_gloss_r2_f_casual90.webp';
     await box.route(/data\/img\.json/, r => r.fulfill({ status: 200, contentType: 'application/json',
-      body: JSON.stringify({ img: { [k0]: { byStyle: { bestiary_paint_gloss: { byForm: { lore: { f: f0, design: 'gpt1', casual: [c1, c90] } } } } } } }) }));
+      body: JSON.stringify({ img: { [k0]: { byStyle: { bestiary_cine_gloss_r2: { byForm: { lore: { f: f0, design: 'gpt1', casual: [c1, c90] } } } } } } }) }));
     await box.route(/data\/casual-index\.json/, r => r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ version: 1, rows: [
-      { card: k0, world: 'lore', n: 1, style: 'bestiary_paint_gloss', required: 'life', requiredKo: '신수 장소', familyKo: '운동복', itemKo: '스키웨어', shadeKo: '파스텔',
+      { card: k0, world: 'lore', n: 1, style: 'bestiary_cine_gloss_r2', required: 'life', requiredKo: '신수 장소', familyKo: '운동복', itemKo: '스키웨어', shadeKo: '파스텔',
         s: { pl: '빛나는 꽃의 바다', act: '꽃잎을 받는다', fr: '전신', ex: '차분함', ar: '2:3' } }] }) }));
     await box.route(/bestiary-atelier-img/, r => r.fulfill({ status: 200, contentType: 'image/gif', body: Buffer.from('R0lGODlhAQABAAAAACw=', 'base64') }));
     await box.goto(base + '?c=' + k0 + '&w=lore');
@@ -114,11 +114,11 @@ const server = http.createServer((req, res) => {
 
     /* 다른 공방 도감 기능(2026-12-07) — 새 그림 · 최근 띠 · 뒤로 가기 · 목록 스크롤 · 끝에서 다음 세계/신수 · 꽉 채우기 · 확대 · 거르기 · 목록형 · 모든 판 · 패치 기록 · 바탕 */
     const day = n => { const d = new Date(); d.setDate(d.getDate() - n); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
-    const k1 = D.creatures[1].key, CS = 'bestiary_cine_gloss', PS = 'bestiary_paint_gloss';
+    const k1 = D.creatures[1].key, CS = 'bestiary_cine_gloss_r2', PS = 'bestiary_cine_gloss';   // 지금 판 · 옛 판(2026-12-08 판 올림 — 기본 보기는 지금 판만)
     const fA = k0 + '_lore_' + CS + '_f.webp', fA1 = k0 + '_lore_' + CS + '_f_casual1.webp', fB = k0 + '_lore_' + PS + '_f.webp';
-    const fC = k0 + '_fantasy_' + PS + '_f.webp', fC1 = k0 + '_fantasy_' + PS + '_f_casual1.webp', fE = k1 + '_lore_' + CS + '_f.webp';
+    const fC = k0 + '_fantasy_' + CS + '_f.webp', fC1 = k0 + '_fantasy_' + CS + '_f_casual1.webp', fE = k1 + '_lore_' + CS + '_f.webp';
     const reg = { img: {
-      [k0]: { byStyle: { [CS]: { byForm: { lore: { f: fA, casual: [fA1] } } }, [PS]: { byForm: { lore: { f: fB }, fantasy: { f: fC, casual: [fC1] } } } } },
+      [k0]: { byStyle: { [CS]: { byForm: { lore: { f: fA, casual: [fA1] }, fantasy: { f: fC, casual: [fC1] } } }, [PS]: { byForm: { lore: { f: fB } } } } },
       [k1]: { byStyle: { [CS]: { byForm: { lore: { f: fE } } } } } },
       added: { [fA]: day(3), [fA1]: day(0), [fC]: day(1), [fE]: '2025-01-01' } };
     const mk = async (w, h) => {

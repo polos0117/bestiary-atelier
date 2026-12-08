@@ -754,7 +754,7 @@ function colorize(cuts, old = [], others = [], rc = Math.random, world = '') {
    그 세계 · 장소 금지 낱말이 든 shade 는 빼고 → 한 묶음 안 같은 shade 두 번 없음 → 그 세계 그 사람의 머리 갈래(hues)를 피함 → 앞 기록(old · others)에서 덜 쓴 것 → 난수.
    한 단계에서 남는 게 없으면 그 단계는 건너뛴다. shade 표가 없는 묶음 컷엔 shade 를 지운다 */
 function shadeize(cuts, card, world, old = [], others = [], rs = Math.random) {
-  const hair = P.hairHues(D, card.key, world), cnt = {}, mine = new Set();
+  const hair = P.hairHues(D, card.key, world, IMG()), cnt = {}, mine = new Set();
   for (const c of [...old, ...others]) if (c && c.shade) cnt[c.shade] = (cnt[c.shade] || 0) + 1;
   const step = (pool, f) => { const x = pool.filter(f); return x.length ? x : pool; };
   for (const c of cuts) {

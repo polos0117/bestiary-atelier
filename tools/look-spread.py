@@ -181,8 +181,11 @@ def picked():
     except (OSError, ValueError):
         return set()
     out = set()
+    sk = re.search(r"var STYLE_KEY = '([a-z0-9_]+)'", open(os.path.join(ROOT, 'lib', 'prompt-bestiary.js'), encoding='utf-8').read()).group(1)
     for key, c in (J.get('img') or {}).items():
-        for st in (c.get('byStyle') or {}).values():
+        for s, st in (c.get('byStyle') or {}).items():
+            if s != sk:   # 지금 판 그림만 잠근다(2026-12-08 판을 올렸다 — 옛 판 그림은 옛 열쇠에 그대로)
+                continue
             for w, f in (st.get('byForm') or {}).items():
                 d = isinstance(f, dict) and f.get('design')
                 if d in ('ours1', 'ours2'):
@@ -267,6 +270,60 @@ def respread(D, V):
     return changed, skipped
 
 
+def spread_alt(D, V):
+    """우리 2안은 다른 사람(2026-12-08 사용자 「케릭터 차이가 많이 안보여」) — worlds.<세계>.alt.person 이 있으면 빈 얼굴 · 몸을 채운다.
+    얼굴은 1안과 셋(신수 · 세계 해시로 고른 세 칸, 넷째 칸은 그 세계에서 겹치면) 다르게, 그 세계 다른 신수의 1안 · 2안과 세 칸 넘게 같지 않게,
+    몸은 1안과 다르고 그 신수 · 그 세계에서 덜 쓴 것. 홑꺼풀은 동쪽 신수만 · 어두운 피부엔 soft_full · heart 입술 없음"""
+    cs, F = D['creatures'], V['FACE_FIELDS']
+    order = sorted(cs, key=lambda c: h(c['key'], 'alt'))
+    for w in D['world_order']:
+        faces = [(c['key'], c['worlds'][w]['person']) for c in cs]
+        faces += [(c['key'], (c['worlds'][w].get('alt') or {}).get('person')) for c in cs if all(((c['worlds'][w].get('alt') or {}).get('person') or {}).get(f) for f in F)]
+        wused = {f: collections.Counter() for f in F + ['body']}
+        for c in cs:
+            for P in (c['worlds'][w]['person'], (c['worlds'][w].get('alt') or {}).get('person') or {}):
+                for f in F + ['body']:
+                    if P.get(f):
+                        wused[f][P[f]] += 1
+        for c in order:
+            A = (c['worlds'][w].get('alt') or {}).get('person')
+            if A is None or all(A.get(f) for f in F + ['body']):
+                continue
+            base = c['worlds'][w]['person']
+            mine = {f: collections.Counter(c['worlds'][x]['person'].get(f) for x in D['world_order']) for f in F + ['body']}
+            rot = sorted(F, key=lambda f: h(c['key'], w, 'altf', f))
+            change = set(rot[:3])
+            for f in rot:
+                if A.get(f):
+                    continue
+                if f not in change:
+                    A[f] = base[f]
+                    continue
+                def clash(v, f=f):
+                    trial = dict((g, A.get(g) or base[g]) for g in F)
+                    trial[f] = v
+                    return max([sum(trial[g] == (OP or {}).get(g) for g in F) for k, OP in faces if k != c['key']] + [0]) > 2
+                cand = [v for v in V['FACE'][f] if v != base[f] and not (v == 'monolid' and c.get('region') != 'east') and lips_ok(f, v, base.get('skin'))]
+                A[f] = pick(cand, c['key'] + w + 'alt' + f, clash, lambda v: wused[f][v], lambda v: mine[f][v])
+                wused[f][A[f]] += 1
+            # 셋을 바꿨는데도 다른 신수와 겹치면 남은 칸 하나를 더 바꾼다
+            def worst():
+                return max([sum(A[g] == (OP or {}).get(g) for g in F) for k, OP in faces if k != c['key']] + [0])
+            if worst() > 2:
+                for f in rot[3:]:
+                    cand = [v for v in V['FACE'][f] if v != base[f] and not (v == 'monolid' and c.get('region') != 'east') and lips_ok(f, v, base.get('skin'))]
+                    old = A[f]
+                    A[f] = pick(cand, c['key'] + w + 'alt+' + f, lambda v: (A.__setitem__(f, v), worst())[1], lambda v: wused[f][v])
+                    if worst() <= 2:
+                        break
+                    A[f] = old
+            if not A.get('body'):
+                cand = [v for v in V['BODY'] if v != base['body']]
+                A['body'] = pick(cand, c['key'] + w + 'altbody', lambda v: wused['body'][v], lambda v: mine['body'][v])
+                wused['body'][A['body']] += 1
+            faces.append((c['key'], A))
+
+
 def report(D, V):
     cs = D['creatures']
     out = []
@@ -304,6 +361,7 @@ def main(argv):
         print('바꾼 칸 %d · 고른 그림이라 둔 칸 %d' % (len(changed), len(skipped)))
         return 0
     spread(D, V)
+    spread_alt(D, V)
     write(D)
     print(report(D, V))
     return 0

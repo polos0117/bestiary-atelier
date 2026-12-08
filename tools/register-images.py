@@ -11,11 +11,12 @@
 
 added 에 {파일: 등록한 날} — 이번에 새로 적힌 파일만 오늘 날짜를 받는다.
 기록(records/<신수>/<세계>.<화풍>-ui.json)이 있으면 그 design(ours1 · ours2 · gpt1 · gpt2)도 byForm 에 적는다 — 도감이 어느 안이 뽑혔는지 보인다.
+GPT 설계면 그 화장(makeup) · 머리 주색(hair)도 — 일상컷이 고른 안의 사람을 따른다(2026-12-08).
 """
 import argparse, datetime, json, os, re, struct, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-STYLES = ['bestiary_cine_gloss', 'bestiary_paint_gloss']   # 새 기본 화풍(2026-12-06)부터 — 옛 화풍 그림도 그대로 등록
+STYLES = ['bestiary_cine_gloss_r2', 'bestiary_cine_gloss', 'bestiary_paint_gloss']   # 새 판(2026-12-08 · 2판)부터 — 옛 판 그림도 그대로 등록(lib/prompt-bestiary.js STYLES 와 같게)
 SIZE = (1024, 1536)
 PAT = re.compile(r'^([a-z0-9_]+)_f(?:_casual(\d+))?\.webp$')
 CASUAL_SIZES = [(1024, 1536), (1024, 1024), (1536, 1024)]
@@ -88,10 +89,22 @@ def scan(img_dir, D):
 
 
 def design_of(img_root, card, style, world):
+    """기록의 설계 갈래 — GPT 설계는 그 얼굴의 화장 · 머리 주색도(2026-12-08, 일상컷이 고른 안을 따른다). 없으면 {}"""
     p = os.path.join(img_root, 'records', card, f'{world}.{style}-ui.json')
     if not os.path.exists(p):
-        return None
-    return (json.load(open(p, encoding='utf-8')).get('generation') or {}).get('design')
+        return {}
+    r = json.load(open(p, encoding='utf-8'))
+    d = (r.get('generation') or {}).get('design')
+    if not d:
+        return {}
+    out = {'design': d}
+    if d.startswith('gpt'):
+        if r.get('makeup'):
+            out['makeup'] = r['makeup']
+        h = ((r.get('person') or {}).get('hair') or {}).get('main')
+        if h:
+            out['hair'] = h
+    return out
 
 
 def render(found, D, added, img_root=None, casual=None):
@@ -99,9 +112,7 @@ def render(found, D, added, img_root=None, casual=None):
     img = {}
     for (card, style, world), f in sorted(found.items(), key=lambda x: (order.index(x[0][0]), x[0][1], D['world_order'].index(x[0][2]))):
         e = {'f': f}
-        d = design_of(img_root, card, style, world) if img_root else None
-        if d:
-            e['design'] = d
+        e.update(design_of(img_root, card, style, world) if img_root else {})
         ns = (casual or {}).get((card, style, world)) or {}
         if ns:
             e['casual'] = [ns[n] for n in sorted(ns)]

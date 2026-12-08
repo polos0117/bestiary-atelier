@@ -20,7 +20,7 @@
 'use strict';
 const fs = require('node:fs'), path = require('node:path'), crypto = require('node:crypto'), cp = require('node:child_process');
 const ROOT = path.join(__dirname, '..');
-const P = require('../lib/prompt-bestiary.js'), L = require('../lib/look-bestiary.js');
+const P = require('../lib/prompt-bestiary.js'), L = require('../lib/look-bestiary.js'), C = require('../lib/prompt-casual-bestiary.js');
 const D = JSON.parse(fs.readFileSync(process.env.PACK_DESIGN || path.join(ROOT, 'data', 'bestiary-design.json'), 'utf8'));
 const MAX_WORDS = 1050;   /* 2026-12-06 세계마다 화장 · 피부 표시 · 기운 줄(열 신수) — 가장 긴 우리 글 983 */
 const TOK = /\[([A-Z_]+)\]/g;
@@ -32,46 +32,93 @@ function need(card, world) {
 const bare = s => String(s || '').trim().replace(/[.;,\s]+$/, '');
 const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
-/* 채울 칸이 든 틀 — 설계표 사본의 그 세계 칸을 [칸] 으로 바꿔 조립기에 넣고, 낱말 표 글(실루엣 · 노출 · 머리 · 앞머리)은 조립 뒤에 [칸] 으로 */
+/* 채울 칸이 든 틀 — 설계표 사본의 그 세계 칸을 [칸] 으로 바꿔 조립기에 넣고, 낱말 표 글(실루엣 · 노출 · 머리 · 앞머리 · 얼굴)은 조립 뒤에 [칸] 으로.
+   2026-12-08 얼굴도 연다(사용자 「GPT 둘 얼굴도 열기」 「머리색도 안마다 다르게」) — 얼굴 다섯 칸 · 눈색 · 입술색 · 화장 · 머리색 · 표정. 나이 · 몸 · 피부 · 성격 · 몸 특징은 박혀 있다.
+   얼굴 칸은 낱말 표 글이 쉼표를 품어(「thin, straight brows」) 쌍반점으로 나눈다 */
 function template(card, world) {
   const T = JSON.parse(JSON.stringify(D)), c = P.find(T, card), W = c.worlds[world], lore = world === 'lore';
-  const X = W.look, S = L.SIL[world][X.sil];
+  const X = W.look, S = L.SIL[world][X.sil], face = P.faceLine(c, world, 1);
   Object.assign(W, { role: '[ROLE]', materials: '[MATERIALS]', sharp: '[SHARP]', held: '[HELD]', costume: lore ? '[COSTUME]' : '[DETAILS]',
-    colours: '[COLOURS]', scene: '[SCENE]', light: '[LIGHT]', top: '[TOP]' });
+    colours: '[COLOURS]', scene: '[SCENE]', light: '[LIGHT]', top: '[TOP]', makeup: '[MAKEUP]' });
+  W.person.hair = hasAccent(c) ? { main: '[HAIR_MAIN]', accent: '[HAIR_ACCENT]' } : { main: '[HAIR_MAIN]' };
+  c.expression = '[EXPRESSION]';
   if (W.frame) W.frame = '[FRAME]';
   if (lore) W.exposure = '[EXPOSURE]';
   else Object.assign(W, { head: '[HEAD]', worn: '[WORN]', weapon: '[WEAPON]' });
   const r = P.build(T, card, world, 1);
   if (r.missing.length) throw new Error('설계가 비었다: ' + r.missing.join(', '));
   let t = r.text
+    .replace('Face: ' + face, 'Face: [FACE_SHAPE]; [EYES], fully open with the iris clearly visible; [BROWS]; [NOSE]; [LIPS]; ' + bare(W.person.skin) + '.')
+    .replace('[HELD], [EXPRESSION].', '[HELD]; [EXPRESSION].')
     .replace('Silhouette: ' + S.en, 'Silhouette: [SILHOUETTE]')
     .replace(', ' + L.HAIR[X.hair].en + ', ' + L.BANGS[X.bangs].en, ', [HAIRSTYLE], [BANGS]');
   if (!lore) t = t.replace('Exposure (bold): ' + S.exposure, 'Exposure (bold): [EXPOSURE]');
+  for (const k of ['FACE_SHAPE', 'EYES', 'LIPS', 'MAKEUP', 'HAIR_MAIN', 'EXPRESSION', 'SILHOUETTE', 'HAIRSTYLE'])
+    if (t.indexOf('[' + k + ']') < 0) throw new Error('틀에 [' + k + '] 가 안 들어갔다 — 조립기 글이 바뀌었나');
   return t;
 }
+const hasAccent = c => /\{accent\}/.test(c.hair_feature || '');
 /* 채운 글을 틀에 대어 [칸] 값을 뽑는다. 틀 밖 글이 한 글자라도 다르면 null */
+/* 낱말 표 칸은 표 글을 먼저 대 본다 — 표 글이 쉼표를 품어(「worn half-up, half-down, …」) 그냥 [^\n]+? 이면 첫 쉼표에서 잘린다(2026-12-08). 표 밖 글은 뒤의 [^\n]+? 가 받아 검사가 이름을 대 준다 */
+function listRe(world, name) {
+  const F = L.FACE, ent = { SILHOUETTE: L.SIL[world], HAIRSTYLE: L.HAIR, BANGS: L.BANGS, FACE_SHAPE: F.face_shape, BROWS: F.brows, NOSE: F.nose, EYES: F.eyes, LIPS: F.lips }[name];
+  if (!ent) return '[^\\n]+?';
+  const alts = Object.values(ent).map(v => v.en.split('{c}').map(esc).join('[^\\n;]+?')).sort((a, b) => b.length - a.length);
+  return '(?:' + alts.join('|') + '|[^\\n]+?)';
+}
 function readFill(card, world, text) {
   const t = template(card, world), names = [];
-  const re = new RegExp('^' + t.split(TOK).map((p, i) => i % 2 ? (names.push(p), '([^\\n]+?)') : esc(p)).join('') + '$');
+  const re = new RegExp('^' + t.split(TOK).map((p, i) => i % 2 ? (names.push(p), '(' + listRe(world, p) + ')') : esc(p)).join('') + '$');
   const m = re.exec(text);
   if (!m) return null;
   const out = {};
   names.forEach((n, i) => { out[n] = m[i + 1]; });
   return out;
 }
-/* 우리 두 안의 칸 값 — 같은 꼴로 뽑아 견준다 */
-function oursFill(card, world, v) { return readFill(card, world, P.build(D, card, world, v).text); }
+/* 우리 두 안의 값 — 설계표에서 바로(우리 글은 얼굴 줄 꼴이 틀과 달라 틀에 대지 않는다) */
+function oursFill(card, world, v) {
+  const c = P.find(D, card), W = c.worlds[world], X = v === 2 ? W.alt : W.look, Pn = P.personOf(c, world, v);
+  return { ROLE: bare(W.role), SCENE: bare(W.scene), FRAME: W.frame ? bare(W.frame) : '', COSTUME: bare(v === 2 && X.costume ? X.costume : W.costume), DETAILS: bare(W.costume),
+    MAKEUP: bare(P.makeupOf(c, world, v)), EXPRESSION: bare(c.expression), HAIR_MAIN: Pn.hair.main, EYE_COLOR: Pn.eye_color,
+    face: { face_shape: Pn.face_shape, eyes: Pn.eyes, brows: Pn.brows, nose: Pn.nose, lips: Pn.lips } };
+}
+
+/* 어두운 피부엔 도톰한 입술 · 붉은 립 없음 — tools/bestiary-design.py 와 같은 낱말(2026-12-07) */
+const DARK_SKIN = /\b(deep[- ]brown|dark[- ]brown|bronze|ebony|umber|mahogany|espresso|chocolate)\b/i, DARK_NO_LIPS = ['soft_full', 'heart'];
+const RED_LIP = /\b(red|crimson|scarlet|cherry|ruby|coral|vermilion|berry|wine|plum|burgundy)\b/i;
+const DARK_LIP = /\b(plum|burgundy|wine|oxblood|maroon|bronze|brown|deep red|deep rose|dark|black|crimson|berry)\b/i;
+const huesOf = s => C.huesOf(s);
+const FACE5 = ['face_shape', 'eyes', 'brows', 'nose', 'lips'];
+const sameFace = (a, b) => FACE5.filter(k => a[k] === b[k]).length;
 
 function choices(card, world) {
-  const c = P.find(D, card), W = c.worlds[world], lore = world === 'lore';
+  const c = P.find(D, card), W = c.worlds[world], lore = world === 'lore', F = L.FACE, dark = DARK_SKIN.test(W.person.skin || '');
   const taken = [W.look.sil, W.alt.sil], htaken = [W.look.hair, W.alt.hair];
   const long = ['unicorn', 'qinglong', 'sphinx', 'wendigo'].indexOf(card) >= 0 || /very long|mane/.test(c.hair_feature);
   return {
     sils: Object.entries(L.SIL[world]).filter(([k]) => taken.indexOf(k) < 0),
     hairs: Object.entries(L.HAIR).filter(([k, v]) => htaken.indexOf(k) < 0 && !(lore && v.lore === false) && !(long && v.len === 'short')),
-    bangs: Object.entries(L.BANGS)
+    bangs: Object.entries(L.BANGS),
+    face_shape: Object.entries(F.face_shape), brows: Object.entries(F.brows), nose: Object.entries(F.nose),
+    eyes: Object.entries(F.eyes).filter(([k]) => k !== 'monolid' || c.region === 'east'),
+    lips: Object.entries(F.lips).filter(([k]) => !(dark && DARK_NO_LIPS.indexOf(k) >= 0)), dark
   };
 }
+/* 「{c}」 가 든 낱말 표 글에 대어 열쇠와 색을 뽑는다 — 「long almond-shaped hazel eyes」 → [almond, hazel] */
+function withColour(list, text) {
+  for (const [k, v] of list) {
+    const [a, b] = v.en.split('{c}'), m = new RegExp('^' + esc(a) + '(.+?)' + esc(b) + '$').exec(text);
+    if (m) return [k, m[1].trim()];
+  }
+  return null;
+}
+/* 채운 글의 얼굴 · 색 — 틀 밖이거나 목록 밖이면 그 칸은 null */
+function faceOf(card, world, f) {
+  const ch = choices(card, world), pick = (list, t) => (list.find(([, v]) => v.en === t) || [null])[0];
+  const e = withColour(ch.eyes, f.EYES), l = withColour(ch.lips, f.LIPS);
+  return { face_shape: pick(ch.face_shape, f.FACE_SHAPE), eyes: e && e[0], eye_color: e && e[1], brows: pick(ch.brows, f.BROWS), nose: pick(ch.nose, f.NOSE), lips: l && l[0], lip: l && l[1] };
+}
+const overlap = (a, b) => a.filter(h => b.indexOf(h) >= 0);
 
 function fillErrors(card, world, text, other) {
   need(card, world);
@@ -89,16 +136,44 @@ function fillErrors(card, world, text, other) {
   if (!ch.hairs.some(([, v]) => v.en === f.HAIRSTYLE)) errs.push('머리 모양은 주문의 목록에서 우리 1안 · 2안이 아닌 것 하나를 글자 그대로');
   if (!ch.bangs.some(([, v]) => v.en === f.BANGS)) errs.push('앞머리는 주문의 목록에서 글자 그대로');
   const cos = lore ? 'COSTUME' : 'DETAILS';
-  for (const k of [cos, 'SCENE', 'ROLE']) {
-    if ([o1[k], o2[k]].indexOf(f[k]) >= 0) errs.push(k + ' 가 우리 설계와 같다 — 새로 짓는다');
+  for (const k of [cos, 'SCENE', 'ROLE', 'MAKEUP', 'EXPRESSION']) {
+    if ([o1[k], o2[k]].indexOf(bare(f[k])) >= 0) errs.push(k + ' 가 우리 설계와 같다 — 새로 짓는다');
   }
+  // 얼굴 — 다섯 칸은 목록에서 글자 그대로(눈 · 입술은 {c} 자리에 색), 우리 두 안과 셋 이상 다르게(2026-12-08)
+  const fc = faceOf(card, world, f);
+  if (!fc.face_shape) errs.push('얼굴형([FACE_SHAPE])은 목록에서 글자 그대로');
+  if (!fc.eyes) errs.push('눈([EYES])은 목록 글의 {c} 자리에 눈색을 넣어서' + (P.find(D, card).region === 'east' ? '' : ' — 홑꺼풀(monolid)은 동쪽 신수만'));
+  if (!fc.brows) errs.push('눈썹([BROWS])은 목록에서 글자 그대로');
+  if (!fc.nose) errs.push('코([NOSE])는 목록에서 글자 그대로');
+  if (!fc.lips) errs.push('입술([LIPS])은 목록 글의 {c} 자리에 입술색을 넣어서' + (ch.dark ? ' — 어두운 피부엔 도톰한 · 하트 입술 없이' : ''));
+  if (FACE5.every(k => fc[k])) for (const [n, o] of [['1안', o1], ['2안', o2]]) {
+    const same = sameFace(fc, o.face); if (same > 2) errs.push('얼굴이 우리 ' + n + '과 ' + same + ' 칸 같다 — 다섯 칸 가운데 셋 이상 다르게');
+  }
+  if (fc.eye_color) {
+    const h = huesOf(fc.eye_color), hit = overlap(h, huesOf(o1.EYE_COLOR).concat(huesOf(o2.EYE_COLOR)));
+    if (!h.length) errs.push('눈색에 색 갈래가 안 보인다 — ' + fc.eye_color);
+    else if (hit.length) errs.push('눈색이 우리 두 안과 같은 갈래(' + hit.join(' · ') + ') — 우리 ' + o1.EYE_COLOR + ' · ' + o2.EYE_COLOR);
+  }
+  const hm = huesOf(f.HAIR_MAIN), h1 = huesOf(o1.HAIR_MAIN), h2 = huesOf(o2.HAIR_MAIN);
+  if (!hm.length) errs.push('머리 주색([HAIR_MAIN])에 색 갈래가 안 보인다');
+  else if (overlap(hm, h1).length) errs.push('머리 주색이 우리 1안(' + o1.HAIR_MAIN + ')과 같은 갈래(' + overlap(hm, h1).join(' · ') + ') — 갈래를 바꾼다');
+  else if (hm.join() === h2.join()) errs.push('머리 주색이 우리 2안(' + o2.HAIR_MAIN + ')과 같은 갈래 — 갈래를 바꾼다');
+  const lipw = (fc.lip || '') + ' ' + String(f.MAKEUP).split(/[,;]/).filter(y => /\blips?\b|\bgloss\b/.test(y)).join(' ');
+  if (DARK_LIP.test(fc.lip || '')) errs.push('입술색이 진하다 — ' + fc.lip);
+  if (ch.dark && RED_LIP.test(lipw)) errs.push('어두운 피부에 붉은 입술 말(' + RED_LIP.exec(lipw)[0] + ')');
   if (other) {
     const ob = String(other).replace(/\r/g, '').trim().replace(/^SUMMARY:.*\n+/, ''), of = readFill(card, world, ob);
-    if (of) for (const k of ['SILHOUETTE', 'HAIRSTYLE', cos, 'SCENE']) if (of[k] === f[k]) errs.push(k + ' 가 다른 GPT 설계와 같다');
+    if (of) {
+      for (const k of ['SILHOUETTE', 'HAIRSTYLE', cos, 'SCENE', 'MAKEUP', 'EXPRESSION']) if (of[k] === f[k]) errs.push(k + ' 가 다른 GPT 설계와 같다');
+      const ofc = faceOf(card, world, of);
+      if (FACE5.every(k => fc[k] && ofc[k]) && sameFace(fc, ofc) > 2) errs.push('얼굴이 다른 GPT 설계와 ' + sameFace(fc, ofc) + ' 칸 같다 — 셋 이상 다르게');
+      if (fc.eye_color && ofc.eye_color && huesOf(fc.eye_color).join() === huesOf(ofc.eye_color).join()) errs.push('눈색이 다른 GPT 설계와 같은 갈래');
+      if (hm.length && hm.join() === huesOf(of.HAIR_MAIN).join()) errs.push('머리 주색이 다른 GPT 설계와 같은 갈래');
+    }
   }
   for (const [k, v] of Object.entries(f)) if (v.trim().length < 3) errs.push(k + ' 가 비었다');
   if (/\b(girl|girls|teen|teenage|child|children|kid|schoolgirl|loli|nude|naked|topless|bottomless|nipples?)\b/i.test(body)) errs.push('금지 낱말');
-  if (/\b(angular|sculpted|muscular|toned abs|wrinkles|pores)\b/i.test(f[cos] + ' ' + f.ROLE)) errs.push('실사로 끄는 말');
+  if (/\b(angular|sculpted|hollow(?:ed)?|deep-set|muscular|toned abs|wrinkles|pores)\b/i.test([f[cos], f.ROLE, f.MAKEUP, f.EXPRESSION, f.EYES, f.LIPS].join(' '))) errs.push('실사로 끄는 말');
   if (!lore && /\b(ears?|tail|horns?|wings?|scales?)\b/i.test(f.ROLE) && /growing from/i.test(f.ROLE)) errs.push('다섯 세계는 몸에 돋는 것이 없다');
   const w = P.words(body); if (w > MAX_WORDS) errs.push('너무 길다(' + w + ' 낱말 > ' + MAX_WORDS + ')');
   return errs;
@@ -107,7 +182,9 @@ function fillErrors(card, world, text, other) {
 function freeBrief(card, world) {
   const c = P.find(D, card), lore = world === 'lore', ch = choices(card, world);
   const o = [oursFill(card, world, 1), oursFill(card, world, 2)];
-  const L1 = c.worlds[world].look, L2 = c.worlds[world].alt;
+  const L1 = c.worlds[world].look, L2 = c.worlds[world].alt, F = L.FACE, fk = (g, k) => F[g][k].ko;
+  const faceKo = x => fk('face_shape', x.face.face_shape) + ' · ' + fk('eyes', x.face.eyes) + ' · ' + fk('brows', x.face.brows) + ' · ' + fk('nose', x.face.nose) + ' · ' + fk('lips', x.face.lips);
+  const banHue = [...new Set(huesOf(o[0].EYE_COLOR).concat(huesOf(o[1].EYE_COLOR)))];
   return [
     '# GPT 설계 주문 — ' + c.ko + ' · ' + D.worlds[world].ko + '(' + world + ') · 시트 5 · 6',
     '',
@@ -115,17 +192,39 @@ function freeBrief(card, world) {
     '`node tools/prompt-pack.cjs check ' + card + ' ' + world + ' <gpt2 글> --other <gpt1 글>` (gpt1 도 같은 식으로) — 「맞음」 일 때만 그린다.',
     '',
     '## 지킬 것',
-    '- 같은 사람이다 — 얼굴 · 몸 · 머리색 · 성격' + (lore ? ' · 몸 특징 줄' : ' · 「몸은 사람」 줄') + '은 틀에 박혀 있다. 고치지 않는다.',
+    '- 같은 신수다 — 나이 · 몸 · 피부 · 성격' + (lore ? ' · 몸 특징 줄' : ' · 「몸은 사람」 줄') + '은 틀에 박혀 있다. 고치지 않는다.',
+    '- **얼굴은 새 사람으로**(2026-12-08): [FACE_SHAPE] · [BROWS] · [NOSE] 는 목록에서 글자 그대로, [EYES] · [LIPS] 는 목록 글의 `{c}` 자리에 눈색 · 입술색을 넣어서. 다섯 칸 가운데 셋 이상이 우리 1안 · 2안과 다르게, gpt1 · gpt2 끼리도 셋 이상 다르게.',
+    '- 눈색은 우리 두 안의 갈래(' + banHue.join(' · ') + ')를 피한다. [HAIR_MAIN] 머리 주색은 우리 1안 갈래(' + huesOf(o[0].HAIR_MAIN).join(' · ') + ')를 피하고 2안(' + o[1].HAIR_MAIN + ')과도 다른 갈래로' +
+      (hasAccent(c) ? ', [HAIR_ACCENT] 는 머리 특징의 덧색' : '') + '. gpt1 · gpt2 는 눈색 · 머리 주색 갈래도 서로 다르게.',
+    '- [MAKEUP] 화장 한 줄(눈 · 볼 · 입술) — 입술 말은 [LIPS] 색과 맞춘다. [EXPRESSION] 표정 한마디 — 성격 줄에 어울리게, 우리 것(' + o[0].EXPRESSION + ')과 다르게.' +
+      (ch.dark ? ' 어두운 피부 — 붉은 · 진한 입술 말 없이.' : ''),
     '- [SILHOUETTE] 는 아래 실루엣 목록에서 하나를 **글자 그대로**' + (lore ? '. [COSTUME] · [EXPOSURE] 는 그 꼴에 맞는 ' + (c.origin || '그 땅') + '의 옷과 노출(과감 — 깊은 목선 · 맨어깨 · 맨허리 · 높은 트임 가운데서)을 새로 쓴다.' : ', [EXPOSURE] 는 그 실루엣의 노출 글을 **글자 그대로**. [DETAILS] 는 꼴 없는 세부(재질 · 문양 · 장신구, 신수 「' + c.sign + '」 결)만.'),
     '- [HAIRSTYLE] 은 머리 목록에서, [BANGS] 는 앞머리 목록에서 글자 그대로. gpt1 · gpt2 는 실루엣 · 머리 모양 · 옷 · 장면이 서로 다르게.',
     lore ? '' : '- [HEAD] · [WORN] · [WEAPON] 은 세 표지 — 뜻은 우리 설계와 같게(머리 장식 · 입는 장비나 머리 · 「' + c.sign + '」을 실은 무기 한 자루), 생김새는 새로. 몸에 돋게 쓰지 않는다.',
-    '- [ROLE] 역할 한마디 · [MATERIALS] 재질 빛 · [SHARP] 가장 또렷한 곳 · [HELD] 손에 든 것 · [SCENE] 장면 · [LIGHT] 빛 · [TOP] 머리끝(구도)' + (o[0] && o[0].FRAME ? ' · [FRAME] 틀 안에 둘 것' : '') + ' — 우리 1안 · 2안과 다르게.',
+    '- [ROLE] 역할 한마디 · [MATERIALS] 재질 빛 · [SHARP] 가장 또렷한 곳 · [HELD] 손에 든 것 · [SCENE] 장면 · [LIGHT] 빛 · [TOP] 머리끝(구도)' + (o[0].FRAME ? ' · [FRAME] 틀 안에 둘 것' : '') + ' — 우리 1안 · 2안과 다르게.',
     '- 그리지 않는 것: 어린 티 · 알몸 · 읽히는 글자 · 실존 캐릭터 · 끔찍한 것 · 실사로 끄는 얼굴 · 몸 말.',
     '',
     '## 우리 두 안(피한다)',
-    '- 1안: 실루엣 ' + L.SIL[world][L1.sil].ko + ' · 머리 ' + L.HAIR[L1.hair].ko + ' · 앞머리 ' + L.BANGS[L1.bangs].ko,
-    '- 2안: 실루엣 ' + L.SIL[world][L2.sil].ko + ' · 머리 ' + L.HAIR[L2.hair].ko + ' · 앞머리 ' + L.BANGS[L2.bangs].ko,
+    '- 1안: 실루엣 ' + L.SIL[world][L1.sil].ko + ' · 머리 ' + L.HAIR[L1.hair].ko + ' · 앞머리 ' + L.BANGS[L1.bangs].ko + ' · 얼굴 ' + faceKo(o[0]) + ' · 눈 ' + o[0].EYE_COLOR + ' · 머리색 ' + o[0].HAIR_MAIN,
+    '- 2안: 실루엣 ' + L.SIL[world][L2.sil].ko + ' · 머리 ' + L.HAIR[L2.hair].ko + ' · 앞머리 ' + L.BANGS[L2.bangs].ko + ' · 얼굴 ' + faceKo(o[1]) + ' · 눈 ' + o[1].EYE_COLOR + ' · 머리색 ' + o[1].HAIR_MAIN,
+    '- 화장 1안: ' + o[0].MAKEUP,
+    '- 화장 2안: ' + o[1].MAKEUP,
     '- 장면(1 · 2안 같다): ' + o[0].SCENE,
+    '',
+    '## 얼굴형 목록',
+    ...ch.face_shape.map(([k, v]) => '- ' + v.ko + ': ' + v.en),
+    '',
+    '## 눈 목록({c} 에 눈색)',
+    ...ch.eyes.map(([k, v]) => '- ' + v.ko + ': ' + v.en),
+    '',
+    '## 눈썹 목록',
+    ...ch.brows.map(([k, v]) => '- ' + v.ko + ': ' + v.en),
+    '',
+    '## 코 목록',
+    ...ch.nose.map(([k, v]) => '- ' + v.ko + ': ' + v.en),
+    '',
+    '## 입술 목록({c} 에 입술색)',
+    ...ch.lips.map(([k, v]) => '- ' + v.ko + ': ' + v.en),
     '',
     '## 실루엣 목록(하나를 글자 그대로)',
     ...ch.sils.map(([k, v]) => '- ' + v.ko + ' `' + k + '`\n  - Silhouette: ' + v.en + (lore ? '' : '\n  - Exposure: ' + v.exposure)),
@@ -193,6 +292,10 @@ function cmdStage(o) {
     const bangs = Object.entries(L.BANGS).find(([, v]) => v.en === f.BANGS)[0];
     rec = { creature: card, ko: P.find(D, card).ko, world, world_ko: D.worlds[world].ko, style: P.STYLE_KEY, size: [1024, 1536],
       design, sil, hair, bangs, prompt: body, summary: /^SUMMARY:\s*(.+)$/m.exec(text)[1].trim() };
+    const fc = faceOf(card, world, f);   // 2026-12-08 GPT 설계의 얼굴 · 색 · 화장 · 표정도 적어 둔다
+    rec.person = { face_shape: fc.face_shape, eyes: fc.eyes, brows: fc.brows, nose: fc.nose, lips: fc.lips, eye_color: fc.eye_color, lip: fc.lip,
+      hair: Object.assign({ main: f.HAIR_MAIN }, f.HAIR_ACCENT ? { accent: f.HAIR_ACCENT } : {}) };
+    rec.makeup = f.MAKEUP; rec.expression = f.EXPRESSION;
   }
   const file = card + '_' + world + '_' + P.STYLE_KEY + '_f.webp';
   const dst = path.join(img, 'img', file), recDst = path.join(img, 'records', card, world + '.' + P.STYLE_KEY + '-ui.json');
@@ -277,4 +380,4 @@ function main() {
   return 2;
 }
 if (require.main === module) { try { process.exit(main()); } catch (e) { console.error(e.message); process.exit(1); } }
-module.exports = { template, readFill, fillErrors, freeBrief, choices };
+module.exports = { template, readFill, fillErrors, freeBrief, choices, oursFill, faceOf };

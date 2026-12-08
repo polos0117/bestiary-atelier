@@ -20,7 +20,8 @@ node tools/prompt-pack.cjs build <신수> --out pack/<신수>          # 세계 
 
 `<세계>-free.txt` 를 읽고 「틀」 의 **[칸] 만** 채운 글 둘 — `pack/<신수>/<세계>-gpt1.txt` · `-gpt2.txt`. 맨 앞 줄 `SUMMARY: <한 문장>`, 빈 줄, 그다음 채운 틀.
 
-- 틀 밖 글(화풍 · 얼굴 · 나이 · 몸 · 머리색 · 성격 · 몸 특징 또는 「몸은 사람」 · 구도 · 금지)은 한 글자도 고치지 않는다 — 그 세계의 그 사람이다(얼굴 · 몸 · 머리색은 세계마다 조금 다르다, 2026-12-06).
+- 틀 밖 글(화풍 · 나이 · 몸 · 피부 · 성격 · 몸 특징 또는 「몸은 사람」 · 구도 · 금지)은 한 글자도 고치지 않는다.
+- 얼굴은 새 사람으로(2026-12-08 「GPT 둘 얼굴도 열기」): [FACE_SHAPE] · [BROWS] · [NOSE] 는 목록에서 글자 그대로, [EYES] · [LIPS] 는 목록 글의 `{c}` 에 색을 넣어. 우리 두 안 · 다른 GPT 설계와 다섯 칸 가운데 셋 이상 다르게. 눈색은 우리 두 안의 갈래를, [HAIR_MAIN] 은 우리 1안 갈래와 2안 갈래를 피하고 gpt1 · gpt2 끼리도 다르게. [MAKEUP] · [EXPRESSION] 도 새로(입술 말은 [LIPS] 색과 맞게, 어두운 피부엔 붉은 · 진한 입술 말 없이). 올릴 때 기록에 얼굴 · 색 · 화장 · 표정이 남고, 등록부에 화장 · 머리 주색이 적혀 일상컷이 따른다.
 - [SILHOUETTE] · [HAIRSTYLE] · [BANGS] 는 주문의 목록에서 글자 그대로(우리 두 안이 쓴 것은 목록에 없다). 다섯 세계의 [EXPOSURE] 는 고른 실루엣의 노출 글 그대로.
 - 옷([COSTUME] · [DETAILS]) · 장면 · 역할은 우리 두 안과 다르게, gpt1 · gpt2 끼리도 실루엣 · 머리 · 옷 · 장면이 다르게.
 
@@ -66,7 +67,7 @@ node tools/api-draw.cjs sheet pack/<신수>/<세계>-sheet.jpg pack/<신수>/<�
 node tools/prompt-pack.cjs stage <신수> <세계> pack/<신수>/<세계>-<번호>.png --design <위 표> --img ../bestiary-atelier-img --model <그린 모델> --by gpt-session
 ```
 
-- 그림 저장소 `img/<신수>_<세계>_bestiary_cine_gloss_f.webp`(품질 90) + `records/<신수>/<세계>.bestiary_cine_gloss-ui.json`(지시문 · 고른 안 · png_sha256). **같은 이름이 있으면 멈춘다 — 덮지 않는다.**
+- 그림 저장소 `img/<신수>_<세계>_bestiary_cine_gloss_r2_f.webp`(품질 90) + `records/<신수>/<세계>.bestiary_cine_gloss_r2-ui.json`(지시문 · 고른 안 · png_sha256). **같은 이름이 있으면 멈춘다 — 덮지 않는다.**
 - 우리 안은 묶음의 지시문이 지금 설계표와 같은지 본다 — 다르면 `build` 를 다시 돌리고 그 글로 그렸는지 확인한다.
 - 그림 저장소만 커밋 · push(신수 하나 한 커밋, `git pull --rebase` 뒤 일반 push). 코드 저장소는 커밋하지 않는다 — 등록은 워크플로(`.github/workflows/register-images.yml`, 한 시간마다 · Actions 의 Run workflow)가 적는다.
 - stage 가 고친 `data/img.json` 은 **아직 되돌리지 않는다** — 5 의 일상컷 계획이 이 등록을 읽는다. 5 가 끝나면 `git checkout data/img.json`.
@@ -82,7 +83,7 @@ node tools/casual-plan.cjs <신수> --world <세계> --out pack/<신수>/casual 
 ```
 
 - 계획을 짠 뒤 조립기가 바뀌었으면(`git pull` 로 받은 뒤) 아직 안 그린 칸은 `node tools/casual-plan.cjs <신수> --world <세계> --rebuild <칸들|all> --plan pack/<신수>/casual` — 장면은 그대로, 지시문만 새 글로.
-- 칸마다 `<세계>-casualN-prompt.txt` — **참고 그림(그 세계 그림 `../bestiary-atelier-img/img/<신수>_<세계>_bestiary_cine_gloss_f.webp`)을 붙여 images/edits 로** 그 글 그대로, 칸마다 한 장. 크기는 지시문 Output 줄(2:3 · 1:1 · 3:2). 90번도 같다 — 한 세계 열두 장.
+- 칸마다 `<세계>-casualN-prompt.txt` — **참고 그림(그 세계 그림 `../bestiary-atelier-img/img/<신수>_<세계>_bestiary_cine_gloss_r2_f.webp`)을 붙여 images/edits 로** 그 글 그대로, 칸마다 한 장. 크기는 지시문 Output 줄(2:3 · 1:1 · 3:2). 90번도 같다 — 한 세계 열두 장.
 - 자유 칸(✦ 10 · 11)은 지시문의 「…」 를 채워 그리고(채운 옷은 `WORLD STYLE (required)` 줄의 그 세계 결 · 꾸밈 둘을 따른다), 채운 글을 `generation.free_prompt` · `free_design` 으로 남긴다. 코스프레 칸은 그린 캐릭터 · 재단을 `generation.cosplay` 로.
 - **막히면 — 다시 · 노출 낮추기 · 계획 바꾸기**(다른 공방과 같다, 사용자 2026-12-05 「일상컷 다른공방처럼 수위 낮춰가며 그리게 바꿔줘」):
   ① 같은 글로 한 번 더(90번은 두 번 더). ② 또 막히면 노출을 한 단계 낮춰 다시 쓴 글로 — 과감 → 보통 → 적게, 단계마다 한 번(90번은 세 번):

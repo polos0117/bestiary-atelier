@@ -8,6 +8,16 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-08 · claude · 2안 · GPT 설계를 다른 사람으로, 화풍 판 올림(bestiary_cine_gloss_r2)
+- data/bestiary-design.json — 120칸 모두 2안 사람(alt.person — 얼굴 다섯 칸 · 몸 · 눈색 · 머리색 · 입술색, 일부 표)과 2안 화장(alt.makeup). 판을 올려 잠금이 풀린 19칸에 2안 색 구성(colours_alt). 구미호 판타지 1안 색 글에 vermilion cords 한 마디(2안 덧색 갈래가 없어서)
+- lib/prompt-bestiary.js — STYLE_KEY bestiary_cine_gloss_r2(글 그대로), personOf · makeupOf · faceLine · hairOf 가 안을 받는다(2안 = alt.person 을 1안 위에)
+- tools/bestiary-design.py — 2안 사람 검사(얼굴 셋 이상 · 몸 · 눈색 · 머리 주색 갈래 · 화장이 1안과 다르게, 다른 신수 얼굴 · 머리색 짝 겹침, 어두운 피부 입술, 화장 입술 ↔ lip), 「고른 그림」 은 지금 판만
+- tools/look-spread.py — alt.person 얼굴 · 몸 빈 칸 채우기, 고른 그림은 지금 판만
+- tools/prompt-pack.cjs — GPT 주문에 얼굴 다섯 칸 · 눈색 · 입술색 · 머리색 · 화장 · 표정 칸을 열고 검사(우리 두 안 · 다른 GPT 와 얼굴 셋 이상 · 색 갈래 다르게), 표 글에 쉼표가 든 칸(머리 모양 등)이 잘리던 것 고침, 올릴 때 기록에 얼굴 · 색 · 화장 · 표정
+- lib/prompt-casual-bestiary.js · tools/casual-plan.cjs · tools/register-images.py — 일상컷 화장 · 머리 갈래가 고른 안(1안 · 2안 · GPT)을 따른다. 등록부에 GPT 설계의 makeup · hair
+- lib/dex.js · lib/words.js · index.html — 도감 기본 보기는 지금 판만(옛 판은 화풍 고르개), 「시네 광택 · 2판」
+- tests/prompt-bestiary.cjs · prompt-pack.cjs · casual-plan.cjs · screen.cjs, AGENTS.md · IMAGE_RULES.md · docs/GPT_WORLD.md — 새 판 열쇠와 2안 · GPT 다른 사람
+
 ## 2026-12-08 · gpt · 서큐버스 솔라펑크 5번과 일상컷 12장 등록
 - 그림 저장소 img/ · records/succubus/solarpunk* — 선택한 5번(gpt1)과 같은 인물의 일상컷 1~11·90을 WebP 품질 90으로 추가했다. 원본은 재생성·삭제 없이 보존하고 6·8번 등록용 사본만 비례 축소했다. 참고 이미지 해시·자유 설계·코스프레와 계획 대비 구도·의상·소품 차이를 기록했다.
 - .github/workflows/register-images.yml — 이미지 커밋 3d539f4e02cf6d540e34339b34e8ca66b1f4f7db의 도감·일상컷 색인 자동 등록을 요청한다. data/img.json은 직접 수정하지 않는다. 터미널 Git 인증이 없어 연결된 GitHub 기능으로 main을 강제 갱신 없이 전진시켰다.

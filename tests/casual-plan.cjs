@@ -9,7 +9,7 @@ const ROOT = path.join(__dirname, '..');
 const WORLDS = ['lore', 'fantasy', 'steampunk', 'cyberpunk', 'mecha', 'solarpunk'];
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'bestiary-casual-'));
 const imgFile = path.join(tmp, 'img.json'), img = { img: {}, added: {} };
-for (const k of ['gumiho', 'unicorn']) img.img[k] = { byStyle: { bestiary_cine_gloss: { byForm: Object.fromEntries(WORLDS.map(w => [w, { f: `${k}_${w}_bestiary_cine_gloss_f.webp` }])) } } };
+for (const k of ['gumiho', 'unicorn']) img.img[k] = { byStyle: { bestiary_cine_gloss_r2: { byForm: Object.fromEntries(WORLDS.map(w => [w, { f: `${k}_${w}_bestiary_cine_gloss_r2_f.webp` }])) } } };
 fs.writeFileSync(imgFile, JSON.stringify(img));
 process.env.BESTIARY_IMG_FILE = imgFile;
 process.env.BESTIARY_IMG_REPO = tmp;   /* 참고 그림 파일은 없다 — ref_sha256 은 null */
@@ -107,9 +107,9 @@ for (const [i, world] of WORLDS.entries()) {
       if (g) assert(t.includes(ws.groups[g].en), w + ': 옷 갈래 세계판 ' + g);
       if (/-denier/.test(t) && !c.sfree) assert(!/-denier nylon/.test(t) && t.includes('-denier ' + ws.hosiery), w + ': 데니어 천이 그 세계 것');
     }
-    assert.equal(r.ref, `gumiho_${world}_bestiary_cine_gloss_f.webp`, w + ': 참고 그림은 그 세계 그림');
+    assert.equal(r.ref, `gumiho_${world}_bestiary_cine_gloss_r2_f.webp`, w + ': 참고 그림은 그 세계 그림');
     assert('ref_sha256' in r, w + ': 기록에 ref_sha256 자리');
-    assert.equal(r.file, `gumiho_${world}_bestiary_cine_gloss_f_casual${c.n}.webp`, w + ': 파일 이름');
+    assert.equal(r.file, `gumiho_${world}_bestiary_cine_gloss_r2_f_casual${c.n}.webp`, w + ': 파일 이름');
     assert(t.startsWith('Use the attached image as the reference — her '), w + ': 첫 줄은 참고 그림');
     assert(/\bAvoid: .*oily or plastic-looking skin/.test(t), w + ': Avoid 에 화풍 끝말');
     assert(/intimate areas covered|stays fully opaque|fully covered/.test(t) || c.sfree, w + ': 가림 말');
@@ -137,7 +137,7 @@ for (const [i, world] of WORLDS.entries()) {
   /* 90번 — 그 세계 직업, 단계 bold, 장비 일부 */
   const oc = M.ownCut(card, world, 'bold', () => 0.4), r90 = M.record(card, world, oc);
   assert.equal(oc.n, 90, at + ': 90번');
-  assert.equal(r90.file, `gumiho_${world}_bestiary_cine_gloss_f_casual90.webp`, at + ': 90번 파일 이름');
+  assert.equal(r90.file, `gumiho_${world}_bestiary_cine_gloss_r2_f_casual90.webp`, at + ': 90번 파일 이름');
   assert(r90.prompt.includes(M.ownRow(card, world).place), at + ': 90번 직업 장소');
   if (world !== 'lore') assert(/^OWN EQUIPMENT: /m.test(r90.prompt), at + ': 90번은 원래 장비 일부');
   for (const lv of ['moderate', 'low']) assert(M.ownCut(card, world, lv, () => 0.4).outfit === M.ownRow(card, world).outfit[lv], at + ': 90번 단계 ' + lv);
@@ -194,7 +194,7 @@ assert.equal(run.status, 0, '유니콘 여섯 세계가 짜져야 한다: ' + ru
   } finally { M.BC.creatures.unicorn = keep; }
 }
 /* 세계 그림이 없는 세계는 안 짠다 */
-const img2 = JSON.parse(JSON.stringify(img)); delete img2.img.gumiho.byStyle.bestiary_cine_gloss.byForm.mecha;
+const img2 = JSON.parse(JSON.stringify(img)); delete img2.img.gumiho.byStyle.bestiary_cine_gloss_r2.byForm.mecha;
 fs.writeFileSync(imgFile, JSON.stringify(img2));
 const run2 = cp.spawnSync(process.execPath, [path.join(ROOT, 'tools/casual-plan.cjs'), 'gumiho', '--world', 'mecha', '--usage', 'none', '--cosplay-usage', 'none'], { env: { ...process.env }, encoding: 'utf8' });
 assert.equal(run2.status, 2, '세계 그림이 없는 세계는 멈춰야 한다');
@@ -204,7 +204,7 @@ assert(/세계 그림이 등록된 세계만/.test(run2.stderr), '멈춘 까닭'
 const lowDir = path.join(tmp, 'low'), tool = path.join(ROOT, 'tools/casual-plan.cjs');
 const pr = cp.spawnSync(process.execPath, [tool, 'gumiho', '--world', 'fantasy', '--usage', 'none', '--cosplay-usage', 'none', '--seed', '5', '--slots', '2', '--records', tmp, '--out', lowDir], { env: { ...process.env }, encoding: 'utf8' });
 assert.equal(pr.status, 0, '낮추기 시험 계획: ' + pr.stderr);
-const rd = n => JSON.parse(fs.readFileSync(path.join(lowDir, `fantasy-casual${n}.bestiary_cine_gloss-ui.json`), 'utf8'));
+const rd = n => JSON.parse(fs.readFileSync(path.join(lowDir, `fantasy-casual${n}.bestiary_cine_gloss_r2-ui.json`), 'utf8'));
 const b2 = rd(2), b90 = rd(90);
 const lo = a => cp.spawnSync(process.execPath, [tool, 'gumiho', '--world', 'fantasy', '--lower', a, '--plan', lowDir], { env: { ...process.env }, encoding: 'utf8' });
 assert.equal(lo('2=moderate,90=low').status, 0, '낮추기');
