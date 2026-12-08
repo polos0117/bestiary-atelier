@@ -7741,7 +7741,6 @@
    "ko": "아난시",
    "origin": "서아프리카 아칸(가나)",
    "region": "africa",
-   "people": "West African",
    "mood": [
     "trick",
     "playful",
@@ -7767,7 +7766,7 @@
      "person": {
       "eye_color": "warm dark brown",
       "lip": "warm caramel-rose",
-      "skin": "rich deep brown skin with a warm, glowing golden undertone",
+      "skin": "warm caramel skin with a soft golden glow",
       "mark": "softly lifted cheekbones and long dark lashes",
       "build": "light, nimble shoulders and long, graceful arms",
       "hair": {
@@ -7843,7 +7842,7 @@
      "person": {
       "eye_color": "luminous silver-grey",
       "lip": "warm mauve-rose",
-      "skin": "deep brown skin with a soft golden sheen",
+      "skin": "light caramel skin with a soft golden sheen",
       "mark": "long dark lashes",
       "build": "nimble, gently sloping shoulders",
       "hair": {
@@ -7909,7 +7908,7 @@
      "person": {
       "eye_color": "deep chestnut-brown",
       "lip": "warm toffee-rose",
-      "skin": "deep brown skin with a warm, honeyed glow",
+      "skin": "warm honey-caramel skin with a lightly sun-touched glow",
       "mark": "softly lifted cheekbones",
       "build": "light, nimble shoulders and quick hands",
       "hair": {
@@ -7976,7 +7975,7 @@
      "person": {
       "eye_color": "cyan-ringed dark brown",
       "lip": "glossy rose-pink",
-      "skin": "smooth deep brown skin with a cool, satin sheen",
+      "skin": "smooth light caramel skin with a cool, satin sheen",
       "mark": "long dark lashes",
       "build": "slim, nimble shoulders",
       "hair": {
@@ -8041,7 +8040,7 @@
      "person": {
       "eye_color": "green-flecked deep brown",
       "lip": "dusty rose",
-      "skin": "smooth deep brown skin",
+      "skin": "smooth warm caramel skin",
       "build": "light, poised shoulders",
       "hair": {
        "main": "deep black",
@@ -8108,7 +8107,7 @@
      "person": {
       "eye_color": "warm brown",
       "lip": "soft peach-pink",
-      "skin": "deep brown skin with a sunlit glow",
+      "skin": "golden caramel skin with a sunlit glow",
       "mark": "a soft sun-kissed glow on her cheekbones",
       "build": "light, relaxed shoulders",
       "hair": {
