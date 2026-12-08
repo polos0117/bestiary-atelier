@@ -134,6 +134,7 @@
      "place": "a healing spring in a high-fantasy temple garden — a clear pool ringed with white marble, glowing spirit lights drifting over the water, rows of crystal phials on a stone ledge",
      "activity": "she is the spring's healer, filling a crystal phial with water that turns softly luminous the moment it touches her fingers",
      "preset": "half_kneel_use",
+     "use": "sig_hold",
      "ofam": "workwear",
      "prop": "a slim crystal phial of glowing water",
      "outfit": {
@@ -178,6 +179,7 @@
      "place": "an animal sanctuary inside a colony ring — a grassy enclosure under an artificial sky, white hull walls with soft indicator lights, a few gentle deer and goats grazing by a feeding rail",
      "activity": "she is the sanctuary's veterinarian, crouching to check a small deer's leg with a hand scanner while it nuzzles her shoulder",
      "preset": "squat_prop",
+     "use": "sig_hold",
      "ofam": "workwear",
      "prop": "a palm-sized medical scanner",
      "outfit": {
@@ -192,6 +194,7 @@
      "place": "a clear canal between floating gardens in a solar city — reed beds and water lilies, white composite walkways, little floating filter islands of living roots and sunlight on clean water",
      "activity": "she studies how the city cleans its water, holding a glass sample tube up to the light as the water inside turns perfectly clear",
      "preset": "light_check",
+     "use": "sig_raise",
      "ofam": "workwear",
      "prop": "a glass sample tube of canal water",
      "outfit": {
@@ -230,6 +233,7 @@
      "place": "a mirror-smith's workshop in a high-fantasy city — round silver mirrors hung on every wall catching the lantern-light, a polishing wheel, pots of fine powder and enamelled frames on a carved bench",
      "activity": "she polishes enchanted mirrors, holding a finished silver mirror up to the light to check its flawless face",
      "preset": "light_check",
+     "use": "sig_raise",
      "ofam": "workwear",
      "prop": "a round hand mirror of polished silver",
      "outfit": {
@@ -272,8 +276,9 @@
      "place": "the reptile house of a colony biodome — warm glass terrariums of ferns and stones, white hull panels with soft indicator lights and misting pipes overhead",
      "activity": "she keeps the colony's reptiles, kneeling on one knee as a calm green snake coils gently around her forearm while she checks its scales with a hand scanner",
      "preset": "half_kneel_use",
+     "use": "sig_hold",
      "ofam": "workwear",
-     "prop": "a calm green snake and a palm-sized scanner",
+     "prop": "a palm-sized scanner",
      "outfit": {
       "bold": "a keeper look fitted to her body — a cropped gunmetal zip jacket open over a fitted top, short cargo shorts, knee-high boots and fingerless gloves",
       "moderate": "a keeper look — a fitted gunmetal zip jacket over a top, knee-length cargo shorts, knee boots and gloves",
@@ -310,8 +315,9 @@
      "place": "a rocky cove of a Greek isle — a small wooden boat moored by the rocks, a net bag of sea sponges drying on the stones and clear turquoise water",
      "activity": "she dives for sea sponges, crouching on the rocks to squeeze out a fresh sponge, her hair still dripping from the dive",
      "preset": "squat_prop",
+     "use": "sig_hold",
      "ofam": "workwear",
-     "prop": "a fresh sea sponge and a net bag",
+     "prop": "a fresh sea sponge",
      "outfit": {
       "bold": "a diver's look fitted to her body — a short wrapped linen tunic knotted at one shoulder, bare arms and legs, a braided cord belt with a net bag and a pearl string at her throat",
       "moderate": "a diver's look — a knee-length linen tunic pinned at both shoulders, a braided cord belt with a net bag and bare feet",
@@ -369,6 +375,7 @@
      "place": "the sonar station of a deep-sea colony — round viewports onto dark blue water with drifting jellyfish lights, curved white bulkheads and glowing sonar rings on the console",
      "activity": "she listens to the deep, sitting with her legs crossed by the console and holding a headset to one ear to catch a whale song on the sonar",
      "preset": "chair_cross_prop",
+     "use": "sig_raise",
      "ofam": "workwear",
      "prop": "a slim sonar headset",
      "outfit": {
@@ -383,6 +390,7 @@
      "place": "a kelp farm off a solar city's shore — floating white composite rafts, long lines of kelp and seagrass swaying under clear water, small tidal turbines turning nearby",
      "activity": "she tends the kelp lines, sitting on the edge of the raft and lifting a long ribbon of kelp out of the water to check its growth",
      "preset": "edge_prop",
+     "use": "sig_raise",
      "ofam": "workwear",
      "prop": "a long ribbon of fresh kelp",
      "outfit": {
@@ -406,6 +414,7 @@
      "place": "the lotus pond of a Tang palace garden — a zigzag stone bridge, a round moon gate in the white wall, weeping willows and koi gliding under the lotus leaves",
      "activity": "she keeps the palace ponds, kneeling on one knee at the stone edge of the pond to scatter food for the koi as they rise in a golden swirl toward her hand",
      "preset": "half_kneel_use",
+     "use": "sig_hold",
      "ofam": "workwear",
      "prop": "a small lacquered bowl of koi food",
      "outfit": {
@@ -450,6 +459,7 @@
      "place": "the control gallery under an arcology's great glass dome — banks of mist nozzles along the ribs, hanging gardens below and a soft artificial rain drifting over the plants",
      "activity": "she runs the arcology's artificial rain, sliding a glowing control on her wrist panel as a fine shower sweeps across the hanging gardens",
      "preset": "light_check",
+     "use": "sig_raise",
      "ofam": "workwear",
      "prop": "a slim wrist control panel glowing azure",
      "outfit": {
@@ -478,6 +488,7 @@
      "place": "a clean city canal lined with floating rain gardens — reeds, water lilies, wooden boardwalks and slim sluice gates of white composite",
      "activity": "she designs the city's rain gardens, standing on the boardwalk and turning a small sluice wheel with both hands as clear water spills into a new planted channel",
      "preset": "stand_use",
+     "use": "sig_both",
      "ofam": "workwear",
      "prop": "a small sluice wheel of white composite",
      "outfit": {
@@ -530,6 +541,7 @@
      "place": "a glassblowing workshop in a steam city — a roaring brick furnace with a glowing mouth, brass blowpipes in a rack, shelves of bright glass bottles and lamps catching the furnace light",
      "activity": "she blows glass, turning a long blowpipe with a glowing orange bulb of molten glass at its end as it swells into a lamp shade",
      "preset": "stand_use",
+     "use": "sig_both",
      "ofam": "workwear",
      "prop": "a long brass blowpipe with a glowing bulb of molten glass",
      "outfit": {
@@ -595,6 +607,7 @@
      "place": "the great pylon gate of a Theban temple — towering sandstone walls carved with plain bands, cedar doors standing half open and sunlight pouring across the court beyond",
      "activity": "she keeps the temple gate, standing in the doorway with her staff planted as she questions each visitor before letting them in",
      "preset": "stand_hold_full",
+     "use": "sig_low",
      "ofam": "workwear",
      "prop": "a tall gilded gatekeeper's staff",
      "outfit": {
@@ -609,6 +622,7 @@
      "place": "the sealed vault of a royal library in a high-fantasy realm — a round stone door carved with turning spiral rings, tall shelves of chained tomes and candle-lit reading desks",
      "activity": "she keeps the sealed vault, turning the carved rings of the riddle door with both hands one by one as its lock begins to glow",
      "preset": "stand_use",
+     "use": "sig_both",
      "ofam": "workwear",
      "prop": "a carved stone riddle ring",
      "outfit": {
@@ -637,6 +651,7 @@
      "place": "a corporate security floor at night — glass desks, floating screens of turning gold glyphs, a sealed vault gate glowing behind her and the city lights beyond the windows",
      "activity": "she designs password gates, leaning over a glass desk as a lattice of gold glyphs locks itself together on the floating screen",
      "preset": "table_lean_use",
+     "use": "sig_both",
      "ofam": "workwear",
      "prop": "a thin black glass slate",
      "outfit": {
@@ -665,8 +680,9 @@
      "place": "a riddle maze garden on a terraced park between forest towers — low hedges and wildflower beds laid out in a spiral, slim wind turbines turning and visitors wandering the paths",
      "activity": "she designs the maze, kneeling at a turning in the path to plant the last clump of flowers that will close one of its false ways",
      "preset": "kneel_work",
+     "use": "sig_both",
      "ofam": "workwear",
-     "prop": "a small trowel of white composite",
+     "prop": "a small trowel of white composite and a clump of flowers",
      "outfit": {
       "bold": "a maze-gardener look fitted to her body — a cropped technical-knit wrap top, short high-waisted shorts of solar-weave fabric, a canvas tool belt and laced sandals",
       "moderate": "a maze-gardener look — a fitted technical-knit top, knee-length high-waisted shorts, a canvas tool belt and laced sandals",
@@ -703,6 +719,7 @@
      "place": "the launching ledge of a wind-magic academy on a floating island — a carved stone platform jutting over a sea of clouds, banners snapping in the updraft, wind-vanes of pale wood and silk turning overhead",
      "activity": "she trains apprentice flyers, sweeping her arm out over the drop to send a ribbon of visible wind curling out across the clouds for them to follow",
      "preset": "edge_prop",
+     "use": "sig_hold",
      "ofam": "workwear",
      "prop": "a slim lacquered wind-baton tipped with black feathers",
      "outfit": {
@@ -828,6 +845,7 @@
      "place": "the cooling hall of a megacity data centre — towering server racks glowing ice-blue, frosted coolant pipes, cold vapour pooling on a grated floor and a single warning light",
      "activity": "she keeps the servers cold, kneeling at an open coolant valve and breathing out a long plume of frost that settles the readings at once",
      "preset": "half_kneel_use",
+     "use": "sig_hold",
      "ofam": "workwear",
      "prop": "a slim diagnostic wand rimmed with frost",
      "outfit": {
@@ -895,6 +913,7 @@
      "place": "a candle-lit tavern in a high-fantasy town at night — a small raised corner by the hearth, a lute stand, lanterns of drifting spirit light and drowsy travellers slumped over their tankards",
      "activity": "she is the tavern's lullaby bard, perched by the fire playing a slow tune on her lute as the whole room nods off one table at a time",
      "preset": "chair_cross_prop",
+     "use": "sig_hold",
      "ofam": "workwear",
      "prop": "a dark lacquered lute inlaid with silver moons",
      "outfit": {
@@ -909,6 +928,7 @@
      "place": "the corridor of a steam-age sleeper train at night — polished wood panels, brass lamps turned low, velvet curtains drawn over the berths and moonlit hills sliding past the window",
      "activity": "she is the night attendant, walking the corridor with a brass lamp and pausing to tuck a curtain closed so a passenger can sleep, humming under her breath",
      "preset": "walk_lookback",
+     "use": "sig_low",
      "ofam": "workwear",
      "prop": "a small brass night lamp",
      "outfit": {
@@ -952,6 +972,7 @@
      "place": "a night-blooming garden greenhouse in a solarpunk tower — moonflowers and night jasmine opening on living walls, softly glowing solar lanterns stored from the day, a lily pond and the city lights through the glass",
      "activity": "she tends the night garden, crouching by the pond to watch a moonflower open in her cupped hands as a pollinator moth arrives",
      "preset": "squat_prop",
+     "use": "sig_hold",
      "ofam": "workwear",
      "prop": "a pale moonflower just opening",
      "outfit": {
@@ -990,6 +1011,7 @@
      "place": "the wish-brokers' hall of a high-fantasy city — a long counter of carved cedar, glowing contracts of blank light floating above it without readable writing, brass lamps in every alcove",
      "activity": "she brokers wishes, leaning across the counter to slide a glowing scroll of blank light toward a client with one finger and a sly smile",
      "preset": "table_lean_use",
+     "use": "sig_both",
      "ofam": "workwear",
      "prop": "a scroll of glowing blank light",
      "outfit": {
@@ -1048,6 +1070,7 @@
      "place": "a bright design-and-repair workshop in an oasis city — lattice windows, shelves of glowing solar lamps of white composite and honey-tinted resin, potted palms",
      "activity": "she designs solar lamps, holding a newly finished lamp up to the window light to check how its glow falls through its lattice shade",
      "preset": "light_check",
+     "use": "sig_raise",
      "ofam": "workwear",
      "prop": "a small solar lamp of white composite",
      "outfit": {
@@ -1086,6 +1109,7 @@
      "place": "the royal grove of a high-fantasy palace — great flowering trees on carved terraces, glowing petals drifting over stone paths and a stepwell glinting below",
      "activity": "she tends the royal grove, raising her hand to a bare branch as it bursts into orange-red blossom above her",
      "preset": "stand_raise_3q",
+     "use": "sig_raise",
      "ofam": "workwear",
      "prop": "a small gilded pruning knife",
      "outfit": {
@@ -1100,8 +1124,9 @@
      "place": "a steam-age glasshouse laboratory — misted glass panes, brass tubs of young flowering trees, specimen jars and a gas lamp over a potting bench",
      "activity": "she grafts a flowering ashoka cutting onto a young tree in a brass pot, binding it with twine at the bench",
      "preset": "bench_fix",
+     "use": "sig_both",
      "ofam": "workwear",
-     "prop": "a small brass grafting knife",
+     "prop": "a small brass grafting knife and a flowering ashoka cutting",
      "outfit": {
       "bold": "a botanist look fitted to her body — a sleeveless blouse with a deep neckline under a short leather work apron, high-waisted short breeches and laced boots",
       "moderate": "a botanist look — a short-sleeved blouse under a leather work apron, knee-length breeches and laced boots",
@@ -1183,6 +1208,7 @@
      "place": "a potion workshop deep in a sunken sea palace — shelves of glowing blue-green vials, coral-crusted stone benches, a round window onto drifting shoals of silver fish and pearl lamps hanging from the arches",
      "activity": "she blends tide potions, holding a small vial of glowing sea water up to the pearl light and watching it swirl into the colour she wants",
      "preset": "light_check",
+     "use": "sig_raise",
      "ofam": "workwear",
      "prop": "a small glass vial of glowing sea water",
      "outfit": {
@@ -1211,6 +1237,7 @@
      "place": "the open rear deck of a small hover water-taxi on a flooded neon canal at night — a glowing hull, rain beading on the rail and towers of signs without readable text sliding past",
      "activity": "she runs the night water-taxi, leaning one hip on the rail with a hand on the steering yoke as she glides between the towers, glancing back at a passenger with a calm smile",
      "preset": "stand_hold_full",
+     "use": "sig_hold",
      "ofam": "workwear",
      "prop": "the glowing steering yoke of the water-taxi",
      "outfit": {
@@ -1240,8 +1267,9 @@
      "place": "a floating lotus farm on a bright solarpunk canal — rafts of pink lotus and water greens in tidy rows, white composite walkways between them, solar sails overhead and mangrove gardens along the banks",
      "activity": "she harvests lotus, sitting on the edge of a floating raft and twisting a fat seed pod free with both hands, shaking off the drops with a satisfied smile",
      "preset": "edge_both",
+     "use": "sig_both",
      "ofam": "workwear",
-     "prop": "a woven basket of lotus seed pods",
+     "prop": "a fat lotus seed pod",
      "outfit": {
       "bold": "a lotus-farmer look fitted to her body — a cropped white technical-knit wrap top, short high-waisted sea-green shorts, a mycelium-leather tool belt and waterproof sandals",
       "moderate": "a lotus-farmer look — a fitted white technical-knit top, knee-length sea-green shorts, a tool belt and waterproof sandals",
@@ -1336,6 +1364,7 @@
      "place": "a bright solarpunk horse ranch on a green steppe — solar canopies over the paddock, slim wind turbines on the hills, white composite stables shaped like yurts and grass rippling in the wind",
      "activity": "she runs the ranch, walking the paddock fence with a light rope coiled in one hand and glancing back over her shoulder at the horses running in the wind",
      "preset": "walk_lookback",
+     "use": "sig_low",
      "ofam": "workwear",
      "prop": "a coiled light rope",
      "outfit": {
@@ -1419,6 +1448,7 @@
      "place": "the forest ring of an orbital colony — spruce and birch growing along the curved inner hull, a clear stream, moss under the trees and the far side of the ring rising overhead",
      "activity": "she tends the colony's forest, kneeling at the stream bank to plant a young birch seedling and press the soil down around it",
      "preset": "kneel_work",
+     "use": "sig_both",
      "ofam": "workwear",
      "prop": "a young birch seedling",
      "outfit": {
@@ -1433,6 +1463,7 @@
      "place": "a rooftop wildflower meadow high above a fjord city — white beehives among clover and harebells, solar-glass canopies, birch saplings and the fjord sparkling below",
      "activity": "she keeps the city's bees, lifting a frame of golden honeycomb from a hive into the sunlight, bees drifting calmly around her bare arms",
      "preset": "light_check",
+     "use": "sig_raise",
      "ofam": "workwear",
      "prop": "a frame of golden honeycomb",
      "outfit": {
@@ -1456,6 +1487,7 @@
      "place": "the willow-shaded bank of a slow Slavic river in early summer — white water lilies on still water, reeds and irises, a basket of willow withies and cut lilies on the grass",
      "activity": "she weaves wreaths of water lilies and willow for the midsummer fair, sitting at the water's edge with her bare feet in the river",
      "preset": "edge_prop",
+     "use": "sig_hold",
      "ofam": "workwear",
      "prop": "a half-woven wreath of water lilies and willow",
      "outfit": {
@@ -1485,6 +1517,7 @@
      "place": "a brass lock gate on a steam-city canal at dusk — water rushing through the sluices, iron bollards, willows on the quay and gas lamps reflected in the dark water",
      "activity": "she keeps the canal lock, leaning her weight on the great brass wheel to swing the gate open for an evening launch",
      "preset": "stand_use",
+     "use": "sig_both",
      "ofam": "workwear",
      "prop": "the brass lock wheel",
      "outfit": {
@@ -1514,6 +1547,7 @@
      "place": "the freshwater habitat of a long-voyage carrier — a great curved tank of river weed and drifting fish, lily pads on the surface, soft aqua light rippling over white bulkheads",
      "activity": "she keeps the ship's freshwater habitat, pressing one palm to the glass as a slow shoal of silver fish gathers to her hand",
      "preset": "light_check",
+     "use": "sig_hold",
      "ofam": "workwear",
      "prop": "a small feeding canister",
      "outfit": {
@@ -1596,6 +1630,7 @@
      "place": "an underground club in a neon megacity before opening — an empty dance floor ringed by glowing mushroom-shaped lamps, holographic hawthorn trees flickering into bloom overhead and haze drifting through mint and coral light",
      "activity": "she designs tonight's light show, standing at the edge of the dance floor and pinching a floating holo panel to make a ring of light-blossoms bloom across the ceiling",
      "preset": "raise_chest",
+     "use": "sig_hold",
      "ofam": "workwear",
      "prop": "a slim floating holo control panel",
      "outfit": {
@@ -1663,8 +1698,9 @@
      "place": "a narrow path through an enchanted jungle of a high-fantasy realm — giant ferns, curtains of glowing vines, mossy temple steps half-swallowed by roots and spirit lights drifting under the canopy",
      "activity": "she guides travellers through the enchanted jungle, sweeping aside a curtain of glowing vines with one arm and checking the path ahead before waving them on",
      "preset": "stride_prop",
+     "use": "sig_low",
      "ofam": "workwear",
-     "prop": "a coil of vine rope over her shoulder",
+     "prop": "a coil of vine rope",
      "outfit": {
       "bold": "a jungle-guide look fitted to her body — a cropped jade-green leather bodice, short golden suede shorts with a rosette-printed belt, bracers and laced knee boots",
       "moderate": "a jungle-guide look — a fitted jade-green leather jerkin over a sleeveless top, knee-length golden suede breeches, bracers and laced knee boots",
@@ -1677,6 +1713,7 @@
      "place": "a gleaming steam-age chocolate works — copper conching vats churning glossy chocolate, polished brass pipes, sacks of cacao beans and racks of cooling bars under warm gaslight",
      "activity": "she judges the day's batch, tasting from a copper vat with a silver spoon, eyes narrowed in fierce concentration",
      "preset": "counter_work",
+     "use": "sig_both",
      "ofam": "workwear",
      "prop": "a silver tasting spoon and a split cacao pod",
      "outfit": {
@@ -1757,6 +1794,7 @@
      "place": "a magic library of floating books in a high-fantasy realm — tall shelves of carved dark wood, books drifting overhead with their pages turning, silver threads of light running between them like a web",
      "activity": "she catalogues living stories, holding up a glowing silver thread drawn out of an open book to the light to read its colour before winding it onto a spool",
      "preset": "light_check",
+     "use": "sig_raise",
      "ofam": "workwear",
      "prop": "a small silver spool wound with glowing thread",
      "outfit": {
@@ -1786,6 +1824,7 @@
      "place": "a stall wedged into a stepped night market of a neon megacity — tangled cables overhead like webs, glowing patterns without readable text, rain dripping off the awnings and a steady crowd on the steps",
      "activity": "she trades rumours, standing at her stall and spinning a glowing cyan data-thread from her wrist into a client's earpiece while she leans in to whisper",
      "preset": "stand_use",
+     "use": "sig_both",
      "ofam": "workwear",
      "prop": "a glowing cyan data-thread spun from her wrist",
      "outfit": {
@@ -1800,6 +1839,7 @@
      "place": "a vertical frame hangar inside a cliff base — gantries and cables strung between the frames like a web, climbing rails up the walls and green guide lights",
      "activity": "she rigs the hangar cables, half kneeling on a gantry beam to clamp a silver tether line while a frame hangs in its cradle behind her",
      "preset": "half_kneel_use",
+     "use": "sig_hold",
      "ofam": "workwear",
      "prop": "a silver tether clamp",
      "outfit": {
@@ -1868,6 +1908,7 @@
      "place": "the blade workshop of a steam-age foundry — a steam hammer thudding beside a glowing forge, racks of half-finished blades, brass gauges and a rack of tools under tall sooty windows",
      "activity": "she finishes a new blade, standing at the grinding wheel with sparks flying as she holds the edge to it with a sure, steady hand",
      "preset": "stand_use",
+     "use": "sig_both",
      "ofam": "workwear",
      "prop": "a half-finished ring-pommel sword blade",
      "outfit": {

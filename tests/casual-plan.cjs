@@ -145,6 +145,15 @@ for (const [i, world] of WORLDS.entries()) {
 /* 90번 자세는 세계마다 다르다 */
 const presets = WORLDS.map(w => M.ownRow(card0, w).preset);
 assert.equal(new Set(presets).size, presets.length, '90번 자세 추천이 세계마다 달라야 한다');
+/* 90번 손에 든 것은 직업 도구(2026-12-08 — use 가 빠진 41칸이 트리 기본 소품 전화 · 컵 · 카메라를 들었다).
+   손이 소품을 쥐는 자세면 그 물건 동작(sig_*)이어야 한다 — 직업 도구와 같은 뜻의 트리 동작 둘만 예외 */
+{
+  const SAME = ['sphinx.steampunk', 'succubus.mecha'], OWNF = require('../data/casual-own.json');
+  for (const k of Object.keys(OWNF.cards)) for (const w of WORLDS) {
+    const oc = M.ownCut(M.cardOf(k), w, 'bold', () => 0.4);
+    if (oc.use && !oc.use.startsWith('sig_')) assert(SAME.includes(k + '.' + w), `90번 ${k}.${w}: 직업 도구 대신 ${oc.use} 를 든다 — 표에 use(sig_*)를 적는다`);
+  }
+}
 
 /* 무기 손질 — 그 장소(#b_gear)에서만, 진짜 무기 글 */
 const gearCard = { ...M.cardOf('gumiho'), world: 'fantasy' };
