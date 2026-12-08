@@ -41,6 +41,9 @@
 ## 2026-12-09 · gpt · 스핑크스 전승 r2 — 세계컷 5번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 이미지 main b5dd9451758fb208c8b9ec7bc7732c26851710f5의 GPT 설계 1 세계컷과 일상컷 1~11·90 자동 등록 요청. 기존 화풍·이미지는 보존.
 
+## 2026-12-08 · gpt · 아세나 전승 r2 — 세계컷 1번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 세계컷 ours1 1번과 일상컷 1~11·90 자동 등록 요청. 이미지 main 28f6bcb3bfe07f940cb97b0e34db329879c862ce, 기존 그림 보존. 생성 차단·재생성·노출 변경 없음. 일부 자세·소품·문신 위치 차이는 원본을 유지하고 기록했다.
+
 ## 2026-12-08 · gpt · 나가 전승 세계컷 5번과 일상컷 자동 등록 요청
 - .github/workflows/register-images.yml — GPT 1안 세계컷과 일상컷 12장을 전체 그림 저장소에서 자동 등록하도록 실행 요청.
 
