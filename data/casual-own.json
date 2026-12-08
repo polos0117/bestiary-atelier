@@ -1028,17 +1028,18 @@
      }
     },
     "mecha": {
-     "job_ko": "연막 장비 정비사",
-     "base": "wd_mecha_frame_hangar",
-     "place": "a frame hangar at night — a giant smoke-grey frame in its gantry, coolant vapour pooling across the deck and tool carts lit by blue floodlights",
-     "activity": "she tunes the smoke-screen emitters, kneeling on one knee at a frame's ankle with a slim tool as a test puff of blue vapour bursts from a vent beside her",
-     "preset": "half_kneel_use",
+     "job_ko": "우주항 반중력 화물판 운전사",
+     "base": "wd_mecha_spaceport",
+     "place": "the cargo concourse of a busy spaceport — a long window onto shuttles at their gantries, stacked crates and a hovering cargo pallet laid with a patterned deck mat in deep red and gold",
+     "activity": "she drives a hovering cargo pallet across the concourse, standing on its patterned deck mat with the remote steering grip in one hand while the pallet glides a hand-span above the floor",
+     "preset": "stand_hold_full",
+     "use": "sig_hold",
      "ofam": "workwear",
-     "prop": "a slim calibration tool",
+     "prop": "a slim remote steering grip",
      "outfit": {
-      "bold": "a mechanic look fitted to her body — a cropped zip-up undersuit top with a deep neckline, short coverall shorts with the sleeves tied at the waist and work boots",
-      "moderate": "a mechanic look — a fitted short-sleeved undersuit top, knee-length coverall shorts and work boots",
-      "low": "a mechanic look — full-length coveralls zipped to the collar with the sleeves pushed up, gloves and work boots"
+      "bold": "a cargo-driver look fitted to her body — a cropped sleeveless zip-up undersuit top with a deep neckline, short coverall shorts, a harness belt and work boots",
+      "moderate": "a cargo-driver look — a fitted short-sleeved undersuit top, knee-length coverall shorts, a harness belt and work boots",
+      "low": "a cargo-driver look — full-length coveralls zipped to the collar with the sleeves pushed up, gloves, a harness belt and work boots"
      }
     },
     "solarpunk": {
@@ -1108,41 +1109,44 @@
      }
     },
     "cyberpunk": {
-     "job_ko": "옥상 게릴라 정원사",
-     "base": "neon_roof",
-     "place": "an overgrown rooftop between neon towers — cracked planters spilling with flowers, grow-lights glowing violet and the city lights below",
-     "activity": "she plants a flowering sapling into a cracked planter at the roof's edge, down on one knee as she presses the soil around it",
-     "preset": "half_kneel_use",
+     "job_ko": "네온 사원 축제 고전 무용수",
+     "base": "stage_festival",
+     "place": "an open-air temple-festival stage in a neon megacity — marigold garlands under magenta and gold light without readable text, a carved stone pillar wrapped in fairy lights, glowing holographic blossoms rising from the stage floor",
+     "activity": "she dances a classical temple piece, one arm raised to hold a flowering branch overhead and one foot pressed to the base of the pillar, and glances back over her shoulder as holographic flowers bloom where she has stepped",
+     "preset": "lookback_raise",
+     "use": "sig_raise",
      "ofam": "workwear",
-     "prop": "a small sapling in a glowing seed capsule",
+     "prop": "a flowering mango branch",
      "outfit": {
-      "bold": "a guerrilla-gardener look fitted to her body — a cropped tech hoodie over a sports bra, a strapped cargo mini skirt and platform boots",
-      "moderate": "a guerrilla-gardener look — a fitted tech hoodie, knee-length cargo shorts and platform boots",
-      "low": "a guerrilla-gardener look — a long tech parka zipped up, cargo trousers and platform boots"
+      "bold": "a dancer look fitted to her body — a cropped gold-trimmed silk choli, a low-slung pleated silk skirt split to the thigh, ankle bells and bare feet",
+      "moderate": "a dancer look — a fitted short-sleeved gold-trimmed silk choli, a pleated ankle-length silk skirt, ankle bells and bare feet",
+      "low": "a dancer look — a long-sleeved gold-trimmed silk tunic to the knee over pleated silk trousers, ankle bells and bare feet"
      }
     },
     "mecha": {
-     "job_ko": "콜로니 공원 수목 관리관",
-     "base": "wd_mecha_colony_park",
-     "place": "the tree nursery of a colony park under a vast glass dome — rows of young flowering trees with small glowing sensor tags, misting towers and the frame gantry in the distance",
-     "activity": "she checks the young trees, holding a flowering branch's glowing sensor tag up toward the dome light to see its colour",
-     "preset": "light_check",
+     "job_ko": "링 카페 망고 디저트 주인",
+     "base": "wd_mecha_ring_cafe",
+     "place": "a small cafe on the rotating ring of a space colony — the curved floor rising out of sight, a window of slowly turning stars, hanging planters and a glass case of mango desserts",
+     "activity": "she runs the dessert counter, leaning on the window ledge between orders and holding up a ripe mango to check it before slicing",
+     "preset": "counter_cup",
+     "use": "sig_hold",
      "ofam": "workwear",
-     "prop": "a slim handheld scanner",
+     "prop": "a ripe golden mango",
      "outfit": {
-      "bold": "a ranger look fitted to her body — a cropped uniform jacket over a sleek undersuit top with a deep neckline, short utility shorts and knee boots",
-      "moderate": "a ranger look — a fitted uniform jacket over a sleek top, knee-length utility shorts and knee boots",
-      "low": "a ranger look — a long-sleeved uniform coat over slim trousers and knee boots"
+      "bold": "a cafe look fitted to her body — a cropped saffron wrap-top tied at the side, short fitted shorts under a short white apron and soft deck shoes",
+      "moderate": "a cafe look — a fitted saffron short-sleeved wrap-top, knee-length trousers under a white apron and soft deck shoes",
+      "low": "a cafe look — a long-sleeved saffron tunic closed to the collar, full-length trousers, a long white apron and soft deck shoes"
      }
     },
     "solarpunk": {
      "job_ko": "도시 숲 설계사",
-     "base": "wd_solarpunk_roof_farm",
-     "place": "a sky-garden terrace of a vertical-forest tower — raised planting beds, young flowering trees, solar-glass canopies and a drafting table with a soft holographic tree plan",
+     "base": "wd_solarpunk_sky_bridge",
+     "place": "a planted sky-bridge between two vertical-forest towers — young flowering trees in long planters along the span, solar-glass canopies overhead and a drafting table with a soft holographic tree plan",
      "activity": "she plans the next grove, standing at the drafting table and moving a glowing tree into place on the plan with her stylus",
      "preset": "stand_use",
+     "use": "sig_both",
      "ofam": "workwear",
-     "prop": "a slim stylus of white composite",
+     "prop": "a slim stylus and a thin drafting slate of white composite",
      "outfit": {
       "bold": "a forest-architect look fitted to her body — a cropped technical-knit halter with a deep neckline, high-waisted wide shorts of solar-weave fabric and slim sandals",
       "moderate": "a forest-architect look — a fitted technical-knit top, knee-length wide shorts and slim sandals",
@@ -1216,17 +1220,18 @@
      }
     },
     "mecha": {
-     "job_ko": "해저 콜로니 대형 수조 사육사",
-     "base": "aquarium_tank",
-     "place": "the keeper's platform above the great habitat tank of a sea-floor colony — a wall of clear water full of drifting kelp and silver shoals, white composite walkways lit by blue-green guide lights",
-     "activity": "she keeps the colony's great tank, sitting on the edge of the keeper's platform and holding a small sample vial of tank water up to check it while the fish crowd toward her feet",
-     "preset": "edge_prop",
+     "job_ko": "희귀 결정 감정사",
+     "base": "wd_mecha_parts_shop",
+     "place": "a parts and salvage shop on a space station — shelves of reactor parts in unmarked bins, a glass case of rare crystals and a work counter under a hooded lamp",
+     "activity": "she appraises rare reactor crystals, working at the counter with both hands, one eye at a jeweller's loupe as she turns a deep blue crystal under the lamp",
+     "preset": "counter_work",
+     "use": "sig_both",
      "ofam": "workwear",
-     "prop": "a small glass sample vial of tank water",
+     "prop": "a jeweller's loupe and a deep blue crystal",
      "outfit": {
-      "bold": "a tank-keeper look fitted to her body — a white high-neck swim top cut away at the waist, a short sea-green swim skirt, a slim gold-edged utility belt and bare feet",
-      "moderate": "a tank-keeper look — a white short-sleeved dive top, sea-green swim shorts to mid-thigh and a slim utility belt",
-      "low": "a tank-keeper look — a full-length white and sea-green dive suit zipped to the collar with a slim utility belt"
+      "bold": "an appraiser look fitted to her body — a cropped teal high-collar vest over a sheer mesh top, short fitted shorts, a tool belt and soft deck boots",
+      "moderate": "an appraiser look — a fitted teal high-collar vest over a short-sleeved top, knee-length trousers, a tool belt and soft deck boots",
+      "low": "an appraiser look — a long-sleeved teal high-collar jacket closed to the neck, full-length trousers, gloves and soft deck boots"
      }
     },
     "solarpunk": {
@@ -1268,18 +1273,18 @@
      }
     },
     "fantasy": {
-     "job_ko": "국경 요새 활 교관",
-     "base": "sports_range",
-     "place": "the archery yard of a high-fantasy frontier fortress on the northern steppe — straw targets with painted rings, silver-roofed towers behind, plain banners snapping in a cold wind",
-     "activity": "she trains the fortress archers, drawing her bow to full and holding it there, perfectly still, to show them how the breath should settle",
+     "job_ko": "봄 축제 대장장이",
+     "base": "wd_fantasy_market_square",
+     "place": "the market square of a high-fantasy steppe town on the spring festival — a field forge with glowing coals, wolf-head banners on tall poles, bonfires being lit and crowds in bright felt",
+     "activity": "she opens the spring festival at the forge, raising her hammer high over a glowing iron bar to strike the first blow as the crowd watches",
      "preset": "stand_raise_3q",
      "use": "sig_raise",
      "ofam": "workwear",
-     "prop": "a black horn recurve bow",
+     "prop": "a heavy smith's hammer",
      "outfit": {
-      "bold": "an archery-instructor look fitted to her body — a cropped midnight-blue leather jerkin laced over a fitted top, a short split skirt over fitted shorts, a leather bracer and tall boots",
-      "moderate": "an archery-instructor look — a fitted midnight-blue leather jerkin over a sleeveless top, a knee-length split skirt over fitted trousers, a bracer and tall boots",
-      "low": "an archery-instructor look — a long midnight-blue riding coat buttoned to the collar, slim trousers, gloves, a bracer and tall boots"
+      "bold": "a smith look fitted to her body — a cropped grey felt vest over a leather chest wrap, short leather shorts under a split leather apron, a wide belt and riding boots",
+      "moderate": "a smith look — a fitted grey felt vest over a linen shirt, knee-length leather trousers under a leather apron, a wide belt and riding boots",
+      "low": "a smith look — a long-sleeved grey felt coat closed to the collar, full leather trousers, a long leather apron, gloves and riding boots"
      }
     },
     "steampunk": {
@@ -1312,17 +1317,17 @@
      }
     },
     "mecha": {
-     "job_ko": "궤도 기지 사격 교관",
-     "base": "wd_mecha_sim_room",
-     "place": "a shooting simulator room of a frontier frame base — a dark room ringed by curved screens showing a frozen ridge without any readable text, teal target lines hanging in the air",
-     "activity": "she coaches new pilots in long-range shooting, standing behind a trainee's seat with one hand on its back and pointing out a distant target on the screen",
-     "preset": "stand_hold_full",
+     "job_ko": "발진 유도 신호수",
+     "base": "wd_mecha_launch_deck",
+     "place": "the launch deck of a deep-space carrier — a long runway of blue guide lights, a giant frame crouched at the catapult and the open bay mouth onto the stars",
+     "activity": "she guides each frame out to launch, standing side-on to the runway and waving a glowing baton high to send the next frame through the bay mouth",
+     "preset": "tiptoe_wave",
      "ofam": "workwear",
-     "prop": "a slim training rail-bow grip",
+     "prop": "a pair of glowing guide batons",
      "outfit": {
-      "bold": "a gunnery-instructor look fitted to her body — a cropped grey high-collar flight vest over a fitted sleeveless bodysuit top, short utility shorts, a harness belt and armoured boots",
-      "moderate": "a gunnery-instructor look — a fitted grey high-collar flight vest over a sleeveless bodysuit top, knee-length utility trousers and armoured boots",
-      "low": "a gunnery-instructor look — a long-sleeved grey flight jacket closed to the neck, full utility trousers, gloves and armoured boots"
+      "bold": "a deck-crew look fitted to her body — a cropped grey high-visibility vest over a fitted sleeveless undersuit top, short utility shorts, a harness belt and deck boots",
+      "moderate": "a deck-crew look — a fitted grey high-visibility vest over a short-sleeved undersuit top, knee-length utility trousers, a harness belt and deck boots",
+      "low": "a deck-crew look — a long-sleeved grey high-visibility jacket closed to the collar, full utility trousers, gloves, a harness belt and deck boots"
      }
     },
     "solarpunk": {
@@ -1394,18 +1399,18 @@
      }
     },
     "cyberpunk": {
-     "job_ko": "네온 클럽 사운드 디제이",
-     "base": "studio_sound",
-     "place": "a sound booth above a megacity club — banks of glowing mixers, a wall of birch-white acoustic panels, rain streaking the window and the dance floor pulsing below",
-     "activity": "she spins the night's set, one hand on the mixer and headphones at one ear, smiling as the crowd below sways in time to her lure-like melody",
-     "preset": "desk_work",
-     "use": "sig_both",
+     "job_ko": "의체 꼬리 개조사",
+     "base": "wd_cyberpunk_mod_shop",
+     "place": "a cramped body-mod shop in a neon megacity — racks of synthetic limbs and tails, a fitting mannequin on a low stand, teal and amber light without readable text and a rain-streaked shop window",
+     "activity": "she fits synthetic tails for her clients, kneeling on one knee by the mannequin to adjust the joint of a long tufted tail with a fine tool",
+     "preset": "half_kneel_use",
+     "use": "sig_hold",
      "ofam": "workwear",
-     "prop": "a glowing mixing desk",
+     "prop": "a fine joint-adjusting tool",
      "outfit": {
-      "bold": "a DJ look fitted to her body — a cropped white techwear top with a deep neckline, a short pleated charcoal skirt, a translucent green rain jacket off the shoulders and chunky white boots",
-      "moderate": "a DJ look — a fitted white techwear top, a knee-length charcoal skirt, a translucent green rain jacket and chunky white boots",
-      "low": "a DJ look — a long-sleeved white high-neck techwear top, wide charcoal cargo trousers, a long translucent green rain coat and chunky white boots"
+      "bold": "a mod-artisan look fitted to her body — a cropped dark green work vest over a sheer black mesh top, short black utility shorts, a tool belt and chunky boots",
+      "moderate": "a mod-artisan look — a fitted dark green work vest over a black top, knee-length black utility shorts, a tool belt and chunky boots",
+      "low": "a mod-artisan look — a long-sleeved dark green work jacket closed to the collar, full black utility trousers, a tool belt and chunky boots"
      }
     },
     "mecha": {
@@ -1460,17 +1465,18 @@
      }
     },
     "fantasy": {
-     "job_ko": "숲 요정 목욕탕 주인",
+     "job_ko": "요정 목욕탕 주인",
      "base": "wd_fantasy_elf_bath",
-     "place": "an elven bathhouse among willows — pools of clear spring water under carved white arches, water lilies floating on the surface, glowing moss and soft steam",
-     "activity": "she keeps the bathhouse, sitting on the carved rim of a pool and setting fresh water lilies afloat with both hands, one by one",
-     "preset": "edge_both",
+     "place": "an elven bathhouse carved into a riverbank in a high-fantasy forest — steaming pale-stone pools fed by a little waterfall, willow roots through the walls and lanterns of soft green fire",
+     "activity": "she keeps the bathhouse, reaching up on the stone rim to hang a curtain of fresh willow withies over the steaming pool so the guests bathe behind it",
+     "preset": "stand_raise_3q",
+     "use": "sig_raise",
      "ofam": "workwear",
-     "prop": "a shallow basket of fresh water lilies",
+     "prop": "a long curtain of fresh willow withies",
      "outfit": {
-      "bold": "a bath-keeper look fitted to her body — a short wrapped dress of willow-green silk tied at one hip, bare shoulders, a pearl girdle and bare feet",
-      "moderate": "a bath-keeper look — a knee-length wrapped dress of willow-green silk with short sleeves, a pearl girdle and soft sandals",
-      "low": "a bath-keeper look — a long-sleeved ankle-length robe of willow-green silk closed to the collar, a pearl girdle and soft sandals"
+      "bold": "a bath-keeper look fitted to her body — a cropped white linen wrap-top tied under the bust, a short willow-green wrap-skirt split at the side and bare feet",
+      "moderate": "a bath-keeper look — a white linen wrap-blouse, a knee-length willow-green wrap-skirt tied with a red sash and bare feet",
+      "low": "a bath-keeper look — a long-sleeved white linen robe closed to the collar, an ankle-length willow-green wrap-skirt, a red sash and soft slippers"
      }
     },
     "steampunk": {
@@ -1488,17 +1494,18 @@
      }
     },
     "cyberpunk": {
-     "job_ko": "물에 잠긴 거리 수상 택시 운전사",
-     "base": "wd_cyberpunk_hover_ferry",
-     "place": "the open deck of a small water taxi in a flooded neon megacity — aqua and pink signs without readable text reflected in the black canal, rain sliding off a clear canopy",
-     "activity": "she runs the water taxi, walking along its narrow deck to cast off the mooring line and glancing back over her shoulder to check that her passengers are seated",
-     "preset": "walk_lookback",
+     "job_ko": "젖은 머리 전문 헤어 스타일리스트",
+     "base": "hair_salon",
+     "place": "a half-flooded hair salon in a neon megacity — ankle-deep rainwater over checkered tiles, aqua and pink light without readable text glowing through a steamed window, a long mirror counter lined with glass jars of green hair oil",
+     "activity": "she styles long wet hair for a living, leaning on her mirror counter between clients and turning a wide-tooth comb in her fingers as she checks its teeth against the light",
+     "preset": "counter_cup",
+     "use": "sig_hold",
      "ofam": "workwear",
-     "prop": "a coiled mooring line",
+     "prop": "a pale green wide-tooth comb",
      "outfit": {
-      "bold": "a water-taxi look fitted to her body — a cropped clear vinyl jacket over a black bandeau, short black wet-look shorts and translucent boots",
-      "moderate": "a water-taxi look — a clear vinyl jacket over a fitted black top, knee-length black shorts and translucent boots",
-      "low": "a water-taxi look — a long clear vinyl rain coat over a black high-neck top, wide black trousers and translucent boots"
+      "bold": "a stylist look fitted to her body — a cropped sheer black mesh top over a black bandeau, a short wet-look vinyl apron-skirt and translucent heeled boots",
+      "moderate": "a stylist look — a fitted black mesh-sleeved top, a knee-length wet-look vinyl apron over black shorts and translucent boots",
+      "low": "a stylist look — a long-sleeved black high-neck top, a long wet-look vinyl apron over wide black trousers and translucent boots"
      }
     },
     "mecha": {
@@ -1516,17 +1523,17 @@
      }
     },
     "solarpunk": {
-     "job_ko": "하천 복원 연구원",
-     "base": "wd_solarpunk_swim_pond",
-     "place": "a restored wetland terrace in a solarpunk river city — clear water channels, beds of water lilies and reeds, white composite walkways and willows in bright sun",
-     "activity": "she restores the river wetlands, sitting on a white walkway at the water's edge and settling a young water lily into the shallows with both hands",
-     "preset": "floor_both",
+     "job_ko": "자작나무 숲 정원 관리인",
+     "base": "wd_solarpunk_wildflower_terrace",
+     "place": "a wildflower terrace on a green solarpunk tower — a grove of young birches in raised beds, a wooden swing-seat hung from a low birch bough, solar glass and meadow grass moving in the breeze",
+     "activity": "she keeps the birch grove, sitting on the swing-seat under the boughs with both hands on the plank after tying fresh ribbons to the branches, her bare feet brushing the grass",
+     "preset": "edge_brace",
      "ofam": "workwear",
-     "prop": "a young water lily with its roots in a biodegradable pot",
+     "prop": "a bundle of pale green ribbons",
      "outfit": {
-      "bold": "a wetland-researcher look fitted to her body — a cropped willow-green technical-knit top with a deep neckline, short white mycelium-leather shorts and clear waders rolled to the knee",
-      "moderate": "a wetland-researcher look — a fitted willow-green technical-knit top, knee-length white shorts and clear waders",
-      "low": "a wetland-researcher look — a long-sleeved willow-green technical-knit shirt, wide white trousers and clear waders"
+      "bold": "a grove-keeper look fitted to her body — a cropped white eyelet blouse slipping off one shoulder, short birch-bark-grey linen shorts and bare feet",
+      "moderate": "a grove-keeper look — a white eyelet blouse with puffed sleeves, knee-length birch-grey linen culottes and canvas slip-ons",
+      "low": "a grove-keeper look — a long-sleeved white eyelet blouse buttoned at the neck, ankle-length birch-grey linen trousers and canvas slip-ons"
      }
     }
    }
@@ -1554,31 +1561,33 @@
      }
     },
     "fantasy": {
-     "job_ko": "요정 밤시장 계약 중개인",
-     "base": "wd_fantasy_market_square",
-     "place": "a fairy night-market beneath giant glowing mushrooms in a high-fantasy forest — silk-draped stalls of glass fruit and bottled moonlight, lanterns of violet fire and a ring of pale stones at its centre",
-     "activity": "she brokers bargains between travellers and the fair folk, leaning on her stall counter over a ribbon-bound scroll of blank vellum, one finger raised to name her price",
-     "preset": "counter_work",
+     "job_ko": "한여름 밤 요정 과일 장수",
+     "base": "wd_fantasy_midsummer_green",
+     "place": "a village green on midsummer night in a high-fantasy land — a ring of pale mushrooms in the grass, ribboned poles strung with lanterns of violet fire and a low stall heaped with glowing fruit",
+     "activity": "she sells fairy fruit to midsummer revellers, standing by her stall and holding out one glowing golden plum with a sly smile, as if daring them to take a bite",
+     "preset": "stand_hold_full",
+     "use": "sig_hold",
      "ofam": "workwear",
-     "prop": "a ribbon-bound scroll of blank vellum and a silver quill",
+     "prop": "a glowing golden plum on her open palm",
      "outfit": {
-      "bold": "a fairy-broker look fitted to her body — a cropped moss-green silk bodice laced with silver cord, a short ivory gauze skirt split at both sides, long sheer sleeves and soft ankle boots",
-      "moderate": "a fairy-broker look — a fitted moss-green silk bodice laced with silver cord over a gauzy blouse, a knee-length ivory skirt and soft ankle boots",
-      "low": "a fairy-broker look — a long moss-green silk coat-dress buttoned to the collar with silver leaf buttons, long sleeves and soft boots"
+      "bold": "a fairy-seller look fitted to her body — a cropped moss-green silk bodice laced with silver cord, a short ivory gauze skirt split at both sides, long sheer sleeves and soft ankle boots",
+      "moderate": "a fairy-seller look — a fitted moss-green silk bodice laced with silver cord over a gauzy blouse, a knee-length ivory skirt and soft ankle boots",
+      "low": "a fairy-seller look — a long moss-green silk coat-dress buttoned to the collar with silver leaf buttons, long sleeves and soft boots"
      }
     },
     "steampunk": {
-     "job_ko": "증기 시대 환영 극장 마술사",
-     "base": "wd_steampunk_opera_foyer",
-     "place": "the stage of a gaslit illusion theatre in a steam-age city — clockwork moons turning overhead, brass footlights, lavender velvet curtains and a ring of glowing glass mushrooms set out on the boards",
-     "activity": "she performs her nightly illusion act, sweeping one hand open to release a cloud of glowing clockwork moths over the footlights while the audience gasps in the dark",
-     "preset": "light_check",
+     "job_ko": "역 시계탑 은종 조율사",
+     "base": "wd_steampunk_grand_station",
+     "place": "the clock gallery high inside a grand steampunk railway station — the back of a huge glass clock face without numerals, brass gears turning, a row of silver bells hung from an iron beam and the station hall far below",
+     "activity": "she tunes the station bells, standing at the bell beam and tapping a silver bell with a small hammer while holding a tuning fork beside it to match the note",
+     "preset": "stand_use",
+     "use": "sig_both",
      "ofam": "workwear",
-     "prop": "a silver-tipped stage wand",
+     "prop": "a small silver hammer and a silver tuning fork",
      "outfit": {
-      "bold": "a stage-illusionist look fitted to her body — a lavender-grey corset with a black lace bustle, short tailcoat tails, lace gloves, sheer black stockings and heeled boots",
-      "moderate": "a stage-illusionist look — a lavender-grey corseted waistcoat over a lace blouse, a fitted black tailcoat, a knee-length lace skirt and heeled boots",
-      "low": "a stage-illusionist look — a long black tailcoat buttoned over a high-collared lavender blouse, full trousers and heeled boots"
+      "bold": "a bell-tuner look fitted to her body — a cropped moss-green brocade waistcoat over a sheer high-collar blouse, short pleated ivory culottes, a tool belt and laced ankle boots",
+      "moderate": "a bell-tuner look — a fitted moss-green brocade waistcoat over a white high-collar blouse, knee-length ivory culottes, a tool belt and laced ankle boots",
+      "low": "a bell-tuner look — a long moss-green brocade frock coat over a high-collar blouse, ankle-length ivory trousers, a tool belt and laced boots"
      }
     },
     "cyberpunk": {
@@ -1596,31 +1605,32 @@
      }
     },
     "mecha": {
-     "job_ko": "기만 홀로그램 장비 정비사",
-     "base": "wd_mecha_frame_hangar",
-     "place": "the forest-dome hangar of an orbital colony — a slim pale frame with folded glassy wing vanes in its gantry, ferns growing between the deck rails and a ring of landing lights glowing on the moss-covered floor",
-     "activity": "she calibrates the decoy projectors on a frame's wing vane, kneeling on a gantry step and adjusting a glowing lens with a fine tool while a ghostly copy of the frame flickers beside it",
-     "preset": "half_kneel_use",
+     "job_ko": "동면 선실 관리사",
+     "base": "wd_mecha_crew_cabin",
+     "place": "the cryosleep cabin of a deep-space carrier — a row of upright sleep pods rimmed with frost, soft violet indicator lights without readable text and a dim corridor of sleeping crew",
+     "activity": "she watches over the sleepers, standing at a pod and gazing through its frosted window at a crew member who will wake many years from now",
+     "preset": "stand_window",
      "ofam": "workwear",
-     "prop": "a fine calibration tool and a glowing projector lens",
+     "prop": "a slim handheld pod monitor",
      "outfit": {
-      "bold": "a hangar-tech look fitted to her body — a cropped pearl-white sleeveless flight top, short pale violet utility shorts, a tool harness belt and armoured deck boots",
-      "moderate": "a hangar-tech look — a fitted pearl-white sleeveless flight top, knee-length pale violet utility trousers, a tool harness belt and armoured deck boots",
-      "low": "a hangar-tech look — a long-sleeved pearl-white flight jacket closed to the neck, full pale violet utility trousers, gloves, a tool harness belt and armoured deck boots"
+      "bold": "a cabin-keeper look fitted to her body — a cropped moss-green zip-up undersuit top with a deep neckline, short fitted shorts, a utility belt and soft deck boots",
+      "moderate": "a cabin-keeper look — a fitted moss-green short-sleeved undersuit top, knee-length fitted trousers, a utility belt and soft deck boots",
+      "low": "a cabin-keeper look — a long-sleeved moss-green crew jacket zipped to the collar, full-length trousers, a utility belt and soft deck boots"
      }
     },
     "solarpunk": {
-     "job_ko": "꽃가루받이 정원 설계사",
-     "base": "greenhouse",
-     "place": "a bright pollinator greenhouse at the top of a solarpunk tower — tall beds of wildflowers under mushroom-shaped solar canopies, glass walls open to sky gardens and white composite walkways between the blooms",
-     "activity": "she tends the pollinator garden, kneeling between tall flower beds to set a small solar bloom-sensor among the petals, a blossom caught in her hair",
-     "preset": "kneel_work",
+     "job_ko": "균사 벽돌 건축가",
+     "base": "wd_solarpunk_green_flat",
+     "place": "the building site of a green solarpunk apartment block — timber frames wrapped in vines, stacks of pale mushroom-grown bricks, a ring of small mushrooms sprouting in the moss at the base of a new round wall",
+     "activity": "she builds with grown materials, squatting beside the round wall she is raising and turning a fresh mycelium brick in her hands to check its grain before setting it in the ring",
+     "preset": "squat_prop",
+     "use": "sig_hold",
      "ofam": "workwear",
-     "prop": "a small solar bloom-sensor",
+     "prop": "a pale mushroom-grown brick",
      "outfit": {
-      "bold": "a garden-engineer look fitted to her body — a cropped white technical-knit wrap top, short blossom-pink high-waisted shorts, a canvas tool belt of seed pouches and laced garden boots",
-      "moderate": "a garden-engineer look — a fitted white technical-knit top, a knee-length blossom-pink utility skirt, a canvas tool belt of seed pouches and laced garden boots",
-      "low": "a garden-engineer look — a long-sleeved white technical-knit shirt, wide blossom-pink utility trousers, a long canvas apron and laced garden boots"
+      "bold": "a builder look fitted to her body — a cropped moss-green work vest over a sheer mesh top, short ivory canvas shorts, a tool belt and lightweight work boots",
+      "moderate": "a builder look — a fitted moss-green work vest over a white tee, knee-length ivory canvas shorts, a tool belt and lightweight work boots",
+      "low": "a builder look — a long-sleeved moss-green work jacket closed to the collar, full ivory canvas trousers, a tool belt and lightweight work boots"
      }
     }
    }
@@ -1867,45 +1877,46 @@
      }
     },
     "cyberpunk": {
-     "job_ko": "격투 체육관 관장",
-     "base": "sports_gym",
-     "place": "a fight gym in a neon megacity — a caged ring under cold white lights, heavy bags swaying, rain streaking the tall windows and the city glowing beyond",
-     "activity": "she runs the night class, standing square in the ring with her hands up to catch a student's punches on her pads",
-     "preset": "worm_stand",
+     "job_ko": "스카이 발코니 경호 실장",
+     "base": "wd_cyberpunk_sky_balcony",
+     "place": "a high balcony on a megatower in a neon megacity — glass railing over a canyon of streets, cold white and violet light without readable text, rain mist and drones drifting below",
+     "activity": "she heads a private security detail, leaning on the glass railing and looking up from the street below as her cyber-eye scans the towers",
+     "preset": "rail_high",
      "ofam": "workwear",
-     "prop": "a pair of white focus pads",
+     "prop": "a slim earpiece",
      "outfit": {
-      "bold": "a gym-master look fitted to her body — a cropped white sports top with black stripe panels, short fight shorts with a deep red waistband, hand wraps and tall tech trainers",
-      "moderate": "a gym-master look — a fitted white sports top with black stripe panels, knee-length fight shorts over leggings, hand wraps and tech trainers",
-      "low": "a gym-master look — a long-sleeved white track jacket zipped up, full track trousers with black stripes, hand wraps and tech trainers"
+      "bold": "a bodyguard look fitted to her body — a cropped white high-collar jacket over a black bandeau, short black tailored shorts, a harness belt and heeled boots",
+      "moderate": "a bodyguard look — a fitted white high-collar jacket over a black top, knee-length tailored black trousers, a harness belt and heeled boots",
+      "low": "a bodyguard look — a long white high-collar coat closed to the neck, full tailored black trousers, gloves and boots"
      }
     },
     "mecha": {
-     "job_ko": "함선 승무원 근접 격투 교관",
-     "base": "wd_mecha_crew_gym",
-     "place": "the crew gym of a deep-space carrier — padded deck plates, sparring frames in their cradles, a long window onto the stars and red guide lights along the walls",
-     "activity": "she teaches close-quarters drills, stepping up onto a training block and pausing to scan the room before the next round",
-     "preset": "step_pause",
+     "job_ko": "백색 근위 기체 파일럿",
+     "base": "wd_mecha_locker_room",
+     "place": "the pilots' locker room of a deep-space carrier — white armour plates racked by each bench, a long window onto a white guardian frame in its gantry and red guide lights along the walls",
+     "activity": "she suits up for a sortie as pilot of the white guardian frame, sitting sideways on the bench to fasten the white armoured plate of her boot",
+     "preset": "lace_stool",
      "ofam": "workwear",
-     "prop": "a slim training baton",
+     "prop": "a white armoured boot plate",
      "outfit": {
-      "bold": "an instructor look fitted to her body — a cropped white high-collar vest over a fitted sleeveless bodysuit top, short utility shorts, a harness belt and armoured boots",
-      "moderate": "an instructor look — a fitted white high-collar vest over a sleeveless bodysuit top, knee-length utility trousers tucked into armoured boots and a harness belt",
-      "low": "an instructor look — a long-sleeved white high-collar jacket closed to the neck, full utility trousers, gloves, a harness belt and armoured boots"
+      "bold": "a pilot look fitted to her body — a cropped white high-collar pilot vest over a fitted sleeveless bodysuit top, short bodysuit shorts and white armoured boots",
+      "moderate": "a pilot look — a fitted white high-collar pilot vest over a short-sleeved bodysuit top, knee-length bodysuit leggings and white armoured boots",
+      "low": "a pilot look — a full-length white pilot bodysuit zipped to the collar, gloves and white armoured boots"
      }
     },
     "solarpunk": {
-     "job_ko": "서쪽 숲 보호 구역 순찰대장",
-     "base": "travel_lookout",
-     "place": "a lookout platform of a forest preserve above a bright solarpunk city — a deck of white composite and timber jutting over the treetops, wind turbines on the ridge and the city's green towers below",
-     "activity": "she leads the evening patrol, glancing back over her shoulder at her team as she raises a hand to point out a trail below",
-     "preset": "lookback_raise",
+     "job_ko": "가을 수확 광장 곡물 계량사",
+     "base": "wd_solarpunk_harvest_plaza",
+     "place": "the harvest plaza of a green solarpunk city in autumn — trestle tables of golden grain sacks, solar canopies, red-gold leaves drifting and a polished brass grain scale on a wooden counter",
+     "activity": "she weighs the autumn harvest, working at the counter with both hands to pour golden grain into the brass scale pan and level it",
+     "preset": "counter_work",
+     "use": "sig_both",
      "ofam": "workwear",
-     "prop": "a slim solar-glass field scope",
+     "prop": "a brass grain scoop",
      "outfit": {
-      "bold": "a ranger look fitted to her body — a cropped white technical-knit wrap top, short high-waisted grey utility shorts, a deep red belt and laced trail boots",
-      "moderate": "a ranger look — a fitted white technical-knit top, knee-length grey utility skirt over leggings, a deep red belt and laced trail boots",
-      "low": "a ranger look — a long-sleeved white technical-knit jacket zipped up, full grey utility trousers, a deep red belt and laced trail boots"
+      "bold": "a harvest look fitted to her body — a cropped white linen wrap-top, short ochre canvas shorts, a leather tool belt and lightweight boots",
+      "moderate": "a harvest look — a white linen short-sleeved shirt, knee-length ochre canvas culottes, a leather tool belt and lightweight boots",
+      "low": "a harvest look — a long-sleeved white linen shirt buttoned at the neck, full ochre canvas trousers, a leather tool belt and lightweight boots"
      }
     }
    }
