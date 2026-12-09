@@ -8,11 +8,11 @@
    node tools/prompt-pack.cjs build <신수> --out <폴더> [--world <세계>]       지시문 · 기록 바탕 · GPT 설계 주문 · INDEX.md
    node tools/prompt-pack.cjs check <신수> <세계> <채운 글> [--other <다른 채운 글>]   GPT 설계 글이 틀을 지켰나(그리기 전에 꼭)
    node tools/prompt-pack.cjs stage <신수> <세계> <png> --design ours1|ours2|gpt1|gpt2 --pack <폴더> [--free <채운 글>]
-                                    [--img ../bestiary-atelier-img] [--model <모델>] [--by <누가>]
-                                                                               고른 한 장 → 그림 저장소 img/ webp(품질 90) + records/<신수>/<세계>.<화풍>-ui.json,
+                                    [--img ../bestiary-atelier-img] [--img2 ../bestiary-atelier-img-2] [--model <모델>] [--by <누가>]
+                                                                               고른 한 장 → 둘째 그림 저장소 img/ webp(품질 90) + 첫째 records/<신수>/<세계>.<화풍>-ui.json,
                                                                                그리고 data/img.json 을 다시 쓴다. 같은 이름이 있으면 멈춘다(덮지 않는다)
    node tools/prompt-pack.cjs stage-casual <신수> <세계> <번호> <png> --plan <계획 폴더> [--generation <json>]
-                                    [--img ../bestiary-atelier-img] [--model <모델>] [--by <누가>]
+                                    [--img ../bestiary-atelier-img] [--img2 ../bestiary-atelier-img-2] [--model <모델>] [--by <누가>]
                                                                                일상컷 한 장(2026-12-05) — 계획기(tools/casual-plan.cjs --out)의 <세계>-casual<번호>.<화풍>-ui.json 을 받아
                                                                                img/<신수>_<세계>_<화풍>_f_casual<번호>.webp + records/<신수>/<세계>-casual<번호>.<화풍>-ui.json.
                                                                                참고 그림(등록된 세계 그림)이 그림 저장소에 있어야 하고 ref_sha256 을 그 파일로 적는다. 크기는 계획의 화면비(2:3 · 1:1 · 3:2).
@@ -271,12 +271,21 @@ function cmdBuild(o) {
   console.log(c.ko + ' · ' + worlds.length + ' 세계 → ' + o.out);
 }
 
+/* 그림 저장소가 둘(2026-12-09 사용자 「신수공방 이미지 저장소 2번으로 바꿔줘」) — 새 webp 는 둘째(--img2, 기본 ../bestiary-atelier-img-2)의 img/,
+   기록은 첫째(--img)의 records/ 한 곳. 같은 이름이 두 저장소 어디에 있어도 멈춘다. 참고 그림은 둘째 → 첫째 차례로 찾는다 */
+function imgRepos(o) {
+  const img = path.resolve(o.img || path.join(ROOT, '..', 'bestiary-atelier-img'));
+  const img2 = path.resolve(o.img2 || path.join(ROOT, '..', 'bestiary-atelier-img-2'));
+  if (!fs.existsSync(path.join(img, 'img'))) throw new Error('--img <그림 저장소> 가 아니다: ' + img);
+  if (!fs.existsSync(path.join(img2, 'img'))) throw new Error('--img2 <둘째 그림 저장소> 가 아니다: ' + img2 + ' — 옆에 bestiary-atelier-img-2 를 받는다');
+  const find = f => [path.join(img2, 'img', f), path.join(img, 'img', f)].find(p => fs.existsSync(p)) || null;
+  return { img, img2, find, regArgs: ['--img', img, '--img2', img2] };
+}
 function cmdStage(o) {
   const [card, world, png] = o._; need(card, world);
   const design = o.design;
   if (['ours1', 'ours2', 'gpt1', 'gpt2'].indexOf(design) < 0) throw new Error('--design 은 ours1 · ours2 · gpt1 · gpt2');
-  const img = path.resolve(o.img || path.join(ROOT, '..', 'bestiary-atelier-img'));
-  if (!fs.existsSync(path.join(img, 'img'))) throw new Error('--img <그림 저장소> 가 아니다: ' + img);
+  const R = imgRepos(o), img = R.img;
   let rec;
   if (design.startsWith('ours')) {
     if (!o.pack) throw new Error('--pack <지시문 묶음 폴더> 가 필요하다');
@@ -299,8 +308,8 @@ function cmdStage(o) {
     rec.makeup = f.MAKEUP; rec.expression = f.EXPRESSION;
   }
   const file = card + '_' + world + '_' + P.STYLE_KEY + '_f.webp';
-  const dst = path.join(img, 'img', file), recDst = path.join(img, 'records', card, world + '.' + P.STYLE_KEY + '-ui.json');
-  const hit = [dst, recDst].find(f => fs.existsSync(f)); if (hit) throw new Error('이미 있다 — 덮지 않는다: ' + hit);
+  const dst = path.join(R.img2, 'img', file), recDst = path.join(img, 'records', card, world + '.' + P.STYLE_KEY + '-ui.json');
+  const hit = R.find(file) || [recDst].find(f => fs.existsSync(f)); if (hit) throw new Error('이미 있다 — 덮지 않는다: ' + hit);
   const r = cp.spawnSync('python3', ['-c', `import sys
 from PIL import Image
 im=Image.open(sys.argv[1]).convert('RGB')
@@ -312,8 +321,8 @@ im.save(sys.argv[2],'WEBP',quality=90,method=6)`, png, dst], { encoding: 'utf8' 
   rec.imported = new Date().toISOString().slice(0, 10);
   fs.mkdirSync(path.dirname(recDst), { recursive: true });
   fs.writeFileSync(recDst, JSON.stringify(rec, null, 1) + '\n');
-  console.log('  + img/' + file + ' · ' + path.relative(img, recDst) + ' (' + design + ')');
-  const g = cp.spawnSync('python3', ['-I', '-X', 'utf8', path.join(ROOT, 'tools', 'register-images.py'), '--img', img], { encoding: 'utf8', cwd: ROOT });
+  console.log('  + ' + path.basename(R.img2) + '/img/' + file + ' · ' + path.basename(img) + '/' + path.relative(img, recDst) + ' (' + design + ')');
+  const g = cp.spawnSync('python3', ['-I', '-X', 'utf8', path.join(ROOT, 'tools', 'register-images.py'), ...R.regArgs], { encoding: 'utf8', cwd: ROOT });
   process.stdout.write(g.stdout || ''); if (g.status) throw new Error(g.stderr || g.stdout || '등록 실패');
 }
 
@@ -325,8 +334,7 @@ function cmdStageCasual(o) {
   if (P.WORLDS.indexOf(world) < 0) throw new Error('없는 세계: ' + world);
   if (!(n >= 1) || !png || !fs.existsSync(png)) throw new Error('stage-casual <신수> <세계> <번호> <png> --plan <계획 폴더>');
   if (!o.plan) throw new Error('--plan <계획 폴더>(casual-plan --out 의 plan-<세계> 또는 그 폴더)가 필요하다');
-  const img = path.resolve(o.img || path.join(ROOT, '..', 'bestiary-atelier-img'));
-  if (!fs.existsSync(path.join(img, 'img'))) throw new Error('--img <그림 저장소> 가 아니다: ' + img);
+  const R = imgRepos(o), img = R.img;
   /* 화풍 — 기본 지금 판, 2.5 API 로 그린 것은 --style bestiary_api25(계획도 BESTIARY_STYLE=bestiary_api25 로 짠 것, 2026-12-08) */
   const style = o.style || process.env.BESTIARY_STYLE || P.STYLE_KEY;
   if (P.STYLES.indexOf(style) < 0) throw new Error('화풍 열쇠가 아니다: ' + style);
@@ -336,15 +344,15 @@ function cmdStageCasual(o) {
   if (!src) throw new Error('계획 기록이 없다: ' + path.join(o.plan, name));
   const rec = JSON.parse(fs.readFileSync(src, 'utf8'));
   if (rec.card !== card || rec.world !== world) throw new Error('계획 기록의 신수 · 세계가 다르다: ' + rec.card + ' ' + rec.world);
-  const refPath = rec.ref && path.join(img, 'img', rec.ref);
+  const refPath = rec.ref && R.find(rec.ref);
   if (!refPath || !fs.existsSync(refPath)) throw new Error('참고 그림(세계 그림)이 그림 저장소에 없다 — 세계 그림부터: ' + (rec.ref || '(ref 없음)'));
   const refSha = crypto.createHash('sha256').update(fs.readFileSync(refPath)).digest('hex');
   if (rec.ref_sha256 && rec.ref_sha256 !== refSha) throw new Error('계획 때 참고 그림과 지금 세계 그림이 다르다(ref_sha256) — 계획을 다시 짠다');
   const size = CASUAL_SIZE[(rec.scene || {}).aspect] || CASUAL_SIZE['2:3'];
   const file = card + '_' + world + '_' + style + '_f_casual' + n + '.webp';
   if (rec.file && rec.file !== file) throw new Error('계획 기록의 파일 이름이 다르다: ' + rec.file);
-  const dst = path.join(img, 'img', file), recDst = path.join(img, 'records', card, name);
-  const hit = [dst, recDst].find(f => fs.existsSync(f)); if (hit) throw new Error('이미 있다 — 덮지 않는다: ' + hit);
+  const dst = path.join(R.img2, 'img', file), recDst = path.join(img, 'records', card, name);
+  const hit = R.find(file) || [recDst].find(f => fs.existsSync(f)); if (hit) throw new Error('이미 있다 — 덮지 않는다: ' + hit);
   const r = cp.spawnSync('python3', ['-c', `import sys
 from PIL import Image
 im=Image.open(sys.argv[1]).convert('RGB')
@@ -358,8 +366,8 @@ im.save(sys.argv[2],'WEBP',quality=90,method=6)`, png, dst, String(size[0]), Str
   rec.imported = new Date().toISOString().slice(0, 10);
   fs.mkdirSync(path.dirname(recDst), { recursive: true });
   fs.writeFileSync(recDst, JSON.stringify(rec, null, 1) + '\n');
-  console.log('  + img/' + file + ' · ' + path.relative(img, recDst));
-  const g = cp.spawnSync('python3', ['-I', '-X', 'utf8', path.join(ROOT, 'tools', 'register-images.py'), '--img', img], { encoding: 'utf8', cwd: ROOT });
+  console.log('  + ' + path.basename(R.img2) + '/img/' + file + ' · ' + path.basename(img) + '/' + path.relative(img, recDst));
+  const g = cp.spawnSync('python3', ['-I', '-X', 'utf8', path.join(ROOT, 'tools', 'register-images.py'), ...R.regArgs], { encoding: 'utf8', cwd: ROOT });
   process.stdout.write(g.stdout || ''); if (g.status) throw new Error(g.stderr || g.stdout || '등록 실패');
 }
 

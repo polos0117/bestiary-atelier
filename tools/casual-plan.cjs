@@ -1436,7 +1436,8 @@ function plan(card, slots, old, { seed = Date.now(), usage = {}, others = [], re
 const recordRel = (key, world, n, style = STYLE) => `records/${key}/${world}-casual${n}.${style}-ui.json`;
 /* 참고 그림(사용자가 고른 세계 그림 — images/edits 로 넘긴다)의 sha256 — 그림 저장소 img/ 에 있으면 적고, 없으면 null(그릴 때 채운다). 2026-12-05 사용자 결정 1 */
 const IMG_REPO = process.env.BESTIARY_IMG_REPO || path.join(ROOT, '..', 'bestiary-atelier-img');
-const refSha = ref => { const f = ref && path.join(IMG_REPO, 'img', ref); return f && fs.existsSync(f) ? crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex') : null; };
+const IMG_REPO2 = process.env.BESTIARY_IMG_REPO2 || path.join(ROOT, '..', 'bestiary-atelier-img-2');   /* 둘째 그림 저장소(새 그림, 2026-12-09) — 거기부터 찾는다 */
+const refSha = ref => { const f = ref && [IMG_REPO2, IMG_REPO].map(d => path.join(d, 'img', ref)).find(x => fs.existsSync(x)); return f ? crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex') : null; };
 function record(card, world, cut) {
   const { n, ...scene } = cut;
   const r = P.casualRecord(D, card.key, scene, { world, tree, tree2: tree2raw, bc: BC, props: PROPS, cosplay: COSPLAY, anime: ANIME, img: IMG() }, n);

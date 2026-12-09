@@ -1,6 +1,12 @@
 # 신수 그림 생성 · 등록 규칙
 
-그림을 만들기 전, 올리기 전, 이름을 붙이기 전에 읽는다. 그리는 손은 **GPT 세션**(`docs/GPT_WORLD.md` · `tools/prompt-pack.cjs`), 등록은 `tools/register-images.py`(워크플로가 돌린다), 그림 저장소는 옆의 `bestiary-atelier-img`(2026-12-04 공개 — 도감에 그림이 뜨려면 두 저장소 모두 Pages 를 켠다). `tools/api-draw.cjs` 는 사용자가 「API 로」 그리라 할 때만.
+그림을 만들기 전, 올리기 전, 이름을 붙이기 전에 읽는다. 그리는 손은 **GPT 세션**(`docs/GPT_WORLD.md` · `tools/prompt-pack.cjs`), 등록은 `tools/register-images.py`(워크플로가 돌린다), 그림 저장소는 옆의 `bestiary-atelier-img`(2026-12-04 공개 — 도감에 그림이 뜨려면 두 저장소 모두 Pages 를 켠다).
+
+**그림 저장소 둘(2026-12-09 사용자 「신수공방 이미지 저장소 2번으로 바꿔줘」)** — 첫 저장소 `bestiary-atelier-img` 의 img/ 가 약 830 MB(Pages 1 GB 한도)라 닫았다.
+- 새 webp 는 `bestiary-atelier-img-2/img/`, 기록(`records/`)은 계속 첫 저장소 한 곳. 올리기 도구(`prompt-pack stage` · `stage-casual` · `api-draw stage`)가 알아서 나눠 쓴다(`--img` 첫째 · `--img2` 둘째, 기본은 옆 폴더).
+- 그래서 커밋도 둘 — 둘째에 webp, 첫째에 기록. 둘 다 `pull --rebase` 뒤 일반 push.
+- 첫 저장소 img/ 에는 이미 등록된 이름의 교체만 둔다. 새 이름을 거기 두거나 두 저장소에 같은 이름이 있으면 등록기가 멈춘다.
+- 어느 파일이 몇 번 저장소에 있는지는 등록기가 `data/img.json` 의 `where`(1 = 둘째, 첫째는 안 적는다)에 적고 도감 · 공방 모음이 그 주소로 읽는다(`lib/img.js` · `lib/dex.js` BASES). `tools/api-draw.cjs` 는 사용자가 「API 로」 그리라 할 때만.
 
 ## 1. 반드시 지킬 것
 
@@ -33,12 +39,12 @@ API 로 그릴 때(사용자가 말했을 때만): `api-draw.cjs world … [--va
 `<신수>_<세계>_<화풍>_f.webp` — 예 `gumiho_lore_bestiary_cine_gloss_r2_f.webp`. 화풍 열쇠는 늘 붙는다(화풍이 바뀌어도 옛 이름의 뜻이 안 바뀐다). 기본 화풍은 `bestiary_cine_gloss_r2`(2026-12-08 판 올림 — 글은 같고 2안 · GPT 설계가 다른 사람), 그 전 그림은 `bestiary_cine_gloss`(2026-12-06) · `bestiary_paint_gloss` 이름 그대로 남는다. 일상컷은 `…_f_casualN.webp`(아래 4).
 
 ```bash
-node tools/prompt-pack.cjs stage <신수> <세계> <고른 png> --design ours1|ours2|gpt1|gpt2 (--pack pack/<신수> | --free <채운 글>) --img ../bestiary-atelier-img
+node tools/prompt-pack.cjs stage <신수> <세계> <고른 png> --design ours1|ours2|gpt1|gpt2 (--pack pack/<신수> | --free <채운 글>) --img ../bestiary-atelier-img --img2 ../bestiary-atelier-img-2
 ```
 
-- 그림 저장소 `img/` 에 webp, `records/<신수>/<세계>.<화풍>-ui.json` 에 기록(지시문 · 모델 · png_sha256 · `generation.design`). **같은 이름이 있으면 멈춘다 — 덮지 않는다.** 바꾸려면 사람이 말한 뒤 옛 파일을 지우고 다시 올린다.
+- 둘째 그림 저장소 `img/` 에 webp, 첫째 `records/<신수>/<세계>.<화풍>-ui.json` 에 기록(지시문 · 모델 · png_sha256 · `generation.design`). **같은 이름이 있으면 멈춘다 — 덮지 않는다.** 바꾸려면 사람이 말한 뒤 옛 파일을 지우고 다시 올린다.
 - 등록: `tools/register-images.py` 가 `data/img.json` 을 쓴다(이름 꼴 · 신수 · 세계 · 화풍 · 크기가 틀리면 쓰지 않는다, 기록의 고른 안 `design` 도 적는다). GPT 세션은 그림 저장소만 커밋하고, 코드 저장소는 워크플로(`register-images.yml`, 한 시간마다)가 되커밋한다.
-- 커밋: 그림 저장소에 신수 하나(또는 세계 몇)씩 한 커밋, `pull --rebase` 뒤 일반 push.
+- 커밋: 두 그림 저장소에 신수 하나(또는 세계 몇)씩 한 커밋씩(둘째 webp · 첫째 기록), `pull --rebase` 뒤 일반 push.
 - 도감은 `data/img.json` 에 적힌 것만 그린다(그림 주소는 그림 저장소 Pages).
 
 ## 4. 일상컷 — 신수마다 · 세계마다 열한 장 + 90번
@@ -58,7 +64,7 @@ node tools/prompt-pack.cjs stage <신수> <세계> <고른 png> --design ours1|o
 node tools/casual-plan.cjs <신수> --world all|<세계> [--seed N] --out pack/<신수>/casual [--pending <뿌리,…>|none]   # 묶음 + 지시문 · 기록 바탕
 node tools/casual-plan.cjs <신수> --check <기록 폴더> --world <세계>                          # 그린 묶음 검사
 node tools/casual-plan.cjs <신수> --world <세계> --lower 3=moderate[,90=low] --plan <계획 폴더>   # 막힌 칸 노출만 한 단계 낮춤
-node tools/prompt-pack.cjs stage-casual <신수> <세계> <번호> <png> --plan pack/<신수>/casual [--generation <json>] --img ../bestiary-atelier-img
+node tools/prompt-pack.cjs stage-casual <신수> <세계> <번호> <png> --plan pack/<신수>/casual [--generation <json>] --img ../bestiary-atelier-img --img2 ../bestiary-atelier-img-2
 ```
 
 계획기가 읽는 것(2026-12-09 — 사용자 「중복 조사」): 그림 저장소 `records/` 전체 쓴 횟수(화풍 이름에 숫자가 든 판 · `_r2` · `api25` 포함, 저장소가 없으면 멈춘다 — 일부러 비우려면 `--usage none`) · 그 신수 다른 세계 컷(`--records` 를 줘도 그림 저장소 · `--out` 계획 폴더에서 같이) · 아직 안 그린 다른 신수 계획(기본 `pack/` 과 `--out` 의 두 칸 위를 네 칸까지 — `--pending` 으로 바꾸거나 `none`). 무엇을 읽었는지는 `plan.json` 의 `read`.

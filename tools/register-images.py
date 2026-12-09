@@ -7,7 +7,11 @@
 일상컷(2026-12-05) — <신수>_<세계>_<화풍>_f_casualN.webp(캐릭터만의 컷은 N=90). 크기는 1024×1536 · 1024×1024 · 1536×1024(화면비 2:3 · 1:1 · 3:2).
 그 세계 그림(_f.webp)이 없는 일상컷은 실패한다(세계 그림이 참고 그림). byForm.<세계>.casual 에 파일 이름 목록(번호 차례)으로 적는다 — tools/casual-plan.cjs 가 읽는다.
 
-    python3 -I -X utf8 tools/register-images.py [--img ../bestiary-atelier-img] [--check]
+    python3 -I -X utf8 tools/register-images.py [--img ../bestiary-atelier-img] [--img2 ../bestiary-atelier-img-2] [--check]
+
+그림 저장소가 둘(2026-12-09 사용자 「신수공방 이미지 저장소 2번으로 바꿔줘」) — SHARDS 차례(lib/img.js · lib/dex.js BASES 와 같다).
+0 번은 닫혔다(이미 적힌 이름의 교체만), 새 그림은 1 번. 기록(records/)은 0 번 한 곳. 두 저장소에 같은 이름이 있으면 실패.
+어느 파일이 몇 번에 있는지는 img.json 의 where(0 번은 안 적는다). 1 번을 못 받았는데 where 에 1 번 그림이 적혀 있으면 쓰지 않는다(지우면 404).
 
 added 에 {파일: 등록한 날} — 이번에 새로 적힌 파일만 오늘 날짜를 받는다.
 기록(records/<신수>/<세계>.<화풍>-ui.json)이 있으면 그 design(ours1 · ours2 · gpt1 · gpt2)도 byForm 에 적는다 — 도감이 어느 안이 뽑혔는지 보인다.
@@ -20,6 +24,7 @@ STYLES = ['bestiary_cine_gloss_r2', 'bestiary_api25', 'bestiary_cine_gloss', 'be
 SIZE = (1024, 1536)
 PAT = re.compile(r'^([a-z0-9_]+)_f(?:_casual(\d+))?\.webp$')
 CASUAL_SIZES = [(1024, 1536), (1024, 1024), (1536, 1024)]
+SHARDS = ['bestiary-atelier-img', 'bestiary-atelier-img-2']
 
 
 def webp_size(path):
@@ -38,13 +43,22 @@ def webp_size(path):
     return None
 
 
-def scan(img_dir, D):
+def scan(img_dirs, D):
+    """img_dirs — [(저장소 번호, img 폴더)]. owner 에 {파일: 저장소 번호}"""
     cards = {c['key'] for c in D['creatures']}
     worlds = D['world_order']
-    err, found, casual = [], {}, {}
-    for f in sorted(os.listdir(img_dir)):
-        if not f.endswith('.webp'):
-            continue
+    err, found, casual, owner = [], {}, {}, {}
+    files = []
+    for i, d in img_dirs:
+        for f in os.listdir(d):
+            if not f.endswith('.webp'):
+                continue
+            if f in owner:
+                err.append(f'두 그림 저장소({SHARDS[owner[f]]} · {SHARDS[i]})에 같은 이름 — 한쪽만 둔다: {f}')
+                continue
+            owner[f] = i
+            files.append((f, d))
+    for f, img_dir in sorted(files):
         m = PAT.match(f)
         if not m:
             err.append(f'이름 꼴이 안 맞는다: {f}')
@@ -85,7 +99,7 @@ def scan(img_dir, D):
     for at, ns in casual.items():
         if at not in found:
             err.append(f'세계 그림이 없는 세계의 일상컷({at[0]} {at[2]}) — 세계 그림(_f.webp)부터: ' + ' · '.join(ns[n] for n in sorted(ns)))
-    return err, found, casual
+    return err, found, casual, owner
 
 
 def design_of(img_root, card, style, world):
@@ -107,7 +121,7 @@ def design_of(img_root, card, style, world):
     return out
 
 
-def render(found, D, added, img_root=None, casual=None):
+def render(found, D, added, img_root=None, casual=None, where=None):
     order = [c['key'] for c in D['creatures']]
     img = {}
     for (card, style, world), f in sorted(found.items(), key=lambda x: (order.index(x[0][0]), x[0][1], D['world_order'].index(x[0][2]))):
@@ -122,7 +136,9 @@ def render(found, D, added, img_root=None, casual=None):
     for i, k in enumerate(cards):
         lines.append('  "%s": %s%s' % (k, json.dumps(img[k], ensure_ascii=False), ',' if i < len(cards) - 1 else ''))
     lines.append(' },')
-    lines.append(' "added": ' + json.dumps(dict(sorted(added.items())), ensure_ascii=False, indent=None))
+    lines.append(' "added": ' + json.dumps(dict(sorted(added.items())), ensure_ascii=False, indent=None) + (',' if where else ''))
+    if where:
+        lines.append(' "where": ' + json.dumps(dict(sorted(where.items())), ensure_ascii=False, indent=None))
     lines.append('}')
     return '\n'.join(lines) + '\n'
 
@@ -130,6 +146,7 @@ def render(found, D, added, img_root=None, casual=None):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--img', default=os.path.join(ROOT, '..', 'bestiary-atelier-img'))
+    ap.add_argument('--img2', default=os.path.join(ROOT, '..', 'bestiary-atelier-img-2'), help='둘째 그림 저장소(새 그림)')
     ap.add_argument('--check', action='store_true')
     a = ap.parse_args()
     D = json.load(open(os.path.join(ROOT, 'data', 'bestiary-design.json'), encoding='utf-8'))
@@ -137,22 +154,43 @@ def main():
     if not os.path.isdir(img_dir):
         print('그림 자리가 없다:', img_dir)
         return 1
-    err, found, casual = scan(img_dir, D)
+    out = os.path.join(ROOT, 'data', 'img.json')
+    old = json.load(open(out, encoding='utf-8')) if os.path.exists(out) else {}
+    dirs, missing = [(0, img_dir)], []
+    for i, root in enumerate([a.img2], 1):
+        d = os.path.join(root, 'img')
+        if os.path.isdir(d):
+            dirs.append((i, d))
+        else:
+            missing.append(i)
+    held = sorted({SHARDS[i] for i in (old.get('where') or {}).values() if i in missing})
+    if held:
+        print(f'FAIL 그림 저장소 {", ".join(held)} 를 못 받았다 — 그쪽 그림이 img.json 에서 빠지므로 쓰지 않는다')
+        return 1
+    open_at = max(i for i, _ in dirs)
+    err, found, casual, owner = scan(dirs, D)
+    listed = set(old.get('added') or {})
+    for f, i in sorted(owner.items()):
+        if i < open_at and f not in listed:
+            err.append(f'닫힌 그림 저장소 {SHARDS[i]} 에 새 그림 — 새 그림은 {SHARDS[open_at]} 에 올린다(이미 적힌 이름의 교체만 닫힌 저장소에): {f}')
     for e in err:
         print('오류', e)
     if err:
         print(f'FAIL 오류 {len(err)} — 쓰지 않는다')
         return 1
-    out = os.path.join(ROOT, 'data', 'img.json')
-    old = json.load(open(out, encoding='utf-8')) if os.path.exists(out) else {}
     files = list(found.values()) + [f for ns in casual.values() for f in ns.values()]
     added = {f: d for f, d in (old.get('added') or {}).items() if f in files}
     new = [f for f in files if f not in added]
     for f in new:
         added[f] = datetime.date.today().isoformat()
-    text = render(found, D, added, a.img, casual)
+    where = {f: owner[f] for f in files if owner[f] > 0}
+    text = render(found, D, added, a.img, casual, where)
     same = os.path.exists(out) and open(out, encoding='utf-8').read() == text
     print(f'그림 {len(found)} · 일상컷 {len(files) - len(found)} · 새 {len(new)}' + (' · 달라진 것 없음' if same else ''))
+    print('  그림 저장소: ' + ' · '.join(f'{SHARDS[i]} {sum(1 for f in files if owner[f] == i)}' for i, _ in dirs)
+          + f' · 새 그림은 {SHARDS[open_at]}' + (' · 못 받은 저장소 ' + ', '.join(SHARDS[i] for i in missing) if missing else ''))
+    if missing and os.environ.get('GITHUB_ACTIONS'):
+        print(f'::warning::그림 저장소 {", ".join(SHARDS[i] for i in missing)} 를 못 받았다 — 새 그림은 {SHARDS[open_at]} 로 받는다')
     if not a.check and not same:
         open(out, 'w', encoding='utf-8').write(text)
         print('→ data/img.json')

@@ -12,8 +12,8 @@
                                                                                 일상컷(images/edits, 참고 그림 = 계획의 ref 세계 그림) → <세계>-casualN.png + -casualN_generation.json
                                                                                 (화풍은 BESTIARY_STYLE · --style — 계획을 짠 화풍, 올리기는 prompt-pack stage-casual --generation)
    node tools/api-draw.cjs sheet <out.jpg> <그림>… [--labels 1,2,3,4]           붙여 보기 — 1 · 2 우리 설계, 3 · 4 GPT 설계
-   node tools/api-draw.cjs stage <신수> [--img ../bestiary-atelier-img] [--style bestiary_api25] <png>=<세계>…
-                                                                                고른 그림 → 그림 저장소 img/ 에 webp(품질 90) + records/<신수>/<세계>.<화풍>-ui.json,
+   node tools/api-draw.cjs stage <신수> [--img ../bestiary-atelier-img] [--img2 ../bestiary-atelier-img-2] [--style bestiary_api25] <png>=<세계>…
+                                                                                고른 그림 → 둘째 그림 저장소 img/ 에 webp(품질 90) + 첫째 records/<신수>/<세계>.<화풍>-ui.json,
                                                                                 그리고 data/img.json 을 다시 쓴다(tools/register-images.py). 같은 이름이 있으면 멈춘다(덮지 않는다)
    node tools/api-draw.cjs usage <폴더>                                         호출 · 토큰 합계
    공통: [--model gpt-image-2.6-sunburst] [--quality medium]
@@ -27,7 +27,6 @@ const DESIGN = process.env.API_DRAW_DESIGN || path.join(ROOT, 'data', 'bestiary-
 const D = JSON.parse(fs.readFileSync(DESIGN, 'utf8'));
 const BASE = process.env.API_DRAW_BASE || 'https://api.openai.com/v1';
 const MODEL = 'gpt-image-2.6-sunburst', SIZE = '1024x1536';
-const IMG_DEFAULT = path.join(ROOT, '..', 'bestiary-atelier-img');
 
 function parse(argv) {
   const o = { _: [], quality: 'medium', n: 2, model: MODEL };
@@ -121,12 +120,12 @@ async function cmdCasual(o) {
   const want = o.slots ? String(o.slots).split(',').map(Number) : null, blocked = [];
   const recs = fs.readdirSync(dir).map(f => [re.exec(f), f]).filter(([m]) => m).map(([m, f]) => [Number(m[1]), f]).filter(([n]) => !want || want.includes(n)).sort((a, b) => a[0] - b[0]);
   if (!recs.length) throw new Error('계획 기록이 없다(' + style + '): ' + dir);
-  const img = path.resolve(o.img || IMG_DEFAULT), refSize = o['ref-size'] == null ? 768 : Number(o['ref-size']);
+  const R = imgRepos(o), refSize = o['ref-size'] == null ? 768 : Number(o['ref-size']);
   for (const [n, f] of recs) {
     const rec = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')), name = world + '-casual' + n;
     const prompt = free[n] ? fs.readFileSync(free[n], 'utf8').trim() : rec.prompt;
     if (/: …/.test(prompt)) { console.log(name + ' — 자유 칸이 비었다(--free ' + n + '=<채운 지시문>) · 건너뜀'); blocked.push(name); continue; }
-    const ref = path.join(img, 'img', rec.ref || ''); if (!rec.ref || !fs.existsSync(ref)) throw new Error('참고 그림이 그림 저장소에 없다: ' + rec.ref);
+    const ref = rec.ref && R.find(rec.ref); if (!ref) throw new Error('참고 그림이 그림 저장소에 없다: ' + rec.ref);
     let sent = ref;
     if (refSize) { sent = path.join(o.out, '.ref-' + refSize + '-' + path.basename(ref, '.webp') + '.png');
       if (!fs.existsSync(sent)) py(`import sys\nfrom PIL import Image\nImage.open(sys.argv[1]).convert('RGB').resize((int(sys.argv[3]),int(sys.argv[4])),Image.LANCZOS).save(sys.argv[2])`, [ref, sent, String(refSize), String(Math.round(refSize * 1.5))]); }
@@ -171,9 +170,19 @@ for i,f in enumerate(fs):
 im.save(out,quality=88)`, [outFile, o.labels || files.map((_, i) => i + 1).join(','), ...files]);
   console.log('→ ' + outFile);
 }
+/* 그림 저장소가 둘(2026-12-09 사용자 「신수공방 이미지 저장소 2번으로 바꿔줘」) — 새 webp 는 둘째(--img2, 기본 ../bestiary-atelier-img-2)의 img/,
+   기록은 첫째(--img)의 records/ 한 곳. 같은 이름이 두 저장소 어디에 있어도 멈춘다. 참고 그림은 둘째 → 첫째 차례로 찾는다 */
+function imgRepos(o) {
+  const img = path.resolve(o.img || path.join(ROOT, '..', 'bestiary-atelier-img'));
+  const img2 = path.resolve(o.img2 || path.join(ROOT, '..', 'bestiary-atelier-img-2'));
+  if (!fs.existsSync(path.join(img, 'img'))) throw new Error('--img <그림 저장소> 가 아니다: ' + img);
+  if (!fs.existsSync(path.join(img2, 'img'))) throw new Error('--img2 <둘째 그림 저장소> 가 아니다: ' + img2 + ' — 옆에 bestiary-atelier-img-2 를 받는다');
+  const find = f => [path.join(img2, 'img', f), path.join(img, 'img', f)].find(p => fs.existsSync(p)) || null;
+  return { img, img2, find, regArgs: ['--img', img, '--img2', img2] };
+}
 function cmdStage(o) {
   const card = o._[0]; if (!P.find(D, card)) throw new Error('신수가 없다: ' + card);
-  const img = path.resolve(o.img || IMG_DEFAULT); if (!fs.existsSync(path.join(img, 'img'))) throw new Error('--img <그림 저장소> 가 아니다: ' + img);
+  const R = imgRepos(o), img = R.img;
   for (const x of o._.slice(1)) {
     const i = x.lastIndexOf('='), png = x.slice(0, i), world = x.slice(i + 1);
     need(card, world);
@@ -187,8 +196,8 @@ function cmdStage(o) {
     if (style === P.STYLE_KEY && model !== MODEL) throw new Error(model + ' 그림을 ' + style + ' 로 올리지 않는다 — --style ' + P.API_KEY);
     rec.style = style;
     const file = card + '_' + world + '_' + style + '_f.webp';
-    const dst = path.join(img, 'img', file), recDst = path.join(img, 'records', card, world + '.' + style + '-ui.json');
-    const hit = [dst, recDst].find(f => fs.existsSync(f)); if (hit) throw new Error('이미 있다 — 덮지 않는다: ' + hit);
+    const dst = path.join(R.img2, 'img', file), recDst = path.join(img, 'records', card, world + '.' + style + '-ui.json');
+    const hit = R.find(file) || [recDst].find(f => fs.existsSync(f)); if (hit) throw new Error('이미 있다 — 덮지 않는다: ' + hit);
     py(`import sys
 from PIL import Image
 im=Image.open(sys.argv[1]).convert('RGB')
@@ -196,9 +205,9 @@ assert im.size==(1024,1536), im.size
 im.save(sys.argv[2],'WEBP',quality=90,method=6)`, [png, dst]);
     rec.file = file; rec.generation = { ...rec.generation, webp: { quality: 90 } }; rec.imported = today();
     fs.mkdirSync(path.dirname(recDst), { recursive: true }); fs.writeFileSync(recDst, JSON.stringify(rec, null, 1) + '\n');
-    console.log('  + img/' + file + ' · ' + path.relative(img, recDst) + ' (' + rec.generation.design + ')');
+    console.log('  + ' + path.basename(R.img2) + '/img/' + file + ' · ' + path.basename(img) + '/' + path.relative(img, recDst) + ' (' + rec.generation.design + ')');
   }
-  const r = cp.spawnSync('python3', ['-I', '-X', 'utf8', path.join(ROOT, 'tools', 'register-images.py'), '--img', img], { encoding: 'utf8', cwd: ROOT });
+  const r = cp.spawnSync('python3', ['-I', '-X', 'utf8', path.join(ROOT, 'tools', 'register-images.py'), ...R.regArgs], { encoding: 'utf8', cwd: ROOT });
   process.stdout.write(r.stdout || ''); if (r.status) throw new Error(r.stderr || '등록 실패');
 }
 function cmdUsage(o) {

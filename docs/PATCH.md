@@ -29,6 +29,16 @@
 ## 2026-12-10 · gpt · 스핑크스 스팀펑크 r2 세계컷 6번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — GPT 2안 세계컷 6번과 일상컷 1~11·90 자동 도감·색인 등록 요청. 이미지 커밋 4018a3ff637b950861476cbb26f3797018b0f8a8. 생성본을 재생성·노출 조정 없이 보존했다. 4·8·90번은 1024×1024로 정규화했으며 의상·자세·배경 차이는 생성 기록에 남겼다.
 
+## 2026-12-09 · claude · 그림 저장소 둘 — 새 그림은 bestiary-atelier-img-2
+사용자 「신수공방 이미지 저장소 2번으로 바꿔줘.」 — 첫 저장소 img/ 가 약 830 MB(Pages 1 GB 한도)라 닫고 새 webp 는 둘째 저장소로. 기록(records/)은 첫 저장소 한 곳 그대로. 도시 공방 꼴(BASES · where).
+- lib/img.js · lib/dex.js — BASES 둘, img.json where(1 = 둘째)로 주소를 고른다
+- tools/register-images.py — --img2(둘째) 같이 읽고 where 를 적는다. 두 저장소 같은 이름 · 닫힌 첫째에 새 이름이면 멈춘다. 둘째를 못 받았는데 where 에 둘째 그림이 있으면 쓰지 않는다
+- .github/workflows/register-images.yml — 둘째 저장소 받기(못 받으면 첫째만)
+- tools/prompt-pack.cjs · tools/api-draw.cjs — stage · stage-casual 이 webp 는 둘째, 기록은 첫째에. 참고 그림은 둘째 → 첫째 차례로 찾는다
+- tools/casual-plan.cjs — 참고 그림 sha 를 둘째에서도 찾는다(BESTIARY_IMG_REPO2)
+- tests/prompt-pack.cjs — 둘째에 webp · where · 같은 이름 · 닫힌 저장소 · 둘째 없음 검사
+- AGENTS.md · IMAGE_RULES.md · docs/GPT_WORLD.md — 두 저장소 받기 · 커밋 둘 · 참고 그림 자리
+
 ## 2026-12-09 · claude · 스핑크스 사이버펑크 세계컷 6번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 그림 저장소 3f73101 의 스핑크스 사이버펑크 2.5 API 세계컷(GPT 설계 6번)과 일상컷 1-11·90 등록 요청 줄.
 

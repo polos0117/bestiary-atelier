@@ -29,11 +29,11 @@
 | 화면 | `index.html` · `lib/dex.js` · `lib/bestiary.css` — 도감(신수 카드 → 여섯 세계 · 지시문 복사 · 세계 그림 + 일상컷 칸) · 크게 보기(‹ › · 좌우 화살표 · 밀기 · Esc · 주소 `&p=<파일>`) · 즐겨찾기 `lib/favorites.js`(style-atelier `shared/` 사본 — 손으로 고치지 않는다, `a: bestiary`) · 설명 `lib/cnote.js`(공방 모음 `cnote.js` 사본) |
 | 일상컷 색인 | `tools/casual-index.cjs` → `data/casual-index.json`(크게 보기 · 공방 모음 즐겨찾기의 한글 설명 — 등록 워크플로가 매시 쓴다) |
 | 낱말 | `lib/words.js` — 화면에 나오는 말 |
-| 그림 | GPT 세션 차례 `docs/GPT_WORLD.md` · `tools/prompt-pack.cjs`(지시문 묶음 · GPT 설계 검사 · 올리기) · `tools/api-draw.cjs`(시트, API 로 그릴 때만) · `tools/register-images.py` → `data/img.json`(워크플로 `register-images.yml`) · 그림 저장소 `../bestiary-atelier-img` |
+| 그림 | GPT 세션 차례 `docs/GPT_WORLD.md` · `tools/prompt-pack.cjs`(지시문 묶음 · GPT 설계 검사 · 올리기) · `tools/api-draw.cjs`(시트, API 로 그릴 때만) · `tools/register-images.py` → `data/img.json`(워크플로 `register-images.yml`) · 그림 저장소 `../bestiary-atelier-img`(기록 · 옛 그림) · `../bestiary-atelier-img-2`(새 그림, 2026-12-09) |
 | 일상컷 계획 | `tools/casual-plan.cjs` — 신수 × 세계 열한 장 + 90번(`--check` 검사), 규칙은 `IMAGE_RULES.md` 4 |
 | 일상컷 지시문 | `lib/prompt-casual-bestiary.js`(조립 · 표지 줄 · 신수 장소를 트리에 붙임) · `lib/casual-text.js`(일상컷 글 · SIGN) · 공용 트리 `lib/casual-tree.js` · `lib/casual-tree-v2.js`(화풍공방 shared 사본) |
 | 일상컷 표 | `data/bestiary-casual.json`(장소 묶음 · 숨기 · 금지 낱말 · 신수 칸: 땅 · 표지 · 숨기 · 전승의 땅 · 인물 사건) · `data/casual-own.json`(90번) · `data/casual-tree.json` · `data/casual-tree-v2.json` · `data/world-props.json` · `data/game-cosplay.json` · `data/anime-cosplay.json`(game-atelier 사본) |
-| 일상컷 올리기 | `tools/prompt-pack.cjs stage-casual` → 그림 저장소 `img/…_f_casualN.webp` · `records/<신수>/<세계>-casualN.<화풍>-ui.json` → `data/img.json` `byForm.<세계>.casual` |
+| 일상컷 올리기 | `tools/prompt-pack.cjs stage-casual` → 둘째 그림 저장소 `img/…_f_casualN.webp` · 첫째 `records/<신수>/<세계>-casualN.<화풍>-ui.json` → `data/img.json` `byForm.<세계>.casual` |
 | 패치 기록 | `docs/PATCH.md` · `lib/patch.js` |
 | 검사 | `tests/patch.cjs` · `tests/prompt-bestiary.cjs` · `tests/design.cjs` · `tests/screen.cjs` · `tests/prompt-pack.cjs` · `tests/casual-plan.cjs`(일상컷 계획 · 지시문) · `tests/casual-tables.cjs`(일상컷 표) |
 
@@ -82,5 +82,5 @@
 화면에 나오는 말은 `lib/words.js`. 설계표의 글(신수 이름 · 설명 · 세계 설명)은 자료라서 화면이 그대로 읽는다.
 
 ### 7. 그림은 이 저장소에 두지 않는다
-그림은 옆 저장소 `bestiary-atelier-img`(img/ · records/)에, 등록은 이 저장소 `data/img.json`. 세계마다 여섯 장(1 · 2 우리 1안, 3 · 4 우리 2안, 5 · 6 GPT 설계)을 GPT 세션이 그려 사람이 고른다 — 차례는 `docs/GPT_WORLD.md`. 원본 PNG 는 어디에도 올리지 않는다.
+그림은 옆 저장소 둘 — 새 webp 는 `bestiary-atelier-img-2/img/`, 기록은 `bestiary-atelier-img/records/`(첫 저장소 img/ 는 약 830 MB 로 닫혔다 — 이미 있는 이름의 교체만, 2026-12-09) — 에, 등록은 이 저장소 `data/img.json`. 세계마다 여섯 장(1 · 2 우리 1안, 3 · 4 우리 2안, 5 · 6 GPT 설계)을 GPT 세션이 그려 사람이 고른다 — 차례는 `docs/GPT_WORLD.md`. 원본 PNG 는 어디에도 올리지 않는다.
 **API 로 그리는 것은 사용자가 그 신수 · 그 세계를 그리라고 말했을 때만** — 크레딧이 나간다. 도구 · 설계를 준비한 뒤엔 멈추고 묻는다(2026-12-04 허락 없이 구미호 24장을 그렸다가 사용자 「이미지 허락없이 왜 계속 만들어?」).

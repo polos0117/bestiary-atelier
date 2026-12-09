@@ -77,8 +77,8 @@ ok(K.fillErrors('anansi', 'lore', fill('anansi', 'lore', 0, { LIPS: L.FACE.lips.
 ok(K.fillErrors('anansi', 'lore', fill('anansi', 'lore', 0), fill('anansi', 'lore', 1)).length === 0, '어두운 피부 맞는 글: ' + K.fillErrors('anansi', 'lore', fill('anansi', 'lore', 0), fill('anansi', 'lore', 1)).join(' / '));
 
 /* 3. build 묶음 · stage(가짜 그림 저장소) */
-const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'pack-')), pack = path.join(tmp, 'pack'), img = path.join(tmp, 'img-repo');
-fs.mkdirSync(path.join(img, 'img'), { recursive: true });
+const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'pack-')), pack = path.join(tmp, 'pack'), img = path.join(tmp, 'img-repo'), img2 = path.join(tmp, 'img-repo-2');
+fs.mkdirSync(path.join(img, 'img'), { recursive: true }); fs.mkdirSync(path.join(img2, 'img'), { recursive: true });
 const run = (...a) => cp.spawnSync('node', [path.join(ROOT, 'tools', 'prompt-pack.cjs'), ...a], { encoding: 'utf8', cwd: ROOT });
 let r = run('build', 'gumiho', '--out', pack, '--world', 'fantasy');
 ok(r.status === 0 && ['fantasy-prompt.txt', 'fantasy-prompt2.txt', 'fantasy-ui.json', 'fantasy-ui2.json', 'fantasy-free.txt', 'INDEX.md']
@@ -90,9 +90,9 @@ cp.spawnSync('python3', ['-c', 'import sys;from PIL import Image;Image.new("RGB"
 fs.writeFileSync(path.join(tmp, 'g.txt'), fill('gumiho', 'fantasy', 2));
 const dataImg = path.join(ROOT, 'data', 'img.json'), keep = fs.readFileSync(dataImg, 'utf8');
 try {
-  r = run('stage', 'gumiho', 'fantasy', small, '--design', 'ours1', '--pack', pack, '--img', img);
+  r = run('stage', 'gumiho', 'fantasy', small, '--design', 'ours1', '--pack', pack, '--img', img, '--img2', img2);
   ok(r.status !== 0 && /1024/.test(r.stderr), '작은 그림을 못 막음');
-  r = run('stage', 'gumiho', 'fantasy', png, '--design', 'gpt2', '--free', path.join(tmp, 'g.txt'), '--img', img, '--model', 'test');
+  r = run('stage', 'gumiho', 'fantasy', png, '--design', 'gpt2', '--free', path.join(tmp, 'g.txt'), '--img', img, '--img2', img2, '--model', 'test');
   ok(r.status === 0, 'stage gpt2: ' + r.stderr);
   const rec = JSON.parse(fs.readFileSync(path.join(img, 'records', 'gumiho', 'fantasy.bestiary_cine_gloss_r2-ui.json'), 'utf8'));
   ok(rec.design === 'gpt2' && rec.generation.design === 'gpt2' && rec.sil && rec.summary && /^[0-9a-f]{64}$/.test(rec.generation.png_sha256), '기록');
@@ -100,33 +100,45 @@ try {
   const got = JSON.parse(fs.readFileSync(dataImg, 'utf8'));
   ok(got.img.gumiho && got.img.gumiho.byStyle.bestiary_cine_gloss_r2.byForm.fantasy.f === 'gumiho_fantasy_bestiary_cine_gloss_r2_f.webp', 'img.json 등록');
   ok(got.img.gumiho.byStyle.bestiary_cine_gloss_r2.byForm.fantasy.design === 'gpt2', 'img.json 에 설계 갈래');
-  r = run('stage', 'gumiho', 'fantasy', png, '--design', 'ours1', '--pack', pack, '--img', img);
+  /* 그림 저장소 둘(2026-12-09) — webp 는 둘째, 기록은 첫째, img.json where 에 1 */
+  ok(fs.existsSync(path.join(img2, 'img', 'gumiho_fantasy_bestiary_cine_gloss_r2_f.webp')) && !fs.existsSync(path.join(img, 'img', 'gumiho_fantasy_bestiary_cine_gloss_r2_f.webp')), 'webp 는 둘째 저장소');
+  ok(got.where && got.where['gumiho_fantasy_bestiary_cine_gloss_r2_f.webp'] === 1, 'img.json where');
+  r = run('stage', 'gumiho', 'fantasy', png, '--design', 'ours1', '--pack', pack, '--img', img, '--img2', img2);
   ok(r.status !== 0 && /덮지 않는다/.test(r.stderr), '덮어쓰기를 못 막음');
   fs.writeFileSync(path.join(pack, 'lore-ui.json'), JSON.stringify({ prompt: 'old' }));
-  r = run('stage', 'gumiho', 'lore', png, '--design', 'ours1', '--pack', pack, '--img', img);
+  r = run('stage', 'gumiho', 'lore', png, '--design', 'ours1', '--pack', pack, '--img', img, '--img2', img2);
   ok(r.status !== 0 && /다르다/.test(r.stderr), '옛 지시문 묶음을 못 막음');
   /* 일상컷 한 장(2026-12-05) — 계획기 기록(판타지 세계 그림이 위에서 등록됐다) → stage-casual */
   const cplan = path.join(tmp, 'cplan');
   r = cp.spawnSync('node', [path.join(ROOT, 'tools', 'casual-plan.cjs'), 'gumiho', '--world', 'fantasy', '--usage', 'none', '--cosplay-usage', 'none', '--seed', '7', '--slots', '1', '--out', cplan],
-    { encoding: 'utf8', cwd: ROOT, env: { ...process.env, BESTIARY_IMG_REPO: img } });
+    { encoding: 'utf8', cwd: ROOT, env: { ...process.env, BESTIARY_IMG_REPO: img, BESTIARY_IMG_REPO2: img2 } });
   ok(r.status === 0, '일상컷 계획: ' + r.stderr);
   const crec = JSON.parse(fs.readFileSync(path.join(cplan, 'fantasy-casual1.bestiary_cine_gloss_r2-ui.json'), 'utf8'));
   ok(/^[0-9a-f]{64}$/.test(crec.ref_sha256 || ''), '계획 기록의 ref_sha256');
   const [cw, chh] = { '2:3': [1024, 1536], '1:1': [1024, 1024], '3:2': [1536, 1024] }[crec.scene.aspect];
   const cpng = path.join(tmp, 'c.png');
   cp.spawnSync('python3', ['-c', 'import sys;from PIL import Image;Image.new("RGB",(int(sys.argv[2]),int(sys.argv[3])),(90,70,60)).save(sys.argv[1])', cpng, String(cw), String(chh)]);
-  r = run('stage-casual', 'gumiho', 'fantasy', '1', small, '--plan', cplan, '--img', img);
+  r = run('stage-casual', 'gumiho', 'fantasy', '1', small, '--plan', cplan, '--img', img, '--img2', img2);
   ok(r.status !== 0 && /화면비/.test(r.stderr), '일상컷 크기를 못 막음');
-  r = run('stage-casual', 'gumiho', 'fantasy', '1', cpng, '--plan', cplan, '--img', img, '--model', 'test');
+  r = run('stage-casual', 'gumiho', 'fantasy', '1', cpng, '--plan', cplan, '--img', img, '--img2', img2, '--model', 'test');
   ok(r.status === 0, 'stage-casual: ' + r.stderr);
   const srec = JSON.parse(fs.readFileSync(path.join(img, 'records', 'gumiho', 'fantasy-casual1.bestiary_cine_gloss_r2-ui.json'), 'utf8'));
   ok(srec.generation.ref_sha256 === crec.ref_sha256 && srec.file === 'gumiho_fantasy_bestiary_cine_gloss_r2_f_casual1.webp', '일상컷 기록');
   const got2 = JSON.parse(fs.readFileSync(dataImg, 'utf8')).img.gumiho.byStyle.bestiary_cine_gloss_r2.byForm.fantasy;
   ok(JSON.stringify(got2.casual) === JSON.stringify(['gumiho_fantasy_bestiary_cine_gloss_r2_f_casual1.webp']), 'img.json 일상컷 목록');
-  r = run('stage-casual', 'gumiho', 'fantasy', '1', cpng, '--plan', cplan, '--img', img);
+  r = run('stage-casual', 'gumiho', 'fantasy', '1', cpng, '--plan', cplan, '--img', img, '--img2', img2);
   ok(r.status !== 0 && /덮지 않는다/.test(r.stderr), '일상컷 덮어쓰기를 못 막음');
-  r = run('stage-casual', 'gumiho', 'lore', '1', cpng, '--plan', cplan, '--img', img);
+  r = run('stage-casual', 'gumiho', 'lore', '1', cpng, '--plan', cplan, '--img', img, '--img2', img2);
   ok(r.status !== 0, '계획 없는 세계를 못 막음');
+  /* 닫힌 첫째 저장소에 새 이름 — 등록이 멈춘다. 두 저장소에 같은 이름도 */
+  const reg = () => cp.spawnSync('python3', ['-I', '-X', 'utf8', path.join(ROOT, 'tools', 'register-images.py'), '--img', img, '--img2', img2, '--check'], { encoding: 'utf8', cwd: ROOT });
+  fs.copyFileSync(path.join(img2, 'img', 'gumiho_fantasy_bestiary_cine_gloss_r2_f_casual1.webp'), path.join(img, 'img', 'gumiho_fantasy_bestiary_cine_gloss_r2_f_casual1.webp'));
+  r = reg(); ok(r.status !== 0 && /같은 이름/.test(r.stdout), '두 저장소 같은 이름을 못 막음: ' + r.stdout);
+  fs.renameSync(path.join(img, 'img', 'gumiho_fantasy_bestiary_cine_gloss_r2_f_casual1.webp'), path.join(img, 'img', 'gumiho_fantasy_bestiary_cine_gloss_r2_f_casual2.webp'));
+  r = reg(); ok(r.status !== 0 && /닫힌 그림 저장소/.test(r.stdout), '닫힌 저장소의 새 그림을 못 막음: ' + r.stdout);
+  fs.rmSync(path.join(img, 'img', 'gumiho_fantasy_bestiary_cine_gloss_r2_f_casual2.webp'));
+  r = cp.spawnSync('python3', ['-I', '-X', 'utf8', path.join(ROOT, 'tools', 'register-images.py'), '--img', img, '--img2', path.join(tmp, 'none'), '--check'], { encoding: 'utf8', cwd: ROOT });
+  ok(r.status !== 0 && /못 받았다/.test(r.stdout), '둘째 저장소 없이 where 를 지우는 것을 못 막음: ' + r.stdout);
 } finally { fs.writeFileSync(dataImg, keep); fs.rmSync(tmp, { recursive: true, force: true }); }
 
 console.log(bad ? 'FAIL ' + bad : 'OK prompt-pack — 틀 ' + n + ' · 채움 · stage');
