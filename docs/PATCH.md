@@ -7,6 +7,12 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-09 · claude · 가슴 재단 메카 줄 다듬기 — 가슴 창은 창 자리만 바꾼다
+
+- 왜 — 사용자 「응 메카 줄 다듬어줘」. 「…no cleavage line framed by the chest plates」 · 「open by design only at the top cut short…」 처럼 어색하게 이어졌다.
+- lib/look-bestiary.js — CHEST 에 window(명사구: 언더붑 「an underbust opening, the lower curve of her bust showing below the plate edge, no cleavage line」 · 사이드붑 「side openings from the underarm, the side curve of her bust showing, no cleavage line」). chestCut 이 「… window with (natural) cleavage (framed by the chest plates)」 를 만나면 창 자리만 window 글로 바꿔 앞 「open by design at」 · 뒤 「, and at …」 를 살린다. 그 밖엔 꼬리 「framed by …」 · 「and …」 를 쉼표로 잇는다.
+- tests/prompt-bestiary.cjs — 바꾼 줄에 en 이나 window 글.
+
 ## 2026-12-09 · claude · 구미호 메카 세계컷 5번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 그림 커밋 3c99726 의 GPT 1안 세계컷(궤도 정거장 발진 갑판, 꿀빛 금발 양갈래 기사 프레임 · 여우구슬 창)과 일상컷 1~11·90 자동 등록 요청. 5 코스프레 스트리트 파이터 2 류, 10 해 질 녘 식민 돔 호숫가 잉어 먹이, 11 해 질 녘 석호 바비큐 불꽃(사롱 흘러내림).
 

@@ -30,7 +30,7 @@ for (const c of D.creatures) {
     assert(!/\.\./.test(t.replace(/\.\.\./g, '')), at + ': 마침표 두 번');
     assert(!/ ,|,,|;;|; ;/.test(t), at + ': 쉼표 · 쌍반점 꼴');
     if (w !== 'lore') assert(t.includes('Exposure (bold): ' + L.chestCut(L.SIL[w][X.sil].exposure, X.chest)), at + ': 다섯 세계 노출은 실루엣에서(가슴 재단을 거쳐)');
-    if (X.chest && X.chest !== 'cleavage') assert(t.includes(L.CHEST[X.chest].en) && !/(^|[^o] )cleavage(?! line)/.test(t.split('\n').find(l => l.startsWith('Exposure'))), at + ': 가슴 재단 ' + X.chest + ' 이 노출 줄의 가슴골을 바꿨다');
+    if (X.chest && X.chest !== 'cleavage') assert((t.includes(L.CHEST[X.chest].en) || t.includes(L.CHEST[X.chest].window)) && !/(^|[^o] )cleavage(?! line)/.test(t.split('\n').find(l => l.startsWith('Exposure'))), at + ': 가슴 재단 ' + X.chest + ' 이 노출 줄의 가슴골을 바꿨다');
     if (w === 'lore' && v === 2) assert(t.includes('Costume: ' + c.worlds.lore.alt.costume), at + ': 전승 2안 옷');
     /* 2안 색 구성(2026-12-07) — 1안은 colours 글 그대로, 2안은 colours_alt 가 있으면 주색 · 금속 · 덧색 꼴 */
     const Wc = c.worlds[w], A = v === 2 && Wc.colours_alt;
