@@ -29,6 +29,9 @@
 ## 2026-12-10 · gpt · 스핑크스 스팀펑크 r2 세계컷 6번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — GPT 2안 세계컷 6번과 일상컷 1~11·90 자동 도감·색인 등록 요청. 이미지 커밋 4018a3ff637b950861476cbb26f3797018b0f8a8. 생성본을 재생성·노출 조정 없이 보존했다. 4·8·90번은 1024×1024로 정규화했으며 의상·자세·배경 차이는 생성 기록에 남겼다.
 
+## 2026-12-09 · claude · 스핑크스 메카 세계컷 3번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 둘째 그림 저장소 6927213(webp)과 첫째 0afdb05(기록)의 스핑크스 메카 2.5 API 세계컷(우리 2안 3번)과 일상컷 1-11·90 등록 요청 줄.
+
 ## 2026-12-09 · claude · 그림 저장소 둘 — 새 그림은 bestiary-atelier-img-2
 사용자 「신수공방 이미지 저장소 2번으로 바꿔줘.」 — 첫 저장소 img/ 가 약 830 MB(Pages 1 GB 한도)라 닫고 새 webp 는 둘째 저장소로. 기록(records/)은 첫 저장소 한 곳 그대로. 도시 공방 꼴(BASES · where).
 - lib/img.js · lib/dex.js — BASES 둘, img.json where(1 = 둘째)로 주소를 고른다
