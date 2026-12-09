@@ -43,6 +43,7 @@ function template(card, world) {
   W.person.hair = hasAccent(c) ? { main: '[HAIR_MAIN]', accent: '[HAIR_ACCENT]' } : { main: '[HAIR_MAIN]' };
   c.expression = '[EXPRESSION]';
   if (W.frame) W.frame = '[FRAME]';
+  delete W.look.chest;   /* 틀은 실루엣 노출 글 그대로에서 [EXPOSURE] 를 뺀다 — GPT 설계의 가슴 재단은 GPT 가 고른다 */
   if (lore) W.exposure = '[EXPOSURE]';
   else Object.assign(W, { head: '[HEAD]', worn: '[WORN]', weapon: '[WEAPON]' });
   const r = P.build(T, card, world, 1);
@@ -53,7 +54,7 @@ function template(card, world) {
     .replace('Silhouette: ' + S.en, 'Silhouette: [SILHOUETTE]')
     .replace(', ' + L.HAIR[X.hair].en + ', ' + L.BANGS[X.bangs].en, ', [HAIRSTYLE], [BANGS]');
   if (!lore) t = t.replace('Exposure (bold): ' + S.exposure, 'Exposure (bold): [EXPOSURE]');
-  for (const k of ['FACE_SHAPE', 'EYES', 'LIPS', 'MAKEUP', 'HAIR_MAIN', 'EXPRESSION', 'SILHOUETTE', 'HAIRSTYLE'])
+  for (const k of ['FACE_SHAPE', 'EYES', 'LIPS', 'MAKEUP', 'HAIR_MAIN', 'EXPRESSION', 'SILHOUETTE', 'HAIRSTYLE', 'EXPOSURE'])
     if (t.indexOf('[' + k + ']') < 0) throw new Error('틀에 [' + k + '] 가 안 들어갔다 — 조립기 글이 바뀌었나');
   return t;
 }
@@ -132,7 +133,7 @@ function fillErrors(card, world, text, other) {
   const ch = choices(card, world), o1 = oursFill(card, world, 1), o2 = oursFill(card, world, 2);
   const sil = ch.sils.find(([, v]) => v.en === f.SILHOUETTE);
   if (!sil) errs.push('Silhouette 는 주문의 실루엣 목록에서 우리 1안 · 2안이 아닌 것 하나를 글자 그대로');
-  else if (!lore && f.EXPOSURE !== sil[1].exposure) errs.push('Exposure 는 고른 실루엣(' + sil[0] + ')의 노출 글을 글자 그대로');
+  else if (!lore && ['cleavage', 'underboob', 'sideboob'].every(k => f.EXPOSURE !== L.chestCut(sil[1].exposure, k))) errs.push('Exposure 는 고른 실루엣(' + sil[0] + ')의 노출 글을 글자 그대로(또는 가슴 재단 언더붑 · 사이드붑으로 바꾼 것)');
   if (!ch.hairs.some(([, v]) => v.en === f.HAIRSTYLE)) errs.push('머리 모양은 주문의 목록에서 우리 1안 · 2안이 아닌 것 하나를 글자 그대로');
   if (!ch.bangs.some(([, v]) => v.en === f.BANGS)) errs.push('앞머리는 주문의 목록에서 글자 그대로');
   const cos = lore ? 'COSTUME' : 'DETAILS';
@@ -198,7 +199,7 @@ function freeBrief(card, world) {
       (hasAccent(c) ? ', [HAIR_ACCENT] 는 머리 특징의 덧색' : '') + '. gpt1 · gpt2 는 눈색 · 머리 주색 갈래도 서로 다르게.',
     '- [MAKEUP] 화장 한 줄(눈 · 볼 · 입술) — 입술 말은 [LIPS] 색과 맞춘다. [EXPRESSION] 표정 한마디 — 성격 줄에 어울리게, 우리 것(' + o[0].EXPRESSION + ')과 다르게.' +
       (ch.dark ? ' 어두운 피부 — 붉은 · 진한 입술 말 없이.' : ''),
-    '- [SILHOUETTE] 는 아래 실루엣 목록에서 하나를 **글자 그대로**' + (lore ? '. [COSTUME] · [EXPOSURE] 는 그 꼴에 맞는 ' + (c.origin || '그 땅') + '의 옷과 노출(과감 — 깊은 목선 · 맨어깨 · 맨허리 · 높은 트임 가운데서)을 새로 쓴다.' : ', [EXPOSURE] 는 그 실루엣의 노출 글을 **글자 그대로**. [DETAILS] 는 꼴 없는 세부(재질 · 문양 · 장신구, 신수 「' + c.sign + '」 결)만.'),
+    '- [SILHOUETTE] 는 아래 실루엣 목록에서 하나를 **글자 그대로**' + (lore ? '. [COSTUME] · [EXPOSURE] 는 그 꼴에 맞는 ' + (c.origin || '그 땅') + '의 옷과 노출(과감 — 깊은 목선 · 맨어깨 · 맨허리 · 높은 트임 가운데서)을 새로 쓴다.' : ', [EXPOSURE] 는 그 실루엣의 노출 글을 **글자 그대로** — 가슴 재단을 바꾸려면 그 글에서 「cleavage」 가 든 첫 마디(쉼표 앞까지)를 「' + L.CHEST.underboob.en + '」(언더붑)이나 「' + L.CHEST.sideboob.en + '」(사이드붑)로 바꾸고, 그 마디에서 「cleavage」 뒤 꼬리는 그대로 둔다. [DETAILS] 는 꼴 없는 세부(재질 · 문양 · 장신구, 신수 「' + c.sign + '」 결)만.'),
     '- [HAIRSTYLE] 은 머리 목록에서, [BANGS] 는 앞머리 목록에서 글자 그대로. gpt1 · gpt2 는 실루엣 · 머리 모양 · 옷 · 장면이 서로 다르게.',
     lore ? '' : '- [HEAD] · [WORN] · [WEAPON] 은 세 표지 — 뜻은 우리 설계와 같게(머리 장식 · 입는 장비나 머리 · 「' + c.sign + '」을 실은 무기 한 자루), 생김새는 새로. 몸에 돋게 쓰지 않는다.',
     '- [ROLE] 역할 한마디 · [MATERIALS] 재질 빛 · [SHARP] 가장 또렷한 곳 · [HELD] 손에 든 것 · [SCENE] 장면 · [LIGHT] 빛 · [TOP] 머리끝(구도)' + (o[0].FRAME ? ' · [FRAME] 틀 안에 둘 것' : '') + ' — 우리 1안 · 2안과 다르게.',

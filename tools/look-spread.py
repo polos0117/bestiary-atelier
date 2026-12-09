@@ -2,6 +2,7 @@
 
     python3 -I -X utf8 tools/look-spread.py           비어 있는 칸만 채운다(이미 적힌 값은 건드리지 않는다)
     python3 -I -X utf8 tools/look-spread.py --check   쓰지 않고 몇 번씩 쓰였는지만 본다
+    python3 -I -X utf8 tools/look-spread.py --chest [--dry]      가슴 재단(look.chest · alt.chest — cleavage · underboob · sideboob)을 빈 안에 — 고른 그림이 있는 안은 비워 둔다
     python3 -I -X utf8 tools/look-spread.py --respread [--dry]   실루엣만 다시 나눈다 — 고른 그림이 있는 안(data/img.json design ours1 · ours2)은 그대로,
                                                     나머지는 한 세계에서 한 번씩 쓰이도록(이미 홀로 쓰는 값은 둔다). 전승은 옷 글에 맞춘 LORE_V1 · LORE_V2 로
 
@@ -337,6 +338,35 @@ def report(D, V):
     return '\n'.join(out)
 
 
+CHEST_SHARE = {'underboob': 0.2, 'sideboob': 0.2, 'cleavage': 0.6}
+
+
+def spread_chest(D, V):
+    """가슴 재단(2026-12-09 사용자 「세계컷, 일상컷 공통 의상중에 언더붑이나 사이드붑의상도 있음 좋겠는데」) — 안마다 look.chest · alt.chest.
+    고른 그림이 있는 안은 비워 둔다(= cleavage, 그림과 설계가 어긋나지 않게). 나머지 비어 있는 칸에 세계마다 대략 다섯에 하나 underboob ·
+    다섯에 하나 sideboob · 나머지 cleavage(적어 둔다 — 다시 돌려도 같다). 같은 신수 같은 세계 1안 · 2안은 같은 non-cleavage 가 아니게,
+    노출 글에 natural cleavage 가 없는 안은 cleavage."""
+    lock = picked()
+    sils = V['SIL']
+    n = collections.Counter()
+    for w in D['world_order']:
+        used = collections.Counter(c['worlds'][w][s].get('chest') for c in D['creatures'] for s in ('look', 'alt') if c['worlds'][w][s].get('chest'))
+        for c in sorted(D['creatures'], key=lambda c: h(c['key'], w, 'chest')):
+            x = c['worlds'][w]
+            for slot in ('look', 'alt'):
+                y = x[slot]
+                if 'chest' in y or (c['key'], w, slot) in lock:
+                    continue
+                ex = (x.get('exposure') if slot == 'look' else y.get('exposure')) if w == 'lore' else (sils[w].get(y.get('sil')) or {}).get('exposure')
+                other = x['alt' if slot == 'look' else 'look'].get('chest')
+                cand = ['cleavage'] if 'cleavage' not in (ex or '') else [v for v in CHEST_SHARE if v == 'cleavage' or v != other]
+                tot = sum(used.values()) + 1
+                y['chest'] = min(cand, key=lambda v: (used[v] / tot - CHEST_SHARE[v], h(c['key'], w, slot, v)))
+                used[y['chest']] += 1
+                n[y['chest']] += 1
+    return n, len(lock)
+
+
 def write(D):
     with open(DESIGN, 'w', encoding='utf-8') as f:
         json.dump(D, f, ensure_ascii=False, indent=1)
@@ -359,6 +389,12 @@ def main(argv):
             write(D)
         print(report(D, V))
         print('바꾼 칸 %d · 고른 그림이라 둔 칸 %d' % (len(changed), len(skipped)))
+        return 0
+    if '--chest' in argv:
+        n, locked = spread_chest(D, V)
+        if '--dry' not in argv:
+            write(D)
+        print('가슴 재단 채움 ' + ' · '.join('%s %d' % kv for kv in n.most_common()) + ' · 고른 그림이라 둔 안 %d' % locked)
         return 0
     spread(D, V)
     spread_alt(D, V)

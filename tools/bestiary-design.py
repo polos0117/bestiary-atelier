@@ -301,7 +301,16 @@ def check(D, V=None):
                 if y.get('bangs') not in V['BANGS']:
                     err.append(f'{wat}.{slot}.bangs 가 낱말 표에 없다: {y.get("bangs")}')
                 sil_use[w][y.get('sil')] += 1
+                if 'chest' in y:   # 가슴 재단(2026-12-09) — 낱말 표에 있고, 바꿀 「natural cleavage」 가 노출 글에 있어야
+                    if y['chest'] not in V['CHEST']:
+                        err.append(f'{wat}.{slot}.chest 가 낱말 표에 없다: {y["chest"]}')
+                    elif y['chest'] != 'cleavage':
+                        ex = (x.get('exposure') if slot == 'look' else y.get('exposure')) if w == 'lore' else (sils.get(y.get('sil')) or {}).get('exposure')
+                        if 'cleavage' not in (ex or ''):
+                            err.append(f'{wat}.{slot}.chest {y["chest"]} — 노출 글에 바꿀 natural cleavage 가 없다')
             a, b = x.get('look') or {}, x.get('alt') or {}
+            if a.get('chest') not in (None, 'cleavage') and a.get('chest') == b.get('chest'):
+                err.append(f'{wat} 1안 · 2안 가슴 재단이 같다: {a.get("chest")}')
             if a.get('sil') and a.get('sil') == b.get('sil'):
                 err.append(f'{wat} 1안 · 2안 실루엣이 같다: {a.get("sil")}')
             if 'colours_alt' in x:

@@ -139,7 +139,8 @@
      "look": {
       "sil": "long_wrap",
       "hair": "updo",
-      "bangs": "centre"
+      "bangs": "centre",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "short_tunic",
@@ -162,7 +163,8 @@
        "mark": "a few faint freckles across her nose",
        "lip": "sheer coral"
       },
-      "makeup": "a faint peach powder, her eye corners drawn long in a soft rose-brown, a sheer coral tint on her lips"
+      "makeup": "a faint peach powder, her eye corners drawn long in a soft rose-brown, a sheer coral tint on her lips",
+      "chest": "underboob"
      },
      "hair_note": "a long red ribbon tied in it",
      "makeup": "sheer pale powder, a rose-red tint only at the centre of her lips, her crimson eye corners drawn longer",
@@ -209,7 +211,8 @@
      "look": {
       "sil": "battle_mage",
       "hair": "wolf_cut",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "duelist",
@@ -230,7 +233,8 @@
        "mark": "long dark lashes",
        "lip": "soft peach"
       },
-      "makeup": "a sheer pink-gold wash on her lids, a fine rose liner lifting at the outer corners, a soft peach lip"
+      "makeup": "a sheer pink-gold wash on her lids, a fine rose liner lifting at the outer corners, a soft peach lip",
+      "chest": "sideboob"
      },
      "makeup": "a tiny azure crystal tear beneath each eye, gold shimmer on her lids",
      "hair_care": "fine gold chains and azure beads woven through it",
@@ -275,7 +279,8 @@
      "look": {
       "sil": "cage_crinoline",
       "hair": "lob",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "chest": "sideboob"
      },
      "alt": {
       "sil": "aviator",
@@ -296,7 +301,8 @@
        "mark": "a few faint freckles across her cheekbones",
        "lip": "soft rose-beige"
       },
-      "makeup": "a fine black liner flick, a dusty mauve shadow, a soft rose-beige lip"
+      "makeup": "a fine black liner flick, a dusty mauve shadow, a soft rose-beige lip",
+      "chest": "cleavage"
      },
      "makeup": "smoky kohl eyes, rosy rouge high on her cheeks, a soft rose lip",
      "hair_care": "tiny brass gear hairpins",
@@ -342,7 +348,8 @@
      "look": {
       "sil": "netrunner",
       "hair": "bob",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "racer",
@@ -363,7 +370,8 @@
        "mark": "long lashes tipped in silver",
        "lip": "glossy pale-pink"
       },
-      "makeup": "chrome-silver liner in a sharp fox flick, a frosted lilac highlight, a glossy pale-pink lip"
+      "makeup": "chrome-silver liner in a sharp fox flick, a frosted lilac highlight, a glossy pale-pink lip",
+      "chest": "cleavage"
      },
      "makeup": "graphic eyeliner extending her crimson eye corners into a neon-red wing, three tiny glowing dots on her left cheekbone",
      "hair_care": "two chrome cuffs on her forelock",
@@ -408,7 +416,8 @@
      "look": {
       "sil": "aerial",
       "hair": "double_buns",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "deep_sea",
@@ -429,7 +438,8 @@
        "mark": "",
        "lip": "sheer peach"
       },
-      "makeup": "almost bare, a thin white flight-stripe decal along one cheekbone, a sheer peach lip"
+      "makeup": "almost bare, a thin white flight-stripe decal along one cheekbone, a sheer peach lip",
+      "chest": "underboob"
      },
      "makeup": "almost bare and matte, a thin vermilion flight-stripe decal on her right cheekbone",
      "hair_care": "passed through a slim white interface band at the nape",
@@ -481,7 +491,8 @@
      "look": {
       "sil": "field_suit",
       "hair": "high_pony",
-      "bangs": "back"
+      "bangs": "back",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "jumpsuit",
@@ -502,7 +513,8 @@
        "mark": "a light dusting of freckles across her shoulders",
        "lip": "glossy apricot"
       },
-      "makeup": "dewy skin, a sun-peach flush across her nose, a glossy apricot lip"
+      "makeup": "dewy skin, a sun-peach flush across her nose, a glossy apricot lip",
+      "chest": "underboob"
      },
      "makeup": "dewy skin, a flower-pigment flush on her cheeks and lips, light freckles",
      "hair_care": "small living white flowers woven in",
@@ -582,7 +594,8 @@
      "look": {
       "sil": "fitted_gown",
       "hair": "double_buns",
-      "bangs": "back"
+      "bangs": "back",
+      "chest": "sideboob"
      },
      "alt": {
       "sil": "sideless_surcoat",
@@ -645,7 +658,8 @@
      "look": {
       "sil": "shrine_maiden",
       "hair": "updo",
-      "bangs": "side"
+      "bangs": "side",
+      "chest": "sideboob"
      },
      "alt": {
       "sil": "battle_mage",
@@ -666,7 +680,8 @@
        "mark": "pale silver brows and long pale lashes",
        "lip": "pale rose"
       },
-      "makeup": "a fine silver-white liner, a lilac pearl wash on her lids, a pale rose lip"
+      "makeup": "a fine silver-white liner, a lilac pearl wash on her lids, a pale rose lip",
+      "chest": "cleavage"
      },
      "makeup": "a fine line of gold leaf along her upper lids, a warm rose lip",
      "hair_care": "fine silver chains with tiny white crystals woven through the lengths",
@@ -719,7 +734,8 @@
      "look": {
       "sil": "officer",
       "hair": "side_braid",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "chest": "sideboob"
      },
      "alt": {
       "sil": "riding_habit",
@@ -740,7 +756,8 @@
        "mark": "fair brows and long pale lashes",
        "lip": "warm peach"
       },
-      "makeup": "a fine brown liner, a dusting of bronze on her lids, a warm peach lip"
+      "makeup": "a fine brown liner, a dusting of bronze on her lids, a warm peach lip",
+      "chest": "cleavage"
      },
      "makeup": "rosy rouge high on her cheeks, a natural peach lip, brushed brows",
      "hair_care": "tied low at the nape with a burgundy riding ribbon",
@@ -787,7 +804,8 @@
      "look": {
       "sil": "wrap_coat",
       "hair": "hime",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "chest": "sideboob"
      },
      "alt": {
       "sil": "medic",
@@ -808,7 +826,8 @@
        "mark": "pale lilac brows and long lashes tipped in white",
        "lip": "glossy peach"
       },
-      "makeup": "pearl-white graphic liner, a chrome-silver highlight, a glossy peach lip"
+      "makeup": "pearl-white graphic liner, a chrome-silver highlight, a glossy peach lip",
+      "chest": "cleavage"
      },
      "makeup": "iridescent pearl highlighter, a glossy pastel-pink lip, tiny crystal gems at her eye corners",
      "hair_care": "a scatter of tiny pearl gems clipped along one side",
@@ -847,7 +866,8 @@
      "look": {
       "sil": "lamellar",
       "hair": "low_pony",
-      "bangs": "side"
+      "bangs": "side",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "idol_unit",
@@ -867,7 +887,8 @@
        "body": "soft_plush",
        "mark": "pale pink-blonde brows"
       },
-      "makeup": "almost bare, a thin pale-gold stripe decal under her right eye"
+      "makeup": "almost bare, a thin pale-gold stripe decal under her right eye",
+      "chest": "sideboob"
      },
      "makeup": "almost bare, a thin lavender stripe decal under her left eye",
      "hair_care": "gathered at the nape in a slim white ceramic clasp",
@@ -912,7 +933,8 @@
      "look": {
       "sil": "wrap_dress",
       "hair": "chignon",
-      "bangs": "side"
+      "bangs": "side",
+      "chest": "sideboob"
      },
      "alt": {
       "sil": "overcoat",
@@ -933,7 +955,8 @@
        "mark": "pale gold brows and long fair lashes",
        "lip": "glossy petal pink"
       },
-      "makeup": "dewy skin, a sunny apricot flush, a sheer gloss on her lips"
+      "makeup": "dewy skin, a sunny apricot flush, a sheer gloss on her lips",
+      "chest": "cleavage"
      },
      "makeup": "dewy skin, a soft petal-pink flush on her cheeks and lips",
      "hair_care": "a few small white blossoms tucked behind one ear",
@@ -1033,7 +1056,8 @@
        "body": "pear",
        "lip": "warm rose"
       },
-      "makeup": "kohl drawn long at the outer corners, a soft gold wash on her lids, a warm rose lip"
+      "makeup": "kohl drawn long at the outer corners, a soft gold wash on her lids, a warm rose lip",
+      "chest": "cleavage"
      },
      "hair_note": "bound at the brow with a thin gold fillet",
      "makeup": "a fine bronze line along her lids, a soft terracotta tint on her lips",
@@ -1078,7 +1102,8 @@
      "look": {
       "sil": "hooded_cloak",
       "hair": "pixie",
-      "bangs": "centre"
+      "bangs": "centre",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "queen_armour",
@@ -1097,7 +1122,8 @@
        "body": "statuesque",
        "lip": "soft rose-beige"
       },
-      "makeup": "a smoky plum shadow, a fine black wing, a soft rose-beige lip"
+      "makeup": "a smoky plum shadow, a fine black wing, a soft rose-beige lip",
+      "chest": "sideboob"
      },
      "makeup": "emerald shimmer on her lids, a fine gold wing at each eye corner",
      "hair_care": "thin gold cuffs shaped like tiny coiled snakes on two locks",
@@ -1141,7 +1167,8 @@
      "look": {
       "sil": "duster",
       "hair": "high_pony",
-      "bangs": "back"
+      "bangs": "back",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "bustle_gown",
@@ -1160,7 +1187,8 @@
        "body": "statuesque",
        "lip": "natural peach"
       },
-      "makeup": "a fine black liner, a soft gold wash on her lids, a natural peach lip"
+      "makeup": "a fine black liner, a soft gold wash on her lids, a natural peach lip",
+      "chest": "sideboob"
      },
      "makeup": "smoky bronze lids, a soft warm-rose lip, rosy cheeks",
      "hair_care": "pinned back on one side with a copper snake-shaped comb",
@@ -1204,7 +1232,8 @@
      "look": {
       "sil": "hooded_cloak",
       "hair": "side_braid",
-      "bangs": "side"
+      "bangs": "side",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "tactical",
@@ -1223,7 +1252,8 @@
        "body": "hourglass",
        "lip": "glossy rose"
       },
-      "makeup": "graphic violet liner in a long snake-flick, a chrome highlight, a glossy rose lip"
+      "makeup": "graphic violet liner in a long snake-flick, a chrome highlight, a glossy rose lip",
+      "chest": "underboob"
      },
      "makeup": "graphic acid-green liner flicked into a sharp wing, a soft dusty-rose lip",
      "hair_care": "two emerald-tinted chrome cuffs on a side lock",
@@ -1266,7 +1296,8 @@
      "look": {
       "sil": "binder_long",
       "hair": "back_braid",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "chest": "sideboob"
      },
      "alt": {
       "sil": "armour_coat",
@@ -1284,7 +1315,8 @@
        "lips": "soft_full",
        "body": "pear"
       },
-      "makeup": "almost bare and matte, a thin gold stripe decal along one temple"
+      "makeup": "almost bare and matte, a thin gold stripe decal along one temple",
+      "chest": "cleavage"
      },
      "makeup": "matte and almost bare, a thin emerald stripe decal across one cheekbone",
      "hair_care": "gathered at the nape in a gunmetal clasp with a green indicator light",
@@ -1327,7 +1359,8 @@
      "look": {
       "sil": "corset_cargo",
       "hair": "long_loose",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "chest": "underboob"
      },
      "alt": {
       "sil": "halter_skirt",
@@ -1346,7 +1379,8 @@
        "body": "busty_slender",
        "lip": "soft peach"
       },
-      "makeup": "dewy skin, a bronze glow on her cheekbones, a soft peach lip"
+      "makeup": "dewy skin, a bronze glow on her cheekbones, a soft peach lip",
+      "chest": "cleavage"
      },
      "makeup": "dewy skin, a sun-warmed glow on her cheeks, a soft coral lip",
      "hair_care": "a slim green vine braided through one side",
@@ -1456,7 +1490,8 @@
        "body": "statuesque",
        "lip": "soft pink"
       },
-      "makeup": "a pearl-white shimmer at the inner corners, a fine silver liner, a soft pink lip"
+      "makeup": "a pearl-white shimmer at the inner corners, a fine silver liner, a soft pink lip",
+      "chest": "cleavage"
      },
      "hair_note": "threaded with tiny shells and a strand of pearls",
      "makeup": "pearly sheen on her lids and cheekbones, a soft coral lip",
@@ -1502,7 +1537,8 @@
      "look": {
       "sil": "blade_dancer",
       "hair": "half_up",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "priestess",
@@ -1522,7 +1558,8 @@
        "body": "voluptuous",
        "lip": "soft rose"
       },
-      "makeup": "a lilac pearl wash on her lids, tiny silver scales at her eye corners, a soft rose lip"
+      "makeup": "a lilac pearl wash on her lids, tiny silver scales at her eye corners, a soft rose lip",
+      "chest": "cleavage"
      },
      "makeup": "aquamarine shimmer on her lids, tiny pearls set at her eye corners",
      "hair_care": "a fine net of tiny pearls draped over the back of her hair",
@@ -1567,7 +1604,8 @@
      "look": {
       "sil": "diver",
       "hair": "double_buns",
-      "bangs": "back"
+      "bangs": "back",
+      "chest": "underboob"
      },
      "alt": {
       "sil": "explorer",
@@ -1587,7 +1625,8 @@
        "body": "willowy",
        "lip": "natural rose"
       },
-      "makeup": "a soft brown liner, a copper shimmer on her lids, a natural rose lip"
+      "makeup": "a soft brown liner, a copper shimmer on her lids, a natural rose lip",
+      "chest": "cleavage"
      },
      "makeup": "rosy cheeks, a soft coral lip, warm brown liner",
      "hair_care": "a braid at one side tied with a coral-red ribbon",
@@ -1625,7 +1664,8 @@
      "look": {
       "sil": "puffer",
       "hair": "updo",
-      "bangs": "centre"
+      "bangs": "centre",
+      "chest": "sideboob"
      },
      "alt": {
       "sil": "idol",
@@ -1646,7 +1686,8 @@
        "mark": "long lashes tipped in silver",
        "lip": "glossy pale-pink"
       },
-      "makeup": "chrome liner, a holographic violet highlight, a glossy pale-pink lip"
+      "makeup": "chrome liner, a holographic violet highlight, a glossy pale-pink lip",
+      "chest": "cleavage"
      },
      "makeup": "iridescent aqua liner, holographic pearl highlight, a glossy coral-pink lip",
      "hair_care": "the ends glossed like wet vinyl",
@@ -1690,7 +1731,8 @@
      "look": {
       "sil": "asym_frame",
       "hair": "bob",
-      "bangs": "side"
+      "bangs": "side",
+      "chest": "sideboob"
      },
      "alt": {
       "sil": "aerial",
@@ -1709,7 +1751,8 @@
        "eyes": "phoenix",
        "body": "willowy"
       },
-      "makeup": "almost bare, a thin white sonar-stripe decal across the bridge of her nose"
+      "makeup": "almost bare, a thin white sonar-stripe decal across the bridge of her nose",
+      "chest": "cleavage"
      },
      "makeup": "almost bare, a thin aqua sonar-stripe decal along one cheekbone",
      "hair_care": "gathered at the nape in a pearl-white clasp",
@@ -1760,7 +1803,8 @@
      "look": {
       "sil": "light_gown",
       "hair": "twin_tails",
-      "bangs": "side"
+      "bangs": "side",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "tiered_skirt",
@@ -1780,7 +1824,8 @@
        "body": "voluptuous",
        "lip": "glossy pink"
       },
-      "makeup": "dewy skin, a sun-peach flush, a glossy pink lip, light freckles"
+      "makeup": "dewy skin, a sun-peach flush, a glossy pink lip, light freckles",
+      "chest": "underboob"
      },
      "makeup": "dewy skin, a light sea-salt glow, coral-tinted cheeks and lips",
      "hair_care": "small polished sea-glass beads threaded on a few strands",
@@ -1860,7 +1905,8 @@
      "look": {
       "sil": "high_waist",
       "hair": "low_pony",
-      "bangs": "side"
+      "bangs": "side",
+      "chest": "underboob"
      },
      "alt": {
       "sil": "cape_gown",
@@ -1927,7 +1973,8 @@
      "look": {
       "sil": "archmage",
       "hair": "long_loose",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "chest": "sideboob"
      },
      "alt": {
       "sil": "ranger",
@@ -1947,7 +1994,8 @@
        "body": "pear",
        "lip": "soft peach"
       },
-      "makeup": "a fine azure line at the outer corners, a pearly shimmer on her lids, a soft peach lip"
+      "makeup": "a fine azure line at the outer corners, a pearly shimmer on her lids, a soft peach lip",
+      "chest": "cleavage"
      },
      "makeup": "a fine jade-green line at the outer eye corners, a soft rose lip",
      "hair_care": "thin silver cuffs shaped like dragon scales on two long locks",
@@ -1984,7 +2032,8 @@
      "look": {
       "sil": "mourning_gown",
       "hair": "updo",
-      "bangs": "centre"
+      "bangs": "centre",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "gauntlets",
@@ -2004,7 +2053,8 @@
        "body": "pear",
        "lip": "natural peach"
       },
-      "makeup": "a fine dark liner, a soft copper shimmer on her lids, a natural peach lip"
+      "makeup": "a fine dark liner, a soft copper shimmer on her lids, a natural peach lip",
+      "chest": "cleavage"
      },
      "makeup": "rosy rouge, soft brown liner, a natural rose lip",
      "hair_care": "tied high with a deep-azure cord and a small brass ring",
@@ -2048,7 +2098,8 @@
      "look": {
       "sil": "corp_suit",
       "hair": "chignon",
-      "bangs": "centre"
+      "bangs": "centre",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "racer",
@@ -2068,7 +2119,8 @@
        "body": "pear",
        "lip": "glossy peach"
       },
-      "makeup": "graphic azure liner, a pearl highlight, a glossy peach lip, tiny jade gems at her temples"
+      "makeup": "graphic azure liner, a pearl highlight, a glossy peach lip, tiny jade gems at her temples",
+      "chest": "sideboob"
      },
      "makeup": "graphic jade-green liner, a glossy rose lip, tiny azure gems at her temples",
      "hair_care": "two azure-lit chrome rings on a long side lock",
@@ -2119,7 +2171,8 @@
      "look": {
       "sil": "knight_frame",
       "hair": "side_swept",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "thruster_skirt",
@@ -2138,7 +2191,8 @@
        "face_shape": "soft_square",
        "body": "long_legged"
       },
-      "makeup": "almost bare and matte, a thin azure stripe decal along one cheekbone"
+      "makeup": "almost bare and matte, a thin azure stripe decal along one cheekbone",
+      "chest": "underboob"
      },
      "makeup": "almost bare and matte, a thin jade stripe decal under one eye",
      "hair_care": "gathered at the nape in a white clasp with a small jade light",
@@ -2182,7 +2236,8 @@
      "look": {
       "sil": "asym_drape",
       "hair": "back_braid",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "dive_suit",
@@ -2202,7 +2257,8 @@
        "body": "pear",
        "lip": "soft peach"
       },
-      "makeup": "dewy skin, a soft peach flush on her cheeks and lips"
+      "makeup": "dewy skin, a soft peach flush on her cheeks and lips",
+      "chest": "cleavage"
      },
      "makeup": "dewy skin, a soft rain-fresh flush on her cheeks and lips",
      "hair_care": "a few slim bamboo-composite pins along one side",
@@ -2305,7 +2361,8 @@
        "body": "soft_plush",
        "lip": "pale peach-beige"
       },
-      "makeup": "a thin dark liner, a warm copper sheen on her lids, a pale peach-beige lip"
+      "makeup": "a thin dark liner, a warm copper sheen on her lids, a pale peach-beige lip",
+      "chest": "cleavage"
      },
      "hair_note": "crowned with a thin gold band",
      "makeup": "a thin dark eyeliner and only a faint warm sheen on her lids, a pale rose-beige lip with softly blurred edges",
@@ -2351,7 +2408,8 @@
      "look": {
       "sil": "gladiator",
       "hair": "back_braid",
-      "bangs": "back"
+      "bangs": "back",
+      "chest": "underboob"
      },
      "alt": {
       "sil": "general_armour",
@@ -2372,7 +2430,8 @@
        "mark": "thick golden lashes",
        "lip": "soft peach"
       },
-      "makeup": "a gold shimmer on her lids, a fine bronze liner, a soft peach lip"
+      "makeup": "a gold shimmer on her lids, a fine bronze liner, a soft peach lip",
+      "chest": "cleavage"
      },
      "makeup": "a thin dark liner, only a faint warm sheen on her lids, a pale rose-beige lip with softly blurred edges",
      "hair_care": "tiny gold flame-shaped clips scattered through the curls",
@@ -2417,7 +2476,8 @@
      "look": {
       "sil": "gunslinger",
       "hair": "pixie",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "tailcoat",
@@ -2437,7 +2497,8 @@
        "body": "soft_plush",
        "lip": "natural rose-beige"
       },
-      "makeup": "a fine dark liner, a bronze smudge at her temples, a natural rose-beige lip"
+      "makeup": "a fine dark liner, a bronze smudge at her temples, a natural rose-beige lip",
+      "chest": "sideboob"
      },
      "makeup": "soot-smudged goggle lines at her temples, a thin dark liner, a natural rose-beige lip with soft edges",
      "hair_care": "tied back with a crimson silk scarf knotted at the nape",
@@ -2482,7 +2543,8 @@
      "look": {
       "sil": "bubble_skirt",
       "hair": "half_up",
-      "bangs": "back"
+      "bangs": "back",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "vinyl_dress",
@@ -2502,7 +2564,8 @@
        "body": "voluptuous",
        "lip": "sheer glossy peach"
       },
-      "makeup": "graphic gold liner in a flame flick, a sheer peach gloss, tiny orange gems at her temples"
+      "makeup": "graphic gold liner in a flame flick, a sheer peach gloss, tiny orange gems at her temples",
+      "chest": "sideboob"
      },
      "makeup": "a thin dark liner with one fine flame-orange flick, a sheer rose-beige gloss, tiny magenta gems at her eye corners",
      "hair_care": "the curls glossed to a wet-look shine",
@@ -2547,7 +2610,8 @@
      "look": {
       "sil": "work_frame",
       "hair": "high_pony",
-      "bangs": "centre"
+      "bangs": "centre",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "pilot_suit",
@@ -2566,7 +2630,8 @@
        "nose": "slim",
        "body": "voluptuous"
       },
-      "makeup": "almost bare, a thin gold flight-stripe decal across one cheekbone"
+      "makeup": "almost bare, a thin gold flight-stripe decal across one cheekbone",
+      "chest": "cleavage"
      },
      "makeup": "almost bare, a thin orange flight-stripe decal across one cheekbone",
      "hair_care": "gathered at the nape in a gold ceramic clasp",
@@ -2611,7 +2676,8 @@
      "look": {
       "sil": "harness_two",
       "hair": "hime",
-      "bangs": "centre"
+      "bangs": "centre",
+      "chest": "sideboob"
      },
      "alt": {
       "sil": "tailored",
@@ -2631,7 +2697,8 @@
        "body": "wasp_waist",
        "lip": "sheer peach"
       },
-      "makeup": "dewy skin, light freckles, a gold flush on her cheekbones, a sheer peach lip"
+      "makeup": "dewy skin, light freckles, a gold flush on her cheekbones, a sheer peach lip",
+      "chest": "cleavage"
      },
      "makeup": "dewy sun-warmed skin, a thin dark liner, a pale rose-beige lip, light freckles",
      "hair_care": "a single small orange feather clipped behind one ear",
@@ -2705,7 +2772,8 @@
      "look": {
       "sil": "two_piece",
       "hair": "side_swept",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "chest": "sideboob"
      },
      "alt": {
       "sil": "column",
@@ -2727,7 +2795,8 @@
        "body": "wasp_waist",
        "lip": "soft rose-beige"
       },
-      "makeup": "kohl drawn long toward her temples, a soft lapis wash on her lids, a soft rose-beige lip"
+      "makeup": "kohl drawn long toward her temples, a soft lapis wash on her lids, a soft rose-beige lip",
+      "chest": "cleavage"
      },
      "hair_note": "the ends threaded with gold tubes and lapis beads",
      "makeup": "a fine kohl line at the outer corners, a soft warm-bronze wash on her lids, a soft rose-beige lip",
@@ -2781,7 +2850,8 @@
      "look": {
       "sil": "full_plate",
       "hair": "twin_tails",
-      "bangs": "side"
+      "bangs": "side",
+      "chest": "underboob"
      },
      "alt": {
       "sil": "ballgown",
@@ -2801,7 +2871,8 @@
        "body": "wasp_waist",
        "lip": "soft beige-rose"
       },
-      "makeup": "a fine kohl wing, a turquoise shimmer on her lids, a soft beige-rose lip"
+      "makeup": "a fine kohl wing, a turquoise shimmer on her lids, a soft beige-rose lip",
+      "chest": "cleavage"
      },
      "makeup": "a fine kohl line, a hint of lapis shimmer on her upper lids, a soft rose lip",
      "hair_care": "thin gold coils wrapped around two front locks",
@@ -2846,7 +2917,8 @@
      "look": {
       "sil": "corset_shorts",
       "hair": "half_up",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "trouser_suit",
@@ -2866,7 +2938,8 @@
        "body": "wasp_waist",
        "lip": "natural rose-beige"
       },
-      "makeup": "a fine kohl line, a soft copper wash on her lids, a natural rose-beige lip"
+      "makeup": "a fine kohl line, a soft copper wash on her lids, a natural rose-beige lip",
+      "chest": "cleavage"
      },
      "makeup": "a fine kohl line, a soft bronze wash on her lids, a natural rose lip",
      "hair_care": "a long braid at one side tied with a brass bead",
@@ -2912,7 +2985,8 @@
      "look": {
       "sil": "bodysuit",
       "hair": "double_buns",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "chest": "underboob"
      },
      "alt": {
       "sil": "long_coat",
@@ -2932,7 +3006,8 @@
        "body": "long_legged",
        "lip": "sheer glossy beige"
       },
-      "makeup": "graphic lapis liner, a gold highlight on her cheekbones, a sheer beige gloss"
+      "makeup": "graphic lapis liner, a gold highlight on her cheekbones, a sheer beige gloss",
+      "chest": "cleavage"
      },
      "makeup": "a thin gold liner flick, a sheer rose-beige gloss, tiny gold dots at her temples",
      "hair_care": "a slim gold cuff on one front lock",
@@ -2976,7 +3051,8 @@
      "look": {
       "sil": "slim_armour",
       "hair": "updo",
-      "bangs": "back"
+      "bangs": "back",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "shield_binder",
@@ -2995,7 +3071,8 @@
        "brows": "high_arch",
        "body": "busty_slender"
       },
-      "makeup": "almost bare, a thin lapis stripe decal beneath one eye"
+      "makeup": "almost bare, a thin lapis stripe decal beneath one eye",
+      "chest": "underboob"
      },
      "makeup": "almost bare, a thin gold stripe decal beneath one eye",
      "hair_care": "the ends tucked into a slim gold ceramic sleeve at the nape",
@@ -3040,7 +3117,8 @@
      "look": {
       "sil": "cape_dress",
       "hair": "low_pony",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "coat_dress",
@@ -3060,7 +3138,8 @@
        "body": "long_legged",
        "lip": "soft rose-beige"
       },
-      "makeup": "dewy skin, a warm bronze glow on her cheekbones, a soft rose-beige lip"
+      "makeup": "dewy skin, a warm bronze glow on her cheekbones, a soft rose-beige lip",
+      "chest": "sideboob"
      },
      "makeup": "dewy sun-kissed skin, a soft terracotta flush on her cheeks and lips",
      "hair_care": "small terracotta beads on a few fine braids",
@@ -3139,7 +3218,8 @@
      "look": {
       "sil": "pleated_divided",
       "hair": "bob",
-      "bangs": "side"
+      "bangs": "side",
+      "chest": "sideboob"
      },
      "alt": {
       "sil": "layered_robe",
@@ -3206,7 +3286,8 @@
      "look": {
       "sil": "monk",
       "hair": "side_braid",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "chest": "sideboob"
      },
      "alt": {
       "sil": "asym_armour",
@@ -3226,7 +3307,8 @@
        "body": "long_legged",
        "lip": "soft rose"
       },
-      "makeup": "a fine black wing liner, a crimson shimmer at the outer corners, a soft rose lip"
+      "makeup": "a fine black wing liner, a crimson shimmer at the outer corners, a soft rose lip",
+      "chest": "cleavage"
      },
      "makeup": "a fine crimson wing liner, silver shimmer on her lids, a soft rose lip",
      "hair_care": "thin gold rings on two sharp side locks",
@@ -3271,7 +3353,8 @@
      "look": {
       "sil": "engineer",
       "hair": "side_swept",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "chest": "sideboob"
      },
      "alt": {
       "sil": "leg_brace",
@@ -3291,7 +3374,8 @@
        "body": "soft_plush",
        "lip": "natural rose"
       },
-      "makeup": "a fine dark liner, a brass-gold shimmer on her lids, a natural rose lip"
+      "makeup": "a fine dark liner, a brass-gold shimmer on her lids, a natural rose lip",
+      "chest": "cleavage"
      },
      "makeup": "wind-flushed cheeks, a natural rose lip, goggle marks at her temples",
      "hair_care": "a brass-buckled leather tie at the nape",
@@ -3334,7 +3418,8 @@
      "look": {
       "sil": "biker",
       "hair": "lob",
-      "bangs": "back"
+      "bangs": "back",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "jersey",
@@ -3354,7 +3439,8 @@
        "body": "voluptuous",
        "lip": "glossy pale-pink"
       },
-      "makeup": "graphic black liner wings, a chrome highlight, a glossy pale-pink lip"
+      "makeup": "graphic black liner wings, a chrome highlight, a glossy pale-pink lip",
+      "chest": "underboob"
      },
      "makeup": "graphic crimson liner wings, a glossy rose lip, tiny white light dots at her temples",
      "hair_care": "the hidden underlayer flashing at the sides",
@@ -3399,7 +3485,8 @@
      "look": {
       "sil": "wide_leg_frame",
       "hair": "half_up",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "chest": "sideboob"
      },
      "alt": {
       "sil": "tank_frame",
@@ -3418,7 +3505,8 @@
        "lips": "small_bow",
        "body": "tall_curvy"
       },
-      "makeup": "almost bare and matte, a thin black stripe decal across the bridge of her nose"
+      "makeup": "almost bare and matte, a thin black stripe decal across the bridge of her nose",
+      "chest": "cleavage"
      },
      "makeup": "almost bare and matte, a thin crimson stripe decal across one cheekbone",
      "hair_care": "gathered at the nape in a gloss-black clasp",
@@ -3463,7 +3551,8 @@
      "look": {
       "sil": "cropped_jacket",
       "hair": "updo",
-      "bangs": "centre"
+      "bangs": "centre",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "utility_kilt",
@@ -3483,7 +3572,8 @@
        "body": "willowy",
        "lip": "soft peach"
       },
-      "makeup": "dewy skin, a soft peach flush on her cheeks and lips, a fine dark liner"
+      "makeup": "dewy skin, a soft peach flush on her cheeks and lips, a fine dark liner",
+      "chest": "underboob"
      },
      "makeup": "dewy skin, a wind-flushed rose on her cheeks and lips",
      "hair_care": "a slim moss-green cord braided through one side",
@@ -3562,7 +3652,8 @@
      "look": {
       "sil": "hunter",
       "hair": "side_braid",
-      "bangs": "centre"
+      "bangs": "centre",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "cape_gown",
@@ -3584,7 +3675,8 @@
        "body": "long_legged",
        "lip": "sheer cool-pink"
       },
-      "makeup": "a cold pale powder, a fine grey liner, a sheer cool-pink lip"
+      "makeup": "a cold pale powder, a fine grey liner, a sheer cool-pink lip",
+      "chest": "cleavage"
      },
      "hair_note": "frost crystals caught in the strands",
      "makeup": "frost-pale powder, a cool rose tint on her lips, frosted pale lashes",
@@ -3631,7 +3723,8 @@
      "look": {
       "sil": "huntress",
       "hair": "side_swept",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "chest": "sideboob"
      },
      "alt": {
       "sil": "mail_dress",
@@ -3651,7 +3744,8 @@
        "body": "busty_slender",
        "lip": "pale cool-pink"
       },
-      "makeup": "a frosted lilac shimmer on her lids, a fine silver liner, a pale cool-pink lip"
+      "makeup": "a frosted lilac shimmer on her lids, a fine silver liner, a pale cool-pink lip",
+      "chest": "cleavage"
      },
      "makeup": "silver frost shimmer on her lids, a soft cool-rose lip",
      "hair_care": "fine silver chains with tiny ice-blue crystals at the ends",
@@ -3696,7 +3790,8 @@
      "look": {
       "sil": "ironclad",
       "hair": "chignon",
-      "bangs": "side"
+      "bangs": "side",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "alchemist",
@@ -3716,7 +3811,8 @@
        "body": "busty_slender",
        "lip": "soft cool-pink"
       },
-      "makeup": "a smoky grey liner, frost on her lashes, a soft cool-pink lip"
+      "makeup": "a smoky grey liner, frost on her lashes, a soft cool-pink lip",
+      "chest": "underboob"
      },
      "makeup": "cold-flushed cheeks, a natural rose lip, frost on her lashes",
      "hair_care": "tied low with a strip of tan leather and a brass bead",
@@ -3760,7 +3856,8 @@
      "look": {
       "sil": "cropped_harness",
       "hair": "long_loose",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "poncho_cape",
@@ -3780,7 +3877,8 @@
        "body": "petite_curvy",
        "lip": "glossy pale-lilac"
       },
-      "makeup": "graphic white liner, a frosted silver highlight, a glossy pale-lilac lip"
+      "makeup": "graphic white liner, a frosted silver highlight, a glossy pale-lilac lip",
+      "chest": "cleavage"
      },
      "makeup": "graphic violet liner, frosted silver highlight, a glossy cool-pink lip",
      "hair_care": "the ends frosted with a faint glitter",
@@ -3824,7 +3922,8 @@
      "look": {
       "sil": "stealth_frame",
       "hair": "hime",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "chest": "sideboob"
      },
      "alt": {
       "sil": "heavy_frame",
@@ -3843,7 +3942,8 @@
        "brows": "soft_arch",
        "body": "petite_curvy"
       },
-      "makeup": "almost bare, a thin white frost-stripe decal along one cheekbone"
+      "makeup": "almost bare, a thin white frost-stripe decal along one cheekbone",
+      "chest": "cleavage"
      },
      "makeup": "almost bare, a thin ice-blue stripe decal under one eye",
      "hair_care": "gathered at the nape in a bone-white clasp",
@@ -3888,7 +3988,8 @@
      "look": {
       "sil": "cycle_suit",
       "hair": "double_buns",
-      "bangs": "back"
+      "bangs": "back",
+      "chest": "underboob"
      },
      "alt": {
       "sil": "solar_poncho",
@@ -3908,7 +4009,8 @@
        "body": "petite_curvy",
        "lip": "sheer pink"
       },
-      "makeup": "dewy cold-rosy cheeks, a sheer pink lip, frost-pale lashes"
+      "makeup": "dewy cold-rosy cheeks, a sheer pink lip, frost-pale lashes",
+      "chest": "cleavage"
      },
      "makeup": "dewy cold-rosy cheeks, a soft berry-pink lip, light freckles",
      "hair_care": "a small sprig of spruce tucked behind one ear",
@@ -3988,7 +4090,8 @@
      "look": {
       "sil": "fitted_gown",
       "hair": "high_pony",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "sash_robe",
@@ -4055,7 +4158,8 @@
      "look": {
       "sil": "sorceress_gown",
       "hair": "low_pony",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "valkyrie",
@@ -4074,7 +4178,8 @@
        "body": "long_legged",
        "lip": "soft rose"
       },
-      "makeup": "a smoky rose-gold shadow, a fine black wing liner, a soft rose lip"
+      "makeup": "a smoky rose-gold shadow, a fine black wing liner, a soft rose lip",
+      "chest": "sideboob"
      },
      "makeup": "violet shimmer on her lids, a fine gold wing liner, a soft rose-pink lip",
      "hair_care": "thin dark-gold chains with small garnet drops woven through the waves",
@@ -4119,7 +4224,8 @@
      "look": {
       "sil": "bloomers",
       "hair": "hime",
-      "bangs": "side"
+      "bangs": "side",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "brass_tutu",
@@ -4139,7 +4245,8 @@
        "mark": "heavy dark lashes",
        "lip": "soft rose"
       },
-      "makeup": "a fine black liner flick, a rose-gold shimmer on her lids, a soft rose lip"
+      "makeup": "a fine black liner flick, a rose-gold shimmer on her lids, a soft rose lip",
+      "chest": "underboob"
      },
      "makeup": "smoky lids, rosy rouge, a natural rose lip",
      "hair_care": "pinned on one side with a black lace ribbon",
@@ -4183,7 +4290,8 @@
      "look": {
       "sil": "shirt_dress",
       "hair": "side_swept",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "chest": "underboob"
      },
      "alt": {
       "sil": "hoodie",
@@ -4202,7 +4310,8 @@
        "body": "wasp_waist",
        "lip": "glossy pale-pink"
       },
-      "makeup": "graphic hot-pink liner, a chrome highlight, a glossy pale-pink lip"
+      "makeup": "graphic hot-pink liner, a chrome highlight, a glossy pale-pink lip",
+      "chest": "cleavage"
      },
      "makeup": "graphic violet liner, a glossy pink lip, tiny glowing gems at her temples",
      "hair_care": "glossy ends and a small chrome clip at one side",
@@ -4247,7 +4356,8 @@
      "look": {
       "sil": "minimal_plate",
       "hair": "twin_tails",
-      "bangs": "back"
+      "bangs": "back",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "long_plate_skirt",
@@ -4265,7 +4375,8 @@
        "lips": "cat_mouth",
        "body": "wasp_waist"
       },
-      "makeup": "almost bare, a thin rose stripe decal beneath one eye"
+      "makeup": "almost bare, a thin rose stripe decal beneath one eye",
+      "chest": "cleavage"
      },
      "makeup": "almost bare, a thin violet stripe decal beneath one eye",
      "hair_care": "gathered at the nape in a wine-red clasp",
@@ -4309,7 +4420,8 @@
      "look": {
       "sil": "petal_skirt",
       "hair": "side_braid",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "romper",
@@ -4328,7 +4440,8 @@
        "body": "wasp_waist",
        "lip": "sunny peach"
       },
-      "makeup": "dewy skin, a sunny peach flush on her cheeks and lips"
+      "makeup": "dewy skin, a sunny peach flush on her cheeks and lips",
+      "chest": "sideboob"
      },
      "makeup": "dewy skin, a soft plum flush on her cheeks and lips",
      "hair_care": "a small plum-tinted flower clip at one side",
@@ -4408,7 +4521,8 @@
      "look": {
       "sil": "tunic_trousers",
       "hair": "hime",
-      "bangs": "centre"
+      "bangs": "centre",
+      "chest": "cleavage"
      },
      "alt": {
       "costume": "an Abbasid court coat-dress — a long open-fronted robe of indigo silk brocade with wide sleeves, closed only by a brass clasp at the waist, over a short fitted saffron bodice and slim ivory gauze trousers gathered at the ankle, brass bangles and embroidered slippers; silk, gauze, brass and turquoise",
@@ -4476,7 +4590,8 @@
      "look": {
       "sil": "bard",
       "hair": "wolf_cut",
-      "bangs": "back"
+      "bangs": "back",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "blade_dancer",
@@ -4497,7 +4612,8 @@
        "mark": "long dark lashes and a small beauty mark beneath her right eye",
        "lip": "soft rose-beige"
       },
-      "makeup": "a long gold-flecked kohl wing, a soft violet wash on her lids, a soft rose-beige lip"
+      "makeup": "a long gold-flecked kohl wing, a soft violet wash on her lids, a soft rose-beige lip",
+      "chest": "underboob"
      },
      "makeup": "long winged kohl with a fleck of turquoise at the inner corners, a soft rose-beige lip",
      "hair_care": "slim brass rings stacked along a few front strands",
@@ -4542,7 +4658,8 @@
      "look": {
       "sil": "tailcoat",
       "hair": "long_loose",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "chest": "underboob"
      },
      "alt": {
       "sil": "corset_shorts",
@@ -4563,7 +4680,8 @@
        "mark": "a few faint freckles",
        "lip": "warm rose-beige"
       },
-      "makeup": "a smoky brown kohl, a brass shimmer on her lids, a warm rose-beige lip"
+      "makeup": "a smoky brown kohl, a brass shimmer on her lids, a warm rose-beige lip",
+      "chest": "cleavage"
      },
      "makeup": "smoky kohl liner, a warm copper shimmer on her lids, a soft rose-beige lip",
      "hair_care": "a brass comb shaped like a lamp spout tucked in at one side",
@@ -4608,7 +4726,8 @@
      "look": {
       "sil": "vinyl_dress",
       "hair": "half_up",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "idol",
@@ -4629,7 +4748,8 @@
        "mark": "long lashes",
        "lip": "sheer glossy peach"
       },
-      "makeup": "graphic brass-gold liner, tiny turquoise studs along one brow, a sheer peach gloss"
+      "makeup": "graphic brass-gold liner, tiny turquoise studs along one brow, a sheer peach gloss",
+      "chest": "sideboob"
      },
      "makeup": "graphic winged liner in turquoise, a sheer rose-beige gloss, tiny brass studs along one brow",
      "hair_care": "a slim glowing ring around one long front strand",
@@ -4673,7 +4793,8 @@
      "look": {
       "sil": "minimal_plate",
       "hair": "side_swept",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "pilot_suit",
@@ -4692,7 +4813,8 @@
        "face_shape": "heart",
        "body": "petite_curvy"
       },
-      "makeup": "almost bare, a small gold dot decal at the outer corner of each eye"
+      "makeup": "almost bare, a small gold dot decal at the outer corner of each eye",
+      "chest": "cleavage"
      },
      "makeup": "a sheer gloss, a small turquoise dot decal at the outer corner of each eye",
      "hair_care": "the ends gathered into a slim brass ring clip",
@@ -4737,7 +4859,8 @@
      "look": {
       "sil": "harness_two",
       "hair": "lob",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "romper",
@@ -4758,7 +4881,8 @@
        "mark": "light freckles across her nose",
        "lip": "soft rose-beige"
       },
-      "makeup": "dewy skin, a soft turquoise liner at her lower lashes, a soft rose-beige lip"
+      "makeup": "dewy skin, a soft turquoise liner at her lower lashes, a soft rose-beige lip",
+      "chest": "cleavage"
      },
      "makeup": "dewy skin, a soft gold shimmer at the inner corners of her eyes, a soft rose lip",
      "hair_care": "a fresh jasmine sprig tucked behind one ear",
@@ -4838,7 +4962,8 @@
      "look": {
       "sil": "two_piece",
       "hair": "updo",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "chest": "cleavage"
      },
      "alt": {
       "costume": "an ancient Indian draped dress of the Kushan era, as in the old Mathura carvings — a long length of fine leaf-green muslin draped from one shoulder across the body and pinned with a gold clasp, falling in soft folds to the ankles over a fitted silk breast band, a jewelled bead girdle at the hips, heavy gold ear discs, armlets and anklets; muslin, silk, gold and carnelian",
@@ -4905,7 +5030,8 @@
      "look": {
       "sil": "archmage",
       "hair": "long_loose",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "queen_armour",
@@ -4970,7 +5096,8 @@
      "look": {
       "sil": "bustle_gown",
       "hair": "high_pony",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "officer",
@@ -4990,7 +5117,8 @@
        "body": "busty_slender",
        "lip": "natural peach"
       },
-      "makeup": "a fine kohl line, a soft bronze shimmer on her lids, a natural peach lip"
+      "makeup": "a fine kohl line, a soft bronze shimmer on her lids, a natural peach lip",
+      "chest": "underboob"
      },
      "makeup": "a soft copper shimmer on her lids, a natural rose lip",
      "hair_care": "a brass clip shaped like a leaf holding back one side",
@@ -5035,7 +5163,8 @@
      "look": {
       "sil": "wrap_coat",
       "hair": "side_swept",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "hoodie",
@@ -5055,7 +5184,8 @@
        "body": "busty_slender",
        "lip": "sheer glossy rose"
       },
-      "makeup": "graphic magenta liner, tiny glowing dots along her cheekbones, a sheer rose gloss"
+      "makeup": "graphic magenta liner, tiny glowing dots along her cheekbones, a sheer rose gloss",
+      "chest": "underboob"
      },
      "makeup": "graphic green liner, a sheer peach gloss, tiny glowing dots along her cheekbones",
      "hair_care": "a few braided strands threaded with tiny glowing flower beads",
@@ -5099,7 +5229,8 @@
      "look": {
       "sil": "collar_mantle",
       "hair": "low_pony",
-      "bangs": "centre"
+      "bangs": "centre",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "asym_frame",
@@ -5118,7 +5249,8 @@
        "eyes": "phoenix",
        "body": "wasp_waist"
       },
-      "makeup": "almost bare, a thin gold leaf-shaped decal at one eye corner"
+      "makeup": "almost bare, a thin gold leaf-shaped decal at one eye corner",
+      "chest": "cleavage"
      },
      "makeup": "almost bare, a thin leaf-shaped green decal at the outer corner of one eye",
      "hair_care": "a slim white ceramic band holding the hair at the nape",
@@ -5163,7 +5295,8 @@
      "look": {
       "sil": "halter_skirt",
       "hair": "half_up",
-      "bangs": "side"
+      "bangs": "side",
+      "chest": "sideboob"
      },
      "alt": {
       "sil": "wrap_dress",
@@ -5183,7 +5316,8 @@
        "body": "pear",
        "lip": "soft peach"
       },
-      "makeup": "dewy skin, a soft gold sheen on her lids, a soft peach lip"
+      "makeup": "dewy skin, a soft gold sheen on her lids, a soft peach lip",
+      "chest": "cleavage"
      },
      "makeup": "dewy skin, a soft rose flush on her cheeks and lips",
      "hair_care": "a fresh ashoka blossom tucked behind one ear",
@@ -5263,7 +5397,8 @@
      "look": {
       "sil": "long_wrap",
       "hair": "low_pony",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "chest": "cleavage"
      },
      "alt": {
       "costume": "a Khmer court robe of legend — fine narrow-pleated ivory silk wrapped around her body and knotted beneath the bust with a gold cord, falling straight to the ankles, a long sea-green silk shawl trailing from one shoulder, a gold collar of small lotus plaques, gold armlets and anklets, bare feet; silk, gold and pearls",
@@ -5285,7 +5420,8 @@
        "body": "soft_plush",
        "lip": "soft rose-beige"
       },
-      "makeup": "a fine gold liner drawn long, a pearly sheen on her lids, a soft rose-beige lip"
+      "makeup": "a fine gold liner drawn long, a pearly sheen on her lids, a soft rose-beige lip",
+      "chest": "underboob"
      },
      "hair_note": "a few white jasmine buds tucked behind one ear",
      "makeup": "a fine dark liner drawn long toward her temples, a touch of gold on her lids, a soft rose-beige lip",
@@ -5331,7 +5467,8 @@
      "look": {
       "sil": "druid",
       "hair": "side_swept",
-      "bangs": "centre"
+      "bangs": "centre",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "priestess",
@@ -5351,7 +5488,8 @@
        "body": "soft_plush",
        "lip": "soft rose-beige"
       },
-      "makeup": "a fine dark liner drawn long, a gold sheen on her lids, a soft rose-beige lip"
+      "makeup": "a fine dark liner drawn long, a gold sheen on her lids, a soft rose-beige lip",
+      "chest": "underboob"
      },
      "makeup": "a shimmer of sea-green on her lids, a fine gold liner, a soft pearl-pink lip",
      "hair_care": "small gold scale-shaped clasps along one side",
@@ -5396,7 +5534,8 @@
      "look": {
       "sil": "sailor",
       "hair": "lob",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "chest": "underboob"
      },
      "alt": {
       "sil": "diver",
@@ -5416,7 +5555,8 @@
        "body": "soft_plush",
        "lip": "natural rose-beige"
       },
-      "makeup": "a fine dark liner, a verdigris shimmer at the outer corners, a natural rose-beige lip"
+      "makeup": "a fine dark liner, a verdigris shimmer at the outer corners, a natural rose-beige lip",
+      "chest": "cleavage"
      },
      "makeup": "a light copper shimmer on her lids, a faint flush on her cheeks, a soft rose-beige lip",
      "hair_care": "a small brass serpent clip above one ear",
@@ -5460,7 +5600,8 @@
      "look": {
       "sil": "fishtail_gown",
       "hair": "twin_tails",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "long_coat",
@@ -5480,7 +5621,8 @@
        "body": "soft_plush",
        "lip": "glossy rose-beige"
       },
-      "makeup": "graphic pink liner, an iridescent scale-shimmer on her cheekbones, a glossy rose-beige lip"
+      "makeup": "graphic pink liner, an iridescent scale-shimmer on her cheekbones, a glossy rose-beige lip",
+      "chest": "cleavage"
      },
      "makeup": "graphic teal liner, an iridescent highlight on her cheekbones, a glossy rose-beige lip",
      "hair_care": "small chrome scale-cuffs on a few strands",
@@ -5524,7 +5666,8 @@
      "look": {
       "sil": "thruster_skirt",
       "hair": "long_loose",
-      "bangs": "back"
+      "bangs": "back",
+      "chest": "underboob"
      },
      "alt": {
       "sil": "deep_sea",
@@ -5543,7 +5686,8 @@
        "face_shape": "diamond",
        "body": "tall_curvy"
       },
-      "makeup": "almost bare, a thin teal scale-pattern decal at the outer corner of one eye"
+      "makeup": "almost bare, a thin teal scale-pattern decal at the outer corner of one eye",
+      "chest": "cleavage"
      },
      "makeup": "almost bare, a pearl highlight on her cheekbones, a pale rose lip",
      "hair_care": "a slim white clip with a small blue-green light above one ear",
@@ -5588,7 +5732,8 @@
      "look": {
       "sil": "palazzo",
       "hair": "wolf_cut",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "tiered_skirt",
@@ -5608,7 +5753,8 @@
        "body": "soft_plush",
        "lip": "sheer peach"
       },
-      "makeup": "dewy skin, a soft gold sheen on her lids, a sheer peach lip"
+      "makeup": "dewy skin, a soft gold sheen on her lids, a sheer peach lip",
+      "chest": "sideboob"
      },
      "makeup": "dewy skin, a sheer peach-pink cheek, a soft rose-beige lip",
      "hair_care": "a slim sea-green cord with a tiny water-jewel bead woven through one side",
@@ -5710,7 +5856,8 @@
        "body": "long_legged",
        "lip": "soft peach"
       },
-      "makeup": "a fine dark liner drawn long, wind-flushed cheeks, a soft peach lip"
+      "makeup": "a fine dark liner drawn long, wind-flushed cheeks, a soft peach lip",
+      "chest": "sideboob"
      },
      "hair_note": "two thin braids at her temples bound with gold rings",
      "makeup": "wind-flushed cheeks, a fine dark line along her upper lids, a natural rose lip",
@@ -5776,7 +5923,8 @@
        "body": "wasp_waist",
        "lip": "natural peach"
       },
-      "makeup": "a fine black wing liner, a soft gold shimmer on her lids, a natural peach lip"
+      "makeup": "a fine black wing liner, a soft gold shimmer on her lids, a natural peach lip",
+      "chest": "cleavage"
      },
      "makeup": "smoky grey liner, a frost-silver shimmer at the inner corners of her eyes, a cool rose lip",
      "hair_care": "a few silver rings on thin braids at her temple",
@@ -5821,7 +5969,8 @@
      "look": {
       "sil": "trouser_suit",
       "hair": "side_swept",
-      "bangs": "centre"
+      "bangs": "centre",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "duster",
@@ -5841,7 +5990,8 @@
        "body": "wasp_waist",
        "lip": "warm peach"
       },
-      "makeup": "a smudge of soot at one temple, a fine dark liner, a warm peach lip"
+      "makeup": "a smudge of soot at one temple, a fine dark liner, a warm peach lip",
+      "chest": "sideboob"
      },
      "makeup": "cold-flushed cheeks, a smudge of soot on one cheekbone, a soft rose lip",
      "hair_care": "a brass wolf-tooth clasp holding back one side",
@@ -5885,7 +6035,8 @@
      "look": {
       "sil": "corp_suit",
       "hair": "lob",
-      "bangs": "back"
+      "bangs": "back",
+      "chest": "sideboob"
      },
      "alt": {
       "sil": "hooded_cloak",
@@ -5905,7 +6056,8 @@
        "body": "pear",
        "lip": "soft peach-rose"
       },
-      "makeup": "graphic silver liner flicked sharp, matte skin, a soft peach-rose lip"
+      "makeup": "graphic silver liner flicked sharp, matte skin, a soft peach-rose lip",
+      "chest": "cleavage"
      },
      "makeup": "graphic ember-orange liner flicked sharp, cool matte skin, a soft dusty-rose lip",
      "hair_care": "a few chrome cuffs shaped like wolf teeth on a side lock",
@@ -5950,7 +6102,8 @@
      "look": {
       "sil": "armour_coat",
       "hair": "pixie",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "wide_leg_frame",
@@ -5969,7 +6122,8 @@
        "face_shape": "long",
        "body": "busty_slender"
       },
-      "makeup": "almost bare, a thin grey wolf-stripe decal along one cheekbone"
+      "makeup": "almost bare, a thin grey wolf-stripe decal along one cheekbone",
+      "chest": "sideboob"
      },
      "makeup": "almost bare, a cold-flushed nose and cheeks, a pale beige-pink lip",
      "hair_care": "a small grey magnetic clip above one ear",
@@ -6013,7 +6167,8 @@
      "look": {
       "sil": "coat_dress",
       "hair": "side_braid",
-      "bangs": "back"
+      "bangs": "back",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "jumpsuit",
@@ -6033,7 +6188,8 @@
        "body": "long_legged",
        "lip": "sheer peach"
       },
-      "makeup": "dewy skin, a sun-flushed nose and cheeks, a sheer peach lip"
+      "makeup": "dewy skin, a sun-flushed nose and cheeks, a sheer peach lip",
+      "chest": "cleavage"
      },
      "makeup": "dewy skin, a wind-flushed cheek, a soft rose lip",
      "hair_care": "a slim grey cord with a tiny white wolf-tooth bead braided through one side",
@@ -6130,7 +6286,8 @@
        "body": "hourglass",
        "lip": "natural rose"
       },
-      "makeup": "bare-looking skin, a soft peach flush across her nose, a natural rose lip"
+      "makeup": "bare-looking skin, a soft peach flush across her nose, a natural rose lip",
+      "chest": "sideboob"
      },
      "makeup": "bare-looking skin, a rosy flush on her cheeks, a natural pink lip",
      "hair_care": "a few harebells and buttercups tucked into her hair at the temple",
@@ -6139,7 +6296,8 @@
      "look": {
       "sil": "tiered_skirts",
       "hair": "low_pony",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "chest": "cleavage"
      }
     },
     "fantasy": {
@@ -6201,7 +6359,8 @@
      "look": {
       "sil": "hooded_cloak",
       "hair": "hime",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "chest": "cleavage"
      },
      "makeup": "a dusting of gold shimmer on her lids, a soft rose lip",
      "hair_care": "thin braids threaded with tiny silver birch leaves",
@@ -6261,12 +6420,14 @@
        "body": "hourglass",
        "lip": "soft peach"
       },
-      "makeup": "a soot-smudged cheek, a fine brown liner, a soft peach lip"
+      "makeup": "a soot-smudged cheek, a fine brown liner, a soft peach lip",
+      "chest": "cleavage"
      },
      "look": {
       "sil": "cage_crinoline",
       "hair": "twin_tails",
-      "bangs": "side"
+      "bangs": "side",
+      "chest": "cleavage"
      },
      "makeup": "sun-flushed cheeks, a natural rose lip, a smudge of soot on one cheekbone",
      "hair_care": "a strip of birch bark wound with a brass pin in her hair",
@@ -6324,12 +6485,14 @@
        "body": "willowy",
        "lip": "glossy pale-pink"
       },
-      "makeup": "graphic violet liner, a glossy pale-pink lip, a chrome highlight on her cheekbones"
+      "makeup": "graphic violet liner, a glossy pale-pink lip, a chrome highlight on her cheekbones",
+      "chest": "cleavage"
      },
      "look": {
       "sil": "netrunner",
       "hair": "updo",
-      "bangs": "centre"
+      "bangs": "centre",
+      "chest": "underboob"
      },
      "makeup": "graphic mint liner, a glossy pale-pink lip",
      "hair_care": "the ends threaded with tiny glowing fibre beads",
@@ -6386,12 +6549,14 @@
        "eyes": "round_large",
        "body": "voluptuous"
       },
-      "makeup": "almost bare, a thin white line decal at one eye corner"
+      "makeup": "almost bare, a thin white line decal at one eye corner",
+      "chest": "sideboob"
      },
      "look": {
       "sil": "stealth_frame",
       "hair": "back_braid",
-      "bangs": "side"
+      "bangs": "side",
+      "chest": "cleavage"
      },
      "makeup": "almost bare, a thin green line decal at one eye corner",
      "hair_care": "a white composite clasp in her hair",
@@ -6450,12 +6615,14 @@
        "body": "willowy",
        "lip": "soft peach"
       },
-      "makeup": "dewy skin, light freckles, a soft peach lip"
+      "makeup": "dewy skin, light freckles, a soft peach lip",
+      "chest": "cleavage"
      },
      "look": {
       "sil": "solar_poncho",
       "hair": "double_buns",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "chest": "cleavage"
      },
      "makeup": "dewy skin, a sun-kissed flush and a soft pink lip",
      "hair_care": "a sprig of white birch leaves tucked above one ear",
@@ -6552,7 +6719,8 @@
        "mark": "long, dewy dark lashes",
        "lip": "pale peach"
       },
-      "makeup": "dewy, water-bright skin, a fine silver liner, a pale peach lip"
+      "makeup": "dewy, water-bright skin, a fine silver liner, a pale peach lip",
+      "chest": "underboob"
      },
      "makeup": "dewy, water-bright skin and a cool pink lip",
      "hair_care": "a wreath of white water lilies and willow leaves crowning her head",
@@ -6561,7 +6729,8 @@
      "look": {
       "sil": "long_wrap",
       "hair": "chignon",
-      "bangs": "back"
+      "bangs": "back",
+      "chest": "cleavage"
      }
     },
     "fantasy": {
@@ -6618,12 +6787,14 @@
        "body": "tall_curvy",
        "lip": "pale pink"
       },
-      "makeup": "a water-bright pearl sheen on her cheekbones, a fine violet liner, a pale pink lip"
+      "makeup": "a water-bright pearl sheen on her cheekbones, a fine violet liner, a pale pink lip",
+      "chest": "cleavage"
      },
      "look": {
       "sil": "assassin",
       "hair": "side_braid",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "chest": "cleavage"
      },
      "makeup": "pearly shimmer on her lids, a soft cool-pink lip",
      "hair_care": "fine silver chains strung with tiny freshwater pearls",
@@ -6683,12 +6854,14 @@
        "body": "tall_curvy",
        "lip": "pale peach"
       },
-      "makeup": "a dewy flush, a fine grey liner, a pale peach lip"
+      "makeup": "a dewy flush, a fine grey liner, a pale peach lip",
+      "chest": "cleavage"
      },
      "look": {
       "sil": "riding_habit",
       "hair": "double_buns",
-      "bangs": "side"
+      "bangs": "side",
+      "chest": "cleavage"
      },
      "makeup": "a dewy flush, a natural rose lip",
      "hair_care": "small brass lily-pad hairpins",
@@ -6747,12 +6920,14 @@
        "body": "tall_curvy",
        "lip": "glossy peach"
       },
-      "makeup": "glossy violet liner, a dewy glass-skin sheen, a glossy peach lip"
+      "makeup": "glossy violet liner, a dewy glass-skin sheen, a glossy peach lip",
+      "chest": "cleavage"
      },
      "look": {
       "sil": "fishtail_gown",
       "hair": "back_braid",
-      "bangs": "side"
+      "bangs": "side",
+      "chest": "cleavage"
      },
      "makeup": "glossy aqua liner, a dewy glass-skin sheen, a glossy pale-pink lip",
      "hair_care": "wet-look ends threaded with tiny glowing droplet beads",
@@ -6809,12 +6984,14 @@
        "face_shape": "soft_square",
        "body": "petite_curvy"
       },
-      "makeup": "almost bare, a thin aqua line decal under one eye"
+      "makeup": "almost bare, a thin aqua line decal under one eye",
+      "chest": "cleavage"
      },
      "look": {
       "sil": "binder_long",
       "hair": "twin_tails",
-      "bangs": "centre"
+      "bangs": "centre",
+      "chest": "underboob"
      },
      "makeup": "almost bare, a thin pink line decal under one eye",
      "hair_care": "a pearl-white clasp in her hair",
@@ -6872,12 +7049,14 @@
        "body": "busty_slender",
        "lip": "soft peach"
       },
-      "makeup": "dewy skin, a soft peach lip, a water-bright shimmer on her cheekbones"
+      "makeup": "dewy skin, a soft peach lip, a water-bright shimmer on her cheekbones",
+      "chest": "cleavage"
      },
      "look": {
       "sil": "palazzo",
       "hair": "long_loose",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "chest": "sideboob"
      },
      "makeup": "dewy skin, a soft rosy lip, a touch of iridescent shimmer at her eyes",
      "hair_care": "a thin willow-green cord braided through one side",
@@ -6958,7 +7137,8 @@
      "look": {
       "sil": "cape_gown",
       "hair": "double_buns",
-      "bangs": "back"
+      "bangs": "back",
+      "chest": "underboob"
      },
      "alt": {
       "costume": "an otherworld queen's dress of early medieval Ireland — a long fitted moss-green linen underdress, a sheer silvery gauze veil-mantle over her hair and shoulders falling to her knees, parted at the back for her wings and edged with small silver bells, a silver torc and arm-rings, a girdle of silver links and hawthorn leaves, bare feet; linen, gauze, silver and leaves",
@@ -6980,7 +7160,8 @@
        "body": "pear",
        "lip": "soft pink"
       },
-      "makeup": "a fine silver liner, a lilac shimmer on her lids, a soft pink lip"
+      "makeup": "a fine silver liner, a lilac shimmer on her lids, a soft pink lip",
+      "chest": "cleavage"
      },
      "makeup": "a soft pearly shimmer on her lids, a flush of petal pink on her cheeks and lips",
      "hair_care": "two fine braids at her temples tied with green silk thread",
@@ -7048,7 +7229,8 @@
        "body": "willowy",
        "lip": "soft peach"
       },
-      "makeup": "a fine gold liner, a moth-dust shimmer on her cheekbones, a soft peach lip"
+      "makeup": "a fine gold liner, a moth-dust shimmer on her cheekbones, a soft peach lip",
+      "chest": "cleavage"
      }
     },
     "steampunk": {
@@ -7094,7 +7276,8 @@
      "look": {
       "sil": "brass_tutu",
       "hair": "bob",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "sailor",
@@ -7114,7 +7297,8 @@
        "body": "pear",
        "lip": "natural peach"
       },
-      "makeup": "a fine brown liner flick, a gold shimmer on her lids, a natural peach lip"
+      "makeup": "a fine brown liner flick, a gold shimmer on her lids, a natural peach lip",
+      "chest": "sideboob"
      }
     },
     "cyberpunk": {
@@ -7158,7 +7342,8 @@
      "look": {
       "sil": "shirt_dress",
       "hair": "side_braid",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "puffer",
@@ -7178,7 +7363,8 @@
        "body": "willowy",
        "lip": "glossy peach"
       },
-      "makeup": "iridescent violet liner, small gold dots at her temples, a glossy peach lip"
+      "makeup": "iridescent violet liner, small gold dots at her temples, a glossy peach lip",
+      "chest": "underboob"
      }
     },
     "mecha": {
@@ -7223,7 +7409,8 @@
      "look": {
       "sil": "idol_unit",
       "hair": "half_up",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "chest": "underboob"
      },
      "alt": {
       "sil": "lamellar",
@@ -7242,7 +7429,8 @@
        "nose": "snub",
        "body": "tall_curvy"
       },
-      "makeup": "almost bare and dewy, a thin violet line decal at the outer corner of one eye"
+      "makeup": "almost bare and dewy, a thin violet line decal at the outer corner of one eye",
+      "chest": "cleavage"
      }
     },
     "solarpunk": {
@@ -7287,7 +7475,8 @@
      "look": {
       "sil": "petal_skirt",
       "hair": "updo",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "chest": "underboob"
      },
      "alt": {
       "sil": "pinafore",
@@ -7307,7 +7496,8 @@
        "body": "tall_curvy",
        "lip": "soft pink"
       },
-      "makeup": "dewy skin, a lilac shimmer on her lids, a soft pink lip, light freckles"
+      "makeup": "dewy skin, a lilac shimmer on her lids, a soft pink lip, light freckles",
+      "chest": "cleavage"
      }
     }
    }
@@ -7383,7 +7573,8 @@
      "look": {
       "sil": "short_tunic",
       "hair": "bob",
-      "bangs": "side"
+      "bangs": "side",
+      "chest": "underboob"
      },
      "alt": {
       "costume": "a Classic Maya court lady's dress — a long jade-green cotton huipil falling straight to the ankles from a broad collar band woven with white and black step-fret borders, a red sash loosely knotted at the hips, a broad jade bead collar, jade ear spools, shell bracelets, bare feet; cotton, jade and shell",
@@ -7405,7 +7596,8 @@
        "body": "petite_curvy",
        "lip": "warm rose-beige"
       },
-      "makeup": "a fine black liner drawn out, a jade-green dot at each inner eye corner, a warm rose-beige lip"
+      "makeup": "a fine black liner drawn out, a jade-green dot at each inner eye corner, a warm rose-beige lip",
+      "chest": "cleavage"
      },
      "hair_note": "the ends wrapped with small jade beads",
      "makeup": "a fine dark line drawn out at the outer corners of her eyes, a warm rose lip",
@@ -7455,7 +7647,8 @@
      "look": {
       "sil": "huntress",
       "hair": "double_buns",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "chest": "underboob"
      },
      "alt": {
       "sil": "general_armour",
@@ -7519,7 +7712,8 @@
      "look": {
       "sil": "gunslinger",
       "hair": "low_pony",
-      "bangs": "centre"
+      "bangs": "centre",
+      "chest": "sideboob"
      },
      "alt": {
       "sil": "bloomers",
@@ -7539,7 +7733,8 @@
        "body": "voluptuous",
        "lip": "natural rose-beige"
       },
-      "makeup": "a fine black liner, a jade shimmer at the outer corners, a natural rose-beige lip"
+      "makeup": "a fine black liner, a jade shimmer at the outer corners, a natural rose-beige lip",
+      "chest": "cleavage"
      }
     },
     "cyberpunk": {
@@ -7583,7 +7778,8 @@
      "look": {
       "sil": "cropped_harness",
       "hair": "wolf_cut",
-      "bangs": "back"
+      "bangs": "back",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "biker",
@@ -7603,7 +7799,8 @@
        "body": "petite_curvy",
        "lip": "sheer glossy peach"
       },
-      "makeup": "graphic jade liner flick, small gold dots at her temples, a sheer peach gloss"
+      "makeup": "graphic jade liner flick, small gold dots at her temples, a sheer peach gloss",
+      "chest": "sideboob"
      }
     },
     "mecha": {
@@ -7647,7 +7844,8 @@
      "look": {
       "sil": "tank_frame",
       "hair": "high_pony",
-      "bangs": "blunt"
+      "bangs": "blunt",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "knight_frame",
@@ -7666,7 +7864,8 @@
        "lips": "heart",
        "body": "soft_plush"
       },
-      "makeup": "almost bare and matte, a thin gold stripe decal under one eye"
+      "makeup": "almost bare and matte, a thin gold stripe decal under one eye",
+      "chest": "underboob"
      }
     },
     "solarpunk": {
@@ -7711,7 +7910,8 @@
      "look": {
       "sil": "corset_cargo",
       "hair": "pixie",
-      "bangs": "back"
+      "bangs": "back",
+      "chest": "underboob"
      },
      "alt": {
       "sil": "overcoat",
@@ -7731,7 +7931,8 @@
        "body": "soft_plush",
        "lip": "warm rose-beige"
       },
-      "makeup": "dewy skin, a fine black liner drawn out, a warm rose-beige lip"
+      "makeup": "dewy skin, a fine black liner drawn out, a warm rose-beige lip",
+      "chest": "cleavage"
      }
     }
    }
@@ -7830,7 +8031,8 @@
        "lip": "soft rosy-pink",
        "mark": "a soft glow along her cheekbones"
       },
-      "makeup": "a soft bronze sheen on her lids, long dark lashes, a soft rosy-pink gloss"
+      "makeup": "a soft bronze sheen on her lids, long dark lashes, a soft rosy-pink gloss",
+      "chest": "cleavage"
      },
      "hair_note": "small brass beads at the ends of a few strands",
      "makeup": "a soft gold sheen on her lids, a fine dark liner along the lash line, a warm caramel-rose lip",
@@ -7877,7 +8079,8 @@
      "look": {
       "sil": "bard",
       "hair": "back_braid",
-      "bangs": "side"
+      "bangs": "side",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "duelist",
@@ -7897,7 +8100,8 @@
        },
        "lip": "warm peach-pink"
       },
-      "makeup": "a soft champagne shimmer on her lids, a fine dark liner, a warm peach-pink lip"
+      "makeup": "a soft champagne shimmer on her lids, a fine dark liner, a warm peach-pink lip",
+      "chest": "underboob"
      },
      "makeup": "a fine gold liner, a hint of silver shimmer on her lids, a warm mauve-rose lip",
      "hair_care": "thin gold cuffs on a few strands, linked by fine silver threads",
@@ -7943,7 +8147,8 @@
      "look": {
       "sil": "overalls",
       "hair": "updo",
-      "bangs": "side"
+      "bangs": "side",
+      "chest": "underboob"
      },
      "alt": {
       "sil": "aviator",
@@ -7964,7 +8169,8 @@
        "lip": "soft caramel-pink",
        "mark": "long dark lashes"
       },
-      "makeup": "a fine dark liner flick, a brass shimmer on her lids, a soft caramel-pink lip"
+      "makeup": "a fine dark liner flick, a brass shimmer on her lids, a soft caramel-pink lip",
+      "chest": "cleavage"
      },
      "makeup": "a soft warm flush on her cheeks, a fine dark liner, a warm toffee-rose lip",
      "hair_care": "a brass bobbin-shaped clasp holding the hair back at one side",
@@ -8009,7 +8215,8 @@
      "look": {
       "sil": "asym_leg",
       "hair": "bob",
-      "bangs": "side"
+      "bangs": "side",
+      "chest": "underboob"
      },
      "alt": {
       "sil": "jersey",
@@ -8029,7 +8236,8 @@
        },
        "lip": "sheer glossy mauve"
       },
-      "makeup": "a fine silver liner flick, a chrome highlight on her cheekbones, a sheer mauve gloss"
+      "makeup": "a fine silver liner flick, a chrome highlight on her cheekbones, a sheer mauve gloss",
+      "chest": "cleavage"
      },
      "makeup": "a fine cyan liner flick, tiny light dots under her eyes, a glossy rose-pink lip",
      "hair_care": "a few strands clipped with small glowing cyan cuffs",
@@ -8075,7 +8283,8 @@
      "look": {
       "sil": "collar_mantle",
       "hair": "lob",
-      "bangs": "curtain"
+      "bangs": "curtain",
+      "chest": "underboob"
      },
      "alt": {
       "sil": "slim_armour",
@@ -8096,7 +8305,8 @@
        "lip": "soft caramel-rose",
        "mark": "long dark lashes"
       },
-      "makeup": "almost bare and matte, a thin silver stripe decal beside one eye"
+      "makeup": "almost bare and matte, a thin silver stripe decal beside one eye",
+      "chest": "cleavage"
      },
      "makeup": "almost bare and matte, a thin gold stripe decal beside one eye",
      "hair_care": "the hair gathered at the nape in a slim emerald clasp",
@@ -8142,7 +8352,8 @@
      "look": {
       "sil": "pinafore",
       "hair": "side_swept",
-      "bangs": "back"
+      "bangs": "back",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "tailored",
@@ -8162,7 +8373,8 @@
        },
        "lip": "soft rose-pink"
       },
-      "makeup": "dewy sun-kissed skin, a fine dark liner, a soft rose-pink lip"
+      "makeup": "dewy sun-kissed skin, a fine dark liner, a soft rose-pink lip",
+      "chest": "underboob"
      },
      "makeup": "dewy sun-kissed skin, a soft gold sheen on her lids, a soft peach-pink lip",
      "hair_care": "a few strands wrapped in thin green bio-fibre thread",
@@ -8244,7 +8456,8 @@
      "look": {
       "sil": "period_armour",
       "hair": "high_pony",
-      "bangs": "wispy"
+      "bangs": "wispy",
+      "chest": "cleavage"
      },
      "alt": {
       "costume": "a Goguryeo noblewoman's dress from the tomb murals — a hip-length deep red silk jacket wrapped right over left with wide sleeves and black bands at the collar, cuffs and hem, tied at the waist with a wide sash fastened by small steel plaques, over a long pleated skirt striped in white, deep red and ash-grey panels, soft leather shoes; silk, hemp, steel and leather",
@@ -8267,7 +8480,8 @@
        "mark": "",
        "lip": "soft peach"
       },
-      "makeup": "sheer pale powder, a fine black line at the outer eye corners, a soft peach lip"
+      "makeup": "sheer pale powder, a fine black line at the outer eye corners, a soft peach lip",
+      "chest": "cleavage"
      },
      "hair_note": "bound at the crown with a deep red cord",
      "makeup": "a fine dark line at the outer eye corners, a light rose tint on her lips",
@@ -8312,7 +8526,8 @@
      "look": {
       "sil": "full_plate",
       "hair": "bob",
-      "bangs": "centre"
+      "bangs": "centre",
+      "chest": "underboob"
      },
      "alt": {
       "sil": "gladiator",
@@ -8332,7 +8547,8 @@
        "body": "willowy",
        "lip": "natural peach"
       },
-      "makeup": "a fine black liner flick, a gold shimmer on her lids, a natural peach lip"
+      "makeup": "a fine black liner flick, a gold shimmer on her lids, a natural peach lip",
+      "chest": "cleavage"
      },
      "makeup": "a fine black liner flick, a hint of silver on her lids, a soft rose lip",
      "hair_care": "a thin silver ring around one front lock",
@@ -8377,7 +8593,8 @@
      "look": {
       "sil": "leg_brace",
       "hair": "back_braid",
-      "bangs": "back"
+      "bangs": "back",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "ironclad",
@@ -8397,7 +8614,8 @@
        "body": "voluptuous",
        "lip": "warm peach"
       },
-      "makeup": "soot at one temple, a fine dark liner, a warm peach lip"
+      "makeup": "soot at one temple, a fine dark liner, a warm peach lip",
+      "chest": "underboob"
      },
      "makeup": "a warm flush on her cheeks, a fine dark liner, a natural rose lip",
      "hair_care": "a leather tie with a small brass ring at the nape",
@@ -8440,7 +8658,8 @@
      "look": {
       "sil": "tactical",
       "hair": "double_buns",
-      "bangs": "side"
+      "bangs": "side",
+      "chest": "sideboob"
      },
      "alt": {
       "sil": "bodysuit",
@@ -8460,7 +8679,8 @@
        "body": "statuesque",
        "lip": "glossy peach"
       },
-      "makeup": "a sharp gold liner flick, a chrome highlight, a glossy peach lip"
+      "makeup": "a sharp gold liner flick, a chrome highlight, a glossy peach lip",
+      "chest": "cleavage"
      },
      "makeup": "a sharp black liner flick, a cold silver shimmer at the inner corners, a glossy soft rose lip",
      "hair_care": "a white clip shaped like a tiger's claw at one temple",
@@ -8504,7 +8724,8 @@
      "look": {
       "sil": "shield_binder",
       "hair": "hime",
-      "bangs": "back"
+      "bangs": "back",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "heavy_frame",
@@ -8523,7 +8744,8 @@
        "nose": "upturned",
        "body": "statuesque"
       },
-      "makeup": "almost bare and matte, two thin orange stripe decals at one cheekbone"
+      "makeup": "almost bare and matte, two thin orange stripe decals at one cheekbone",
+      "chest": "sideboob"
      },
      "makeup": "almost bare and matte, two thin black stripe decals at one cheekbone",
      "hair_care": "the ends tucked into a slim white ceramic sleeve at the nape",
@@ -8567,7 +8789,8 @@
      "look": {
       "sil": "cape_dress",
       "hair": "chignon",
-      "bangs": "centre"
+      "bangs": "centre",
+      "chest": "cleavage"
      },
      "alt": {
       "sil": "utility_kilt",
@@ -8587,7 +8810,8 @@
        "body": "statuesque",
        "lip": "soft rose"
       },
-      "makeup": "dewy skin, a sun-peach flush, a soft rose lip"
+      "makeup": "dewy skin, a sun-peach flush, a soft rose lip",
+      "chest": "sideboob"
      },
      "makeup": "dewy skin, a soft rose flush on her cheeks and lips",
      "hair_care": "a slim white band with a small green light at the nape",

@@ -7,6 +7,18 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-09 · claude · 세계컷 가슴 재단 — 언더붑 · 사이드붑
+
+- 왜 — 사용자 「세계컷, 일상컷 공통 의상중에 언더붑이나 사이드붑의상도 있음 좋겠는데」 → 범위 「모든 공방」. 세계컷 노출이 모두 깊은 목선 + 가슴골 한 가지였다.
+- lib/look-bestiary.js — `CHEST`(cleavage · underboob · sideboob) · `chestCut`(노출 글에서 「(natural) cleavage」 가 든 첫 마디를 바꾸고 꼬리는 살림).
+- lib/prompt-bestiary.js — Exposure 줄이 안의 `chest` 를 거친다, 낱말 표에 없는 chest 는 빈 칸으로 잡는다.
+- data/bestiary-design.json — `look.chest` · `alt.chest` 224 안(언더붑 45 · 사이드붑 44 · 가슴골 135, 아난시 전승 2안은 낱말 한도 1050 을 넘어 가슴골). 고른 그림이 있는 16 안은 비워 둠.
+- tools/look-spread.py — `--chest`(빈 안만, 세계마다 다섯에 하나씩 · 1안 · 2안 같은 재단 아니게 · 바꿀 cleavage 가 없는 노출은 가슴골).
+- tools/bestiary-design.py — chest 값 · 바꿀 cleavage 있음 · 1안 · 2안 같은 재단 검사. (전부터 걸려 있던 2안 사람 오류 9 개는 그대로.)
+- tools/prompt-pack.cjs — GPT 설계 틀은 가슴 재단을 빼고 만들고, 주문 · 검사가 실루엣 노출 글 그대로 또는 언더붑 · 사이드붑으로 바꾼 글을 받는다.
+- tests/prompt-bestiary.cjs — 노출 줄이 가슴 재단을 거친 글인지, 바꾼 줄에 가슴골이 안 남았는지.
+- AGENTS.md — 1-1 에 가슴 재단 한 줄.
+
 ## 2026-12-09 · claude · 일상컷 옷에 언더붑 · 사이드붑 아홉 벌
 
 - 왜 — 사용자 「세계컷, 일상컷 공통 의상중에 언더붑이나 사이드붑의상도 있음 좋겠는데」 → 범위 「모든 공방」. 신수 · 도시 · 삼국 · 원소 · 포켓몬 다섯 공방에 같은 옷을 넣었다.
