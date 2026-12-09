@@ -13,6 +13,9 @@
 ## 2026-12-10 · gpt · 스핑크스 스팀펑크 r2 세계컷 6번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — GPT 2안 세계컷 6번과 일상컷 1~11·90 자동 도감·색인 등록 요청. 이미지 커밋 4018a3ff637b950861476cbb26f3797018b0f8a8. 생성본을 재생성·노출 조정 없이 보존했다. 4·8·90번은 1024×1024로 정규화했으며 의상·자세·배경 차이는 생성 기록에 남겼다.
 
+## 2026-12-09 · claude · 청룡 사이버펑크 세계컷 1번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 그림 저장소 517b236 의 qinglong cyberpunk bestiary_api25 세계컷(우리 1안 1번)과 일상컷 1-11·90 등록 요청 줄.
+
 ## 2026-12-09 · claude · 청룡 스팀펑크 세계컷 1번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 그림 저장소 ef59000 의 qinglong steampunk bestiary_api25 세계컷(우리 1안 1번)과 일상컷 1-11·90 등록 요청 줄.
 
