@@ -82,6 +82,10 @@ node tools/prompt-pack.cjs stage <신수> <세계> pack/<신수>/<세계>-<번�
 node tools/casual-plan.cjs <신수> --world <세계> --out pack/<신수>/casual      # 4 에서 고친 data/img.json 을 그대로 둔 채
 ```
 
+- 계획 전에 그림 저장소를 `git pull` 한다 — 계획기가 그 신수의 다른 세계 컷(피할 장면) · 공방 전체 쓴 횟수를 거기서 읽는다. 없으면 멈춘다(2026-12-09).
+- 첫 계획엔 `--records` 를 주지 않는다(그건 막힌 칸 다시 짜기 ③ 에만). 줘도 다른 세계 컷은 그림 저장소 · `pack/<신수>/casual` 에서 같이 읽는다.
+- 여러 신수를 그리기 전에 몰아서 짜도 된다 — 계획기가 `pack/` 아래 아직 안 그린 다른 신수 계획을 쓴 횟수에 더한다. 짠 뒤 `plan.json` 의 `read`(다른 세계 컷 수 · 센 기록 수 · 안 그린 계획 수)를 한 번 본다.
+
 - 계획을 짠 뒤 조립기가 바뀌었으면(`git pull` 로 받은 뒤) 아직 안 그린 칸은 `node tools/casual-plan.cjs <신수> --world <세계> --rebuild <칸들|all> --plan pack/<신수>/casual` — 장면은 그대로, 지시문만 새 글로.
 - 칸마다 `<세계>-casualN-prompt.txt` — **참고 그림(그 세계 그림 `../bestiary-atelier-img/img/<신수>_<세계>_bestiary_cine_gloss_r2_f.webp`)을 붙여 images/edits 로** 그 글 그대로, 칸마다 한 장. 크기는 지시문 Output 줄(2:3 · 1:1 · 3:2). 90번도 같다 — 한 세계 열두 장.
 - 자유 칸(✦ 10 · 11)은 지시문의 「…」 를 채워 그리고(채운 옷은 `WORLD STYLE (required)` 줄의 그 세계 결 · 꾸밈 둘을 따른다), 채운 글을 `generation.free_prompt` · `free_design` 으로 남긴다. 코스프레 칸은 그린 캐릭터 · 재단을 `generation.cosplay` 로.

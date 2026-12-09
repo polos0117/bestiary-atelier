@@ -55,11 +55,13 @@ node tools/prompt-pack.cjs stage <신수> <세계> <고른 png> --design ours1|o
 - 열 신수 표가 다 찼다(2026-12-05). 새 신수 표가 비면 계획기가 빠진 것을 적고 멈춘다(끝 코드 3) — 표를 채운 뒤 다시.
 
 ```bash
-node tools/casual-plan.cjs <신수> --world all|<세계> [--seed N] --out pack/<신수>/casual      # 묶음 + 지시문 · 기록 바탕
+node tools/casual-plan.cjs <신수> --world all|<세계> [--seed N] --out pack/<신수>/casual [--pending <뿌리,…>|none]   # 묶음 + 지시문 · 기록 바탕
 node tools/casual-plan.cjs <신수> --check <기록 폴더> --world <세계>                          # 그린 묶음 검사
 node tools/casual-plan.cjs <신수> --world <세계> --lower 3=moderate[,90=low] --plan <계획 폴더>   # 막힌 칸 노출만 한 단계 낮춤
 node tools/prompt-pack.cjs stage-casual <신수> <세계> <번호> <png> --plan pack/<신수>/casual [--generation <json>] --img ../bestiary-atelier-img
 ```
+
+계획기가 읽는 것(2026-12-09 — 사용자 「중복 조사」): 그림 저장소 `records/` 전체 쓴 횟수(화풍 이름에 숫자가 든 판 · `_r2` · `api25` 포함, 저장소가 없으면 멈춘다 — 일부러 비우려면 `--usage none`) · 그 신수 다른 세계 컷(`--records` 를 줘도 그림 저장소 · `--out` 계획 폴더에서 같이) · 아직 안 그린 다른 신수 계획(기본 `pack/` 과 `--out` 의 두 칸 위를 네 칸까지 — `--pending` 으로 바꾸거나 `none`). 무엇을 읽었는지는 `plan.json` 의 `read`.
 
 - 그리기 — GPT 세션은 사용자가 세계 그림을 고른 세계면 이어서 그린다(`docs/GPT_WORLD.md` 5, 사용자 2026-12-05 「응 이어서 그리게 바꿔줘」). **API 로는 사용자가 신수 · 세계 · 장 수를 말했을 때만**(크레딧). 어느 쪽이든 사람이 본 뒤 올린다. 크기는 계획의 화면비(1024×1536 · 1024×1024 · 1536×1024).
 - **밤 컷의 빛**(2026-12-06 — 솔라펑크 밤 컷에 「sunlit」 · 「strong sunlight」 · 「a sunny square」 가 붙던 것): 세계 분위기(밝고 희망적인 솔라펑크)는 World · guard 줄이 쥐고, 실제 빛은 Time of day · Weather 줄만 쥔다. `data/bestiary-casual.json` — 밤 시간대(`times` 의 `night`: 저녁 밤 · 한밤)면 세계 `night_en`(솔라펑크: 맑은 따뜻한 등불 · 은은히 빛나는 화분 · 불 켜진 창, 어둡거나 네온 아님)이 guard 뒤에, 계절 · 날씨는 `en_night`(한여름 · 맑고 찬 날). 장소 글에 시간이 박힌 곳(sunny · sunset · morning · midday …)은 표 `place_times` 로 계획기가 그 시간대만 준다. 꾸밈의 `not_times`(솔라 챙 모자)는 밤에 안 고른다. 이미 올린 그림 · 기록은 그대로.

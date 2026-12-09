@@ -23,7 +23,7 @@ const CO = require('../lib/cosplay-outfits.js');
      node tools/casual-plan.cjs <신수> --world <세계> --lower 3=moderate[,90=low] --plan <계획 폴더>   # 막힌 칸 노출만 한 단계 낮춰 다시 씀
      node tools/casual-plan.cjs <신수> --world <세계> --rebuild all|3,4 --plan <계획 폴더>   # 장면 그대로 지시문만 지금 조립기로
    검사용: BESTIARY_IMG_FILE(등록부 사본) · BESTIARY_CASUAL_FILE · BESTIARY_OWN_FILE 환경 변수로 표를 바꿔 읽는다(tests/casual-plan.cjs). */
-const fs = require('node:fs'), path = require('node:path'), crypto = require('node:crypto');
+const fs = require('node:fs'), path = require('node:path'), crypto = require('node:crypto'), os = require('node:os');
 const ROOT = path.join(__dirname, '..');
 const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 const readEnv = (env, f) => JSON.parse(process.env[env] ? fs.readFileSync(process.env[env], 'utf8') : read(f));
@@ -1485,9 +1485,11 @@ function freeSlots(card, world, want = casualSize(STYLE)) {
   return out;
 }
 /* 쓴 횟수 — 그림 저장소의 모든 카드 기록에서(그 카드는 빼고): 소품(그 도시의 물건은 빼고) · 장소 · 옷 · 자세 추천 · 자세 · 표정 */
-function sceneUsage(dir, skip) {
+function sceneUsage(dir, skip, extra = []) {
   const out = EMPTY_USAGE();
-  if (!dir || !fs.existsSync(dir)) return out;
+  let n = 0;
+  Object.defineProperty(out, 'cuts', { get: () => n, enumerable: false });   /* 센 컷 수 — 계획 파일 read 에 남긴다(2026-12-09) */
+  if (!dir || !fs.existsSync(dir)) return out;   /* 기록 없이(--usage none) — 안 그린 계획도 세지 않는다 */
   const add = (m, k) => { if (k) m[k] = (m[k] || 0) + 1; };
   const tally = sc => {
     const u = C2.use(T2, sc.use);
@@ -1500,10 +1502,11 @@ function sceneUsage(dir, skip) {
   for (const k of fs.readdirSync(dir)) {
     if (k === skip || !fs.statSync(path.join(dir, k)).isDirectory()) continue;
     const files = fs.readdirSync(path.join(dir, k)), drawn = new Set();
-    for (const f of files.filter(x => /-casual\d+\.[a-z_]+-ui\.json$/.test(x))) {
+    /* 화풍 이름에 숫자가 든 판(bestiary_cine_gloss_r2 · bestiary_api25)도 센다 — 전엔 [a-z_] 라 그 기록이 하나도 안 세졌다(2026-12-09 사용자 「중복 조사」) */
+    for (const f of files.filter(x => /-casual\d+\.[a-z0-9_]+-ui\.json$/.test(x))) {
       const m = REC_FILE.exec(f); if (m) drawn.add((m[1] || '') + '|' + Number(m[2]));
       let sc; try { sc = JSON.parse(fs.readFileSync(path.join(dir, k, f), 'utf8')).scene; } catch (e) { continue; }
-      if (sc) tally(sc);
+      if (sc) { tally(sc); n++; }
     }
     if (!city || k.split('-')[0] !== city) continue;
     const planned = new Map();   /* 세계 · 번호마다 가장 나중(replan) 계획 한 칸 — 그린 번호는 기록이 센다 */
@@ -1513,8 +1516,9 @@ function sceneUsage(dir, skip) {
       const world = r.world || (/^([^.-]+)[.-]/.exec(f) || [])[1] || '', re = /replan/.test(f) ? 1 : 0;
       for (const c of r.cuts) { const pk = world + '|' + cutNo(c), was = planned.get(pk); if (c && !c.sfree && (!was || re >= was.re)) planned.set(pk, { c, re }); }
     }
-    for (const [pk, { c }] of planned) if (!drawn.has(pk)) tally(c);
+    for (const [pk, { c }] of planned) if (!drawn.has(pk)) { tally(c); n++; }
   }
+  for (const sc of extra) { tally(sc); n++; }   /* 아직 안 그린 다른 신수 계획 · 이번에 짠 앞 세계(pendingPlans) */
   return out;
 }
 const propUsage = (dir, skip) => sceneUsage(dir, skip).prop;
@@ -1533,6 +1537,44 @@ function line(c) {
 }
 
 const FLAGS = new Set(['fresh']);
+/* 다른 세계의 컷 — --records 를 어디로 주든(GPT 세션이 계획 폴더를 주던 것, 2026-12-09 사용자 「중복 조사」 — 구미호 판타지 r2 가 전승 r2 의 턱 괴기 · 기대 눕기를 다시 골랐다)
+   그림 저장소의 그 신수 기록 · 계획 폴더(--out, --world all 이면 plan-<세계>)의 계획까지 합친다. 같은 번호는 앞 폴더 것 */
+function otherWorldCuts(dirs, card, w) {
+  const seen = new Map();
+  for (const d of dirs) for (const c of oldCuts(d, { ...card, world: w }, w)) if (!seen.has(c.n)) seen.set(c.n, c);
+  return [...seen.values()];
+}
+/* 아직 안 그린 다른 신수 계획(2026-12-09 — 여러 신수를 이어 짜면 다 같은 사용 횟수를 보고 「가장 덜 쓴」 추천 · 옷으로 몰렸다: 2.5 판 걸어가는 뒷모습 17명 · 보석 바디체인 16명).
+   계획 폴더 뿌리(기본 pack/ · --out 의 두 칸 위, --pending 으로 바꾼다)를 네 칸까지 훑어 이 화풍 계획 기록 가운데 그림 저장소에 아직 없는 것을 사용 횟수에 더한다. 지금 짜는 신수는 뺀다 */
+const PEND_RE = /^(.+)-casual(\d+)\.([a-z0-9_]+)-ui\.json$/;
+function pendingRoots(opt) {
+  if (opt.pending === 'none' || opt.usage === 'none') return [];
+  if (opt.pending) return String(opt.pending).split(',').filter(Boolean).map(d => path.resolve(d));
+  const bad = new Set(['/', path.resolve(os.homedir()), path.resolve(ROOT, '..')]), out = [path.join(ROOT, 'pack')];
+  if (opt.out) out.push(path.dirname(path.dirname(path.resolve(opt.out))));
+  return [...new Set(out)].filter(d => !bad.has(d) && !path.resolve(ROOT).startsWith(d + path.sep) && fs.existsSync(d));
+}
+function pendingPlans(roots, key, imgRecords) {
+  const got = new Map();
+  const walk = (d, depth) => {
+    let es; try { es = fs.readdirSync(d, { withFileTypes: true }); } catch (e) { return; }
+    for (const e of es) {
+      const f = path.join(d, e.name);
+      if (e.isDirectory()) { if (depth < 4 && !['.git', 'node_modules', 'img', 'history'].includes(e.name)) walk(f, depth + 1); continue; }
+      const m = PEND_RE.exec(e.name); if (!m || m[3] !== STYLE) continue;
+      let r; try { r = JSON.parse(fs.readFileSync(f, 'utf8')); } catch (err) { continue; }
+      if (!r || !r.scene || !r.card || r.card === key) continue;
+      const drawnF = path.join(imgRecords, r.card, e.name);   /* 그렸다(같은 번호에 같은 장면) — 기록이 센다. 번호만 같고 장면이 다르면 다시 짠 계획이라 센다 */
+      if (fs.existsSync(drawnF)) { let sc0 = null; try { sc0 = JSON.parse(fs.readFileSync(drawnF, 'utf8')).scene; } catch (err) {}
+        if (sc0 && ['place', 'preset', 'item', 'posture'].every(k => (sc0[k] || '') === (r.scene[k] || ''))) continue; }
+      const pk = r.card + '|' + m[1] + '|' + Number(m[2]), t = fs.statSync(f).mtimeMs, was = got.get(pk);
+      if (!was || t > was.t) got.set(pk, { t, sc: r.scene });
+    }
+  };
+  for (const r of roots) walk(r, 0);
+  return [...got.values()].map(x => x.sc);
+}
+
 function main(argv) {
   const key = argv[0], opt = {};
   for (let i = 1; i < argv.length; i++) { const k = argv[i].replace(/^--/, ''); opt[k] = FLAGS.has(k) ? true : argv[++i]; }   /* --fresh 는 값 없이 */
@@ -1607,7 +1649,10 @@ function main(argv) {
   if (miss.length) { console.error(`${key} 일상컷 — 표가 비었다(${miss.length} 가지). 채운 뒤 다시:\n` + miss.map(x => '  - ' + x).join('\n')); return 3; }
   const fresh = 'fresh' in opt, seed0 = Number(opt.seed || Date.now() % 1e9);
   const usageDir = opt.usage === 'none' ? '' : (opt.usage || path.join(ROOT, '..', 'bestiary-atelier-img', 'records'));
-  if (usageDir && !fs.existsSync(usageDir)) console.log(`그림 저장소 기록이 없다(${usageDir}) — 다른 카드 쓴 횟수 · 최근 장면 없이 빈 기록으로 짠다(--usage none 과 같다)`);
+  /* 그림 저장소 기록이 없으면 멈춘다(2026-12-09) — 전엔 알리고 빈 기록으로 짰다. 일부러 비우려면 --usage none */
+  if (usageDir && !fs.existsSync(usageDir)) { console.error(`그림 저장소 기록이 없다(${usageDir}) — 옆에 bestiary-atelier-img 를 받고 git pull 한 뒤 다시. 일부러 비우려면 --usage none`); return 2; }
+  const imgRecords = usageDir || path.join(IMG_REPO, 'records'), roots = pendingRoots(opt), pend = usageDir ? pendingPlans(roots, key, imgRecords) : [];
+  const readDirs = w => [...new Set([recDir, path.join(imgRecords, key), ...(opt.out ? [path.resolve(opt.out), path.join(path.resolve(opt.out), 'plan-' + w)] : [])])];
   const extra = (opt.others || '').split(',').filter(Boolean).flatMap(f => JSON.parse(fs.readFileSync(f, 'utf8')).cuts || []);
   /* 게임 코스프레의 쓴 것 — 이 공방 그림 저장소의 그린 기록 + 아직 안 그린 계획의 예약(원소 2026-11-16). 저장소가 없으면 멈춘다. 지금 짜는 도시 · 세계의 옛 계획은 빼고, --cosplay-usage none 이면 비운다 */
   try { cosplayReposOk(opt); } catch (e) { console.error(e.message); return 2; }
@@ -1621,10 +1666,11 @@ function main(argv) {
     const slots = opt.slots ? opt.slots.split(',').map(Number) : fresh ? Array.from({ length: size }, (_, i) => taken + 1 + i) : freeSlots(card, world);
     if (!slots.length) { console.log(`${key} ${world} — 일상컷이 벌써 ${size} 장이다`); ownStep(card, world, seed0 + worlds.indexOf(world), opt, recDir, worlds, mine); continue; }
     const old = fresh ? [] : mine.filter(c => !slots.includes(c.n));
-    const others = [...card.worlds.filter(w => w !== world).flatMap(allOld), ...(fresh ? mine : []), ...extra, ...planned];
+    const others = [...card.worlds.filter(w => w !== world).flatMap(w => otherWorldCuts(readDirs(w), card, w)), ...(fresh ? mine : []), ...extra, ...planned];
     const seed = seed0 + worlds.indexOf(world);
     const runCos = [...extra, ...planned].filter(c => isCosplay(c) && c.cosplay).map(c => ({ source: cosSrc(c.cosplay), game: c.cosplay.game, character: c.cosplay.character || '', cut: c.cosplay.cut, outfit: c.cosplay.outfit, card: planned.includes(c) ? key : '', style: STYLE }));
-    const res = plan(card, slots, old, { seed, size, usage: sceneUsage(usageDir, key), others, recent: recentScenes(usageDir), often: freeOften(usageDir),
+    const usage = sceneUsage(usageDir, key, [...pend, ...planned]);
+    const res = plan(card, slots, old, { seed, size, usage, others, recent: recentScenes(usageDir), often: freeOften(usageDir),
       cosplayUsed: [...cosUsed, ...runCos],   /* 이번에 짠 앞 세계 것도 센다 */
       cosMine: [...cosUsed, ...runCos].filter(u => u.card === key && u.style === STYLE) });   /* 번갈아 — 이 카드의 기본 화풍(새 판) 그린 기록 · 계획 예약 · 이번에 짠 앞 세계(옛 판 묶음은 모두 게임이라 세면 애니만 몇 벌 이어졌다) */
     planned.push(...res.cuts);
@@ -1638,7 +1684,10 @@ function main(argv) {
         fs.writeFileSync(path.join(out, `${world}-casual${c.n}.${STYLE}-ui.json`), JSON.stringify(rec, null, 1) + '\n');
         fs.writeFileSync(path.join(out, `${world}-casual${c.n}-prompt.txt`), rec.prompt);
       }
-      fs.writeFileSync(path.join(out, 'plan.json'), JSON.stringify({ card: key, world, seed, tree: 2, style: STYLE, size, required: res.required, slots, fresh, cosplayRead: opt['cosplay-usage'] || COSPLAY_ROOTS.map(d => path.basename(d)).join(','), cuts: res.cuts }, null, 1) + '\n');
+      fs.writeFileSync(path.join(out, 'plan.json'), JSON.stringify({ card: key, world, seed, tree: 2, style: STYLE, size, required: res.required, slots, fresh, cosplayRead: opt['cosplay-usage'] || COSPLAY_ROOTS.map(d => path.basename(d)).join(','),
+        /* 무엇을 읽고 짰나(2026-12-09) — 다른 세계 컷 · 사용 횟수에 센 컷 · 안 그린 다른 신수 계획 */
+        read: { otherWorlds: Object.fromEntries(card.worlds.filter(w => w !== world).map(w => [w, otherWorldCuts(readDirs(w), card, w).length])), usage: usageDir ? { dir: path.relative(path.join(ROOT, '..'), usageDir), cuts: usage.cuts } : 'none', pending: { roots: roots.map(d => path.relative(path.join(ROOT, '..'), d) || '.'), cuts: pend.length } },
+        cuts: res.cuts }, null, 1) + '\n');
       console.log('→ ' + out);
     }
     ownStep(card, world, seed, opt, recDir, worlds, [...old, ...res.cuts]);
