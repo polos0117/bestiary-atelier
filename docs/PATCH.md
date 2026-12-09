@@ -7,6 +7,9 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-09 · claude · 세이렌 스팀펑크 세계컷 3번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 그림 저장소 63e38fc 의 siren steampunk bestiary_api25 세계컷(우리 2안 3번)과 일상컷 1-11·90 등록 요청 줄.
+
 ## 2026-12-09 · claude · 즐겨찾기 removeMany · restore — 공방 모음의 골라서 빼기
 
 - lib/favorites.js — 화풍공방 shared 원본에서 맞춤(sync.cjs). 여러 칸을 한 번에 빼고(한 번 읽고 한 번 쓴다 · 사건 한 번) 되돌리는 removeMany · restore 를 더했다. 허브 favorites.html 「골라서 빼기」 가 쓴다 — 공방 도감 동작은 그대로
