@@ -32,7 +32,7 @@ const CHARM_KO = { neck: '목걸이', ear: '귀걸이', wrist: '팔찌', bag: '�
 const EXPR_KO = { calm: '차분함', focused: '집중', soft_smile: '옅은 미소', half_smile: '은은한 미소', playful: '장난기', confident: '자신감', sensual: '자연스러운 섹시', provocative: '도발적이되 비노출',
   sleepy: '졸린 느낌', candid: '생활감', mildly_annoyed: '약간 짜증', surprised: '놀람', curious: '호기심', serious: '진지함', amused: '재미있어하는', bored: '심드렁함', pensive: '생각에 잠긴', smug: '우쭐한',
   gentle: '온화함', determined: '결의에 찬', exhausted: '지친', nostalgic: '아련한', unimpressed: '시큰둥함', flustered: '당황한', proud: '자랑스러운', wistful: '그리운 듯한', mischievous: '짓궂은',
-  relieved: '안도한', cold_smile: '차가운 미소', laughing: '소리내어 웃는 · 눈 감김', laughing_open: '소리내어 웃는 · 눈 뜬 채', wink: '윙크', lip_bite: '입술 깨물기', heavy_lidded: '나른한 눈', knowing_smirk: '비웃는 미소' };
+  relieved: '안도한', cold_smile: '차가운 미소', laughing: '소리내어 웃는 · 눈 감김', laughing_open: '소리내어 웃는 · 눈 뜬 채', wink: '윙크', lip_bite: '입술 깨물기', heavy_lidded: '나른한 눈', knowing_smirk: '비웃는 미소', pout: '입술 내밀기 · 눈 뜬 채', pout_kiss: '입술 내밀기 · 눈 감고' };
 
 const by = (list, k) => (Array.isArray(list) && k ? list.find(x => x && x.key === k) : null) || null;
 const str = v => (typeof v === 'string' ? v.trim() : '');
