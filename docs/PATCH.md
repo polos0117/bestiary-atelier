@@ -7,6 +7,9 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-09 · claude · 세이렌 사이버펑크 세계컷 3번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 그림 저장소 db4b042 의 siren cyberpunk bestiary_api25 세계컷(우리 2안 3번)과 일상컷 1-11·90 등록 요청 줄.
+
 ## 2026-12-09 · gpt · 청룡 스팀펑크 r2 선택 6번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — GPT 2안 세계컷 6번과 일상컷 1~11·90 자동 도감·설명 색인 등록 요청. 이미지 커밋 f025d62dc8b71b4ad5ce8f2cd7f3d36a93b78972. 차단·재생성·노출 조정 없이 보존. 정사각형 2·4·7·9는 1024×1024로 정규화하고 구도·자세·의상 차이는 생성 기록에 남겼다.
 
