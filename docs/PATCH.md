@@ -7,6 +7,9 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-09 · gpt · 메두사 스팀펑크 2번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 우리 1안 세계컷 2번과 일상컷 1~11·90 도감·설명 색인 자동 등록 요청. 이미지 커밋 3484f6a43db423ecd4878ba8820f1437bd1fb63e. 생성본 모두 보존했고 재생성·노출 조정 없이 등록했다. 정사각형 2·6·9·90번은 1024×1024로 맞췄고 자세·구도·장식 차이는 생성 기록에 남겼다.
+
 ## 2026-12-09 · claude · 메두사 솔라펑크 세계컷 6번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 그림 저장소 f3acb3b 의 medusa solarpunk bestiary_api25 세계컷(GPT 설계 6번)과 일상컷 1-11·90 등록 요청 줄.
 
