@@ -7,6 +7,9 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-09 · claude · 구미호 솔라펑크 세계컷 4번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 그림 커밋 c0af29b 의 우리 2안 세계컷(녹색 도시 정원, 재빛 금발 픽시컷 점프슈트)과 일상컷 1~11·90 자동 등록 요청. 3번 한 번 막혀 다시 뽑음. 5 코스프레 진격의 거인 리바이, 10 한낮 추수날 옥상 과수원(드론이 사과를 쏟음), 11 자정 넘은 트램 승강장 역할극(졸린 승무원 차림).
+
 ## 2026-12-09 · claude · 가슴 재단 메카 줄 다듬기 — 가슴 창은 창 자리만 바꾼다
 
 - 왜 — 사용자 「응 메카 줄 다듬어줘」. 「…no cleavage line framed by the chest plates」 · 「open by design only at the top cut short…」 처럼 어색하게 이어졌다.
