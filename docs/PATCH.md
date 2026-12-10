@@ -8,6 +8,10 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-11 · gpt · 백호 솔라펑크 6번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — GPT 2안 선택 6번과 일상컷 1~11·90 도감·설명 색인 자동 등록 요청. 이미지 main d59e5606d8293830a8c1268888b2ede03d7a3a33, 기록 main 68aa6a3c76e412c4206b23c41350d63164ee99f5. WebP 13장 크기·참고 해시·일상컷 묶음 검사 통과. 정사각형 1·2·8·9·90번은 자르지 않고 1024×1024로 축소, 구도·의상·동작 차이는 generation.actual_notes에 보존. 생성 원본 재생성·삭제 없음. 공용 Git·별도 worktree·sparse-checkout 사용, 중복 비교에는 장면·코스프레 메타데이터 3288개만 추출. 연결된 GitHub 경로로 main에 일반 fast-forward 반영.
+
+
 ## 2026-12-11 · gpt · 백호 메카 6번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — GPT 2안 선택 6번과 일상컷 1~11·90 도감·설명 색인 자동 등록 요청. 이미지 main e535dd94612b01232325f83c4f122a304eea569c, 기록 main 65818b021dffdc6bc003c39f940671b8c7413f37. WebP 13장 크기·참고 해시·일상 묶음 검사 통과. 정사각형 1·7·8번은 자르지 않고 1024×1024로 축소. 5번 코스프레 재단·색상 등 생성 결과와 계획의 차이는 generation.actual_notes에 기록하고 원본 재생성·삭제 없이 보존. 공용 Git·별도 worktree·sparse-checkout 사용, 중복 비교는 장면·코스프레 메타데이터만 읽음. 연결된 GitHub 경로로 main에 일반 fast-forward 반영.
 
