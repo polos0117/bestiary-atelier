@@ -7,6 +7,9 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-10 · claude · 지니 스팀펑크 세계컷 5번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 둘째 그림 저장소 ec2883b(webp)과 첫째 195cfa0(기록)의 지니 스팀펑크 2.5 API 세계 그림(GPT 설계 5번)과 일상컷 1-11,90 등록 요청 줄.
+
 ## 2026-12-10 · gpt · 구미호 사이버펑크 6번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — GPT 2안 세계컷 6번과 일상컷 1~11·90 자동 도감·설명 색인 등록 요청. 이미지 main 26d6b4a0b3d2ce5760c1ebda5026efddbe2c4bc7, 기록 main 4ef63be2c0f76c1766ce85d459cb43fc11c53ca1. 생성본 재생성·노출 조정·삭제 없이 보존. 4·7·9번은 자르지 않고 1024×1024로 축소했으며 일부 구도·의상·소품·시간대 차이는 생성 기록에 남겼다. WebP 13장 크기·참고 해시·일상컷 묶음 검사 통과. 공용 Git·개별 worktree·sparse-checkout을 사용하고 장면 정보만 추출해 중복을 조사했다. 연결된 GitHub 경로로 최신 main 위에 강제 갱신 없이 반영.
 
