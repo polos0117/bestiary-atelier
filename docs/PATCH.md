@@ -7,6 +7,9 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-10 · claude · 야크시니 스팀펑크 세계컷 1번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 둘째 그림 저장소 9d277ad(webp)과 첫째 7861d13(기록)의 야크시니 스팀펑크 2.5 API 세계 그림(우리 1안 1번)과 일상컷 1-11,90 등록 요청 줄.
+
 ## 2026-12-10 · gpt · 스핑크스 메카 5번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — GPT 1안 선택 5번과 일상컷 1~11·90 도감·설명 색인 자동 등록 요청. 이미지 main 0c198e61288575db899df58d89cc03c7b4e60a47, 기록 main eb5bfd1073b6a95221fb1f5de17c87ab2ba8bff4. WebP 13장 크기·참고 해시·일상컷 묶음 검사 통과. 8·90번은 자르지 않고 1024×1024로 축소, 생성 원본 재생성·삭제 없이 보존. 자세·의상·소품·장면 차이는 생성 기록에 명시. 공용 Git·별도 worktree·sparse-checkout 사용, 중복 조사는 장면 정보만 추출.
 
