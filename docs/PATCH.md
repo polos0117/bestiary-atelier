@@ -7,6 +7,9 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-10 · claude · 텐구 메카 세계컷 5번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 둘째 그림 저장소 d6f155f(webp)과 첫째 0e880d7(기록)의 텐구 메카 2.5 API 세계 그림(GPT 설계 5번)과 일상컷 1-11,90 등록 요청 줄.
+
 ## 2026-12-10 · claude · 새 신수 칸에도 얼굴 · 표정 · 손 · 2안 장면 규칙
 - tools/bestiary-design.py — `new_cell_errors`: 지금 판 · 2.5 판에 그림 없는 신수 · 세계는 각진 · 긴 얼굴형(FACE_HARD) 없음 · 손 글 두 손 · 2안 역할 · 손 · 장면 · 빛 넷 다 · 그림 없는 신수 기본 표정은 과장 없이(EXAGGERATED) — 오류로(사용자 「신수공방에도 추가 하는 신수가 있으면 조정한 내용 반영 같이 할 수 있게 해줘」)
 - tools/look-spread.py — 새 칸 얼굴형 후보에서 soft_square · diamond · long 을 뺀다(검사기와 같은 FACE_HARD)
