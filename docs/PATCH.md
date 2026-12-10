@@ -7,6 +7,9 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-10 · gpt · 피닉스 메카 6번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — GPT 2안 선택 6번과 일상컷 1~11·90 도감·설명 색인 자동 등록 요청. 이미지 main 10858835e36cb5d2b930283017c5bfc98f3ca246, 기록 main 8841e3fdbf2106fd3a549ad9ffd546575d74bfe4. WebP 13장 크기·참고 해시·일상컷 묶음 검사 통과. 정사각형 4·6·9·90번은 자르지 않고 축소했고 자세·소품·구도 등 생성 결과의 차이는 기록에 남겼다. 원본 보존, 재생성·삭제 없음. 공용 Git·별도 worktree·sparse-checkout 사용, 중복 조사는 장면 정보만 추출했다.
+
 ## 2026-12-10 · claude · 지니 솔라펑크 세계컷 6번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 둘째 그림 저장소 b1d83cf(webp)과 첫째 956e143(기록)의 지니 솔라펑크 2.5 API 세계 그림(GPT 설계 6번)과 일상컷 1-11,90 등록 요청 줄.
 
