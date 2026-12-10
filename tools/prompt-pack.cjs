@@ -78,8 +78,8 @@ function readFill(card, world, text) {
 }
 /* 우리 두 안의 값 — 설계표에서 바로(우리 글은 얼굴 줄 꼴이 틀과 달라 틀에 대지 않는다) */
 function oursFill(card, world, v) {
-  const c = P.find(D, card), W = c.worlds[world], X = v === 2 ? W.alt : W.look, Pn = P.personOf(c, world, v);
-  return { ROLE: bare(W.role), SCENE: bare(W.scene), FRAME: W.frame ? bare(W.frame) : '', COSTUME: bare(v === 2 && X.costume ? X.costume : W.costume), DETAILS: bare(W.costume),
+  const c = P.find(D, card), W = c.worlds[world], X = v === 2 ? W.alt : W.look, Pn = P.personOf(c, world, v), St = P.stageOf(c, world, v);
+  return { ROLE: bare(St.role), SCENE: bare(St.scene), HELD: bare(St.held), LIGHT: bare(St.light), FRAME: W.frame ? bare(W.frame) : '', COSTUME: bare(v === 2 && X.costume ? X.costume : W.costume), DETAILS: bare(W.costume),
     MAKEUP: bare(P.makeupOf(c, world, v)), EXPRESSION: bare(c.expression), HAIR_MAIN: Pn.hair.main, EYE_COLOR: Pn.eye_color,
     face: { face_shape: Pn.face_shape, eyes: Pn.eyes, brows: Pn.brows, nose: Pn.nose, lips: Pn.lips } };
 }
@@ -210,7 +210,8 @@ function freeBrief(card, world) {
     '- 2안: 실루엣 ' + L.SIL[world][L2.sil].ko + ' · 머리 ' + L.HAIR[L2.hair].ko + ' · 앞머리 ' + L.BANGS[L2.bangs].ko + ' · 얼굴 ' + faceKo(o[1]) + ' · 눈 ' + o[1].EYE_COLOR + ' · 머리색 ' + o[1].HAIR_MAIN,
     '- 화장 1안: ' + o[0].MAKEUP,
     '- 화장 2안: ' + o[1].MAKEUP,
-    '- 장면(1 · 2안 같다): ' + o[0].SCENE,
+    ...(o[0].SCENE === o[1].SCENE ? ['- 장면(1 · 2안 같다): ' + o[0].SCENE] : ['- 장면 1안: ' + o[0].SCENE, '- 장면 2안: ' + o[1].SCENE]),
+    '- 역할 1안: ' + o[0].ROLE + (o[1].ROLE !== o[0].ROLE ? ' · 2안: ' + o[1].ROLE : ''),
     '',
     '## 얼굴형 목록',
     ...ch.face_shape.map(([k, v]) => '- ' + v.ko + ': ' + v.en),

@@ -10,6 +10,14 @@
 ## 2026-12-10 · gpt · 훌드라 사이버펑크 r2 세계컷 1번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 우리 1안 세계컷 1번과 일상컷 1~11·90 자동 도감·설명 색인 등록 요청. 이미지 main ae7b8bc00159db84a406dad9e456f3c879e314ea, 기록 main 9dbd00829e0476c1a95417748ab64c0b040e43d7. 생성본을 재생성·노출 조정·삭제 없이 보존했다. 6·7번은 자르지 않고 1024×1024로 축소했고 일부 구도·의상·소품 차이는 생성 기록에 남겼다. 명령줄 push 인증 실패 후 연결된 GitHub 경로로 일반 fast-forward 반영했다.
 
+## 2026-12-10 · claude · 우리 설계 얼굴 · 표정 부드럽게, 2안 장면 칸 길
+사용자 「얼굴이 제일 크던데 난. 우리쪽 설계에 각진 얼굴이나 과장된 표정등이 나오던데」 · 「역할을 다양하게」 · 「자세는 고정 … 손동작만 추가」 · 「빛이랑 장면을 다르게 주는건 1.2안 다르게」. GPT 설계가 뽑힌 45장을 우리 두 안과 대 본 뒤.
+- data/bestiary-design.json — 각진 얼굴형(soft_square · diamond · long) 67곳을 oval · heart · round · petite · v_line 으로(고른 그림이 있는 안 — 2판 · 2.5 API — 25곳은 그대로, 일상컷이 그 얼굴을 따른다). 신수 표정 17을 다문 입 부드러운 미소로(한쪽 입꼬리 · 한쪽 눈썹 · 깜빡임 없는 눈 · 벌린 입 뺌)
+- lib/prompt-bestiary.js — stageOf: 2안은 alt.role · held · scene · light · aura 가 있으면 그것. 서기 자세 글은 그대로
+- tools/prompt-pack.cjs — GPT 주문의 우리 두 안 장면 · 역할을 안마다, 대조(oursFill)도 2안 장면 칸으로
+- lib/dex.js — 2안 역할 표시, GPT 설계 그림엔 우리 역할을 안 붙인다
+- tools/bestiary-design.py — 2안 장면 칸 넷(역할 · 손 · 장면 · 빛)을 함께 · 1안과 다르게, 두 손 알림. 옛 규칙 「고른 2안은 alt.person 을 비운다」 뺌(지금 판 2안 그림은 2안 사람으로 그렸다 — 오류 17 이 거짓이었다)
+
 ## 2026-12-10 · gpt · 루살카 사이버펑크 r2 세계컷 5번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — GPT 1안 세계컷 5번과 일상컷 1~11·90 자동 도감·설명 색인 등록 요청. 이미지 main 3dfa19de99e1831e3fa70401e4169989a8769ce3, 기록 main 26b37437bf4f08b0cf6b69974dd9824fa3ee273c. 생성본 재생성·노출 조정·삭제 없이 보존. 90번은 1254×1254 원본을 자르지 않고 1024×1024로 축소했으며, 계획과 다른 자세·소품·구도는 생성 기록에 남겼다. 연결된 GitHub 경로로 일반 fast-forward 반영했다.
 

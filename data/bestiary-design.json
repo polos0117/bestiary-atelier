@@ -99,11 +99,11 @@
    },
    "hair_feature": "{main} hair with a single {accent} forelock",
    "personality": "reserved and mischievous — she knows she is being watched.",
-   "expression": "a small sly smile",
+   "expression": "a small, closed-lip smile with a playful glint in her eyes",
    "worlds": {
     "lore": {
      "person": {
-      "face_shape": "long",
+      "face_shape": "v_line",
       "eyes": "fox",
       "brows": "soft_arch",
       "nose": "upturned",
@@ -154,7 +154,7 @@
         "main": "deep chestnut-brown",
         "accent": "ivory-white"
        },
-       "face_shape": "soft_square",
+       "face_shape": "heart",
        "lips": "thin_bow",
        "brows": "straight_thick",
        "nose": "upturned",
@@ -318,7 +318,7 @@
     },
     "cyberpunk": {
      "person": {
-      "face_shape": "long",
+      "face_shape": "round",
       "eyes": "fox",
       "brows": "faint",
       "nose": "snub",
@@ -387,7 +387,7 @@
     },
     "mecha": {
      "person": {
-      "face_shape": "long",
+      "face_shape": "round",
       "eyes": "fox",
       "brows": "soft_arch",
       "nose": "button",
@@ -430,7 +430,7 @@
         "accent": "pale silver"
        },
        "nose": "petite_straight",
-       "face_shape": "diamond",
+       "face_shape": "v_line",
        "brows": "straight_thin",
        "eyes": "fox",
        "lips": "small_bow",
@@ -547,7 +547,7 @@
    },
    "hair_feature": "{main} hair with a faint {accent} iridescence where the light catches it",
    "personality": "proud, gentle and hard to approach — she allows herself to be seen.",
-   "expression": "a calm, composed look with the faintest smile",
+   "expression": "a calm, gentle smile with soft, open eyes",
    "worlds": {
     "lore": {
      "person": {
@@ -750,7 +750,7 @@
        "eyes": "fox",
        "brows": "straight_thin",
        "lips": "thin_bow",
-       "face_shape": "diamond",
+       "face_shape": "heart",
        "nose": "snub",
        "body": "tall_curvy",
        "mark": "fair brows and long pale lashes",
@@ -821,7 +821,7 @@
        "eyes": "doe",
        "nose": "slim",
        "lips": "wide_smile",
-       "face_shape": "diamond",
+       "face_shape": "round",
        "body": "busty_slender",
        "mark": "pale lilac brows and long lashes tipped in white",
        "lip": "glossy peach"
@@ -836,7 +836,7 @@
     },
     "mecha": {
      "person": {
-      "face_shape": "diamond",
+      "face_shape": "oval",
       "eyes": "wide_set",
       "brows": "faint",
       "nose": "pointed",
@@ -950,7 +950,7 @@
        "brows": "straight_thin",
        "lips": "heart",
        "nose": "snub",
-       "face_shape": "soft_square",
+       "face_shape": "oval",
        "body": "tall_curvy",
        "mark": "pale gold brows and long fair lashes",
        "lip": "glossy petal pink"
@@ -997,7 +997,7 @@
    },
    "hair_feature": "{main} hair in heavy, loose waves",
    "personality": "cool, guarded and fiercely protective — she decides who may meet her gaze.",
-   "expression": "a level, unblinking gaze with a faint, knowing curve of the lips",
+   "expression": "a calm, direct gaze with a faint, closed-lip smile",
    "worlds": {
     "lore": {
      "person": {
@@ -1117,7 +1117,7 @@
        "lips": "soft_medium",
        "brows": "lifted",
        "eyes": "wide_set",
-       "face_shape": "soft_square",
+       "face_shape": "v_line",
        "nose": "slim",
        "body": "statuesque",
        "lip": "soft rose-beige"
@@ -1310,7 +1310,7 @@
        },
        "nose": "upturned",
        "brows": "lifted",
-       "face_shape": "diamond",
+       "face_shape": "round",
        "eyes": "round_large",
        "lips": "soft_full",
        "body": "pear"
@@ -1332,7 +1332,7 @@
     },
     "solarpunk": {
      "person": {
-      "face_shape": "long",
+      "face_shape": "heart",
       "eyes": "round_large",
       "brows": "straight_thin",
       "nose": "slim",
@@ -1375,7 +1375,7 @@
        "brows": "feathered",
        "lips": "wide_smile",
        "eyes": "round_large",
-       "face_shape": "long",
+       "face_shape": "petite",
        "body": "busty_slender",
        "lip": "soft peach"
       },
@@ -1421,7 +1421,7 @@
    },
    "hair_feature": "wavy {main} hair fading to {accent} at the ends",
    "personality": "warm, playful and dangerously inviting — she enjoys being listened to.",
-   "expression": "a soft smile with her lips just parted, as if about to sing",
+   "expression": "a soft, closed-lip smile with warm, inviting eyes",
    "worlds": {
     "lore": {
      "person": {
@@ -1859,11 +1859,11 @@
    },
    "hair_feature": "straight {main} hair with a faint {accent} sheen",
    "personality": "serene, dignified and quietly commanding — a guardian who has watched over the east for a thousand years.",
-   "expression": "a calm, steady gaze with closed lips and the faintest lift at one corner",
+   "expression": "a calm, steady gaze with a faint, closed-lip smile",
    "worlds": {
     "lore": {
      "person": {
-      "face_shape": "soft_square",
+      "face_shape": "round",
       "eyes": "monolid",
       "brows": "feathered",
       "nose": "petite_straight",
@@ -1990,7 +1990,7 @@
        "brows": "high_arch",
        "lips": "wide_smile",
        "nose": "petite_straight",
-       "face_shape": "diamond",
+       "face_shape": "oval",
        "body": "pear",
        "lip": "soft peach"
       },
@@ -2115,7 +2115,7 @@
        "eyes": "round_large",
        "lips": "soft_full",
        "brows": "lifted",
-       "face_shape": "soft_square",
+       "face_shape": "petite",
        "body": "pear",
        "lip": "glossy peach"
       },
@@ -2136,7 +2136,7 @@
     },
     "mecha": {
      "person": {
-      "face_shape": "soft_square",
+      "face_shape": "oval",
       "eyes": "monolid",
       "brows": "feathered",
       "nose": "snub",
@@ -2372,7 +2372,7 @@
     },
     "fantasy": {
      "person": {
-      "face_shape": "long",
+      "face_shape": "heart",
       "eyes": "double_lid",
       "brows": "lifted",
       "nose": "pointed",
@@ -2623,7 +2623,7 @@
         "main": "deep amber-orange",
         "accent": "soot-black"
        },
-       "face_shape": "soft_square",
+       "face_shape": "round",
        "eyes": "almond",
        "brows": "straight_thick",
        "lips": "thin_bow",
@@ -2732,7 +2732,7 @@
    },
    "hair_feature": "heavy, glossy {main} hair with a faint {accent} sheen",
    "personality": "patient, regal and quietly amused — she already knows the answer.",
-   "expression": "a knowing, closed-lip smile with one brow faintly raised",
+   "expression": "a knowing, closed-lip smile with calm, attentive eyes",
    "worlds": {
     "lore": {
      "person": {
@@ -2881,7 +2881,7 @@
     },
     "steampunk": {
      "person": {
-      "face_shape": "long",
+      "face_shape": "v_line",
       "eyes": "droopy",
       "brows": "straight_thick",
       "nose": "petite_straight",
@@ -2933,7 +2933,7 @@
        "eyes": "doe",
        "lips": "small_bow",
        "brows": "lifted",
-       "face_shape": "long",
+       "face_shape": "heart",
        "nose": "petite_straight",
        "body": "wasp_waist",
        "lip": "natural rose-beige"
@@ -2948,7 +2948,7 @@
     },
     "cyberpunk": {
      "person": {
-      "face_shape": "diamond",
+      "face_shape": "round",
       "eyes": "almond",
       "brows": "straight_thin",
       "nose": "slim",
@@ -3002,7 +3002,7 @@
        "nose": "pointed",
        "brows": "soft_arch",
        "lips": "thin_bow",
-       "face_shape": "diamond",
+       "face_shape": "petite",
        "body": "long_legged",
        "lip": "sheer glossy beige"
       },
@@ -3131,7 +3131,7 @@
         "accent": "honey-gold"
        },
        "brows": "soft_arch",
-       "face_shape": "long",
+       "face_shape": "oval",
        "nose": "pointed",
        "eyes": "almond",
        "lips": "cat_mouth",
@@ -3173,7 +3173,7 @@
    },
    "hair_feature": "{main} hair with sharp, feather-like layered ends and a hidden underlayer of {accent}",
    "personality": "stern, proud and quick-tempered — she is deciding whether you are worth teaching.",
-   "expression": "a cool, appraising look with one corner of her mouth lifted",
+   "expression": "a cool, composed look with a faint, even smile",
    "worlds": {
     "lore": {
      "person": {
@@ -3499,7 +3499,7 @@
         "accent": "crimson"
        },
        "eyes": "almond",
-       "face_shape": "long",
+       "face_shape": "v_line",
        "brows": "faint",
        "nose": "slim",
        "lips": "small_bow",
@@ -3607,7 +3607,7 @@
    },
    "hair_feature": "straight {main} hair fading to {accent} at the ends",
    "personality": "quiet, patient and unsettling — she watches the way the winter forest watches.",
-   "expression": "a faint, still smile that does not reach her eyes",
+   "expression": "a quiet, gentle smile with calm, faraway eyes",
    "worlds": {
     "lore": {
      "person": {
@@ -3667,7 +3667,7 @@
         "main": "deep raven-black",
         "accent": "frost-white"
        },
-       "face_shape": "long",
+       "face_shape": "petite",
        "lips": "soft_medium",
        "brows": "lifted",
        "nose": "button",
@@ -3739,7 +3739,7 @@
        "lips": "cat_mouth",
        "eyes": "fox",
        "brows": "faint",
-       "face_shape": "diamond",
+       "face_shape": "round",
        "nose": "button",
        "body": "busty_slender",
        "lip": "pale cool-pink"
@@ -4044,7 +4044,7 @@
    },
    "hair_feature": "voluminous {main} hair in soft waves",
    "personality": "warm, teasing and unhurried — she knows exactly what you dream about.",
-   "expression": "a slow, knowing smile",
+   "expression": "a slow, soft smile with warm, half-lowered eyes",
    "worlds": {
     "lore": {
      "person": {
@@ -4170,7 +4170,7 @@
        "hair": {
         "main": "deep wine-red"
        },
-       "face_shape": "long",
+       "face_shape": "petite",
        "nose": "pointed",
        "eyes": "doe",
        "lips": "small_bow",
@@ -4302,7 +4302,7 @@
        "hair": {
         "main": "glossy jet-black"
        },
-       "face_shape": "long",
+       "face_shape": "round",
        "nose": "snub",
        "brows": "soft_arch",
        "lips": "small_bow",
@@ -4385,7 +4385,7 @@
     },
     "solarpunk": {
      "person": {
-      "face_shape": "diamond",
+      "face_shape": "heart",
       "eyes": "droopy",
       "brows": "straight_thick",
       "nose": "button",
@@ -4435,7 +4435,7 @@
        "nose": "upturned",
        "lips": "cat_mouth",
        "eyes": "wide_set",
-       "face_shape": "diamond",
+       "face_shape": "heart",
        "brows": "straight_thick",
        "body": "wasp_waist",
        "lip": "sunny peach"
@@ -4474,7 +4474,7 @@
    },
    "hair_feature": "thick, wavy {main} hair whose ends curl up like rising smoke, with a glowing {accent} sheen in its depths",
    "personality": "bold, playful and sly — she grants exactly what you said, not what you meant.",
-   "expression": "a sly, lopsided smile with a gleam of mischief in her eyes",
+   "expression": "a bright, closed-lip smile with a gleam of mischief in her eyes",
    "worlds": {
     "lore": {
      "person": {
@@ -4563,7 +4563,7 @@
        "main": "smoky blue-black",
        "accent": "sapphire-blue"
       },
-      "face_shape": "soft_square",
+      "face_shape": "v_line",
       "eyes": "upturned",
       "brows": "soft_arch",
       "nose": "upturned",
@@ -5069,7 +5069,7 @@
        "main": "dark chocolate-brown",
        "accent": "moss-green"
       },
-      "face_shape": "soft_square",
+      "face_shape": "round",
       "eyes": "droopy",
       "brows": "lifted",
       "nose": "pointed",
@@ -5112,7 +5112,7 @@
        "brows": "soft_arch",
        "eyes": "upturned",
        "nose": "upturned",
-       "face_shape": "soft_square",
+       "face_shape": "oval",
        "lips": "thin_bow",
        "body": "busty_slender",
        "lip": "natural peach"
@@ -5136,7 +5136,7 @@
        "main": "hot coral-pink",
        "accent": "teal"
       },
-      "face_shape": "soft_square",
+      "face_shape": "heart",
       "eyes": "phoenix",
       "brows": "straight_thin",
       "nose": "snub",
@@ -5178,7 +5178,7 @@
        },
        "nose": "button",
        "brows": "feathered",
-       "face_shape": "long",
+       "face_shape": "petite",
        "eyes": "phoenix",
        "lips": "thin_bow",
        "body": "busty_slender",
@@ -5202,7 +5202,7 @@
        "main": "honey-blonde",
        "accent": "jade-green"
       },
-      "face_shape": "soft_square",
+      "face_shape": "oval",
       "eyes": "phoenix",
       "brows": "feathered",
       "nose": "slim",
@@ -5268,7 +5268,7 @@
        "main": "sunlit copper-red",
        "accent": "honey-gold"
       },
-      "face_shape": "diamond",
+      "face_shape": "v_line",
       "eyes": "phoenix",
       "brows": "feathered",
       "nose": "pointed",
@@ -5351,7 +5351,7 @@
    },
    "hair_feature": "{main} hair with a glossy, scale-like sheen and soft ripples of {accent} moving beneath it like light under water",
    "personality": "serene, gracious and quietly unbending — she gives generously, but the water remembers every promise.",
-   "expression": "a calm, gracious half-smile with softly lowered lids and a steady gaze",
+   "expression": "a calm, gracious smile with softly lowered lids",
    "worlds": {
     "lore": {
      "person": {
@@ -5363,7 +5363,7 @@
        "main": "deep jade-green",
        "accent": "pale gold"
       },
-      "face_shape": "diamond",
+      "face_shape": "v_line",
       "eyes": "wide_set",
       "brows": "high_arch",
       "nose": "slim",
@@ -5506,7 +5506,7 @@
        "main": "dusky rose-pink",
        "accent": "verdigris green"
       },
-      "face_shape": "diamond",
+      "face_shape": "v_line",
       "eyes": "doe",
       "brows": "soft_arch",
       "nose": "slim",
@@ -5573,7 +5573,7 @@
        "main": "electric teal",
        "accent": "hot pink"
       },
-      "face_shape": "diamond",
+      "face_shape": "oval",
       "eyes": "wide_set",
       "brows": "lifted",
       "nose": "upturned",
@@ -5639,7 +5639,7 @@
        "main": "pale mint-green",
        "accent": "deep blue"
       },
-      "face_shape": "diamond",
+      "face_shape": "heart",
       "eyes": "wide_set",
       "brows": "high_arch",
       "nose": "petite_straight",
@@ -5683,7 +5683,7 @@
        "eyes": "round_large",
        "lips": "wide_smile",
        "nose": "petite_straight",
-       "face_shape": "diamond",
+       "face_shape": "oval",
        "body": "tall_curvy"
       },
       "makeup": "almost bare, a thin teal scale-pattern decal at the outer corner of one eye",
@@ -5788,7 +5788,7 @@
    },
    "hair_feature": "thick, wind-tossed {main} hair grizzled with streaks of {accent} like a wolf's winter coat",
    "personality": "proud, watchful and fiercely loyal — cold to strangers, but she would cross the whole steppe for her own.",
-   "expression": "a cool, level stare with a faint fierce edge at one corner of her mouth",
+   "expression": "a calm, confident gaze with a faint, closed-lip smile",
    "worlds": {
     "lore": {
      "person": {
@@ -5850,7 +5850,7 @@
        },
        "lips": "soft_full",
        "eyes": "monolid",
-       "face_shape": "diamond",
+       "face_shape": "oval",
        "nose": "pointed",
        "brows": "straight_thick",
        "body": "long_legged",
@@ -5941,7 +5941,7 @@
        "main": "deep plum",
        "accent": "ash-grey"
       },
-      "face_shape": "long",
+      "face_shape": "round",
       "eyes": "monolid",
       "brows": "high_arch",
       "nose": "pointed",
@@ -5986,7 +5986,7 @@
        "eyes": "fox",
        "nose": "petite_straight",
        "brows": "high_arch",
-       "face_shape": "long",
+       "face_shape": "heart",
        "body": "wasp_waist",
        "lip": "warm peach"
       },
@@ -6008,7 +6008,7 @@
        "main": "ember-orange",
        "accent": "steel-grey"
       },
-      "face_shape": "long",
+      "face_shape": "v_line",
       "eyes": "doe",
       "brows": "lifted",
       "nose": "slim",
@@ -6048,7 +6048,7 @@
         "main": "cool steel-blue",
         "accent": "ember-orange"
        },
-       "face_shape": "soft_square",
+       "face_shape": "oval",
        "eyes": "double_lid",
        "nose": "petite_straight",
        "brows": "lifted",
@@ -6074,7 +6074,7 @@
        "main": "dark teal",
        "accent": "white"
       },
-      "face_shape": "long",
+      "face_shape": "round",
       "eyes": "doe",
       "brows": "straight_thick",
       "nose": "snub",
@@ -6119,7 +6119,7 @@
        "nose": "button",
        "brows": "feathered",
        "eyes": "doe",
-       "face_shape": "long",
+       "face_shape": "petite",
        "body": "busty_slender"
       },
       "makeup": "almost bare, a thin grey wolf-stripe decal along one cheekbone",
@@ -6223,7 +6223,7 @@
    },
    "hair_feature": "very long, thick {main} hair with a soft wave, fine strands of {accent} running through it like wild grass",
    "personality": "teasing, graceful and aloof — she lures you closer with a song and is gone before you reach her.",
-   "expression": "a knowing half-smile, her eyes amused and a little cool",
+   "expression": "a gentle, knowing smile with amused eyes",
    "worlds": {
     "lore": {
      "person": {
@@ -6311,7 +6311,7 @@
        "main": "dark walnut-brown",
        "accent": "pale gold"
       },
-      "face_shape": "long",
+      "face_shape": "oval",
       "eyes": "wide_set",
       "brows": "lifted",
       "nose": "petite_straight",
@@ -6668,7 +6668,7 @@
        "main": "pale willow-green",
        "accent": "pearl-silver"
       },
-      "face_shape": "soft_square",
+      "face_shape": "petite",
       "eyes": "upturned",
       "brows": "faint",
       "nose": "slim",
@@ -6811,7 +6811,7 @@
        "main": "pearl-silver white",
        "accent": "pale duckweed-green"
       },
-      "face_shape": "soft_square",
+      "face_shape": "petite",
       "eyes": "fox",
       "brows": "feathered",
       "nose": "slim",
@@ -6878,7 +6878,7 @@
        "main": "pale water-lily pink",
        "accent": "bright aqua"
       },
-      "face_shape": "soft_square",
+      "face_shape": "round",
       "eyes": "upturned",
       "brows": "high_arch",
       "nose": "button",
@@ -6944,7 +6944,7 @@
        "main": "dusky violet",
        "accent": "pale aqua"
       },
-      "face_shape": "soft_square",
+      "face_shape": "v_line",
       "eyes": "upturned",
       "brows": "faint",
       "nose": "pointed",
@@ -6981,7 +6981,7 @@
        "eyes": "phoenix",
        "lips": "small_bow",
        "brows": "faint",
-       "face_shape": "soft_square",
+       "face_shape": "heart",
        "body": "petite_curvy"
       },
       "makeup": "almost bare, a thin aqua line decal under one eye",
@@ -7008,7 +7008,7 @@
        "main": "soft ink-black",
        "accent": "pale willow-green"
       },
-      "face_shape": "diamond",
+      "face_shape": "round",
       "eyes": "upturned",
       "brows": "faint",
       "nose": "slim",
@@ -7090,7 +7090,7 @@
    },
    "hair_feature": "light, airy {main} hair lifting as if in a breeze, threaded with gossamer strands of {accent}",
    "personality": "playful, charming and bound by her word — she laughs easily, bargains cleverly and never forgets a promise or a slight.",
-   "expression": "a sly, sparkling half-smile, as if she has just won a bargain",
+   "expression": "a sparkling, closed-lip smile with a playful glint in her eyes",
    "worlds": {
     "lore": {
      "person": {
@@ -7225,7 +7225,7 @@
        "eyes": "upturned",
        "lips": "thin_bow",
        "nose": "slim",
-       "face_shape": "diamond",
+       "face_shape": "heart",
        "body": "willowy",
        "lip": "soft peach"
       },
@@ -7422,7 +7422,7 @@
         "main": "pale silver-green",
         "accent": "blush-pink"
        },
-       "face_shape": "long",
+       "face_shape": "round",
        "lips": "thin_bow",
        "brows": "faint",
        "eyes": "fox",
@@ -7488,7 +7488,7 @@
         "main": "warm apricot-blonde",
         "accent": "spring-green"
        },
-       "face_shape": "soft_square",
+       "face_shape": "v_line",
        "eyes": "upturned",
        "nose": "pointed",
        "brows": "straight_thin",
@@ -7527,7 +7527,7 @@
    },
    "hair_feature": "thick, glossy {main} hair with faint rosette-shaped dapples of {accent} through its lengths",
    "personality": "fierce, proud and watchful — quiet in the dark, and fiercely loyal to whatever she has chosen to guard.",
-   "expression": "a steady, unblinking gaze with the faintest curl of a smile",
+   "expression": "a calm, attentive gaze with a faint, closed-lip smile",
    "worlds": {
     "lore": {
      "person": {
@@ -7616,7 +7616,7 @@
        "main": "obsidian-black",
        "accent": "jade-green"
       },
-      "face_shape": "long",
+      "face_shape": "round",
       "eyes": "phoenix",
       "brows": "lifted",
       "nose": "button",
@@ -7879,7 +7879,7 @@
        "main": "dark chocolate-brown",
        "accent": "sun-gold"
       },
-      "face_shape": "soft_square",
+      "face_shape": "oval",
       "eyes": "cat",
       "brows": "lifted",
       "nose": "button",
@@ -7961,7 +7961,7 @@
    },
    "hair_feature": "{main} hair in soft, glossy loose waves, with a few fine strands of {accent} wound through it like spun thread",
    "personality": "quick-witted, teasing and endlessly curious — she is already spinning a story about you.",
-   "expression": "a warm, playful smile with bright, amused eyes, as if she is about to let you in on a secret",
+   "expression": "a warm, closed-lip smile with bright, amused eyes",
    "worlds": {
     "lore": {
      "person": {
@@ -8155,7 +8155,7 @@
       "hair": "high_pony",
       "bangs": "curtain",
       "person": {
-       "face_shape": "diamond",
+       "face_shape": "oval",
        "eyes": "doe",
        "brows": "straight_thick",
        "nose": "petite_straight",
@@ -8188,7 +8188,7 @@
        "main": "glossy black",
        "accent": "electric cyan"
       },
-      "face_shape": "diamond",
+      "face_shape": "heart",
       "eyes": "upturned",
       "brows": "feathered",
       "nose": "slim",
@@ -8291,7 +8291,7 @@
       "hair": "wolf_cut",
       "bangs": "back",
       "person": {
-       "face_shape": "long",
+       "face_shape": "v_line",
        "eyes": "round_large",
        "brows": "high_arch",
        "nose": "petite_straight",
@@ -8409,7 +8409,7 @@
    },
    "hair_feature": "{main} hair with fine, tiger-stripe streaks of {accent} running through its lengths",
    "personality": "proud, steadfast and fiercely protective — she has already decided you are under her guard.",
-   "expression": "a steady, level gaze with a faint, confident set to her mouth",
+   "expression": "a calm, level gaze with a faint, confident closed-lip smile",
    "worlds": {
     "lore": {
      "person": {
@@ -8763,7 +8763,7 @@
        "main": "jet-black",
        "accent": "white"
       },
-      "face_shape": "soft_square",
+      "face_shape": "heart",
       "eyes": "cat",
       "brows": "high_arch",
       "nose": "snub",
@@ -8806,7 +8806,7 @@
        "brows": "feathered",
        "nose": "slim",
        "lips": "wide_smile",
-       "face_shape": "soft_square",
+       "face_shape": "round",
        "body": "statuesque",
        "lip": "soft rose"
       },

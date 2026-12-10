@@ -32,6 +32,8 @@ LORE = ['exposure', 'label', 'traits_label', 'traits', 'materials', 'sharp', 'to
 SIGNS = ['head', 'worn', 'weapon']
 OPTIONAL = {'materials', 'frame', 'top', 'anatomy', 'hair_note', 'makeup', 'hair_care', 'skin_mark', 'aura', 'colours_alt'}   # 세계마다 조금 다른 그 사람(2026-12-06) · 2안 색 구성(2026-12-07)
 REGIONS = {'east', 'west', 'south', 'mideast', 'africa', 'americas', 'oceania'}
+STAGE_ALT = ('role', 'held', 'scene', 'light')   # 2안 장면 칸(2026-12-10) — alt.aura 는 장면에 맞춰 고칠 때만
+HANDS = re.compile(r'\b(hands?|palms?|fingers?|fingertips|wrists?|forearms?|arms?|grip|grips|gripping|holding|holds|held)\b', re.I)
 BANNED = re.compile(r'\b(girl|girls|teen|teenage|young girl|loli|child|children|kid|schoolgirl|nude|naked|nipples?|topless|bottomless)\b', re.I)
 TEXTY = re.compile(r'\b(reading|spelling out|the words?|inscribed with the name)\b', re.I)
 KEY = re.compile(r'^[a-z][a-z0-9_]*$')
@@ -318,6 +320,22 @@ def check(D, V=None):
                     err.append(f'{wat} {e}')
             elif (key, w) not in picked2:
                 err.append(f'{wat}.colours_alt 비었다 — 2안 색 구성은 1안 계열 안에서 주색 · 금속 · 덧색을 모두 다르게(우리 2안이 고른 그림인 세계만 비운다)')
+            # 2안 장면 칸(2026-12-10 사용자 「역할을 다양하게」 「자세는 고정 … 손동작만」 「빛이랑 장면을 1.2안 다르게」) — 넷을 함께 쓰고 1안과 모두 다르게.
+            # 비어 있으면 1안 그대로(두 안 모두 고른 그림이 있는 세계). 손 글(held)은 두 손이 다 나오게
+            st = [f for f in STAGE_ALT if b.get(f)]
+            if st:
+                for f in STAGE_ALT:
+                    if not b.get(f):
+                        err.append(f'{wat}.alt.{f} 비었다 — 2안 역할 · 손 · 장면 · 빛은 넷을 함께 쓴다')
+                    elif b.get(f) == x.get(f):
+                        err.append(f'{wat}.alt.{f} 가 1안과 같다')
+            else:
+                warn.append(f'{wat} 2안 역할 · 손 · 장면 · 빛이 1안과 같다')
+            for hv, hn in ((x.get('held'), 'held'), (b.get('held'), 'alt.held')):
+                if hv and len(HANDS.findall(hv)) < 2:
+                    warn.append(f'{wat}.{hn} 두 손이 다 안 나온다: {hv[:60]}')
+            if b.get('aura') and not x.get('aura'):
+                err.append(f'{wat}.alt.aura — 1안에 기운이 없는데 2안에만')
             if w == 'lore':
                 for f in ('costume', 'exposure'):
                     if not b.get(f):
@@ -380,8 +398,8 @@ def alt_person_errors(D, V, picked2, err):
                 if (key, w) not in picked2:
                     err.append(f'{wat}.person 비었다 — 우리 2안은 다른 사람(얼굴 · 몸 · 눈색 · 머리색, 2026-12-08)')
                 continue
-            if (key, w) in picked2:
-                err.append(f'{wat}.person — 우리 2안이 고른 그림인 세계는 2안을 바꾸지 않는다')
+            # 2안이 고른 그림이어도 alt.person 이 있으면 그 사람으로 그린 것이다 — 지금 판(2026-12-08)은 alt.person 과 함께 열렸다.
+            # 옛 규칙(「고른 2안은 alt.person 을 비운다」)은 판을 올리기 전 그림 몫이라 2026-12-10 뺐다. 고른 안을 안 바꾸는 것은 고치는 쪽이 지킨다
             ex = set(A) - set(ALT_PERSON) - ALT_PERSON_OPT
             if ex:
                 err.append(f'{wat}.person 모르는 칸 ' + ' · '.join(sorted(ex)))
