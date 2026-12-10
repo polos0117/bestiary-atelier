@@ -30,6 +30,9 @@
 - .github/workflows/register-images.yml — GPT 2안 세계컷 선택 6번과 일상컷 1~11·90 도감·설명 색인 자동 등록 요청. 이미지 main d328edc85f21e111b291510078d3faa9365e5da0, 기록 main 89b9f0f1cf1c36ef1362dc622b505fd6186b3e54. WebP 13장 크기·참고 해시·일상컷 묶음 검사 통과. 3·7번 정사각형은 자르지 않고 1024×1024로 축소, 자세·소품·의상 차이는 generation.actual_notes에 기록. 생성 원본 재생성·삭제 없이 보존, 공용 Git·별도 worktree·sparse-checkout 사용, 다른 신수는 장면 정보만 추출해 중복 조사. 연결된 GitHub 경로로 최신 main 위에 일반 fast-forward 반영.
 
 
+## 2026-12-10 · claude · 나가 사이버펑크 세계컷 3번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 둘째 그림 저장소 380f0b8(webp)과 첫째 a50b5ef(기록)의 나가 사이버펑크 2.5 API 세계 그림(우리 2안 3번)과 일상컷 1-11,90 등록 요청 줄.
+
 ## 2026-12-10 · claude · 나가 스팀펑크 세계컷 2번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 둘째 그림 저장소 ce33a81(webp)과 첫째 0a48314(기록)의 나가 스팀펑크 2.5 API 세계 그림(우리 1안 2번)과 일상컷 1-11,90 등록 요청 줄.
 
