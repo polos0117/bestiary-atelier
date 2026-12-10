@@ -7,6 +7,9 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-10 · gpt · 야크시니 사이버펑크 r2 세계컷 6번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — GPT 2안 세계컷 6번과 일상컷 1~11·90 자동 도감·설명 색인 등록 요청. 이미지 main 9a6e6a4ecfbae74dbe6ffe19b078bfc789f5afbc, 기록 main 8947435f0dabe2292a8c6f02e58bd2dcfe08153c. 생성본을 재생성·노출 조정·삭제 없이 보존했고, 1·3·6번은 자르지 않고 1024×1024로 축소했다. 계획과 다른 일부 자세·구도·소품은 생성 기록에 남겼다. 연결된 GitHub 경로로 일반 fast-forward 반영했다.
+
 ## 2026-12-10 · claude · 서큐버스 사이버펑크 세계컷 1번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 둘째 그림 저장소 5a5a963(webp)과 첫째 b8aef70(기록)의 서큐버스 사이버펑크 2.5 API 세계 그림(우리 1안 1번)과 일상컷 1-11,90 등록 요청 줄.
 
