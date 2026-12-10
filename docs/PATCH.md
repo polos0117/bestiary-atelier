@@ -7,6 +7,9 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-10 · claude · 지니 사이버펑크 세계컷 4번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 둘째 그림 저장소 e8aa4f0(webp)과 첫째 bf8f1b3(기록)의 지니 사이버펑크 2.5 API 세계 그림(우리 2안 4번)과 일상컷 1-11,90 등록 요청 줄.
+
 ## 2026-12-10 · claude · 지니 스팀펑크 세계컷 5번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 둘째 그림 저장소 ec2883b(webp)과 첫째 195cfa0(기록)의 지니 스팀펑크 2.5 API 세계 그림(GPT 설계 5번)과 일상컷 1-11,90 등록 요청 줄.
 
