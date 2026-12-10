@@ -48,6 +48,9 @@ LORE_V2 = {'gumiho': 'short_tunic', 'unicorn': 'sideless_surcoat', 'medusa': 'hu
 # 어두운 피부엔 도톰한 입술 없음(2026-12-07 사용자 「어두운톤 계열 피부일때는 도톰한입술과 붉은 립스틱 느낌은 안하는게 좋을거 같아」) — 검사기(tools/bestiary-design.py DARK_SKIN · DARK_NO_LIPS)와 같은 말
 DARK_SKIN = re.compile(r'\b(deep[- ]brown|dark[- ]brown|bronze|ebony|umber|mahogany|espresso|chocolate)\b', re.I)
 DARK_NO_LIPS = ('soft_full', 'heart')
+# 각진 · 긴 얼굴형은 새 칸에 주지 않는다(2026-12-10 사용자 「얼굴이 제일 크던데 난. 우리쪽 설계에 각진 얼굴이나 과장된 표정등이 나오던데」 — 그때 고른 그림 없는 칸을
+# 둥근 · 타원 · 하트 · 작은 · V 라인으로 바꿨고, 새 신수를 더할 때도 같게 「신수공방에도 추가 하는 신수가 있으면 조정한 내용 반영 같이 할 수 있게 해줘」). 검사기 tools/bestiary-design.py FACE_HARD 와 같은 말
+FACE_HARD = ('soft_square', 'diamond', 'long')
 
 
 # 한 나라 옷 꼴 실루엣은 그 나라 신수만(2026-12-07 신수 스물 — 슬라브 루살카 · 고구려 백호에 기모노 갑옷, 크메르 나가 · 튀르크 아세나에 치파오가 나왔다)
@@ -98,7 +101,7 @@ def spread(D, V):
                     trial = dict((g, lore(c).get(g)) for g in F)
                     trial[f] = v
                     return max([sum(trial[g] is not None and trial[g] == lore(o).get(g) for g in F) for o in cs if o is not c] + [0]) > 2
-                cand = [v for v in vals if lips_ok(f, v, lore(c).get('skin')) and not (v == 'monolid' and c.get('region') != 'east')]   # 홑꺼풀은 동아시아 신수만
+                cand = [v for v in vals if lips_ok(f, v, lore(c).get('skin')) and not (v == 'monolid' and c.get('region') != 'east') and v not in FACE_HARD]   # 홑꺼풀은 동아시아 신수만
                 lore(c)[f] = pick(cand, c['key'] + f, clash, lambda v: used[v])
                 used[lore(c)[f]] += 1
     others = [w for w in D['world_order'] if w != 'lore']
@@ -118,7 +121,7 @@ def spread(D, V):
                     trial = dict((g, per.get(g) or base[g]) for g in F)
                     trial[f] = v
                     return max([sum(trial[g] == (o['worlds'][w].get('person') or {}).get(g) for g in F) for o in cs if o is not c] + [0]) > 2
-                cand = [v for v in V['FACE'][f] if v != base[f] and not (v == 'monolid' and c.get('region') != 'east')   # 홑꺼풀은 동아시아 신수만(얼굴 계통 people)
+                cand = [v for v in V['FACE'][f] if v != base[f] and not (v == 'monolid' and c.get('region') != 'east') and v not in FACE_HARD   # 홑꺼풀은 동아시아 신수만(얼굴 계통 people)
                         and lips_ok(f, v, per.get('skin') or base.get('skin'))]   # 어두운 피부엔 soft_full · heart 없음
                 per[f] = pick(cand, c['key'] + w + f, clash, lambda v: mine[f][v], lambda v: wused[f][v])
                 wused[f][per[f]] += 1
@@ -304,7 +307,7 @@ def spread_alt(D, V):
                     trial = dict((g, A.get(g) or base[g]) for g in F)
                     trial[f] = v
                     return max([sum(trial[g] == (OP or {}).get(g) for g in F) for k, OP in faces if k != c['key']] + [0]) > 2
-                cand = [v for v in V['FACE'][f] if v != base[f] and not (v == 'monolid' and c.get('region') != 'east') and lips_ok(f, v, base.get('skin'))]
+                cand = [v for v in V['FACE'][f] if v != base[f] and not (v == 'monolid' and c.get('region') != 'east') and lips_ok(f, v, base.get('skin')) and v not in FACE_HARD]
                 A[f] = pick(cand, c['key'] + w + 'alt' + f, clash, lambda v: wused[f][v], lambda v: mine[f][v])
                 wused[f][A[f]] += 1
             # 셋을 바꿨는데도 다른 신수와 겹치면 남은 칸 하나를 더 바꾼다
@@ -312,7 +315,7 @@ def spread_alt(D, V):
                 return max([sum(A[g] == (OP or {}).get(g) for g in F) for k, OP in faces if k != c['key']] + [0])
             if worst() > 2:
                 for f in rot[3:]:
-                    cand = [v for v in V['FACE'][f] if v != base[f] and not (v == 'monolid' and c.get('region') != 'east') and lips_ok(f, v, base.get('skin'))]
+                    cand = [v for v in V['FACE'][f] if v != base[f] and not (v == 'monolid' and c.get('region') != 'east') and lips_ok(f, v, base.get('skin')) and v not in FACE_HARD]
                     old = A[f]
                     A[f] = pick(cand, c['key'] + w + 'alt+' + f, lambda v: (A.__setitem__(f, v), worst())[1], lambda v: wused[f][v])
                     if worst() <= 2:

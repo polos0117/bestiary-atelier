@@ -37,6 +37,17 @@ const bad = [
   ['진한 입술', t => { t.creatures[1].worlds.cyberpunk.person.lip = 'deep plum'; }, /입술 색이 진하다/],
   ['없는 몸', t => { t.creatures[0].worlds.lore.person.body = 'muscular'; }, /person\.body 가 낱말 표에 없다/],
   ['모르는 칸', t => { t.creatures[0].worlds.cyberpunk.wings = 'x'; }, /모르는 칸/],
+  /* 새 신수 칸(2026-12-10 「추가 하는 신수가 있으면 조정한 내용 반영」) — 그림 없는 신수 · 세계만: 각진 · 긴 얼굴형 없음 · 두 손 · 2안 장면 넷 · 과장 없는 표정 */
+  ...(() => {
+    const nw = (t, f) => { const c = JSON.parse(JSON.stringify(t.creatures[0])); c.key = 'testnew'; f(c); t.creatures.push(c); };
+    return [
+      ['새 신수 각진 얼굴', t => nw(t, c => { c.worlds.fantasy.person.face_shape = 'soft_square'; }), /fantasy 1안 얼굴형 soft_square — 새 칸엔/],
+      ['새 신수 2안 긴 얼굴', t => nw(t, c => { c.worlds.mecha.alt.person.face_shape = 'long'; }), /mecha 2안 얼굴형 long — 새 칸엔/],
+      ['새 신수 한 손', t => nw(t, c => { c.worlds.cyberpunk.held = 'a glowing fan'; }), /cyberpunk\.held — 새 칸은 두 손/],
+      ['새 신수 2안 장면 없음', t => nw(t, c => { delete c.worlds.steampunk.alt.scene; }), /steampunk\.alt 역할 · 손 · 장면 · 빛 — 새 칸은/],
+      ['새 신수 과장된 표정', t => nw(t, c => { c.expression = 'a wicked grin'; }), /기본 표정에 과장된 말/]
+    ];
+  })(),
   /* 2안 색 구성(2026-12-07) — 같은 계열 안에서 주색 · 금속 · 덧색 세 칸 모두 1안과 다르게 */
   ...(() => {
     const at = D => D.creatures.find(c => c.key === 'phoenix').worlds.mecha;

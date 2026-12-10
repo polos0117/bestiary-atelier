@@ -33,6 +33,12 @@ SIGNS = ['head', 'worn', 'weapon']
 OPTIONAL = {'materials', 'frame', 'top', 'anatomy', 'hair_note', 'makeup', 'hair_care', 'skin_mark', 'aura', 'colours_alt'}   # 세계마다 조금 다른 그 사람(2026-12-06) · 2안 색 구성(2026-12-07)
 REGIONS = {'east', 'west', 'south', 'mideast', 'africa', 'americas', 'oceania'}
 STAGE_ALT = ('role', 'held', 'scene', 'light')   # 2안 장면 칸(2026-12-10) — alt.aura 는 장면에 맞춰 고칠 때만
+# 새 칸 규칙(2026-12-10 사용자 「신수공방에도 추가 하는 신수가 있으면 조정한 내용 반영 같이 할 수 있게 해줘」) — 지금 판 · 2.5 판(DRAWN_STYLES)에 그림이 하나도 없는
+# 신수 · 세계(새로 더한 신수)만 오류: 각진 · 긴 얼굴형 없음(FACE_HARD — tools/look-spread.py 와 같은 말) · 1안 · 2안 손 글은 두 손 · 2안 역할 · 손 · 장면 · 빛을 1안과 다르게 넷 다 ·
+# 그림 없는 신수의 기본 표정은 과장 없이(EXAGGERATED — 2026-12-10 「각진 얼굴이나 과장된 표정」 을 고친 17종처럼 다문 입 옅은 미소 · 차분한 눈). 그린 칸은 고른 그림이 있어 알림만
+FACE_HARD = ('soft_square', 'diamond', 'long')
+DRAWN_STYLES = ('bestiary_cine_gloss_r2', 'bestiary_api25')
+EXAGGERATED = re.compile(r'\b(smirk\w*|grin\w*|sneer\w*|snarl\w*|glar\w*|scowl\w*|laugh\w*|fang\w*|fierce\w*|menac\w*|wicked\w*|predator\w*|mischiev\w*|sly\w*|wide smile|open[- ]mouth\w*|bared|pout\w*|raised brows?|arched brows?|cocked)\b', re.I)
 HANDS = re.compile(r'\b(hands?|palms?|fingers?|fingertips|wrists?|forearms?|arms?|grip|grips|gripping|holding|holds|held)\b', re.I)
 BANNED = re.compile(r'\b(girl|girls|teen|teenage|young girl|loli|child|children|kid|schoolgirl|nude|naked|nipples?|topless|bottomless)\b', re.I)
 TEXTY = re.compile(r'\b(reading|spelling out|the words?|inscribed with the name)\b', re.I)
@@ -179,9 +185,45 @@ def ours2_picked():
     return out
 
 
+def drawn_cells():
+    """data/img.json — DRAWN_STYLES 어느 판에든 세계 그림이 있는 (신수, 세계)"""
+    try:
+        J = json.load(open(os.path.join(ROOT, 'data', 'img.json'), encoding='utf-8'))
+    except (OSError, ValueError):
+        return set()
+    return {(k, w) for k, c in (J.get('img') or {}).items() for s, st in (c.get('byStyle') or {}).items() if s in DRAWN_STYLES
+            for w, f in (st.get('byForm') or {}).items() if f}
+
+
+def new_cell_errors(D, drawn=None):
+    """새 칸(그림 없는 신수 · 세계) 규칙 — 오류 목록(2026-12-10)"""
+    drawn = drawn_cells() if drawn is None else drawn
+    err = []
+    for c in D.get('creatures') or []:
+        key, ws = c.get('key', '?'), c.get('worlds') or {}
+        if not any((key, w) in drawn for w in ws):
+            m = EXAGGERATED.search(str(c.get('expression', '')))
+            if m:
+                err.append(f'[{key}] 기본 표정에 과장된 말({m.group(0)}) — 다문 입 옅은 미소 · 차분한 눈 쪽으로(2026-12-10)')
+        for w, x in ws.items():
+            if (key, w) in drawn:
+                continue
+            wat, b = f'[{key}] {w}', x.get('alt') or {}
+            for n, P in (('1안', x.get('person') or {}), ('2안', b.get('person') or {})):
+                if P.get('face_shape') in FACE_HARD:
+                    err.append(f'{wat} {n} 얼굴형 {P["face_shape"]} — 새 칸엔 각진 · 긴 얼굴형 없이(FACE_HARD, 2026-12-10)')
+            for hv, hn in ((x.get('held'), 'held'), (b.get('held'), 'alt.held')):
+                if not hv or len(HANDS.findall(hv)) < 2:
+                    err.append(f'{wat}.{hn} — 새 칸은 두 손이 다 하는 일을 쓴다(2026-12-10): {str(hv or "")[:60]}')
+            if not all(b.get(f) for f in STAGE_ALT):
+                err.append(f'{wat}.alt 역할 · 손 · 장면 · 빛 — 새 칸은 2안을 1안과 다르게 넷 다 쓴다(2026-12-10)')
+    return err
+
+
 def check(D, V=None):
     V = V or look_vocab()
     err, warn = [], []
+    err += new_cell_errors(D)
     W = D.get('worlds') or {}
     if sorted(W) != sorted(WORLDS):
         err.append('세계 열쇠는 정확히 ' + ' · '.join(WORLDS) + ' — 받은 것 ' + ' · '.join(sorted(W)))
