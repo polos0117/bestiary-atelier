@@ -8,6 +8,10 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-11 · gpt · 발람 메카 4번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 우리 2안 선택 4번과 일상컷 1~11·90 도감·설명 색인 자동 등록 요청. 이미지 main e078667ef2a53e6f4d250da485da1aac7560801b, 기록 main 2f36de01804ac8dc24c216885cc4fbf0542472a5. WebP 13장 크기·참고 해시·일상컷 묶음 검사 통과. 정사각형 2·8·9번은 자르지 않고 1024×1024로 축소하고 의상·구도·소품 차이는 generation.actual_notes에 보존. 생성 원본 재생성·삭제 없음. 공용 Git·별도 worktree·sparse-checkout 사용, 다른 신수는 장면·코스프레 정보 3228개만 추출해 중복 조사, 발람 다른 네 세계 44개 장면과 비교. 연결된 GitHub 경로로 최신 main 위에 일반 fast-forward 반영.
+
+
 ## 2026-12-11 · gpt · 요정 메카 6번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — GPT 2안 선택 6번과 일상컷 1~11·90 도감·설명 색인 자동 등록 요청. 이미지 main f0281c6245cc8410cf9bceb83b44ac65445461d8, 기록 main 926ebeda028ccdb41f96b20f885f4f993141bfc5. WebP 13장 크기·참고 해시·일상 묶음 검사 통과. 4·6·8·90번은 자르지 않고 정사각형 1024로 축소, 자세·의상 차이는 generation.actual_notes에 기록. 원본 재생성·삭제 없이 보존. 공용 Git·별도 worktree·sparse-checkout 사용, 중복 비교에는 장면 메타데이터만 재사용.
 
