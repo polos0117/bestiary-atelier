@@ -7,6 +7,9 @@
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+## 2026-12-10 · claude · 야크시니 판타지 세계컷 2번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 둘째 그림 저장소 4796089(webp)과 첫째 0cf347b(기록)의 야크시니 판타지 2.5 API 세계 그림(우리 1안 2번)과 일상컷 1-11,90 등록 요청 줄.
+
 ## 2026-12-10 · gpt · 세이렌 메카 5번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — GPT 1안 세계컷 선택 5와 일상컷 1~11·90의 이미지·기록 main 반영 후 도감·설명 색인 자동 등록 요청. 이미지 main eae3d470e7a2554fc0787cca97a48ac48a00ec93, 기록 main 1d8df020f3de623df37ec5b5614fd5d5a7833fb6. WebP 13장 크기·참고 해시·일상컷 묶음 검사 통과. 생성 원본 재생성·삭제 없이 보존, 4·6·7·8·90번은 자르지 않고 정사각형 축소. 소품·의상·자세·구도 등 계획과 생성 결과의 차이는 generation.actual_notes에 기록. 공용 Git·개별 worktree·sparse-checkout을 사용했고 다른 신수는 장면 정보만 추출해 중복을 조사했다. 연결된 GitHub 경로로 최신 main 위에 강제 갱신 없이 반영.
 
