@@ -8,6 +8,9 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-11 · claude · 훌드라 사이버펑크 세계컷 4번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 둘째 그림 저장소 9e930da(webp)과 첫째 b6935ac(기록)의 훌드라 사이버펑크 2.5 API 세계 그림(우리 2안 4번)과 일상컷 1-11,90 등록 요청 줄.
+
 ## 2026-12-11 · gpt · 텐구 솔라펑크 6번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — GPT 설계 선택 6번과 일상컷 1~11·90의 도감·설명 색인 자동 등록 요청. 이미지 main 6c1a318765d11f76eeecd0e996bf58378152e5aa, 기록 main 2677f00f4d539474cf132ddcd4b769da77d5dc9e. WebP 13장 크기·일상컷 참고 해시·묶음 검사 통과. 정사각형 2·4·6·90번은 원본을 자르지 않고 축소. 구도·소품 차이는 생성 기록에 보존했으며 재생성·삭제 없음. 공용 Git·별도 sparse worktree와 기존 장면 메타데이터를 재사용. Git push 인증 부재로 연결된 GitHub 경로에서 main을 일반 fast-forward 반영.
 
