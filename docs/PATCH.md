@@ -8,6 +8,9 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-12 · gpt · 유키온나 전승 5번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — GPT 1안 선택 5번 세계컷과 일상컷 1~11·90의 도감·설명 색인 자동 등록 요청. 이미지 main ec7b8f7636ce94fe1d238082db46c738685b2046, 기록 main 9a266ce38b3f13906aaa4bf6752bd68a16513394. WebP 13장 규격·참고 해시·묶음 검사 통과. 1·7·90번 정사각형은 자르지 않고 1024×1024로 축소. 3번은 최초 두 차단 후 보통 단계에서 처음 완성, 그 외 완성본 재생성·삭제 없음. 실제 구도·손·소품·의상 및 코스프레 표지 차이는 generation.actual_notes에 기록. 공용 Git·별도 sparse worktree 사용, 공방 기록 3720건의 장면·코스프레 메타데이터 비교. 연결된 GitHub 경로에서 최신 main에 강제 갱신 없이 반영.
+
 ## 2026-12-11 · gpt · 기린 전승 6번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — GPT 2안 선택 6번 세계컷과 일상컷 1~11·90의 도감·설명 색인 자동 등록 요청. 이미지 main 8af79272823ad3dcb618387672359457904351bc, 기록 main d5077e5c20832cd45af5aebecc2bb95274cc309b. WebP 13장 규격·참고 해시·일상컷 묶음 검사 통과. 정사각형 3·7·90번은 자르지 않고 규격 크기로 축소. 구도·의상·소품 차이는 generation.actual_notes에 보존. 공용 Git·별도 sparse worktree와 기록 메타데이터 3708건 사용. 완성본 재생성·삭제·강제 push 없음.
 
