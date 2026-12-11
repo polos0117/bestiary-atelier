@@ -8,6 +8,9 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-11 · claude · 루살카 판타지 세계컷 1번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 둘째 그림 저장소 16a6f1a(webp)과 첫째 f7a775d(기록)의 루살카 판타지 2.5 API 세계 그림(우리 1안 1번)과 일상컷 1-11,90 등록 요청 줄.
+
 ## 2026-12-11 · gpt · 세이렌 솔라펑크 1번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 우리 1안 선택 1번 세계컷과 일상컷 1~11·90의 도감·설명 색인 자동 등록 요청. 이미지 main c6729a9329b55b802b0561adc169adeb86e56f11, 기록 main 6ec692552d779d115265b1d61a3152045e455cb9. WebP 13장 크기·일상컷 참고 해시·묶음 검사 통과. 3·4·7·90번 정사각형은 자르지 않고 1024로 축소. 구도·의상·소품 차이는 generation.actual_notes에 남겼으며 완성본 재생성·삭제 없음. 공용 Git·별도 sparse worktree를 재사용하고 다른 세계 55개 장면과 공방 장면·코스프레 메타데이터 3600개를 비교. 일반 Git push 인증 부재로 연결된 GitHub 경로에서 최신 main에 일반 fast-forward 반영.
 
