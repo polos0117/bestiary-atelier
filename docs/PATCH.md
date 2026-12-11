@@ -8,6 +8,9 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-11 · gpt · 구미호 솔라펑크 6번과 일상컷 등록
+- .github/workflows/register-images.yml — GPT 2안 세계컷 6번과 일상컷 1~11·90의 자동 도감·설명 색인 등록 요청. 새 WebP 13장과 생성 기록 13장을 두 그림 저장소 main에 반영했으며, 생성된 이미지를 재생성하지 않았다.
+
 ## 2026-12-11 · gpt · 유니콘 솔라펑크 1번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 우리 1안 선택 1번 세계컷과 일상컷 1~11·90의 도감·설명 색인 자동 등록 요청. 이미지 main bea005ac74fcca981c8abe31f00c17d4c5cc3219, 기록 main bb6714f0fd79073e40cad17c1e4452c555864bb1. WebP 13장 크기·참고 해시·일상컷 묶음 검사 통과. 정사각형 1·2·4·9번은 자르지 않고 1024×1024로 축소. 구도·손·소품·의상 및 5번 안경의 작은 글리프 차이는 generation.actual_notes에 기록. 완성본 재생성·노출 하향·삭제 없음. 공용 Git·별도 sparse worktree 사용, 공방 기록 메타데이터 3627건과 다른 세계 장면 55개 비교. 연결된 GitHub 경로에서 최신 main에 일반 fast-forward 반영.
 
