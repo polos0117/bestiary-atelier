@@ -8,6 +8,9 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-11 · gpt · 기린 전승 6번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — GPT 2안 선택 6번 세계컷과 일상컷 1~11·90의 도감·설명 색인 자동 등록 요청. 이미지 main 8af79272823ad3dcb618387672359457904351bc, 기록 main d5077e5c20832cd45af5aebecc2bb95274cc309b. WebP 13장 규격·참고 해시·일상컷 묶음 검사 통과. 정사각형 3·7·90번은 자르지 않고 규격 크기로 축소. 구도·의상·소품 차이는 generation.actual_notes에 보존. 공용 Git·별도 sparse worktree와 기록 메타데이터 3708건 사용. 완성본 재생성·삭제·강제 push 없음.
+
 ## 2026-12-11 · claude · 루살카 솔라펑크 세계컷 2번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 둘째 그림 저장소 eb57774(webp)과 첫째 ed3bc11(기록)의 루살카 솔라펑크 2.5 API 세계 그림(우리 1안 2번)과 일상컷 1-11,90 등록 요청 줄.
 
