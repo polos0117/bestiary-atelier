@@ -8,6 +8,9 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-11 · claude · 훌드라 판타지 세계컷 3번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 둘째 그림 저장소 29f9a26(webp)과 첫째 f5a33da(기록)의 훌드라 판타지 2.5 API 세계 그림(우리 2안 3번)과 일상컷 1-11,90 등록 요청 줄.
+
 ## 2026-12-11 · gpt · 진 솔라펑크 5번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — GPT 설계 선택 5번과 일상컷 1~11·90의 도감·설명 색인 자동 등록 요청. 이미지 main baaf553094af19f04222177a7900cfeca43ad6f0, 기록 main e72b90c97d71d49d0588b56115eab7006640cd50. WebP 13장 크기와 참고 해시, 일상컷 묶음 검사 통과. 정사각형 1·3·8번은 자르지 않고 1024×1024로 축소. 5번 세계컷의 팬츠가 긴 치마처럼 표현된 결과와 일상컷 구도·소품·코스프레 차이는 generation.actual_notes에 보존. 원본 재생성·삭제 없음. 공용 Git·별도 worktree·sparse-checkout 사용, 중복 비교에는 기존 장면·코스프레 메타데이터 3,327건만 추출. 일반 Git push 인증 부재로 연결된 GitHub 경로에서 main을 일반 fast-forward 반영.
 
