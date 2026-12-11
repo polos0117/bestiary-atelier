@@ -8,6 +8,9 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-11 · claude · 루살카 스팀펑크 세계컷 1번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 둘째 그림 저장소 653609f(webp)과 첫째 b0bdec4(기록)의 루살카 스팀펑크 2.5 API 세계 그림(우리 1안 1번)과 일상컷 1-11,90 등록 요청 줄.
+
 ## 2026-12-11 · gpt · 메두사 솔라펑크 2번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 우리 1안 선택 2번 세계컷과 일상컷 1~11·90의 도감·설명 색인 자동 등록 요청. 이미지 main f37d4e91c2b884be93e4bcb29e1b69553c768b01, 기록 main 5c231dd6fb0ce2945c3b45ac2a123570e884c402. WebP 13장 규격·일상컷 참고 해시·묶음 검사 통과. 정사각형 3·4·6·7번은 자르지 않고 1024×1024로 축소. 실제 구도·손·소품·의상·코스프레 차이는 generation.actual_notes에 보존했으며 재생성·삭제 없음. 공용 Git·별도 sparse worktree 사용, 메두사 다른 다섯 세계 55개 장면과 공방 기록 3615건의 메타데이터 비교. 연결된 GitHub 경로에서 최신 main에 일반 fast-forward 반영.
 
