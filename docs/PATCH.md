@@ -8,6 +8,9 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-11 · claude · 훌드라 메카 세계컷 1번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 둘째 그림 저장소 7daba82(webp)과 첫째 1e102ea(기록)의 훌드라 메카 2.5 API 세계 그림(우리 1안 1번)과 일상컷 1-11,90 등록 요청 줄.
+
 ## 2026-12-11 · gpt · 스핑크스 솔라펑크 6번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — GPT 설계 2안 선택 6번 세계컷과 일상컷 1~11·90의 도감·설명 색인 자동 등록 요청. 이미지 main e500f9a658ed49896aa8ba1ce73aca6f945654c1, 기록 main a398cc604517b4a612aee14ecfa7904555b80996. WebP 13장 크기·참고 해시·일상컷 묶음 검사 통과. 정사각형 3·4·8·9·90번은 자르지 않고 규격 크기로 축소. 실제 손·소품·구도·코스프레 차이는 generation.actual_notes에 보존했으며 완성본 재생성·삭제 없음. 공용 Git·별도 sparse worktree 사용, 기존 기록 3528건에서 장면·코스프레 메타데이터만 추출해 공방 장면 3324개와 스핑크스 다른 세계 55개 장면 비교. Git push 인증 부재로 연결된 GitHub 경로에서 최신 main에 일반 fast-forward 반영.
 
