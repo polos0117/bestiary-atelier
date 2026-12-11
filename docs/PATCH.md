@@ -8,6 +8,9 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-11 · gpt · 불가사리 전승 6번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — GPT 2안 선택 6번 세계컷과 일상컷 1~11·90의 도감·설명 색인 자동 등록 요청. 이미지 main 13c27c7f73f3c4dd09521c9dfcf8d4c2ac8fdd04, 기록 main 67dfd974fe3885fd2d6c56443f1262531ebae26e. WebP 13장 규격·참고 해시·묶음 검사 통과. 4·8·9번 정사각형은 원본 전체를 유지해 1024×1024로 축소. 실제 구도·손·소품·의상 차이는 generation.actual_notes에 남겼고 재생성·삭제 없음. 공용 Git·별도 sparse worktree 사용, 공방 장면·코스프레 메타데이터 3675건을 비교. 연결된 GitHub 경로로 최신 main에 강제 갱신 없이 fast-forward 반영.
+
 ## 2026-12-11 · gpt · 구미호 솔라펑크 6번과 일상컷 등록
 - .github/workflows/register-images.yml — GPT 2안 세계컷 6번과 일상컷 1~11·90의 자동 도감·설명 색인 등록 요청. 새 WebP 13장과 생성 기록 13장을 두 그림 저장소 main에 반영했으며, 생성된 이미지를 재생성하지 않았다.
 
