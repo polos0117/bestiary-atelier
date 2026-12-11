@@ -8,6 +8,9 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-11 · gpt · 뱀파이어 전승 선택 2번 및 일상컷 등록 요청
+- .github/workflows/register-images.yml — 세계컷 2번(ours1)과 일상컷 1~11·90의 이미지·기록 main 커밋을 자동 등록기에 전달. 완성 이미지는 재생성하지 않고 원본 유지, 규격 차이는 전체 리사이즈만 적용.
+
 ## 2026-12-11 · gpt · 페리 전승 1번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 우리 1안 선택 1번 세계컷과 일상컷 1~11·90의 도감·설명 색인 자동 등록 요청. 이미지 main 4ecae1293f89cf851660d4dc96969dfa799d634c, 기록 main a1f634d31283ab2c85fcc6317481c2de5349c4b5. WebP 13장 규격·참고 해시·일상컷 묶음 검사 통과. 정사각형 2·8·9번은 원본 전체를 유지해 1024×1024로 축소. 계획의 구도·손·소품·의상·시대 충돌은 generation.actual_notes에 보존. 완성본 재생성·삭제 없음. 공용 Git·별도 sparse worktree를 사용하고 장면·코스프레 메타데이터 3843건 비교. 연결된 GitHub 경로에서 최신 main에 강제 갱신 없이 반영.
 
