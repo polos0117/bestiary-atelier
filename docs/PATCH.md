@@ -8,6 +8,9 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-11 · gpt · 기린 판타지 2번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 우리 1안 선택 2번과 일상컷 1~11·90의 도감·설명 색인 자동 등록 요청. 이미지 main 07ca07bd60f35b017f0b6597afc5ee7319cf5ebe, 기록 main b9e633559eec4f212c0df7c62a2e68d565ab06ec. WebP 13장 크기·참고 해시 및 11장 묶음 검사 통과. 정사각형 6·7번은 화면비 보존 후 1024×1024 축소. 실제 자세·의상 차이는 generation.actual_notes에 기록. 공용 Git·별도 sparse worktree와 공방 장면 메타데이터 4,020건 사용, 전승 11컷 및 사용 기록 4,008컷과 중복 비교. 완성 이미지 재생성·삭제·강제 갱신 없음.
+
 ## 2026-12-11 · gpt · 유키온나 판타지 1번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 우리 1안 선택 1번 세계컷과 일상컷 1~11·90의 도감·설명 색인 자동 등록 요청. 이미지 main 558a6eff13e6c65eac1970e7d9397f752e5be31e, 기록 main 81495e29b9d55f3f77e50396cd7970ff4cea4bb4. WebP 13장 규격·참고 해시·일상컷 묶음 검사 통과. 정사각형 2·3·7·8번은 전체 화면 보존 후 1024×1024 축소. 실제 자세·손·소품·의상·구도 차이는 generation.actual_notes에 기록. 공용 Git·별도 sparse worktree와 공방 장면·코스프레 메타데이터 3984건 사용, 전승 11컷과 중복 비교. 완성본 재생성·삭제·강제 갱신 없음.
 
