@@ -19,6 +19,16 @@
 
 ## 2026-12-11 · claude · 훌드라 스팀펑크 세계컷 5번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 둘째 그림 저장소 db024ee(webp)과 첫째 ffdcc4c(기록)의 훌드라 스팀펑크 2.5 API 세계 그림(GPT 설계 5번)과 일상컷 1-11,90 등록 요청 줄.
+## 2026-12-11 · claude · 새 신수 열 설계 — 해태 · 기린 · 현무 · 주작 · 불가사리 · 유키온나 · 발키리 · 페리 · 가고일 · 뱀파이어
+- data/bestiary-design.json — 사용자 「동아시아나 유럽, 북미 위주로 … 10개 해줘」. 여섯 세계 1안 · 2안(다른 사람 · 역할 · 손 · 장면 · 빛) 설계. 새 칸 규칙(각진 얼굴 없음 · 과장 표정 없음 · 두 손 · 2안 무대 따로)을 지켰고 나이는 ages 가 고친 것 0. 옛 스무 신수는 한 글자도 안 바뀜. 그림은 없다.
+- data/bestiary-casual.json — 열 신수 땅 · 숨기 · 전승의 땅 8곳씩 · 인물 사건 11~12개씩, 고향 옷(heritage) · 전승 장소 목록(creatures)에 새 열쇠.
+- data/casual-own.json — 90번 열 신수 × 여섯 세계(세계마다 다른 직업 · 자세). 장소에서 안 되던 자세 16칸 · 직업 도구 대신 트리 소품을 들던 7칸을 되는 자세 · sig_* 로 고치고 장면 글을 맞췄다.
+- lib/look-bestiary.js — 전승 실루엣 work_apron(앞치마 작업복) — 전승 꼴이 스물 칸에 꽉 차서 하나 더.
+- tools/look-spread.py — 새 열쇠의 전승 1안 · 2안 실루엣, 긴 머리(유키온나 · 페리). 1안 얼굴을 채울 때 다른 신수 2안 얼굴도 보고, 두 칸만 바꿔선 겹침이 남으면 더 바꾼다(2안도 같게 — 넘친 칸 수 합으로) — 검사기와 같은 선. 옛 칸은 그대로.
+- tools/bestiary-design.py — 몸 쏠림 알림 선을 신수 수 ÷ 몸 수 올림으로(서른 신수에 몸 열하나라 셋 겹침은 피할 수 없다).
+- tests/prompt-pack.cjs — 어두운 피부 입술 목록 검사를 스핑크스로(아난시는 태닝한 한국인 얼굴이 돼 이미 깨져 있었다).
+- index.html — DESIGN_V 5 · look-bestiary.js?v=4.
+- README.md — 신수 서른.
 
 ## 2026-12-11 · gpt · 서큐버스 솔라펑크 2번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 우리 1안 선택 2번 세계컷과 일상컷 1~11·90의 도감·설명 색인 자동 등록 요청. 이미지 main cf6847ef3af27f7ed98b65f065ff34682e452a80, 기록 main 30f171e4aef9c4160dd53ff4dcb0e1520526c361. WebP 13장 크기·참고 해시·일상컷 묶음 검사 통과. 정사각형 4·8번은 자르지 않고 규격 크기로 축소. 실제 구도·의상·손·소품 차이는 generation.actual_notes에 보존했으며 완성본 재생성·삭제 없음. 공용 Git·별도 worktree·sparse-checkout 사용, 기존 장면·코스프레 메타데이터 3492건과 다른 세계 55개 장면 비교. Git push 인증 부재로 연결된 GitHub 경로에서 최신 main에 일반 fast-forward 반영.

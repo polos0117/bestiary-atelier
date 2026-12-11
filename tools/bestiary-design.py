@@ -407,9 +407,10 @@ def check(D, V=None):
         for k, v in n.items():
             if v > 3:
                 err.append(f'{w} 실루엣 {k} 를 {v} 번 썼다 — 세 번까지(tools/look-spread.py)')
+    lim = max(2, -(-len(D.get('creatures') or []) // len(V['BODY'])))   # 2026-12-11 신수 서른 — 몸 열하나라 고르게 나눠도 셋은 겹친다(신수 수 ÷ 몸 수 올림까지)
     for w, n in bodies.items():
         for k, v in n.items():
-            if v > 2:
+            if v > lim:
                 warn.append(f'{w} 몸 {k} 를 {v} 신수가 쓴다')
     return err, warn
 

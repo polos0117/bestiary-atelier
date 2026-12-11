@@ -71,7 +71,7 @@ ok(K.fillErrors('gumiho', 'fantasy', fill('gumiho', 'fantasy', 0, { EXPOSURE: 'a
 const lc = K.choices('gumiho', 'lore');
 ok(lc.hairs.every(([, v]) => v.lore !== false), '전승 목록에 요즘 머리');
 ok(K.choices('unicorn', 'fantasy').hairs.every(([, v]) => v.len !== 'short'), '긴 머리 신수에 짧은 머리');
-ok(K.choices('anansi', 'lore').dark && K.choices('anansi', 'lore').lips.every(([k]) => k !== 'soft_full' && k !== 'heart'), '어두운 피부 입술 목록');
+ok(K.choices('sphinx', 'lore').dark && K.choices('sphinx', 'lore').lips.every(([k]) => k !== 'soft_full' && k !== 'heart'), '어두운 피부 입술 목록');   /* 2026-12-11 아난시는 태닝한 한국인 얼굴이 돼(c5faac9) 어두운 피부가 스핑크스만 남았다 */
 ok(K.choices('medusa', 'lore').eyes.every(([k]) => k !== 'monolid') && K.choices('gumiho', 'lore').eyes.some(([k]) => k === 'monolid'), '홑꺼풀은 동쪽만');
 ok(K.fillErrors('anansi', 'lore', fill('anansi', 'lore', 0, { LIPS: L.FACE.lips.thin_bow.en.replace('{c}', 'deep red') })).some(e => /붉은|진하다/.test(e)), '어두운 피부 붉은 입술을 못 잡음');
 ok(K.fillErrors('anansi', 'lore', fill('anansi', 'lore', 0), fill('anansi', 'lore', 1)).length === 0, '어두운 피부 맞는 글: ' + K.fillErrors('anansi', 'lore', fill('anansi', 'lore', 0), fill('anansi', 'lore', 1)).join(' / '));

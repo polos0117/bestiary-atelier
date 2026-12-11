@@ -34,17 +34,21 @@ PINS = {
     'baekho': {'eyes': 'cat'},
 }
 # 갈기 · 긴 머리가 전설인 신수 — 짧은 머리(len short)는 주지 않는다
-LONG = {'unicorn', 'qinglong', 'sphinx', 'wendigo', 'yakshini', 'huldra', 'rusalka'}
+LONG = {'unicorn', 'qinglong', 'sphinx', 'wendigo', 'yakshini', 'huldra', 'rusalka', 'yukionna', 'peri'}   # 2026-12-11 유키온나(긴 흑발 설녀) · 페리(세밀화의 긴 머리)
 # 전승 1안 — 이미 쓴 옷(worlds.lore.costume)의 꼴. 2026-12-07 실루엣 표를 늘리며 옷 글에 더 맞는 새 꼴로: 청룡 당 유군(가슴 위 높은 허리) → high_waist,
 # 텐구 짧은 하카마 → pleated_divided(옷 글은 그대로)
 LORE_V1 = {'gumiho': 'long_wrap', 'unicorn': 'fitted_gown', 'medusa': 'draped', 'siren': 'two_piece', 'qinglong': 'high_waist',
            'phoenix': 'column', 'sphinx': 'two_piece', 'tengu': 'pleated_divided', 'wendigo': 'hunter', 'succubus': 'fitted_gown',
-           'jinn': 'tunic_trousers', 'yakshini': 'two_piece', 'naga': 'long_wrap', 'asena': 'kaftan', 'huldra': 'tiered_skirts', 'rusalka': 'long_wrap', 'fae': 'cape_gown', 'balam': 'short_tunic', 'anansi': 'high_waist', 'baekho': 'period_armour'}
+           'jinn': 'tunic_trousers', 'yakshini': 'two_piece', 'naga': 'long_wrap', 'asena': 'kaftan', 'huldra': 'tiered_skirts', 'rusalka': 'long_wrap', 'fae': 'cape_gown', 'balam': 'short_tunic', 'anansi': 'high_waist', 'baekho': 'period_armour',
+           'haetae': 'high_waist', 'qilin': 'layered_robe', 'hyeonmu': 'period_armour', 'jujak': 'tunic_trousers', 'bulgasari': 'pleated_divided',
+           'yukionna': 'veil_mantle', 'valkyrie': 'hunter', 'peri': 'tunic_trousers', 'gargoyle': 'sideless_surcoat', 'vampire': 'fitted_gown'}
 # 전승 2안 — 그 땅 옷으로 어색한 것만 손으로(텐구 기둥 드레스 → 겹옷, 스핑크스 겹옷 → 이집트 시스 드레스, 세이렌 겹옷 → 띠 두른 겉옷).
 # 2026-12-07 — 전승 2안 옷 글(alt.costume)은 손으로 쓴 그 땅 옷이라 실루엣을 옷 글에 맞춰 모두 박는다(유니콘 옆 트인 서코트 → sideless_surcoat, 봉황 주름 감싼 옷 → pleated_wrap)
 LORE_V2 = {'gumiho': 'short_tunic', 'unicorn': 'sideless_surcoat', 'medusa': 'hunter', 'siren': 'sash_robe', 'qinglong': 'cape_gown',
            'phoenix': 'pleated_wrap', 'sphinx': 'column', 'tengu': 'layered_robe', 'wendigo': 'cape_gown', 'succubus': 'sash_robe',
-           'jinn': 'kaftan', 'yakshini': 'draped', 'naga': 'pleated_wrap', 'asena': 'period_armour', 'huldra': 'veil_mantle', 'rusalka': 'draped', 'fae': 'veil_mantle', 'balam': 'column', 'anansi': 'short_tunic', 'baekho': 'sash_robe'}
+           'jinn': 'kaftan', 'yakshini': 'draped', 'naga': 'pleated_wrap', 'asena': 'period_armour', 'huldra': 'veil_mantle', 'rusalka': 'draped', 'fae': 'veil_mantle', 'balam': 'column', 'anansi': 'short_tunic', 'baekho': 'sash_robe',
+           'haetae': 'layered_robe', 'qilin': 'pleated_wrap', 'hyeonmu': 'fur_parka', 'jujak': 'pleated_divided', 'bulgasari': 'work_apron',
+           'yukionna': 'fur_parka', 'valkyrie': 'fur_parka', 'peri': 'kaftan', 'gargoyle': 'tiered_skirts', 'vampire': 'sideless_surcoat'}
 # 어두운 피부엔 도톰한 입술 없음(2026-12-07 사용자 「어두운톤 계열 피부일때는 도톰한입술과 붉은 립스틱 느낌은 안하는게 좋을거 같아」) — 검사기(tools/bestiary-design.py DARK_SKIN · DARK_NO_LIPS)와 같은 말
 DARK_SKIN = re.compile(r'\b(deep[- ]brown|dark[- ]brown|bronze|ebony|umber|mahogany|espresso|chocolate)\b', re.I)
 DARK_NO_LIPS = ('soft_full', 'heart')
@@ -79,6 +83,12 @@ def pick(cands, key, *scores):
     return min(cands, key=lambda v: tuple(s(v) for s in scores) + (h(key, v),))
 
 
+def alt_face(c, w):
+    """그 신수 · 그 세계 2안 얼굴 — 다 채워졌을 때만(비었으면 None)"""
+    A = (c['worlds'][w].get('alt') or {}).get('person') or {}
+    return A if all(A.get(f) for f in ('face_shape', 'eyes', 'brows', 'nose', 'lips')) else None
+
+
 def spread(D, V):
     cs = D['creatures']
     order = sorted(cs, key=lambda c: h(c['key']))
@@ -100,7 +110,8 @@ def spread(D, V):
                         return 0
                     trial = dict((g, lore(c).get(g)) for g in F)
                     trial[f] = v
-                    return max([sum(trial[g] is not None and trial[g] == lore(o).get(g) for g in F) for o in cs if o is not c] + [0]) > 2
+                    return max([sum(trial[g] is not None and trial[g] == (OP or {}).get(g) for g in F) for o in cs if o is not c
+                                for OP in (lore(o), alt_face(o, 'lore'))] + [0]) > 2   # 2026-12-11 다른 신수의 2안 얼굴도(검사기와 같게)
                 cand = [v for v in vals if lips_ok(f, v, lore(c).get('skin')) and not (v == 'monolid' and c.get('region') != 'east') and v not in FACE_HARD]   # 홑꺼풀은 동아시아 신수만
                 lore(c)[f] = pick(cand, c['key'] + f, clash, lambda v: used[v])
                 used[lore(c)[f]] += 1
@@ -111,20 +122,39 @@ def spread(D, V):
         for c in order:
             base, per = lore(c), c['worlds'][w].setdefault('person', {})
             mine = {f: collections.Counter(c['worlds'][x].get('person', {}).get(f) for x in D['world_order']) for f in F + ['body']}
+            filled = set()
             for f in F:
                 if per.get(f):
                     continue
+                filled.add(f)
                 if f not in change:
                     per[f] = base[f]
                     continue
                 def clash(v, f=f):
                     trial = dict((g, per.get(g) or base[g]) for g in F)
                     trial[f] = v
-                    return max([sum(trial[g] == (o['worlds'][w].get('person') or {}).get(g) for g in F) for o in cs if o is not c] + [0]) > 2
+                    return max([sum(trial[g] == (OP or {}).get(g) for g in F) for o in cs if o is not c
+                                for OP in (o['worlds'][w].get('person'), alt_face(o, w))] + [0]) > 2   # 2026-12-11 다른 신수의 2안 얼굴도
                 cand = [v for v in V['FACE'][f] if v != base[f] and not (v == 'monolid' and c.get('region') != 'east') and v not in FACE_HARD   # 홑꺼풀은 동아시아 신수만(얼굴 계통 people)
                         and lips_ok(f, v, per.get('skin') or base.get('skin'))]   # 어두운 피부엔 soft_full · heart 없음
                 per[f] = pick(cand, c['key'] + w + f, clash, lambda v: mine[f][v], lambda v: wused[f][v])
                 wused[f][per[f]] += 1
+            # 2026-12-11 새 신수 열 — 두 칸을 바꿔도 다른 신수(1안 · 2안)와 세 칸 넘게 같으면, 이번에 채운 남은 칸 하나를 더 바꾼다(spread_alt 와 같은 길)
+            def worst(c=c, per=per, w=w):   # 세 칸 넘게 같은 짝마다 넘친 칸 수의 합(0 이면 겹침 없음)
+                return sum(max(0, sum(per.get(g) == (OP or {}).get(g) for g in F) - 2) for o in cs if o is not c
+                           for OP in (o['worlds'][w].get('person'), alt_face(o, w)))
+            if filled and worst() > 0:
+                for f in sorted(filled - change, key=lambda f: h(c['key'], w, 'more', f)) + sorted(filled & change, key=lambda f: h(c['key'], w, 'more', f)):
+                    old, before = per[f], worst()
+                    cand = [v for v in V['FACE'][f] if v != base[f] and not (v == 'monolid' and c.get('region') != 'east') and v not in FACE_HARD
+                            and lips_ok(f, v, per.get('skin') or base.get('skin'))]
+                    per[f] = pick(cand, c['key'] + w + 'more' + f, lambda v, f=f: (per.__setitem__(f, v), worst())[1], lambda v: wused[f][v])
+                    if worst() < before:
+                        wused[f][per[f]] += 1
+                    else:
+                        per[f] = old
+                    if worst() == 0:
+                        break
             if not per.get('body'):
                 cand = [v for v in V['BODY'] if v != base['body']]
                 per['body'] = pick(cand, c['key'] + w + 'body', lambda v: mine['body'][v], lambda v: wused['body'][v])
@@ -311,16 +341,17 @@ def spread_alt(D, V):
                 A[f] = pick(cand, c['key'] + w + 'alt' + f, clash, lambda v: wused[f][v], lambda v: mine[f][v])
                 wused[f][A[f]] += 1
             # 셋을 바꿨는데도 다른 신수와 겹치면 남은 칸 하나를 더 바꾼다
-            def worst():
-                return max([sum(A[g] == (OP or {}).get(g) for g in F) for k, OP in faces if k != c['key']] + [0])
-            if worst() > 2:
-                for f in rot[3:]:
+            def worst():   # 2026-12-11 새 신수 열 — 넘친 칸 수의 합(여러 짝과 동시에 겹칠 때 한 칸씩 줄여 간다), 바꾼 세 칸도 다시 고른다
+                return sum(max(0, sum(A[g] == (OP or {}).get(g) for g in F) - 2) for k, OP in faces if k != c['key'])
+            if worst() > 0:
+                for f in rot[3:] + rot[:3]:
                     cand = [v for v in V['FACE'][f] if v != base[f] and not (v == 'monolid' and c.get('region') != 'east') and lips_ok(f, v, base.get('skin')) and v not in FACE_HARD]
-                    old = A[f]
+                    old, before = A[f], worst()
                     A[f] = pick(cand, c['key'] + w + 'alt+' + f, lambda v: (A.__setitem__(f, v), worst())[1], lambda v: wused[f][v])
-                    if worst() <= 2:
+                    if worst() >= before:
+                        A[f] = old
+                    if worst() == 0:
                         break
-                    A[f] = old
             if not A.get('body'):
                 cand = [v for v in V['BODY'] if v != base['body']]
                 A['body'] = pick(cand, c['key'] + w + 'altbody', lambda v: wused['body'][v], lambda v: mine['body'][v])
