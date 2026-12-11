@@ -8,6 +8,9 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-11 · gpt · 웬디고 솔라펑크 3번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 우리 2안 선택 3번과 일상컷 1~11·90의 도감·설명 색인 자동 등록 요청. 이미지 main 9f8f2a98b37d3c1cfaa30ebc4450f66125d55fbf, 기록 main 95c26b9ab0d432ee6affb3a1d11d012f964f97ee. WebP 13장 크기와 참고 해시·일상컷 묶음 검사 통과. 정사각형 2·4·7·9번은 자르지 않고 1024로 축소. 5번 최초 차단 후 같은 지시문 재시도로 완성; 노출 하향·완성본 재생성·삭제 없음. 코스프레·구도·손·소품 차이는 generation.actual_notes에 보존. 공용 Git·별도 sparse worktree 사용, 다른 세계 55개 장면과 공방 장면 3300개·대기 계획 12개 비교. 연결된 GitHub 경로로 최신 main에 일반 fast-forward 반영.
+
 ## 2026-12-11 · claude · 훌드라 스팀펑크 세계컷 5번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 둘째 그림 저장소 db024ee(webp)과 첫째 ffdcc4c(기록)의 훌드라 스팀펑크 2.5 API 세계 그림(GPT 설계 5번)과 일상컷 1-11,90 등록 요청 줄.
 
