@@ -8,6 +8,9 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-11 · gpt · 발람 솔라펑크 세계컷 2번과 일상컷 등록
+- .github/workflows/register-images.yml — 선택한 세계컷 1장과 일상컷 12장의 자동 등록 요청. 이미지와 기록은 각 그림 저장소 main에 추가했으며 기존 그림은 보존했다.
+
 ## 2026-12-11 · gpt · 요정 솔라펑크 2번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 우리 1안 선택 2번과 일상컷 1~11·90 도감·설명 색인 자동 등록 요청. 이미지 main 87220c7c2ca5ddce5bc46d34a1eed577bea2c0a4, 기록 main 7f093c7cdb2504e2f2846d00c1c794f8275d6183. WebP 13장 크기·참고 해시·일상컷 묶음 검사 통과. 정사각형 4·7·8번은 자르지 않고 1024×1024로 축소, 생성 결과의 의상·구도·손 차이는 generation.actual_notes에 보존. 원본 재생성·삭제 없음. 공용 Git·별도 worktree·sparse-checkout 사용, 기존 장면·코스프레 정보와 요정 다른 다섯 세계 55개 장면을 비교. Git push 인증 부재로 연결된 GitHub 경로를 통해 최신 main에 일반 fast-forward 반영.
 
