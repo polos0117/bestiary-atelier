@@ -8,6 +8,9 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-12 · gpt · 현무 스팀펑크 6번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — GPT 2안 선택 6번과 일상컷 1~11·90의 도감·설명 색인 자동 등록 요청. 이미지 main 2043c1c2c6277be84cf8ff8dd10f875ac17da4e7, 기록 main 42f8f18a79f7cd265d333025c57674f3dcdaade7. WebP 13장 규격·참고 해시·11장 묶음 검사 통과. 정사각형 2·3·8·9·90번은 전체 화면 보존 후 1024×1024 축소. 실제 의상·자세·구도·소품·생성된 문자와 시계 숫자 차이는 generation.actual_notes에 기록. 공용 Git·별도 sparse worktree와 장면·코스프레 메타데이터 4,239건, 현무 전승·판타지·솔라펑크 각 12컷 비교. 완성 이미지 재생성·기존 작업 삭제·강제 갱신 없음. 연결된 GitHub에서 최신 main을 부모로 비강제 fast-forward 갱신.
+
 ## 2026-12-12 · gpt · 현무 솔라펑크 2번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 우리 1안 선택 2번과 일상컷 1~11·90의 도감·설명 색인 자동 등록 요청. 이미지 main 0c529157964120cd0a25887d7ccc5ed48a18406c, 기록 main 0a43fe27c69d90eabeed2ea89a3e3e5b601d41c1. WebP 13장 규격·참고 해시·11장 묶음 검사 통과. 정사각형 1·4·90번 전체 화면 보존 후 1024×1024 축소. 8번은 bold 두 번 차단 후 moderate에서 최초 완성. 계획·실제 구도와 소품 차이는 generation.actual_notes에 명시. 공용 Git·별도 sparse worktree, 장면 메타데이터 4176건(다른 신수 4152컷), 현무 전승·판타지 각 11컷 비교. 완성본 재생성·삭제·강제 갱신 없음.
 
