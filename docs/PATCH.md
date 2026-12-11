@@ -8,6 +8,9 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-11 · gpt · 뱀파이어 판타지 2번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 우리 1안 선택 2번 세계컷과 일상컷 1~11·90의 도감·설명 색인 자동 등록 요청. 이미지 main deef65691c9b3c48772603df5c0dbb8e50871e1f, 기록 main fb6eae8c6706732e4ce19502d40185fbf55494b6. WebP 13장 규격·참고 해시·일상컷 묶음 검사 통과. 정사각형 원본 전체를 유지해 등록 크기로 축소. 실제 구도·손·의상·계획 시간 차이는 generation.actual_notes에 기록. 완성 이미지 재생성·삭제 없음. 공용 Git·별도 sparse worktree와 장면·코스프레 메타데이터 3915건 사용. 연결된 GitHub 경로로 최신 main에 강제 갱신 없이 반영.
+
 ## 2026-12-11 · gpt · 뱀파이어 전승 선택 2번 및 일상컷 등록 요청
 - .github/workflows/register-images.yml — 세계컷 2번(ours1)과 일상컷 1~11·90의 이미지·기록 main 커밋을 자동 등록기에 전달. 완성 이미지는 재생성하지 않고 원본 유지, 규격 차이는 전체 리사이즈만 적용.
 
