@@ -8,6 +8,9 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-11 · claude · 루살카 메카 세계컷 1번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 둘째 그림 저장소 55dd16d(webp)과 첫째 d38289a(기록)의 루살카 메카 2.5 API 세계 그림(우리 1안 1번)과 일상컷 1-11,90 등록 요청 줄.
+
 ## 2026-12-11 · claude · 루살카 사이버펑크 세계컷 5번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 둘째 그림 저장소 2026397(webp)과 첫째 9e42a65(기록)의 루살카 사이버펑크 2.5 API 세계 그림(GPT 설계 5번)과 일상컷 1-11,90 등록 요청 줄.
 
