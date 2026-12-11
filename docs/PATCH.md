@@ -8,6 +8,9 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-11 · gpt · 훌드라 솔라펑크 6번 세계컷과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 둘째 그림 저장소 0dc7fb2와 첫째 기록 fb0ff5c의 세계컷과 일상컷 1~11·90을 자동 등록하도록 요청. 생성 원본을 보존하며 정사각형 1·4번은 1024×1024로 축소.
+
 ## 2026-12-11 · gpt · 루살카 솔라펑크 4번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 우리 2안 세계컷 선택 4번과 일상컷 1~11·90의 도감·설명 색인 자동 등록 요청. 이미지 main 0445a39d6668694dabf104c847f31831f86afc9c, 기록 main 28d43916b01c5da16692bf42a1a4b5a5cfdbeb4b. WebP 13장 크기·참고 해시·일상컷 묶음 검사 통과. 정사각형 2·3·8·9·90번은 자르지 않고 1024×1024로 축소. 5번은 줄리아 코스프레 계획과 달리 노란 상의·반바지 및 붉은 재킷으로 생성된 차이를 generation.actual_notes에 보존. 구도·다른 소품 차이도 기록, 완성된 이미지의 임의 재생성·삭제 없음. 공용 Git·별도 worktree·sparse-checkout을 사용하고 중복 비교에는 다른 캐릭터의 장면·코스프레 정보만 추출. Git push 인증 부재로 연결된 GitHub 경로에서 main을 일반 fast-forward 갱신.
 
