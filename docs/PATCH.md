@@ -8,6 +8,9 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-12 · gpt · 기린 스팀펑크 2번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 우리 1안 선택 2번과 일상컷 1~11·90 자동 등록 요청. 이미지 main 442dcbcb690e22f0b15306f20dcd9b58cf087aea, 기록 main d7063fd2bfb65b4da178b7ea62c1641cd7714853. WebP 13장 규격·참고 해시 및 일상 묶음 검사 통과. 정사각형 4·9·90번은 원본 전체를 유지해 1024×1024로 축소. 실제 의상·자세·구도 차이는 generation.actual_notes에 기록. 공용 Git·전용 sparse worktree와 장면·코스프레 메타데이터 4119건 사용. 완성 이미지 재생성·삭제·강제 갱신 없음.
+
 ## 2026-12-12 · gpt · 해태 스팀펑크 1번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 우리 1안 선택 1번 세계컷과 일상컷 1~11·90의 도감·설명 색인 자동 등록 요청. 이미지 main 667ac4d3bdbc1233d3216094bb0197dbb748a7d0, 기록 main 08e9f70d1d1f3404a1268e483c82500a09216a75. WebP 13장 크기·참고 해시·일상컷 묶음 검사 통과. 8·9번은 원본 전체를 보존해 1024×1024로 축소. 실제 의상·구도·소품과 코스프레 차이는 generation.actual_notes에 명시. 공용 Git·별도 sparse worktree, 공방 장면 메타데이터 4104건(다른 신수 4080컷)과 해태 전승·판타지 각 11컷 비교. 완성 이미지 재생성·삭제·강제 갱신 없음.
 
