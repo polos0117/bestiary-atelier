@@ -8,6 +8,9 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-11 · claude · 아세나 스팀펑크 세계컷 6번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 둘째 그림 저장소 4c09076(webp)과 첫째 7af2286(기록)의 아세나 스팀펑크 2.5 API 세계 그림(GPT 설계 6번)과 일상컷 1-11,90 등록 요청 줄.
+
 ## 2026-12-11 · gpt · 발람 솔라펑크 세계컷 2번과 일상컷 등록
 - .github/workflows/register-images.yml — 선택한 세계컷 1장과 일상컷 12장의 자동 등록 요청. 이미지와 기록은 각 그림 저장소 main에 추가했으며 기존 그림은 보존했다.
 
