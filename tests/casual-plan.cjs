@@ -86,6 +86,16 @@ for (const [i, world] of WORLDS.entries()) {
     }
     if (c.worn) assert(M.wornKind(c, world), w + ': 입는 장비 디테일은 보통 옷 컷에만');
   }
+  /* 세계컷 색 넷 · 디테일 셋(2026-12-11) — 받는 컷만, 색 컷엔 옷 색 · shade · 무늬 없음, 한 갈래에 다 몰리지 않음 */
+  {
+    const wc = cuts.filter(c => c.wcol), wd = cuts.filter(c => c.wdet);
+    assert.equal(wc.length, Math.min(M.WCOL_N, cuts.filter(M.wcolOk).length), at + ': 세계컷 색 넷');
+    assert.equal(wd.length, Math.min(M.WDET_N, cuts.filter(M.wdetOk).length), at + ': 세계컷 디테일 셋');
+    for (const c of wc) { assert(M.wcolOk(c), at + ' 칸 ' + c.n + ': 세계컷 색 받는 컷'); assert(!c.color && !c.shade && !(c.ostyle || {}).pattern, at + ' 칸 ' + c.n + ': 세계컷 색 컷에 옷 색 · 무늬'); }
+    for (const c of wd) assert(M.wdetOk(c), at + ' 칸 ' + c.n + ': 세계컷 디테일 받는 컷');
+    assert(!cuts.some(c => (c.sfree || M.isCosplay(c)) && (c.wcol || c.wdet)), at + ': 코스프레 · 자유 설계엔 없다');
+    for (const xs of [wc, wd]) assert(new Set(xs.map(M.kindOf)).size > 1, at + ': 한 갈래에 몰림');
+  }
   const el = cuts.filter(c => M.wornKind(c, world)), worn = cuts.filter(c => c.worn).length;
   if (world === 'lore') assert.equal(worn, 0, at + ': 전승 세계는 장비 디테일 없음');
   else assert.equal(worn, Math.round(el.length / 2), at + ': 장비 디테일은 고를 수 있는 컷의 반');
@@ -111,6 +121,12 @@ for (const [i, world] of WORLDS.entries()) {
     assert('ref_sha256' in r, w + ': 기록에 ref_sha256 자리');
     assert.equal(r.file, `gumiho_${world}_bestiary_cine_gloss_r2_f_casual${c.n}.webp`, w + ': 파일 이름');
     assert(t.startsWith('Use the attached image as the reference — her '), w + ': 첫 줄은 참고 그림');
+    /* 세계컷 색 · 디테일 줄 — 등록부에 design 이 없으면 색 글 없이 「참고 그림의 옷 색 구성」 만 */
+    assert.equal(/^WORLD COLOURS: /m.test(t), !!c.wcol, w + ': WORLD COLOURS 줄은 wcol 컷에만');
+    if (c.wcol) assert(t.includes(T.CASUAL.short.worldColoursImage), w + ': 설계 모름 — 참고 그림 색 구성 글');
+    assert.equal(/^WORLD DETAIL: /m.test(t), !!c.wdet, w + ': WORLD DETAIL 줄은 wdet 컷에만');
+    assert.equal(t.includes(T.CASUAL.short.leaveMotif.trim()), !!c.wdet, w + ': 내려놓는 줄의 무늬 한 마디는 wdet 컷에만');
+    assert.equal(!!r.scene.wcol, !!c.wcol, w + ': 기록 scene 에 wcol'); assert.equal(!!r.scene.wdet, !!c.wdet, w + ': 기록 scene 에 wdet');
     assert(/\bAvoid: .*oily or plastic-looking skin/.test(t), w + ': Avoid 에 화풍 끝말');
     assert(/intimate areas covered|stays fully opaque|fully covered/.test(t) || c.sfree, w + ': 가림 말');
     assert(!/\{[a-z_]+\}/.test(t), w + ': 안 채운 자리 ' + (t.match(/\{[a-z_]+\}/) || [''])[0]);
@@ -141,6 +157,8 @@ for (const [i, world] of WORLDS.entries()) {
   assert(r90.prompt.includes(M.ownRow(card, world).place), at + ': 90번 직업 장소');
   if (world !== 'lore') assert(/^OWN EQUIPMENT: /m.test(r90.prompt), at + ': 90번은 원래 장비 일부');
   for (const lv of ['moderate', 'low']) assert(M.ownCut(card, world, lv, () => 0.4).outfit === M.ownRow(card, world).outfit[lv], at + ': 90번 단계 ' + lv);
+  assert.equal(!!oc.wcol, !P.colorFixed(oc.outfit), at + ': 90번은 늘 세계컷 색(옷 글에 색이 박혔으면 없음)');
+  assert.equal(/^WORLD COLOURS: /m.test(r90.prompt), !!oc.wcol, at + ': 90번 WORLD COLOURS 줄'); assert(!/^WORLD DETAIL: /m.test(r90.prompt), at + ': 90번엔 디테일 없음');
 }
 /* 90번 자세는 세계마다 다르다 */
 const presets = WORLDS.map(w => M.ownRow(card0, w).preset);
@@ -202,6 +220,48 @@ assert.equal(run.status, 0, '유니콘 여섯 세계가 짜져야 한다: ' + ru
     for (const s of ['creatures.unicorn.events', 'creatures.unicorn.lore_land', 'creatures.unicorn.land_en', 'creatures.unicorn.hide.conceal']) assert(miss.includes(s), '빠진 것 목록에 ' + s + ': ' + miss);
   } finally { M.BC.creatures.unicorn = keep; }
 }
+/* 세계컷 색 · 디테일(2026-12-11) — 고른 안의 색 글(1안 colours · 2안 coloursOf) · GPT 설계는 색 글 없음 · 옛 장면(깃발 없음)은 새 줄 없음 · 몫 나누기 */
+{
+  const W = 'fantasy', card = { ...M.cardOf('gumiho'), world: W }, PB = require('../lib/prompt-bestiary.js'), SH = T.CASUAL.short;
+  const res = M.plan(card, Array.from({ length: 11 }, (_, i) => i + 1), [], { seed: 102, size: 11, cosplayUsed: [] });
+  const cc = { ...res.cuts.find(c => c.wcol), wdet: true }, plain = res.cuts.find(c => !c.wcol && !c.wdet && !c.sfree && !M.isCosplay(c));
+  assert(cc.wcol && plain, '세계컷 색 컷과 둘 다 아닌 컷');
+  const withDesign = d => { const j = JSON.parse(JSON.stringify(img)); j.img.gumiho.byStyle.bestiary_cine_gloss_r2.byForm[W].design = d; fs.writeFileSync(imgFile, JSON.stringify(j)); return M.record(card, W, cc).prompt; };
+  const colLine = t => (t.match(/^WORLD COLOURS: .*$/m) || [''])[0];
+  const o1 = withDesign('ours1'), o2 = withDesign('ours2'), g1 = withDesign('gpt1'), g2 = withDesign('gpt2');
+  fs.writeFileSync(imgFile, JSON.stringify(img));
+  const PCB = require('../lib/prompt-casual-bestiary.js'), Wd = GD.worlds[W], p1 = PCB.colourOnly(PB.coloursOf(Wd, 1).replace(/[.;:]+$/, '')), p2 = PCB.colourOnly(PB.coloursOf(Wd, 2).replace(/[.;:]+$/, ''));
+  assert(!/armou?r|undersuit|magic|sensor lights?/i.test(PCB.colourOnly('white and vermilion armour, black undersuit, with small gold sensor lights')) && /light blue/.test(PCB.colourOnly('light blue and white')), '색 글은 색만(갑옷 · 속슈트 · 빛 낱말 덜기, light blue 는 둔다)');
+  assert(colLine(o1).includes('— ' + p1 + '. Its dominant colour'), '1안 — 1안 색 글: ' + colLine(o1));
+  assert(colLine(o2).includes('— ' + p2 + '. Its dominant colour') && p1 !== p2, '2안 — 2안 색 글(coloursOf 2): ' + colLine(o2));
+  for (const t of [o1, o2]) assert(colLine(t).includes('as her outfit in the attached image') && colLine(t).includes('not the costume'), '색 글이 있어도 참고 그림 옷 · 옷 아님');
+  for (const t of [g1, g2]) assert.equal(colLine(t), SH.worldColoursImage, 'GPT 설계 — 색 글 없이 참고 그림 색 구성만');
+  assert(!/^Outfit: .* — in /m.test(o1) && !/the outfit colour reads clearly/.test(o1), '세계컷 색 컷의 옷 줄엔 옷 색 묶음이 없다');
+  assert(o1.indexOf('WORLD COLOURS:') > o1.indexOf('Outfit: ') && o1.indexOf('WORLD DETAIL:') > o1.indexOf(SH.leaveMotif.trim()), '줄 차례 — 옷 줄 뒤 색, 내려놓는 줄 뒤 디테일');
+  /* 깃발이 없는 옛 장면 — 새 줄이 하나도 없다 · 기록 scene 에 깃발 칸 없음 */
+  const old = M.record(card, W, plain);
+  assert(!/^WORLD COLOURS:|^WORLD DETAIL:/m.test(old.prompt) && !old.prompt.includes(SH.leaveMotif.trim()), '옛 장면엔 새 줄 없음');
+  assert(!('wcol' in old.scene) && !('wdet' in old.scene), '옛 장면 기록에 깃발 칸 없음');
+  /* 조립기 방어 — 코스프레 · 색이 박힌 옷엔 wcol 이 와도 줄이 없다 */
+  const cos = res.cuts.find(M.isCosplay);
+  assert(!/^WORLD COLOURS:|^WORLD DETAIL:/m.test(M.record(card, W, { ...cos, wcol: true, wdet: true }).prompt), '코스프레엔 세계컷 색 · 디테일 줄 없음');
+  assert(!/^WORLD COLOURS:/m.test(M.record(card, W, { ...plain, outfit: 'a black slip dress', item: '', wcol: true }).prompt), '색이 박힌 옷엔 세계컷 색 줄 없음');
+  /* 몫 — 이미 있는 컷이 가진 몫은 빼고, 몇 칸만 다시 짜면 새 칸 비율만큼 */
+  const FAMS8 = ['everyday', 'lingerie', 'swimwear', 'roleplay', 'everyday', 'everyday', 'everyday', 'everyday'];
+  const dummy = (n, x = {}) => Array.from({ length: n }, (_, i) => ({ n: i + 1, ofam: FAMS8[i % 8], outfit: 'a flowing dress', lifeMust: i === 0, ...x }));
+  for (let seed = 1; seed <= 20; seed++) {
+    let x = seed; const rr = () => (x = (x * 69069 + 1) % 4294967296) / 4294967296, r0 = M.worldize(dummy(8), [], rr);
+    assert.equal(r0.filter(c => c.wcol).length, 4); assert.equal(r0.filter(c => c.wdet).length, 3);
+    for (const f of ['wcol', 'wdet']) assert(r0.filter(c => c[f] && M.kindOf(c) === 'plain').length <= 2, 'seed ' + seed + ': 한 갈래는 몫의 반까지(' + f + ')');
+  }
+  assert.equal(M.worldize(dummy(3).map(c => ({ ...c, ofam: 'everyday', lifeMust: false })), [], () => 0.5).filter(c => c.wcol).length, 3, '한 갈래뿐이면 몫의 반을 넘겨 채운다');
+  const r1 = M.worldize(dummy(1), dummy(7, { wcol: true, wdet: true }).slice(0, 4).concat(dummy(3)), () => 0.5);
+  assert(!r1[0].wcol && !r1[0].wdet, '이미 몫이 찬 묶음엔 더 없음');
+  const r2 = M.worldize(dummy(2), dummy(6), () => 0.5);
+  assert.equal(r2.filter(c => c.wcol).length, 1, '옛 깃발 없는 묶음 두 칸 다시 — 넷 × 2/8 = 1');
+  assert(M.check([{ ...cc, color: 'pastel' }], card, []).some(e => /세계컷 색 컷에 옷 색/.test(e)), '검사 — 세계컷 색 컷에 옷 색');
+  assert(M.check([{ ...cos, wcol: true }], card, []).some(e => /세계컷 색은 코스프레/.test(e)), '검사 — 코스프레에 세계컷 색');
+}
 /* 세계 그림이 없는 세계는 안 짠다 */
 const img2 = JSON.parse(JSON.stringify(img)); delete img2.img.gumiho.byStyle.bestiary_cine_gloss_r2.byForm.mecha;
 fs.writeFileSync(imgFile, JSON.stringify(img2));
@@ -215,6 +275,14 @@ const pr = cp.spawnSync(process.execPath, [tool, 'gumiho', '--world', 'fantasy',
 assert.equal(pr.status, 0, '낮추기 시험 계획: ' + pr.stderr);
 const rd = n => JSON.parse(fs.readFileSync(path.join(lowDir, `fantasy-casual${n}.bestiary_cine_gloss_r2-ui.json`), 'utf8'));
 const b2 = rd(2), b90 = rd(90);
+/* 계획 파일 · 기록에 세계컷 색 · 디테일 깃발이 남는다(2026-12-11) */
+{
+  const pj = JSON.parse(fs.readFileSync(path.join(lowDir, 'plan.json'), 'utf8')).cuts.find(c => c.n === 2);
+  assert.equal(!!pj.wcol, !!b2.scene.wcol, 'plan.json 과 기록의 wcol'); assert.equal(!!pj.wdet, !!b2.scene.wdet, 'plan.json 과 기록의 wdet');
+  assert(pj.wcol || pj.wdet || !M.wdetOk(pj), '한 칸만 짜도 몫(넷 × 1/1)만큼 붙는다');
+  assert.equal(/^WORLD COLOURS: /m.test(b2.prompt), !!b2.scene.wcol, '기록 지시문의 WORLD COLOURS');
+  assert.equal(!!b90.scene.wcol, !P.colorFixed(b90.scene.outfit), '90번 기록 scene.wcol');
+}
 const lo = a => cp.spawnSync(process.execPath, [tool, 'gumiho', '--world', 'fantasy', '--lower', a, '--plan', lowDir], { env: { ...process.env }, encoding: 'utf8' });
 assert.equal(lo('2=moderate,90=low').status, 0, '낮추기');
 const a2 = rd(2), a90 = rd(90);

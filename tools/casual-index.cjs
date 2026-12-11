@@ -125,7 +125,7 @@ function detail(s, r) {
   put('ss', ko(by(M.BC.seasons, s.season)));
   put('wt', head(ko(by(M.BC.weather, s.cityWeather))));
   put('si', s.situ ? situKo(s.situ) : '');
-  put('mo', [s.charm && CHARM_KO[s.charm] ? '장신구 ' + CHARM_KO[s.charm] : '', s.worn ? '장비 디테일' : '', (r.lowered || []).length ? '노출 낮춤 ' + r.lowered[r.lowered.length - 1].to : ''].filter(Boolean).join(' · '));
+  put('mo', [s.charm && CHARM_KO[s.charm] ? '장신구 ' + CHARM_KO[s.charm] : '', s.worn ? '장비 디테일' : '', s.wcol ? '세계컷 색' : '', s.wdet ? '세계컷 디테일' : '', (r.lowered || []).length ? '노출 낮춤 ' + r.lowered[r.lowered.length - 1].to : ''].filter(Boolean).join(' · '));
   put('os', styleKo(s, r));
   put('ar', s.aspect || '');
   return Object.keys(o).length ? o : null;

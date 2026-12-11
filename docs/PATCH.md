@@ -26,6 +26,15 @@
 ## 2026-12-12 · gpt · 불가사리 스팀펑크 6번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — GPT 2안 선택 6번과 일상컷 1~11·90의 도감·설명 색인 자동 등록 요청. 이미지 main 5fc2680af1be98bdd70e45294765543e27dfbfa8, 기록 main 4a4a1d07e7d6cf83dbcb61a87983196937547f2f. WebP 13장 규격·참고 해시와 일상컷 묶음 검사 통과. 정사각형 1·9·90번은 전체 화면 보존 후 1024×1024 축소. 자세·소품·의상의 실제 차이는 generation.actual_notes에 기록. 공용 Git·별도 sparse worktree 사용, 전승·판타지 22컷과 공방 사용 장면 4,068건 비교. 완성본 재생성·삭제·강제 갱신 없음. 셸 Git 인증 부재로 연결된 GitHub에서 최신 main을 부모로 한 비강제 fast-forward 갱신 사용.
 
+## 2026-12-11 · claude · 일상컷에 세계컷 색 · 디테일
+- tools/casual-plan.cjs — 사용자 「1,2,3 다 해줘」: worldize 가 묶음 열한 장에 세계컷 색(wcol) 넷 · 세계컷 디테일(wdet) 셋을 따로 고른다(코스프레 · 자유 설계 빼고, 색은 색이 박힌 옷도 빼고, 한 갈래는 몫의 반까지). 색 컷은 옷 색 · shade · 무늬를 지운다. 90번은 늘 색(colorFixed 면 없음), --lower 로 색이 박히면 지운다. 검사 · 줄 출력에 두 깃발.
+- lib/prompt-casual-bestiary.js — 장면 칸 · 기록 keep · repair 뒤에 wcol · wdet 를 살린다. WORLD COLOURS 줄(고른 안 1안 colours · 2안 coloursOf, GPT 설계는 참고 그림 색 구성만 — worldPalette) · WORLD DETAIL 줄, 디테일 컷의 내려놓는 줄에 「무늬 하나만」 한 마디. 깃발 없는 옛 장면은 그대로.
+- lib/casual-text.js — short.worldColours · worldColoursImage · worldDetail · leaveMotif 글.
+- lib/prompt-casual-bestiary.js(colourOnly) — 세계컷 색 글에서 옷 · 빛 낱말(armour · undersuit · cloth · leather · sensor lights · magic light …)을 덜어 색만 — 일상옷에 갑옷 · 빛이 따라오지 않게.
+- tools/casual-index.cjs — 「더 보기」 표지 칸에 세계컷 색 · 세계컷 디테일.
+- tests/casual-plan.cjs — 묶음마다 넷 · 셋 · 받는 컷 · 90번 규칙 · 지시문 줄 · 1안 / 2안 / GPT 글 · 옛 장면 · plan.json 깃발 검사.
+- IMAGE_RULES.md — 4. 일상컷에 세계컷 색 · 디테일 규칙.
+
 ## 2026-12-11 · gpt · 불가사리 판타지 1번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 우리 1안 선택 1번 세계컷과 일상컷 1~11·90 자동 등록 요청. 이미지 main 30ef810f2e06c6b15ba348309720a7585321ff30, 기록 main acd9c387f9d1f7b05e8e9d4dc3bd6ffd479b9179. WebP 13장 규격·참고 해시·일상 묶음 검사 통과. 정사각형 6·7·9·90번은 전체 화면 유지 후 1024×1024 축소. 계획과 실제 의상·자세·배경·소품 차이는 generation.actual_notes에 기록. 공용 Git·별도 sparse worktree, 장면·코스프레 메타데이터 4071건과 전승 11컷 비교. 완성본 재생성·삭제·강제 갱신 없음.
 
