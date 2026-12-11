@@ -8,6 +8,9 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-11 · gpt · 야크시니 솔라펑크 1번 세계컷과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 선택 1번(우리 1안) 세계컷과 일상컷 1~11·90의 도감·설명 색인 자동 등록 요청. 이미지 main 19790f2ab38b5f1a314fc12780d27f1d1770c860, 기록 main f8e589a1e91853901c66942be3727c7598f86752. WebP 13장 크기와 일상컷 참고 해시·묶음 검사 통과. 정사각형 6·7번은 자르지 않고 1024×1024로 축소. 생성 이미지 재생성·삭제 없이 실제 의상·구도 차이를 기록. 공용 Git·별도 worktree·sparse-checkout 사용, 중복 비교에 장면·코스프레 정보만 추출. 연결된 GitHub 경로로 최신 main에 일반 fast-forward 반영.
+
 ## 2026-12-11 · gpt · 나가 솔라펑크 2번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 우리 1안 세계컷 선택 2번과 일상컷 1~11·90 도감·설명 색인 자동 등록 요청. 이미지 main 566460aa3adb9f8d1f130a76d4ec76d4b4eea87d, 기록 main 695e60a8d7087f16d99f25be6623b66e0585a99f. WebP 13장 크기·참고 해시·일상컷 묶음 검사 통과. 2·6·8·90번 정사각형은 자르지 않고 1024로 축소. 2번은 같은 지시문 재시도로 완료했으며 노출 단계 하향·완료본 재생성·삭제 없음. 설계와 생성 결과의 차이는 generation.actual_notes에 보존. 공용 Git·별도 sparse worktree를 재사용하고 다른 세계 55개 장면, 공방 장면 3276개와 대기 계획 12개를 비교. 연결된 GitHub 경로로 최신 main에 일반 fast-forward 반영.
 
