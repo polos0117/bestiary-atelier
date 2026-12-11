@@ -8,6 +8,9 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-11 · gpt · 청룡 솔라펑크 3번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 우리 2안 선택 3번 세계컷과 일상컷 1~11·90의 도감·설명 색인 자동 등록 요청. 이미지 main e799bf1dd358cc92fa4de4cbe1dc5e3cd0fab4ec, 기록 main 0d7575d5e00be3d99d54573a34d1124d5f3dc59d. WebP 13장 크기·일상컷 참고 해시·묶음 검사 통과. 정사각형 1·2·8번은 자르지 않고 규격 크기로 축소. 실제 자세·구도·의상·소품 차이는 generation.actual_notes에 보존했으며 재생성·노출 하향·삭제 없음. 공용 Git·별도 sparse worktree 재사용, 다른 세계 60개 장면과 공방 기록 3567개를 메타데이터만 추출해 비교. 연결된 GitHub 경로로 최신 main에 일반 fast-forward 반영.
+
 ## 2026-12-11 · gpt · 피닉스 솔라펑크 5번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — GPT 설계 선택 5번 세계컷과 일상컷 1~11·90의 도감·설명 색인 자동 등록 요청. 이미지 main d36c4250f963ab8749fda5874af82ce38d3581ac, 기록 main d5b7db120275aee8ce789dd3ba1c30187055ed09. WebP 13장 규격·참고 이미지 해시와 일상컷 묶음 검사 통과. 정사각형 4·7·9번은 원본을 자르지 않고 1024×1024로 축소. 구도·손·소품·의상 차이는 generation.actual_notes에 보존. 완성본 재생성·삭제 없음. 공용 Git·별도 sparse worktree 사용, 기존 장면 3,348개와 피닉스 다른 다섯 세계 55개 장면 비교. 연결된 GitHub 경로에서 최신 main에 일반 fast-forward 반영.
 
