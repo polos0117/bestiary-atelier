@@ -8,6 +8,9 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-11 · claude · 아세나 메카 세계컷 2번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 둘째 그림 저장소 53bf2c5(webp)과 첫째 8b2c692(기록)의 아세나 메카 2.5 API 세계 그림(우리 1안 2번)과 일상컷 1-11,90 등록 요청 줄.
+
 ## 2026-12-11 · gpt · 아세나 솔라펑크 3번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 우리 2안 선택 3번과 일상컷 1~11·90의 도감·설명 색인 자동 등록 요청. 이미지 main fae283149cf8c1eb4851854b78e38886e70c0fd8, 기록 main 72c9d13978fa64fa75b23646431044ec97f32043. WebP 13장 크기·참고 해시·일상컷 묶음 검사 통과. 정사각형 3·4·7·90번은 원본을 자르지 않고 1024×1024로 축소. 5번 코스프레 재단 등 계획과 생성 결과의 차이는 generation.actual_notes에 남겼으며 재생성·삭제 없음. 공용 Git·별도 worktree·sparse-checkout 사용, 다른 신수는 장면·코스프레 메타데이터만 추출해 비교. 일반 Git push 인증 부재로 연결된 GitHub 경로의 일반 fast-forward로 최신 main에 반영.
 
