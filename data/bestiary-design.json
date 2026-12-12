@@ -13994,7 +13994,7 @@
      },
      "role": "a night attendant of the Heian court who watches over the sleeping palace and quietly eats its nightmares",
      "held": "her right hand raised palm-up, a curl of dark dream-mist dissolving into pale light above her fingers, her left hand holding a small black-lacquered box-pillow against her hip",
-     "costume": "Heian court dress after the twelve-layer robes — many unlined silk robes layered in graded shades of night-blue, lilac and ivory showing at the sleeves and hem, an open outer coat of deep night-blue figured silk woven with small silver clouds, long trailing sleeves, divided scarlet hakama trousers beneath; silk, gauze and lacquer",
+     "costume": "Heian twelve-layer court dress — silk robes layered in night-blue, lilac and ivory at the sleeves and hems, an outer robe of deep night-blue silk woven with small silver clouds, a pleated ivory gauze mo tied at the back and sweeping into a long train, scarlet nagabakama trousers trailing past her feet; silk, gauze and lacquer",
      "colours": "deep night-blue and lilac, ivory and scarlet, silver, with small accents of pale jade-green.",
      "colours_alt": {
       "main": "pale lilac silk",
@@ -14003,7 +14003,7 @@
       "accent": "scarlet cord",
       "why": "1안 깊은 밤 파랑 주색을 옅은 라일락 비단으로, 은 대신 백랍, 상아 · 밤 파랑은 둘째로 · 옅은 옥빛 덧색 대신 다홍 끈"
      },
-     "exposure": "the layered robes slipping off both shoulders to bare them, parted at the front into a deep neckline with natural cleavage, the outer coat falling open behind her arms, the scarlet hakama slit along the outer leg to the thigh.",
+     "exposure": "the layered robes slipping off both shoulders, parted at the front into a deep neckline with natural cleavage, the scarlet nagabakama slit along the outer leg to the thigh.",
      "scene": "a moonlit roofed gallery of a Heian palace at night: raised wooden walkways with vermilion pillars, bamboo blinds lowered over the sleeping chambers, a garden pond with a small arched bridge, autumn grasses and a thin mist over the water.",
      "light": "silver moonlight through thin autumn mist, the faint warm glow of a single oil lamp behind the bamboo blinds.",
      "materials": "a soft sheen on layered raw silk, the sheer shimmer of silk gauze, the dark gloss of lacquer and soft drifting night mist",
@@ -14017,15 +14017,15 @@
      "avoid": "a trunk, snout or tusks, an elephant or tapir head, tiger stripes, paws, claws or hooves, fur on her face, horns, wings, human ears as well as the small rounded ears",
      "anatomy": "the small rounded ears, the tufted tail and the pale dappled markings are the only extra parts; she has no human ears",
      "look": {
-      "sil": "layered_robe",
+      "sil": "trailing_train",
       "hair": "high_pony",
       "bangs": "wispy",
       "chest": "underboob"
      },
      "alt": {
-      "costume": "a Heian lady's travelling dress — a wide lacquered ichime-gasa hat tilted back, its brim hung all around with a sheer ivory silk-gauze veil falling to her knees, parted at the front to show her face and small ears, over a long fitted underdress of pale lilac silk hitched up at the waist with a scarlet cord hung with small pewter charms, straw sandals",
-      "exposure": "bare shoulders and arms showing through the sheer gauze of the veil, the underdress crossed low into a deep neckline with natural cleavage, the hitched-up skirt slit at one side to the thigh",
-      "sil": "veil_mantle",
+      "costume": "a Heian lady's travelling dress — a wide lacquered ichime-gasa hat tilted back, its brim hung with a sheer ivory silk-gauze veil falling past her shoulders, parted at the front to show her face and small ears, over long robes of pale lilac silk hitched up to mid-calf with a scarlet cord at the waist hung with small pewter charms, ivory and night-blue under-hems showing in layers, bare lower legs and straw sandals",
+      "exposure": "bare shoulders and arms showing through the sheer gauze of the veil, the robes crossed low into a deep neckline with natural cleavage, the hitched-up layers slit at one side to the thigh",
+      "sil": "hitched_robe",
       "person": {
        "eye_color": "soft blue-grey",
        "hair": {
@@ -14116,7 +14116,7 @@
       "scene": "a long hospice hall of a high-fantasy city at midnight: rows of curtained beds under a vaulted stone ceiling, herbs hanging to dry, a fireplace burning low at the far end, tall arched windows onto a snowy night.",
       "light": "low warm firelight and candlelight, cool blue snow-light through the tall windows.",
       "aura": "soft lavender mist curls up from the sleeping beds and drifts into the orb of her staff",
-      "sil": "priestess",
+      "sil": "long_tabard",
       "hair": "wolf_cut",
       "bangs": "wispy",
       "chest": "cleavage"
@@ -14162,7 +14162,7 @@
      "worn": "a quilted satin capelet like a folded eiderdown, buttoned at the throat with a brass gauge clasp — a capelet, not part of her body",
      "weapon": "a brass dream-siphon — a long brass rod ending in a glass vacuum bulb, a small bellows at the grip drawing wisps of dark smoke into the bulb",
      "look": {
-      "sil": "mourning_gown",
+      "sil": "tea_gown",
       "hair": "twin_tails",
       "bangs": "back",
       "chest": "sideboob"
@@ -14188,7 +14188,7 @@
       "scene": "the domed hall of a steam-age planetarium at night: a great clockwork orrery of brass rings and glass planets turning overhead, rows of velvet seats in shadow, a painted star dome above.",
       "light": "deep blue darkness pricked with projected starlight, the warm glint of brass in a single shaft of lamplight.",
       "aura": "tiny points of starlight drift down around her like slow snow",
-      "sil": "tailcoat",
+      "sil": "ulster_cape",
       "hair": "hime",
       "bangs": "side",
       "chest": "cleavage"
@@ -14233,7 +14233,7 @@
      "worn": "an oversized quilted stole draped over her shoulders like a folded duvet, its seams glowing faint lilac — a stole, not part of her body",
      "weapon": "a dream wand — a slim white rod whose tip projects a funnel of lilac light that draws dark static out of the air",
      "look": {
-      "sil": "medic",
+      "sil": "sweater_dress",
       "hair": "side_swept",
       "bangs": "blunt",
       "chest": "sideboob"
@@ -14259,7 +14259,7 @@
       "scene": "the corridor of a capsule hotel in a neon megacity's old quarter: two stacked rows of rounded sleep capsules with softly lit curtains, a narrow carpet, pairs of slippers lined up below.",
       "light": "dim warm night-lighting along the floor, a soft blue glow from each capsule, a single pink neon strip at the far end.",
       "aura": "small wisps of dark static rise from the capsules and dissolve into the light of her wand",
-      "sil": "bodysuit",
+      "sil": "mesh_maxi",
       "hair": "long_loose",
       "bangs": "back",
       "chest": "cleavage"
@@ -14304,7 +14304,7 @@
      "worn": "a wide, rounded armoured collar-mantle of quilted white plates over her shoulders, trailing a faint mist from its vents — armour, not part of her body",
      "weapon": "a beam staff — a long white alloy staff whose head is a ring-shaped intake glowing soft lilac, drawing dark mist into its core",
      "look": {
-      "sil": "shield_binder",
+      "sil": "wing_pack",
       "hair": "side_braid",
       "bangs": "centre",
       "chest": "cleavage"
@@ -14330,7 +14330,7 @@
       "scene": "the bridge of a colony ark during the night shift: a curved console under a vast viewport, a nebula of lilac and blue drifting ahead, the empty chairs of the sleeping crew in soft shadow.",
       "light": "deep blue-violet nebula light through the viewport, small warm console lights.",
       "aura": "a slow halo of lilac light pulses gently around the ring of her staff",
-      "sil": "asym_frame",
+      "sil": "cuirassier",
       "hair": "chignon",
       "bangs": "curtain",
       "chest": "cleavage"
@@ -14375,7 +14375,7 @@
      "worn": "a long quilted shawl of technical knit stitched in cloud shapes, its hem woven with softly glowing fibres — fabric, not part of her body",
      "weapon": "a mist staff — a slim white composite staff with a clear bio-resin vessel at its tip, a curl of captured dark mist slowly turning to light inside",
      "look": {
-      "sil": "overcoat",
+      "sil": "sarong_knot",
       "hair": "bob",
       "bangs": "blunt",
       "chest": "underboob"
@@ -14401,7 +14401,7 @@
       "scene": "the open deck of a small electric ferry crossing a misty lake at dawn: white composite railings, a solar-sail canopy, the green towers of a vertical-forest city rising faintly out of the mist on the far shore.",
       "light": "soft pearly dawn light through thick mist, the first pink-gold rays breaking through.",
       "aura": "wisps of lake mist curl around her and glow faintly as they touch her staff",
-      "sil": "cape_dress",
+      "sil": "balloon_trousers",
       "hair": "double_buns",
       "bangs": "side",
       "chest": "cleavage"
@@ -14459,7 +14459,7 @@
      },
      "role": "the night lamp-keeper of an old Edo rice merchant's house",
      "held": "her right hand raising a small round paper lantern on a bamboo rod, a pale-blue ghost-fire burning inside it, her left hand holding back her right sleeve",
-     "costume": "an Edo townswoman's wrapped kimono of dusk-violet silk crepe scattered with small white plum blossoms, cinched by a wide black satin obi knotted loosely at the back, the skirt opened at the front for walking over a scarlet under-robe, a folded cream cotton tenugui towel over one shoulder, black-lacquered geta; silk, cotton and lacquer",
+     "costume": "an Edo uchikake — a padded outer robe of dusk-violet silk crepe with small white plum blossoms, worn open, its thick hem sweeping into a train behind her, over a scarlet under-kimono cinched by a wide black satin obi, a folded cream tenugui over one shoulder, black-lacquered geta; silk, cotton and lacquer",
      "colours": "dusk-violet and black, scarlet and cream, with small accents of pale ghost-fire blue.",
      "colours_alt": {
       "main": "deep indigo-blue cotton",
@@ -14467,7 +14467,7 @@
       "accent": "scarlet",
       "why": "1안 황혼 보라 주색을 짙은 남색 무명으로, 검정 · 크림은 둘째로, 옅은 도깨비불 파랑 덧색 대신 다홍(금속 없음 그대로)"
      },
-     "exposure": "the kimono collar worn wide and low, slipping off both shoulders, a deep neckline with natural cleavage, the obi cinched high on her narrow waist, the skirt split at the front high to the thigh as she steps.",
+     "exposure": "the uchikake slipping off both shoulders, the under-kimono collar worn wide and low into a deep neckline with natural cleavage, the obi high on her narrow waist, the front split to the thigh as she steps.",
      "scene": "the back veranda of an old Edo merchant house at night: a polished wooden engawa above a small moss garden, sliding paper screens glowing from within, a tall paper andon floor lamp beside her, a stone water basin and dark tiled roofs under a hazy spring moon.",
      "light": "deep blue night, warm paper-screen lamplight behind her and the cool pale-blue glow of the ghost-fire in her lantern on her face.",
      "materials": "a soft sheen on silk crepe, crisp matte cotton, short glossy fur on her ears and tails, and the warm translucence of paper lanterns",
@@ -14481,15 +14481,15 @@
      "avoid": "a cat face, muzzle or whiskers, slit pupils, fangs, paw hands, fur on her face or body, one or more than two tails, human ears as well as the cat ears",
      "anatomy": "the two cat ears and the two tails are the only extra parts; she has no human ears",
      "look": {
-      "sil": "sash_robe",
+      "sil": "trailing_train",
       "hair": "long_loose",
       "bangs": "back",
       "chest": "sideboob"
      },
      "alt": {
-      "costume": "an Edo street performer's outfit — a short wide-sleeved jacket of deep indigo-blue cotton woven with small cream checks, tied with a narrow scarlet cord sash, over a short pleated divided skirt of black cotton cut above the knee, white cotton leg wraps from knee to ankle and straw sandals; cotton, hemp and straw",
-      "exposure": "the short jacket slipped off one shoulder, crossed loosely into a deep neckline with natural cleavage, a bare band of midriff above the pleated skirt, the skirt short above the knee over bare thighs above the leg wraps",
-      "sil": "pleated_divided",
+      "costume": "an Edo rope-dancer's outfit — a short open hanten jacket of deep indigo-blue cotton woven with small cream checks, over a wrapped breast-band of white cotton, wide black cotton karusan trousers gathered at the waist by a narrow scarlet cord and tied at the ankle, straw sandals; cotton, hemp and straw",
+      "exposure": "the short jacket slipped off one shoulder, open over the breast-band into a deep neckline with natural cleavage, a bare band of midriff above the scarlet cord, one trouser leg rolled high over a bare thigh",
+      "sil": "vest_trousers",
       "person": {
        "eye_color": "soft lilac-violet",
        "hair": {
@@ -14580,7 +14580,7 @@
       "scene": "the spiral galleries of a wizards' library inside a high-fantasy tower: towering shelves of closed books curving up out of sight, rolling ladders, a few books flapping slowly through the air like birds, round windows onto a starry sky.",
       "light": "deep blue night through the round windows, the pale-blue glow of her lantern and warm candle-lamps along the railings.",
       "aura": "loose pages drift around her in a slow spiral, glowing faintly at their edges",
-      "sil": "duelist",
+      "sil": "falconer",
       "hair": "side_braid",
       "bangs": "centre",
       "chest": "cleavage"
@@ -14626,7 +14626,7 @@
      "worn": "a cropped leather tailcoat whose long tail is split into two, each tipped with a small brass weight, swinging behind her like twin tails — a coat, not part of her body",
      "weapon": "a brass chain-lantern — a riveted brass-and-glass lantern on a long steel chain, a pale-blue gas flame burning inside, swung like a flail",
      "look": {
-      "sil": "aviator",
+      "sil": "hussar_breeches",
       "hair": "low_pony",
       "bangs": "side",
       "chest": "underboob"
@@ -14652,7 +14652,7 @@
       "scene": "the stage of a steam-age music hall during the midnight revue: a gilded proscenium arch, a row of gas footlights, red velvet curtains, brass-railed balcony boxes in shadow and a painted backdrop of a moonlit city.",
       "light": "warm golden gas footlights from below, a pale limelight from the gallery, glittering dust in the air.",
       "aura": "small pale-blue flames dance along the footlights in time with her",
-      "sil": "bloomers",
+      "sil": "bathing_dress",
       "hair": "double_buns",
       "bangs": "wispy",
       "chest": "cleavage"
@@ -14697,7 +14697,7 @@
      "worn": "a cropped black jacket with two long split tails of glossy techcloth hanging from its back hem, each edged with a pale-blue light strip — a jacket, not part of her body",
      "weapon": "a tethered lantern drone — a small round drone glowing ghost-fire blue on a thin tether from her wrist, able to dazzle and strike",
      "look": {
-      "sil": "hoodie",
+      "sil": "bomber",
       "hair": "updo",
       "bangs": "back",
       "chest": "cleavage"
@@ -14723,7 +14723,7 @@
       "scene": "a crowded night market under an elevated rail line in a neon megacity: stalls of steaming food and trinkets, paper lanterns mixed with neon tubes without readable signs, a small ring of onlookers as blurred shapes.",
       "light": "warm lantern light mixed with pink and teal neon, steam glowing around the stalls.",
       "aura": "small pale-blue lights blink in and out of the air around her hands like a magic trick",
-      "sil": "jersey",
+      "sil": "clear_raincoat",
       "hair": "high_pony",
       "bangs": "wispy",
       "chest": "underboob"
@@ -14768,7 +14768,7 @@
      "worn": "two long segmented armour fins hanging from the back of her hip plates like twin tails, swaying with her stance — armour parts, not part of her body",
      "weapon": "a chain flail — a glowing pale-blue spherical core in a cage of white alloy on a long segmented chain, like a ghost-fire lantern",
      "look": {
-      "sil": "aerial",
+      "sil": "wing_pack",
       "hair": "pixie",
       "bangs": "side",
       "chest": "sideboob"
@@ -14794,7 +14794,7 @@
       "scene": "the open flight deck of a carrier in orbit above a blue planet: landing lights in long rows, a frame descending toward the deck with its thrusters glowing, the curve of the planet filling the sky.",
       "light": "bright blue planet-light from below, the pulsing amber of the landing lights, hard white starlight.",
       "aura": "small sparks of pale-blue light trail from the tips of her batons in slow arcs",
-      "sil": "minimal_plate",
+      "sil": "open_exo",
       "hair": "high_pony",
       "bangs": "blunt",
       "chest": "cleavage"
@@ -14839,7 +14839,7 @@
      "worn": "a long sash of shimmering technical knit tied at her waist and split at the back into two trailing ends, each tipped with a softly glowing bead — fabric, not part of her body",
      "weapon": "a lantern staff — a slim white composite staff from which a round bio-resin lantern glowing pale blue swings on a short chain",
      "look": {
-      "sil": "pinafore",
+      "sil": "hooded_shell",
       "hair": "half_up",
       "bangs": "centre",
       "chest": "cleavage"
@@ -14923,7 +14923,7 @@
      },
      "role": "a white-robed lady crossing the Broken Bridge of West Lake beneath her oil-paper umbrella in a spring rain",
      "held": "her right hand holding an open oil-paper umbrella of pale celadon tilted back over her shoulder, her left hand gathering the hem of her white skirt a little above the wet stones",
-     "costume": "Southern Song dress — a short white silk jacket with narrow sleeves, crossed and tucked into a long skirt of layered white gauze wrapped high on the body and full to the ankles, a soft lake-blue sash with long hanging ends embroidered with pink peach blossoms, a sheer pale grey gauze shawl over her arms, silver hairpins and cloud-toed slippers.",
+     "costume": "Southern Song dress — a long sleeveless beixin of white silk gauze hanging open to the knees, edged with pink peach-blossom embroidery, over a fitted sleeveless top of white silk crossed at the front and a long layered skirt of white gauze full to the ankles, a soft lake-blue sash with long hanging ends at the waist, a sheer pale grey gauze shawl over her arms, silver hairpins and cloud-toed slippers.",
      "colours": "white silk and pale grey gauze, a soft lake-blue sash with pink peach-blossom embroidery, pale silver ornaments, with small accents of jade-green.",
      "colours_alt": {
       "main": "pale lake-blue silk",
@@ -14932,7 +14932,7 @@
       "accent": "soft peach-pink",
       "why": "1안 흰 비단 주색을 옅은 호수 파랑 비단으로, 옅은 은 대신 밝은 은, 흰 사 · 옅은 회색은 둘째로 · 옥빛 덧색 대신 부드러운 복숭아 분홍"
      },
-     "exposure": "the short jacket crossed low into a deep neckline with natural cleavage above the high-wrapped skirt band, the gauze shawl slipping off both bare shoulders, the layered skirt parted by a high slit at one side to the thigh.",
+     "exposure": "the beixin swinging open, the fitted top crossed low into a deep neckline with natural cleavage, the gauze shawl slipping off both bare shoulders, the layered skirt parted by a high slit at one side to the thigh.",
      "scene": "the Broken Bridge on the West Lake of Hangzhou in a spring rain: a low arched stone bridge over misty jade-green water, willows trailing along the causeway, young lotus leaves and a slender pagoda on the far shore.",
      "light": "soft silver-grey spring rain-light, fine rain slanting through the mist, her oiled-paper umbrella glowing faintly.",
      "materials": "translucent white silk gauze, rain beading on oiled paper, cool silver, the faint pearly iridescence of fine scales and still lake water",
@@ -14946,15 +14946,15 @@
      "avoid": "a snake face, scales on her face, fangs, a forked tongue, a snake tail or snake body, yellow eyes, horns, animal ears, wings, a live snake",
      "anatomy": "the faint scales at her neck and hands and the slit pupils are the only unhuman details",
      "look": {
-      "sil": "long_wrap",
+      "sil": "long_vest",
       "hair": "bob",
       "bangs": "side",
       "chest": "sideboob"
      },
      "alt": {
-      "costume": "a Southern Song beizi outfit — a long, straight, narrow-sleeved overgarment of pale lake-blue silk open down the front and slit high at both sides, worn close over a white silk wrapped chest band, loose white gauze trousers gathered at the ankle, a pale grey sash at the hips, a soft peach-pink lining at the cuffs, small bright silver hair ornaments and embroidered slippers; silk, gauze and silver",
-      "exposure": "the beizi worn open over the wrapped chest band showing natural cleavage, slipping back off both bare shoulders, its side slits running to the hip over the loose trousers",
-      "sil": "tunic_trousers",
+      "costume": "a Song herbalist's working dress — a short open jacket of pale lake-blue silk with narrow sleeves and a soft peach-pink lining at the cuffs, over a wrapped chest band of white silk, full white gauze trousers caught in at the ankle, a pale grey sash at the hips, small bright silver hair ornaments and embroidered slippers; silk, gauze and silver",
+      "exposure": "the short jacket worn open over the wrapped chest band showing natural cleavage, slipping back off both bare shoulders, a bare band of midriff above the sash, the wide trousers riding low on her hips",
+      "sil": "vest_trousers",
       "person": {
        "eye_color": "soft lavender",
        "hair": {
@@ -15044,7 +15044,7 @@
       "scene": "a cloud-peak herb garden high above a high-fantasy realm: jagged jade-green mountains rising through a sea of cloud, narrow terraces of glowing herbs, a cliff-edge pavilion of white stone, cranes gliding far below.",
       "light": "clear golden morning sun above the clouds, crisp and bright, a soft glow from the herbs.",
       "aura": "small glowing spores and petals drift upward around her in a slow spiral",
-      "sil": "shrine_maiden",
+      "sil": "long_tabard",
       "hair": "side_swept",
       "bangs": "back",
       "chest": "underboob"
@@ -15089,7 +15089,7 @@
      "worn": "long white leather gloves stitched in a fine snake-scale pattern, and a white silk sash wound twice around her waist and up over one shoulder like a coiling snake",
      "weapon": "a pair of slender twin sabres, each blade etched with a fine scale pattern, their brass basket-guards shaped like coiled snakes",
      "look": {
-      "sil": "bustle_gown",
+      "sil": "fencing_jacket",
       "hair": "side_braid",
       "bangs": "curtain",
       "chest": "cleavage"
@@ -15115,7 +15115,7 @@
       "scene": "inside an iron pagoda tower above a steam-age lake city at night: a great clockwork of brass gears and tide-gauges filling the octagonal chamber, lattice windows onto the dark lake and the city lamps, rain streaking the glass.",
       "light": "deep blue night, warm lantern light on her face and the soft amber glow of the gauge dials.",
       "aura": "a slow ring of steam rises from the gears and coils around her like a pale serpent",
-      "sil": "trouser_suit",
+      "sil": "pelisse",
       "hair": "wolf_cut",
       "bangs": "back",
       "chest": "underboob"
@@ -15186,7 +15186,7 @@
       "scene": "a narrow arched footbridge over a black canal in a neon megacity: a tiny tea stall with a steaming kettle and two stools, towers glowing behind, rain dimpling the water, a pagoda-shaped tower of lights on the skyline.",
       "light": "soft warm lantern light from the stall against blue-violet rain-light, reflections rippling on the canal.",
       "aura": "steam from the kettle curls around her and drifts out over the canal in slow coils",
-      "sil": "tactical",
+      "sil": "slip_gown",
       "hair": "low_pony",
       "bangs": "wispy",
       "chest": "sideboob"
@@ -15231,7 +15231,7 @@
      "worn": "pauldrons and long gauntlets of small overlapping white scale plates with a pearly sheen, and a long segmented sash-train of white scale plates hanging from her belt to the floor behind her — armour, not part of her body",
      "weapon": "a pair of long straight white-alloy beam jian, each hilt shaped like a coiled snake, the beam blade a pale water-blue",
      "look": {
-      "sil": "long_plate_skirt",
+      "sil": "fin_corset",
       "hair": "lob",
       "bangs": "curtain",
       "chest": "underboob"
@@ -15257,7 +15257,7 @@
       "scene": "the medical bay of a hospital carrier in deep space: rows of white recovery pods with soft green status lights and no readable text, a huge window onto a blue gas giant, white medical frames folded in their bays.",
       "light": "calm, clean white bay light with a soft blue glow from the great window.",
       "aura": "a soft ring of pale blue healing light turns slowly around her",
-      "sil": "work_frame",
+      "sil": "flare_sleeve",
       "hair": "back_braid",
       "bangs": "blunt",
       "chest": "cleavage"
@@ -15302,7 +15302,7 @@
      "worn": "a long wrap of pearly bio-silk woven in a fine snake-scale pattern, wound around her arms and waist like a coiling white snake",
      "weapon": "a pair of slim jian swords of white grown composite with clear solar-glass blades, a small coiled-snake guard on each sword",
      "look": {
-      "sil": "wrap_dress",
+      "sil": "wrap_jacket",
       "hair": "hime",
       "bangs": "side",
       "chest": "underboob"
@@ -15328,7 +15328,7 @@
       "scene": "inside a white pagoda library on a lake island of a solarpunk city: tiers of curved timber-and-glass balconies lined with books, hanging green plants, a spiral stair, round windows onto the lake and the green towers.",
       "light": "soft warm late-afternoon light through the round windows, dust motes glowing in the air.",
       "aura": "tiny motes of warm light drift slowly up the spiral stair around her",
-      "sil": "palazzo",
+      "sil": "peplum",
       "hair": "back_braid",
       "bangs": "curtain",
       "chest": "cleavage"
@@ -15387,7 +15387,7 @@
      },
      "role": "a celestial songstress singing at the lantern-lit pavilion of the Silla palace pond in Gyeongju",
      "held": "her right hand cupping the round bowl of a small saenghwang mouth organ at her chest, its ring of slim bamboo pipes rising, her left fingers resting on the holes at its base",
-     "costume": "Unified Silla celestial dress after the roof-tile reliefs — a long dress of ivory silk gauze pinned at both shoulders with gilt-bronze clasps, falling in soft folds to her feet over a celadon-green underlayer, a pale lilac-grey heavenly scarf looping over her arms, a gilt-bronze girdle hung with small green jade comma-shaped beads.",
+     "costume": "Unified Silla celestial dress after the roof-tile reliefs — a sleeveless underdress of ivory silk gauze falling in soft folds to her feet over a celadon-green underlayer, a long pale lilac-grey heavenly scarf crossing her body from hip to shoulder, caught there with a gilt-bronze clasp, its end looping over her arm, a gilt-bronze girdle hung with small green jade comma-shaped beads.",
      "colours": "ivory silk gauze and soft celadon-green, pale lilac-grey scarves, warm gilt-bronze clasps, with small accents of jade-green beads.",
      "colours_alt": {
       "main": "soft celadon-green silk",
@@ -15396,7 +15396,7 @@
       "accent": "pale lilac",
       "why": "1안 상아빛 사 주색을 부드러운 청자빛 초록 비단으로, 금동 대신 윤낸 청동, 상아빛 사는 둘째로 · 옥빛 구슬 덧색 대신 옅은 라일락"
      },
-     "exposure": "the draped neckline falling deep between the shoulder clasps with natural cleavage, bare shoulders and arms, the folds parted by a long slit at one side to the thigh.",
+     "exposure": "the underdress cut deep beside the diagonal scarf with natural cleavage, the other shoulder and both arms bare, the folds parted by a long slit at one side to the thigh.",
      "scene": "the palace pond of Unified Silla in Gyeongju at night: a timber pavilion under grey tiled roofs whose round end-tiles bear small carved winged figures, lotus pads on still dark water, lanterns doubled in the pond.",
      "light": "deep blue moonlit night, warm lantern glow from the pavilion, silver moonlight on the water and her feathers.",
      "materials": "the soft layered sheen of feathers, translucent silk gauze, warm gilt bronze, smooth jade and grey roof tiles",
@@ -15410,15 +15410,15 @@
      "avoid": "a beak, feathers on her face, bird eyes, bird legs or talons, a feather crest, more than two wings, ribbon-like tail feathers, flames, a halo",
      "anatomy": "the two wings and the tail plumes are the only extra parts",
      "look": {
-      "sil": "draped",
+      "sil": "diagonal_mantle",
       "hair": "side_swept",
       "bangs": "centre",
       "chest": "cleavage"
      },
      "alt": {
-      "costume": "a Unified Silla court dress — a short open jacket of soft celadon-green silk edged in ivory, over a long, full ivory silk skirt tied high above the bust with a pale lilac sash and falling straight to the floor, small polished bronze ornaments, sleeves pinned back for work",
-      "exposure": "the high skirt band crossing just above the bust with natural cleavage above it, the short jacket slipping off both bare shoulders, a long slit up one side of the skirt to the thigh",
-      "sil": "high_waist",
+      "costume": "a Unified Silla workshop dress — a long sleeveless over-vest of soft celadon-green silk edged in ivory, hanging open to the knees, over a fitted sleeveless ivory silk top and a long, full ivory silk skirt to the ankles tied at the waist with a pale lilac sash, small polished bronze ornaments",
+      "exposure": "the over-vest swinging open, the fitted top cut low with natural cleavage, both arms bare, a long slit up one side of the skirt to the thigh",
+      "sil": "long_vest",
       "person": {
        "eye_color": "clear aqua-teal",
        "hair": {
@@ -15466,7 +15466,7 @@
      },
      "role": "a wind-choir conductor who leads the singing towers of a floating high-fantasy city",
      "held": "her right hand raised lightly at shoulder height, fingers spread as she leads the singing wind, her left hand holding her song-staff upright at her side",
-     "costume": "ivory silk and pale celadon gauze, a bodice embroidered with scrolling cloud-and-feather patterns, rose-pink cloud embroidery at the hems, gilt filigree at the collar, long floating sleeves, small green jade drops",
+     "costume": "ivory silk and pale celadon gauze, a bodice embroidered with scrolling cloud-and-feather patterns, rose-pink cloud embroidery at the hems, gilt filigree at the collar, floating gauze streamers at the shoulders, small green jade drops",
      "colours": "ivory and pale celadon-green, gilt filigree, soft sky-blue, rose-pink cloud embroidery, with small accents of jade-green.",
      "colours_alt": {
       "main": "soft sky-blue",
@@ -15508,7 +15508,7 @@
       "scene": "the lantern gardens of a high-fantasy palace at dusk: hundreds of glass lanterns floating among blossoming trees, a long lotus pool, carved stone balustrades, glowing palace roofs beyond.",
       "light": "violet-blue dusk, warm golden lantern light all around her.",
       "aura": "each lantern she lights hums a soft note and glows brighter as small sparks circle her",
-      "sil": "battle_mage",
+      "sil": "brigandine",
       "hair": "bob",
       "bangs": "curtain",
       "chest": "cleavage"
@@ -15579,7 +15579,7 @@
       "scene": "the backstage wings of a steam-age opera house: heavy velvet curtains, brass rigging wheels and ropes, painted cloud scenery flats, gas footlights glowing on the stage beyond.",
       "light": "dim backstage shadow, warm footlight glow spilling across her from the stage.",
       "aura": "a soft hum of resonance makes the dust in the footlight beams swirl into feather shapes",
-      "sil": "brass_tutu",
+      "sil": "tea_gown",
       "hair": "chignon",
       "bangs": "centre",
       "chest": "underboob"
@@ -15624,7 +15624,7 @@
      "worn": "a cropped jacket with two folded holographic wing-panels at the shoulders, and a long train of fibre-optic plumes trailing from her belt to the floor, curling at their tips",
      "weapon": "a saenghwang sonic emitter — a ring of slim white pipes rising from a round glossy bowl on a short grip, each pipe lit with a ring of pale aqua light",
      "look": {
-      "sil": "wrap_coat",
+      "sil": "clear_raincoat",
       "hair": "pixie",
       "bangs": "wispy",
       "chest": "underboob"
@@ -15650,7 +15650,7 @@
       "scene": "beneath the elevated maglev tracks of a neon megacity at night: steel pillars wrapped in glowing cables, a puddled plaza, an open instrument case at her feet, trains streaking light overhead, signs glowing without readable text.",
       "light": "pink and blue neon from above, the white flash of a passing train.",
       "aura": "rain droplets shiver and hang in the air around her in rings, trembling with her voice",
-      "sil": "shirt_dress",
+      "sil": "sweater_dress",
       "hair": "lob",
       "bangs": "curtain",
       "chest": "cleavage"
@@ -15695,7 +15695,7 @@
      "worn": "a pair of folded wing-binders of feather-shaped ivory plates on her back and a long skirt-train of plume-shaped plates that curl at their ends — armour, not part of her body",
      "weapon": "a pipe-array gauntlet — a cluster of seventeen slim armoured pipes rising from a round white bowl mounted on her left forearm, glowing sky-blue at their mouths, that turns her song into a sonic wave",
      "look": {
-      "sil": "thruster_skirt",
+      "sil": "flare_sleeve",
       "hair": "long_loose",
       "bangs": "blunt",
       "chest": "cleavage"
@@ -15721,7 +15721,7 @@
       "scene": "a cliff-top landing pad of a jet-wing flight school on a terraformed sea world: white launch rails, a row of slim jet-wing frames, a turquoise sea and towering sea stacks below, tiny trainee frames streaking between the clouds.",
       "light": "bright, breezy late-morning sun, sea glare and fast cloud shadows.",
       "aura": "a fresh wind whips around her, carrying small glinting motes of light",
-      "sil": "slim_armour",
+      "sil": "fin_corset",
       "hair": "updo",
       "bangs": "wispy",
       "chest": "underboob"
@@ -15791,7 +15791,7 @@
       "scene": "a hillside sound garden in a solarpunk city: open white pavilions hung with hundreds of clear and celadon chimes, wildflower terraces, slow wind turbines on the ridge, the green-towered city below.",
       "light": "warm, breezy late-afternoon sun, the chimes flashing as they turn.",
       "aura": "the wind braids around her and every chime rings in soft harmony, small sparkles of light trembling with the sound",
-      "sil": "petal_skirt",
+      "sil": "balloon_trousers",
       "hair": "high_pony",
       "bangs": "blunt",
       "chest": "cleavage"
@@ -15849,7 +15849,7 @@
      },
      "role": "the bean sí who keeps watch over an old Gaelic family from the river ford below their tower house",
      "held": "her right hand drawing a long silver comb slowly through a lock of her hair at her shoulder, her left hand holding the edge of her grey shoulder cape closed at her breast",
-     "costume": "a late-medieval Gaelic Irish gown — a long, close-fitting léine of fine pale linen falling to the floor, girdled low on the hips with a narrow silver-studded belt, under a heavy shoulder cape of soft dove-grey wool with a deep fringed hood and a fringed edge reaching her elbows, pinned at the breast with a silver ring brooch; she is barefoot; linen, wool and silver.",
+     "costume": "a late-medieval Gaelic Irish dress — a close-fitting léine of fine pale linen falling to the knee, girdled low on the hips with a narrow silver-studded belt, under a hooded cape of soft dove-grey wool with a deep fringed hood and a fringed edge reaching her elbows, pinned at the breast with a silver ring brooch; she is barefoot; linen, wool and silver.",
      "colours": "dove-grey and pale linen-white, deep moss-green, polished silver, with small accents of misty lavender.",
      "colours_alt": {
       "main": "deep moss-green wool",
@@ -15858,7 +15858,7 @@
       "accent": "pale frost-white",
       "why": "1안 비둘기 회색 주색을 짙은 이끼 초록 모직으로, 윤낸 은 대신 달빛 은, 비둘기 회색은 둘째로 · 안개 라벤더 덧색 대신 옅은 서리 흰빛"
      },
-     "exposure": "the gown cut into a deep scooped neckline with natural cleavage framed by the open front of the cape, the linen slipping off one shoulder, a long slit up one side of the skirt to the thigh.",
+     "exposure": "the léine cut into a deep scooped neckline with natural cleavage framed by the open front of the cape, the linen slipping off one shoulder, a slit up one side of the knee-length skirt to the high thigh.",
      "scene": "a misty river ford below a Gaelic stone tower house at night: black water running over flat stepping stones, alders and reeds on the banks, the tower's single lit window high above, mist creeping over the wet fields.",
      "light": "cold blue moonlight through thin cloud, silver light on the water, one small warm window-glow far above.",
      "materials": "soft matte grey wool, fine pale linen, cool bright glints on silver, a faint ghostly translucency at her edges, wisps of silver mist, and wet mossy stone",
@@ -15872,15 +15872,15 @@
      "avoid": "a skull, bones, a ghoulish or decayed look, an open or screaming mouth, tears, glowing empty eyes, a fully transparent body, a floating or legless body, wings, horns, animal ears, a tail",
      "anatomy": "the misty ends of her hair and the faint translucency at her edges are the only otherworldly parts; the rest of her is solid and human",
      "look": {
-      "sil": "cape_gown",
+      "sil": "hooded_cape",
       "hair": "double_buns",
       "bangs": "wispy",
       "chest": "cleavage"
      },
      "alt": {
-      "costume": "a late-medieval Gaelic Irish gown of deep moss-green wool — a fitted bodice laced at both sides over a long, flaring skirt sweeping the floor, long open hanging sleeves lined with dove-grey linen, a narrow girdle of silver links at the waist, a fine silver chain at her throat; wool, linen and silver",
-      "exposure": "the fitted bodice cut into a deep square neckline with natural cleavage, the bodice open off both shoulders, the flaring skirt slit at the front to the thigh",
-      "sil": "fitted_gown",
+      "costume": "a Gaelic brat mantle of deep moss-green wool with fringed edges, drawn across her body and pinned at one shoulder with a large silver ring brooch, over a sleeveless ankle-length underdress of fine dove-grey linen in the manner of a léine, a narrow girdle of silver links at the waist, a fine silver chain at her throat; wool, linen and silver",
+      "exposure": "the linen underdress cut into a deep square neckline with natural cleavage beside the mantle, the other shoulder and both arms bare, the underdress slit at the front to the thigh",
+      "sil": "diagonal_mantle",
       "person": {
        "eye_color": "clear sea-green",
        "hair": {
@@ -15964,7 +15964,7 @@
       "scene": "a high arched stone bridge of a high-fantasy river citadel at nightfall: rows of tall wrought lanterns, towers and spires along the dark river, mist rising off the water.",
       "light": "deep blue nightfall, warm gold lantern light pooling on the wet stone.",
       "aura": "fine silver mist drifts up from the river and wreathes her as she passes",
-      "sil": "hooded_cloak",
+      "sil": "capelet_coat",
       "hair": "half_up",
       "bangs": "back",
       "chest": "underboob"
@@ -16036,7 +16036,7 @@
       "scene": "a stone storm-signal station on the harbour pier of a steam-age fishing town: a tall timber signal mast, a rack of storm glasses in a window, dark waves breaking over the pier, fishing boats hurrying in under sail and steam.",
       "light": "heavy slate-grey storm light, a slash of pale gold sun under the clouds on the horizon.",
       "aura": "wind-blown sea mist streams past her and tangles in her hair",
-      "sil": "duster",
+      "sil": "ulster_cape",
       "hair": "pixie",
       "bangs": "blunt",
       "chest": "sideboob"
@@ -16046,7 +16046,7 @@
      "skin_mark": "a small ink tattoo of a crescent comb on the inside of her left wrist",
      "aura": "a thin silver mist curls slowly from the cooling silver on her bench",
      "look": {
-      "sil": "explorer",
+      "sil": "fencing_jacket",
       "hair": "lob",
       "bangs": "curtain",
       "chest": "cleavage"
@@ -16107,7 +16107,7 @@
       "scene": "a narrow street under an elevated rail line in a neon megacity at night: a small stall of white peonies and pale roses in steel buckets under a strip light, rain-slick pavement, the lights of a passing train overhead, signs with glyph-like shapes only.",
       "light": "a single cool white strip light over the flowers, pink and blue neon reflected in the wet street.",
       "aura": "fine rain and a few drifting white petals circle slowly around her",
-      "sil": "fishtail_gown",
+      "sil": "slip_gown",
       "hair": "bob",
       "bangs": "curtain",
       "chest": "cleavage"
@@ -16117,7 +16117,7 @@
      "skin_mark": "thin glowing violet sound-wave lines along her left forearm",
      "aura": "faint violet static drifts off her cloak like mist",
      "look": {
-      "sil": "hooded_cloak",
+      "sil": "mesh_maxi",
       "hair": "wolf_cut",
       "bangs": "side",
       "chest": "sideboob"
@@ -16177,7 +16177,7 @@
       "scene": "the observation bridge of a deep-space beacon station: a vast curved window onto drifting violet-grey nebula fog, the faint running lights of distant frames, smooth white consoles without readable text.",
       "light": "soft violet nebula glow through the window, a bright white beacon glow on her face.",
       "aura": "slow ribbons of pale nebula haze seem to drift inward around her",
-      "sil": "binder_long",
+      "sil": "open_exo",
       "hair": "hime",
       "bangs": "wispy",
       "chest": "sideboob"
@@ -16187,7 +16187,7 @@
      "skin_mark": "glowing pale violet neural-link seams along her nape",
      "aura": "a pale haze of ice crystals hums and drifts around her lance",
      "look": {
-      "sil": "stealth_frame",
+      "sil": "ring_unit",
       "hair": "high_pony",
       "bangs": "back",
       "chest": "cleavage"
@@ -16248,7 +16248,7 @@
       "scene": "the archive hall of a living-library tower: curved shelves of white composite and honeycomb data cells, hanging ferns, a tall window over a green city of terraced gardens.",
       "light": "warm afternoon sun through the tall window, a soft white glow from the archive cells.",
       "aura": "tiny motes of light drift slowly around her like a faint mist",
-      "sil": "halter_skirt",
+      "sil": "peplum",
       "hair": "side_swept",
       "bangs": "back",
       "chest": "cleavage"
@@ -16312,8 +16312,8 @@
       "body": "statuesque"
      },
      "role": "a seal-woman newly come ashore on the skerries of Orkney on midsummer night",
-     "held": "her right hand holding the open front of her sealskin robe together at her waist, her left hand lifting back the edge of its hood from her hair",
-     "costume": "her own sealskin worn as an eighteenth-century Orkney hooded outer robe — sleek silver-grey sealskin dappled with dark spots, edged with a thick band of its own fur, falling to mid-thigh and closed loosely with a ring brooch of old silver, over a short cream linen shift, knitted sea-blue wool stockings and tall soft sealskin boots; sealskin, wool, linen and silver.",
+     "held": "her right hand holding the open front of her sealskin cape together at her breast, her left hand lifting back the edge of its hood from her hair",
+     "costume": "her own sealskin worn as an eighteenth-century Orkney hooded cape — sleek silver-grey sealskin dappled with dark spots, its deep hood and edge banded with its own fur, falling to her elbows and fastened at the throat with a ring brooch of old silver, over a fitted knee-length dress of cream linen bordered in deep sea-blue wool, knitted sea-blue wool stockings and tall soft sealskin boots; sealskin, wool, linen and silver.",
      "colours": "sea-grey and deep sea-blue wool, cream linen, old silver, with small accents of kelp-green.",
      "colours_alt": {
       "main": "deep sea-blue wool",
@@ -16322,7 +16322,7 @@
       "accent": "cream-white",
       "why": "1안 바다 회색 주색을 깊은 바다 파랑 모직으로, 옛 은 대신 윤낸 은, 바다 회색은 둘째로 · 다시마 초록 덧색 대신 크림 흰빛"
      },
-     "exposure": "the sealskin robe worn open over the linen shift cut into a deep neckline with natural cleavage, the shift slipping off one shoulder, the robe's hem split high at both sides over bare upper thighs above the stockings.",
+     "exposure": "the cape parted at the front over the linen dress cut into a deep neckline with natural cleavage, both arms bare below the cape, the dress hem split high at both sides over bare upper thighs above the stockings.",
      "scene": "a pale sand bay below black skerries on an Orkney shore at midsummer: flat wet rocks hung with kelp, sea-foam around her boots, a turf-roofed stone croft far up the shore, a long low island on the horizon.",
      "light": "the pale, silvery half-light of a northern midsummer night, the sky still glowing lilac and gold at the horizon, cool reflections on the wet sand.",
      "materials": "the wet, silky sheen of dappled sealskin fur, matte knitted wool, soft linen, cool glints on old silver, and wet black rock and sea-foam",
@@ -16336,7 +16336,7 @@
      "avoid": "a seal face, whiskers or a snout, flippers instead of hands or feet, a fish tail, fins, scales, gills, a living seal beside her, horns, animal ears, wings",
      "anatomy": "the spots and the finger webbing are her only selkie marks; the sealskin is her own shed skin worn as clothing, not a second animal",
      "look": {
-      "sil": "fur_parka",
+      "sil": "hooded_cape",
       "hair": "back_braid",
       "bangs": "curtain",
       "chest": "cleavage"
@@ -16428,7 +16428,7 @@
       "scene": "the deck of a silver-sailed sloop among misty high-fantasy islands: pale sails overhead, coiled ropes, a carved prow, tall sea-stacks rising out of the fog banks.",
       "light": "soft pearl-white morning fog lit gold where the sun breaks through.",
       "aura": "wisps of sea fog curl around her and part where she looks",
-      "sil": "blade_dancer",
+      "sil": "sky_captain",
       "hair": "chignon",
       "bangs": "back",
       "chest": "sideboob"
@@ -16438,7 +16438,7 @@
      "skin_mark": "a faint pale-blue wave pattern glowing softly along her left collarbone",
      "aura": "fine sea-spray hangs glittering in the air around her net",
      "look": {
-      "sil": "druid",
+      "sil": "capelet_coat",
       "hair": "twin_tails",
       "bangs": "centre",
       "chest": "cleavage"
@@ -16500,7 +16500,7 @@
       "scene": "the open upper deck of a paddle-steamer between bare green islands: a tall black funnel trailing steam, white railings, a great paddle-box, grey swell rolling past.",
       "light": "bright, windy late-afternoon sun breaking between rain clouds, sparkles on the swell.",
       "aura": "spray and drifting steam swirl past her in the sea wind",
-      "sil": "sailor",
+      "sil": "hussar_breeches",
       "hair": "updo",
       "bangs": "blunt",
       "chest": "cleavage"
@@ -16571,7 +16571,7 @@
       "scene": "the top of a giant sea wall at night: rain-slick concrete, huge steel flood gates below, a storm sea breaking on one side and the neon megacity glittering on the other.",
       "light": "storm light — cold lightning far out at sea, warm amber gate lamps along the wall.",
       "aura": "salt spray bursts up from the wall and hangs glittering in the lamp light",
-      "sil": "puffer",
+      "sil": "armour_skirt",
       "hair": "hime",
       "bangs": "centre",
       "chest": "cleavage"
@@ -16581,7 +16581,7 @@
      "skin_mark": "thin glowing aqua dot-lines in a dappled pattern across her shoulders",
      "aura": "fine cold drizzle and drifting aqua light motes swirl around her",
      "look": {
-      "sil": "long_coat",
+      "sil": "clear_raincoat",
       "hair": "double_buns",
       "bangs": "wispy",
       "chest": "underboob"
@@ -16641,7 +16641,7 @@
       "scene": "the hatchery deck of an undersea colony: rows of tall glass tanks of glowing blue water, curved armoured bulkheads, a great round viewport onto the dark cold sea.",
       "light": "soft blue-green tank light from all sides, a dim white ceiling strip above.",
       "aura": "tiny bubbles of light rise slowly around her",
-      "sil": "tank_frame",
+      "sil": "ring_unit",
       "hair": "half_up",
       "bangs": "centre",
       "chest": "cleavage"
@@ -16651,7 +16651,7 @@
      "skin_mark": "glowing sea-blue neural-link seams along her nape",
      "aura": "fine ice crystals glitter in a slow ring around her",
      "look": {
-      "sil": "deep_sea",
+      "sil": "cuirassier",
       "hair": "bob",
       "bangs": "back",
       "chest": "sideboob"
@@ -16712,7 +16712,7 @@
       "scene": "a sunlit textile studio on a harbour quay: tall glass doors open to the sea, bolts of sea-green and grey fabric, drying racks of kelp-silk, living green walls.",
       "light": "soft, warm late-afternoon sun slanting through the glass doors.",
       "aura": "loose threads of kelp-silk float slowly in the warm air around her",
-      "sil": "field_suit",
+      "sil": "balloon_trousers",
       "hair": "long_loose",
       "bangs": "side",
       "chest": "sideboob"
@@ -16722,7 +16722,7 @@
      "skin_mark": "a delicate fine-line wave tattoo around her left wrist",
      "aura": "a cool sea breeze lifts glinting spray around her",
      "look": {
-      "sil": "tiered_skirt",
+      "sil": "sarong_knot",
       "hair": "wolf_cut",
       "bangs": "curtain",
       "chest": "cleavage"
@@ -16776,7 +16776,7 @@
      },
      "role": "the griffin who guards the gold-bearing gullies of the far northern mountains beyond Scythia, as the Greek tales tell",
      "held": "her right hand resting on the haft of her gold-headed battle-axe planted head-up beside her, her left hand holding a heavy gold nugget against her hip",
-     "costume": "an archaic Greek short chiton of undyed linen with a red-and-black meander border, belted with Scythian gold plaques, open at the back for her wings, sandals laced up the calf, coiled gold armbands and a gold torc; linen, leather and gold.",
+     "costume": "archaic Greek dress — a himation of cream linen with a red-and-black meander border, slung from one hip across her body to the opposite shoulder, over a sleeveless ankle-length chiton of fine tawny linen open at the back for her wings, belted with Scythian gold plaques, sandals laced up the calf, coiled gold armbands and a gold torc; linen, leather and gold.",
      "colours": "cream linen and tawny brown, hammered gold, red and black borders, with small accents of deep lapis-blue.",
      "colours_alt": {
       "main": "tawny brown",
@@ -16785,7 +16785,7 @@
       "accent": "deep red",
       "why": "1안 크림 리넨 주색을 황갈색으로, 두드린 금 대신 윤낸 금, 크림 리넨은 둘째로 · 짙은 청금석 파랑 덧색 대신 짙은 빨강"
      },
-     "exposure": "the chiton pinned low into a deep neckline with natural cleavage, bare shoulders and arms, the short hem high over bare thighs and slit at one side to the hip.",
+     "exposure": "the chiton pinned low into a deep neckline with natural cleavage beside the himation, the other shoulder and both arms bare, the chiton slit at one side to the hip.",
      "scene": "the gold-guarding mountains beyond Scythia as the Greek tales imagine them: a sun-baked gully of ochre rock veined with gold, nuggets glinting in a stream bed, a great nest of branches lined with gold on a ledge above, snow peaks and endless steppe beyond.",
      "light": "bright, hard mountain sunlight, gold glinting in the rock, a clear deep-blue sky.",
      "materials": "soft linen, a warm deep glow on hammered gold, the layered sheen of eagle feathers, short soft fur and the glitter of raw gold in rock",
@@ -16799,15 +16799,15 @@
      "avoid": "a beak, an eagle's face, feathers on her face, rounded lion ears, a lion's muzzle, talons instead of hands, bird feet, more than two wings, a second tail, horns",
      "anatomy": "the two wings, the two feathered ears and the lion's tail are the only extra parts; her hands and feet are human",
      "look": {
-      "sil": "short_tunic",
+      "sil": "diagonal_mantle",
       "hair": "hime",
       "bangs": "blunt",
       "chest": "cleavage"
      },
      "alt": {
-      "costume": "Scythian gold-guardian armour as Greek vase-painters pictured it — a cuirass of burnished-gold scales on tawny leather over a knee-length cream linen robe, gold-scale shoulder guards, bronze greaves, a belt of gold animal-style plaques over a deep red felt sash, open at the back for her wings",
-      "exposure": "the scale cuirass cut open by design into a deep neckline with natural cleavage, bare arms below the shoulder guards, the robe slit high at both sides over bare thighs above the greaves",
-      "sil": "period_armour",
+      "costume": "Scythian gold-guardian armour as Greek vase-painters pictured it — a moulded cuirass of burnished-gold scales on tawny leather ending at the waist, over a short skirt of hanging tawny leather strips edged in gold above a cream linen underskirt, bronze greaves, a belt of gold animal-style plaques, a short deep red felt cloak pinned at one shoulder",
+      "exposure": "the scale cuirass cut open by design into a deep neckline with natural cleavage, bare arms, the short strip skirt high over bare thighs above the greaves",
+      "sil": "cuirass_strips",
       "person": {
        "eye_color": "deep teal",
        "hair": {
@@ -16898,7 +16898,7 @@
       "scene": "a cliff-top citadel above a sea of clouds: tall white towers linked by rope bridges, great empty perch rings set into the walls, plain tawny and red banners without emblems, other citadels on distant peaks.",
       "light": "bright morning above the clouds, a cool blue sky, sun flaring on the white stone.",
       "aura": "a high wind streams past her, lifting loose feathers from her mantle in a slow spiral",
-      "sil": "general_armour",
+      "sil": "sky_captain",
       "hair": "pixie",
       "bangs": "blunt",
       "chest": "cleavage"
@@ -16969,7 +16969,7 @@
       "scene": "a gold-rush canyon in a steam-age mountain territory: a narrow-gauge steam railway on a timber trestle, sluice boxes along a rushing creek, a mining town of wooden false-front buildings without readable signs, pine slopes and red cliffs.",
       "light": "clear high-country afternoon sun, sparkling water, warm light on the red cliffs.",
       "aura": "glittering gold flecks swirl up from the pan in the mountain wind",
-      "sil": "officer",
+      "sil": "pelisse",
       "hair": "back_braid",
       "bangs": "centre",
       "chest": "cleavage"
@@ -17040,7 +17040,7 @@
       "scene": "a rooftop drone loft high on a megatower at dusk: launch racks and charging perches, a wind sock, the neon megacity spreading far below under a violet sky, no readable signs.",
       "light": "violet dusk fading into neon, warm gold light from the drone loft, a cool wind haze.",
       "aura": "a slow ring of small gold-lit drones circles above her in the wind",
-      "sil": "corp_suit",
+      "sil": "armour_skirt",
       "hair": "side_braid",
       "bangs": "side",
       "chest": "sideboob"
@@ -17085,7 +17085,7 @@
      "worn": "two large folded wing-binders of overlapping white and gold feather-shaped plates at her back, and a long segmented tail-cable ending in a tufted bundle of black fibre strands — armour parts, not part of her body",
      "weapon": "a beam sagaris — a long armoured haft whose head is a hooked gold griffin-beak blade with a red energy edge",
      "look": {
-      "sil": "knight_frame",
+      "sil": "ring_unit",
       "hair": "wolf_cut",
       "bangs": "curtain",
       "chest": "cleavage"
@@ -17111,7 +17111,7 @@
       "scene": "the briefing deck of a training carrier: rows of empty cadet seats, a great curved viewport onto a blue planet below, white winged training frames lined up in the hangar beyond the glass.",
       "light": "soft blue planet-light through the viewport, clean white overhead light.",
       "aura": "a faint gold shimmer of thruster heat ripples behind her",
-      "sil": "heavy_frame",
+      "sil": "twin_arm",
       "hair": "twin_tails",
       "bangs": "blunt",
       "chest": "underboob"
@@ -17182,7 +17182,7 @@
       "scene": "a bright reclaim works in a near-future city: a clean white hall with tall windows onto vertical-forest towers, sorting tables of old circuit boards, clear glass vats glowing gold, living plants along the walls.",
       "light": "soft clean daylight through the tall windows, a warm gold glow from the vats.",
       "aura": "fine glittering motes of gold drift slowly upward around her",
-      "sil": "asym_drape",
+      "sil": "trench_mini",
       "hair": "lob",
       "bangs": "wispy",
       "chest": "underboob"
@@ -17240,7 +17240,7 @@
      },
      "role": "the fairy lady of Lusignan at dawn, watching over the castle she has raised in a single night",
      "held": "her right hand holding a rolled vellum plan of the castle against her waist, her left hand lifted gracefully toward the new towers behind her",
-     "costume": "late-14th-century French court dress — a close-fitting cotehardie underdress of sea-green silk with small silver buttons down the front, under a sleeveless pale azure surcoat edged with white ermine, its sides cut open from shoulder to hip, a low silver girdle set with pearls on her hips, a sheer white veil; silk, ermine, pearls and silver.",
+     "costume": "late-14th-century French court dress — a close-fitting cotehardie of sea-green silk with small silver buttons, its skirt sweeping back into a long train lined in pale azure silk, an ermine-edged neckline, long white tippets from the elbows, a low silver girdle of pearls on her hips, a sheer white veil.",
      "colours": "sea-green and pale azure silk, white ermine, silver embroidery, with small accents of deep violet.",
      "colours_alt": {
       "main": "pale azure silk",
@@ -17249,7 +17249,7 @@
       "accent": "deep sea-green",
       "why": "1안 바다 초록 주색을 옅은 하늘빛 비단으로, 은 대신 달빛 은, 흰 리넨은 둘째로 · 짙은 보라 덧색 대신 짙은 바다 초록"
      },
-     "exposure": "the underdress cut into a low square neckline with natural cleavage and bare shoulders, the surcoat's deep side openings baring the curve of her waist, the skirts slit at one side to the thigh.",
+     "exposure": "the gown cut into a low square neckline with natural cleavage and bare shoulders, laced close at the waist, the skirt slit at one side to the thigh.",
      "scene": "the rocky spur of Lusignan above the Vonne valley in Poitou at dawn: a brand-new castle of pale limestone with round towers and a tall keep where only forest stood the night before, timber scaffolding against one wall, oak woods and a river below in mist.",
      "light": "soft rose-gold dawn rising behind the towers, pale mist glowing in the valley, a cool sheen along the silk.",
      "materials": "the liquid sheen of silk, soft white ermine, the cool gleam of silver, the glassy translucence of thin wings and the wet, pearly glint of scales",
@@ -17263,15 +17263,15 @@
      "avoid": "a serpent face, slit pupils, scales on her face, a serpent or fish body in place of her legs, a forked tongue, horns, animal ears, feathered wings, extra wings or tails",
      "anatomy": "the serpent tail and the two folded wings are the only extra parts; she stands on two human legs",
      "look": {
-      "sil": "sideless_surcoat",
+      "sil": "trailing_train",
       "hair": "low_pony",
       "bangs": "side",
       "chest": "underboob"
      },
      "alt": {
-      "costume": "her robe for the secret Saturday bath at the spring — fine, narrow pleats of sheer pale-azure linen wrapped around the body and knotted beneath the bust with a silver cord, falling straight to the ankles, open at the back for her wings; linen, silver cord and tiny pearls",
-      "exposure": "the pleated robe wrapped low into a deep neckline with natural cleavage, bare shoulders and arms, the folds parting at one side from the knot to the hip, the sheer linen damp at the hem",
-      "sil": "pleated_wrap",
+      "costume": "her gown for the secret Saturday bath at the spring — a bodice of sheer pale-azure linen gathered into a halter and tied behind the neck with a silver cord, open at the back for her wings, over a long skirt of fine pleated linen gathered at the waist and falling to the ankles; linen, silver cord and tiny pearls",
+      "exposure": "the halter bodice plunging into a deep neckline with natural cleavage, bare shoulders, arms and back, the gathered skirt parting at one side to the hip, the sheer linen damp at the hem",
+      "sil": "halter_gown",
       "person": {
        "eye_color": "pale lavender",
        "hair": {
@@ -17362,7 +17362,7 @@
       "scene": "the terraced hot springs of a high-fantasy mountain spa town at night: steaming pools stepping down a cliff in white stone basins, carved serpent fountains pouring water, lantern-lit bath halls with blue-green roofs.",
       "light": "warm lantern light and a soft turquoise glow from the pools, steam lit from below, a starry night sky.",
       "aura": "warm steam curls up from the pools and wreathes her in slow, glowing ribbons",
-      "sil": "ballgown",
+      "sil": "long_tabard",
       "hair": "lob",
       "bangs": "blunt",
       "chest": "cleavage"
@@ -17433,7 +17433,7 @@
       "scene": "open hills in a steam-age county: a broad river valley, hedged fields, a railway viaduct striding across the valley, a new red-brick manor half-built on the hill, small survey flags on poles.",
       "light": "warm late-afternoon sun, long shadows across the fields, a golden haze over the river.",
       "aura": "a light wind lifts the grass and sends seed-down drifting past her in golden flecks",
-      "sil": "diver",
+      "sil": "ulster_cape",
       "hair": "side_swept",
       "bangs": "wispy",
       "chest": "cleavage"
@@ -17504,7 +17504,7 @@
       "scene": "a floating dive platform over the flooded old quarter of a neon megacity: drowned stone spires and Gothic rooftops visible under the clear dark water, floating work lights, towers glowing all around, no readable signs.",
       "light": "magenta and violet neon rippling off the water, a white work lamp above her, the drowned rooftops glowing faint green below.",
       "aura": "drops of water lift from her hair and drift around her, each catching a speck of neon light",
-      "sil": "idol",
+      "sil": "armour_skirt",
       "hair": "wolf_cut",
       "bangs": "side",
       "chest": "cleavage"
@@ -17549,7 +17549,7 @@
      "worn": "a long segmented tail-stabiliser of sea-green plates trailing from the back of her waist armour to the ground, and two folded wing-shaped thruster vanes at her shoulders — armour parts, not part of her body",
      "weapon": "a hydro-blade — a long armoured hilt with a winged-serpent guard that projects a slender blade of ultra-high-pressure water glowing faint aqua at the edge",
      "look": {
-      "sil": "idol_unit",
+      "sil": "flare_sleeve",
       "hair": "pixie",
       "bangs": "wispy",
       "chest": "cleavage"
@@ -17575,7 +17575,7 @@
       "scene": "the ice-water reservoir hall inside a lunar colony: a vast underground chamber of clear blue water behind thick curved windows, walkways of white composite, frosted pipes, the grey lunar surface and the Earth seen through a skylight.",
       "light": "cool blue light glowing through the water, a soft white skylight, frost glittering on the pipes.",
       "aura": "tiny frozen droplets float around her in the low gravity, glittering like stars",
-      "sil": "lamellar",
+      "sil": "fin_corset",
       "hair": "double_buns",
       "bangs": "curtain",
       "chest": "sideboob"
@@ -17646,7 +17646,7 @@
       "scene": "an old hilltop castle in a near-future valley city: its pale limestone towers rebuilt with white composite floors, glass and hanging gardens, vertical forest climbing the keep, solar sails above, the green valley and a river below.",
       "light": "warm golden late-afternoon light, long soft shadows, the glass glowing.",
       "aura": "a soft breeze carries drifting petals and glints of light around her",
-      "sil": "light_gown",
+      "sil": "wrap_jacket",
       "hair": "side_braid",
       "bangs": "back",
       "chest": "underboob"
@@ -17827,7 +17827,7 @@
       "scene": "a floating market of lashed rafts in a high-fantasy marsh at morning: stalls hung with bundles of dried herbs and glass bottles, flat-bottomed boats moored between them, tall reeds, moss-hung trees along the banks.",
       "light": "warm hazy morning sun through humid air, soft golden reflections on the water between the rafts.",
       "aura": "tiny golden pollen motes drift around her in the warm air",
-      "sil": "assassin",
+      "sil": "capelet_coat",
       "hair": "high_pony",
       "bangs": "centre",
       "chest": "cleavage"
@@ -17899,7 +17899,7 @@
       "scene": "a levee promenade of a steam-age delta city at dusk: a row of tall iron gas lamps, wrought-iron balconies trailing ferns, paddle steamers moored along the wide river, a band of purple sky over the far bank.",
       "light": "purple-gold dusk, the warm yellow flare of freshly lit gas lamps along the levee.",
       "aura": "a soft warm glow blooms from the lamp she lights and spreads along the levee",
-      "sil": "gunslinger",
+      "sil": "hussar_breeches",
       "hair": "bob",
       "bangs": "blunt",
       "chest": "cleavage"
@@ -17970,7 +17970,7 @@
       "scene": "a low stage in a lower-city club of a neon megacity before the show: an accordion resting on a stool, a washboard on a stand, hanging string lights, haze over the empty dance floor, no readable signs.",
       "light": "warm amber stage spots cutting through magenta neon haze.",
       "aura": "faint rings of light ripple outward through the haze with each note",
-      "sil": "cropped_harness",
+      "sil": "bomber",
       "hair": "back_braid",
       "bangs": "blunt",
       "chest": "underboob"
@@ -18015,7 +18015,7 @@
      "worn": "a long segmented stabiliser of dark armour hanging from her hip plates like a wolf's tail — an armour part, not part of her body",
      "weapon": "a pole-hook staff — a long armoured staff of dark alloy with a hooked head and a lamp-pod of warm light at the hook shaped like a wolf's muzzle",
      "look": {
-      "sil": "armour_coat",
+      "sil": "twin_arm",
       "hair": "wolf_cut",
       "bangs": "centre",
       "chest": "underboob"
@@ -18041,7 +18041,7 @@
       "scene": "a floating cargo port of a swamp colony at noon: pontoon docks, cargo containers swinging from cranes, hover barges, humid haze, cypress forest along the shore.",
       "light": "bright hazy noon sun, heat shimmer rising off the water and the deck plates.",
       "aura": "warm humid air shimmers around her in the noon heat",
-      "sil": "pilot_suit",
+      "sil": "open_exo",
       "hair": "low_pony",
       "bangs": "side",
       "chest": "cleavage"
@@ -18112,7 +18112,7 @@
       "scene": "a canal-side night market of a solarpunk city: food boats with solar canopies moored along a green canal, string lights, small tables on the bank, vertical-forest towers above.",
       "light": "warm string-light glow against blue evening twilight, reflections dancing on the canal.",
       "aura": "fragrant steam curls up from the pot and drifts around her",
-      "sil": "corset_cargo",
+      "sil": "hooded_shell",
       "hair": "pixie",
       "bangs": "centre",
       "chest": "sideboob"
@@ -18171,7 +18171,7 @@
      },
      "role": "a cliff-top lookout who warns a coastal fishing village of incoming storms",
      "held": "her right hand raised toward the sea with the fingers open, a thin thread of harmless white lightning between her fingertips, her left hand resting on her woven belt",
-     "costume": "a long open-fronted coat-dress of plain, supple twined cedar bark, closed only at the waist by a wide woven wool belt, over a slim ankle-length underskirt of undyed wool; a plain dark woven border, no crests or emblems; cedar bark, wool and hide.",
+     "costume": "a plain hooded rain cape of supple twined cedar bark falling to the elbows, cut open at the back around her wings, over a fitted knee-length dress of undyed wool closed by a wide woven wool belt; a plain charcoal woven border, no crests or emblems; she is barefoot; cedar bark and wool.",
      "colours": "cedar-bark brown and charcoal wool, storm grey, off-white wool edging, with small accents of abalone-blue.",
      "colours_alt": {
       "main": "storm grey",
@@ -18179,7 +18179,7 @@
       "accent": "off-white",
       "why": "1안 삼나무 껍질 갈색 주색을 폭풍 회색으로, 숯빛 모직 · 삼나무 갈색은 둘째로 · 전복 파랑 덧색 대신 흰 모직빛(금속 없음 그대로)"
      },
-     "exposure": "the coat-dress open above the belt into a deep neckline with natural cleavage, sleeveless with bare shoulders and arms, the underskirt slit high at one side to the thigh.",
+     "exposure": "the cape parted at the front over the wool dress cut into a deep neckline with natural cleavage, both arms bare below the cape, the dress slit high at one side to the thigh.",
      "scene": "high sea cliffs above a grey Pacific coast as a storm comes in: dark cedars clinging to the rock, white surf on the reef far below, towering storm clouds lit from within, the plank roofs of a small fishing village in the cove.",
      "light": "slate-grey storm light, a white flash of lightning behind her silvering her feather edges, cold rain glittering.",
      "materials": "a dry matte weave on cedar bark, a soft nap on wool, a deep gloss along dark storm feathers, and cold rain beading on everything",
@@ -18193,15 +18193,15 @@
      "avoid": "a bird face, a beak, feathers on her face, talons, a tail, white swan wings, flaming feathers, a feather headdress, carved masks, totem poles",
      "anatomy": "the two wings are the only extra parts, growing from her shoulder blades",
      "look": {
-      "sil": "kaftan",
+      "sil": "hooded_cape",
       "hair": "side_braid",
       "bangs": "back",
       "chest": "cleavage"
      },
      "alt": {
-      "costume": "a short fitted jacket of storm-grey felted wool lined with hide, with a broad twined cedar-bark collar, cut open at the back around the wings, over a short wrap skirt of cedar bark and grey wool, a hide belt, tall soft hide boots; hide, cedar bark and wool",
-      "exposure": "the jacket worn open over a short wrapped band of soft wool, low with natural cleavage, a bare midriff, the short wrap skirt over bare upper thighs above the tall boots",
-      "sil": "hunter",
+      "costume": "a short open vest of storm-grey felted wool lined with hide, with a broad twined cedar-bark collar, cut open at the back around the wings, over a wrapped breast-band of soft off-white wool, wide trousers of plain charcoal wool gathered at the waist by a hide belt and tied at the ankle above soft hide shoes; hide, cedar bark and wool",
+      "exposure": "the vest worn open over the wrapped breast-band, low with natural cleavage, bare shoulders and arms, a bare midriff above the low-slung trousers",
+      "sil": "vest_trousers",
       "person": {
        "eye_color": "cool storm-grey",
        "hair": {
@@ -18290,10 +18290,10 @@
       "makeup": "a soft silver shimmer on her lids, a fine grey liner, a pale coral-pink lip",
       "role": "a storm-cartographer who charts the sea winds from a high tower observatory",
       "held": "her right hand holding a brass dividers open over a large rolled sea chart pinned to a slanted desk beside her, her left hand resting on the shaft of her javelin leaning against the desk",
-      "scene": "the round top room of a high-fantasy wind tower: tall open arches onto a sea of cloud, a slanted map desk covered with rolled charts without readable writing, a great brass wind-vane turning overhead, small storm-glass orbs hanging on chains.",
+      "scene": "the round top room of a high-fantasy wind tower: tall open arches onto a sea of cloud, a slanted desk of rolled charts without readable writing, a great brass wind-vane turning overhead, small storm-glass orbs hanging on chains.",
       "light": "clear late-afternoon sun pouring through the arches after the storm, long golden beams and the cool glow of the storm-glass orbs.",
       "aura": "a slow spiral of wind lifts loose chart corners and tiny sparks of light around her",
-      "sil": "huntress",
+      "sil": "falconer",
       "hair": "updo",
       "bangs": "side",
       "chest": "sideboob"
@@ -18323,7 +18323,7 @@
      },
      "role": "a lightning-rod engineer of a steam-age coastal power works that harvests the storms",
      "held": "her right hand pulling down the brass lever of a great spark-gap switch on the wall beside her, her left hand holding her arc-javelin lowered at her side",
-     "costume": "black oilskin and grey canvas with copper rivets, a thick rubber-and-leather insulating apron, heavy gauntlet gloves, a belt of brass gauges and coiled copper wire, tall laced boots",
+     "costume": "black oilskin and grey canvas with copper rivets, thick rubber-and-leather insulating panels at the shoulders and hips, heavy gauntlet gloves, a belt of brass gauges and coiled copper wire, tall laced boots",
      "colours": "black oilskin and grey canvas, copper and brass, cream piping, with small accents of electric blue.",
      "colours_alt": {
       "main": "grey canvas",
@@ -18365,7 +18365,7 @@
       "scene": "the open platform of a brass-and-timber cable car hanging over a rainy coastal inlet: cedar-dark mountains on both shores, cables running into low cloud, a steam ferry far below on grey water.",
       "light": "soft grey rainy daylight, a bright break in the clouds over the inlet, rain streaking silver past the lamps.",
       "aura": "rain swirls around the platform and tiny blue sparks dance along the overhead cable",
-      "sil": "riding_habit",
+      "sil": "fencing_jacket",
       "hair": "lob",
       "bangs": "curtain",
       "chest": "sideboob"
@@ -18436,7 +18436,7 @@
       "scene": "a tiny tea stall tucked under a dripping awning at the top of a megatower's outside stairway: steaming kettles, a narrow counter with stools, rain curtains falling off the awning, the glowing city spread below, lanterns without readable text.",
       "light": "warm amber lamp-glow under the awning against the cold blue rain beyond, soft neon reflections on the wet counter.",
       "aura": "rain beads hang in the air at the edge of the awning, each one lit with a tiny spark",
-      "sil": "netrunner",
+      "sil": "sweater_dress",
       "hair": "half_up",
       "bangs": "centre",
       "chest": "cleavage"
@@ -18481,7 +18481,7 @@
      "worn": "a slim flight pack on her back with two folded wing-shaped thruster vanes of grey alloy edged in pale light — armour parts, not part of her body",
      "weapon": "a rail-javelin — a long armoured javelin of grey alloy with a zigzag serpent-shaped blade, an electric-blue charge running along its rails",
      "look": {
-      "sil": "wide_leg_frame",
+      "sil": "cuirassier",
       "hair": "long_loose",
       "bangs": "side",
       "chest": "cleavage"
@@ -18507,7 +18507,7 @@
       "scene": "the open observation deck of a high-altitude airship carrier above the clouds: a curved white railing, rows of seeding drones in their racks, a sea of white cloud tops below, the curve of the horizon in clear blue.",
       "light": "bright high-altitude morning sun, clear blue sky, clean white light reflected off the cloud tops.",
       "aura": "thin trails of glittering ice crystals stream past her in the high wind",
-      "sil": "collar_mantle",
+      "sil": "twin_arm",
       "hair": "side_swept",
       "bangs": "back",
       "chest": "cleavage"
@@ -18552,7 +18552,7 @@
      "worn": "a light shoulder cape of overlapping feather-shaped solar-cell panels in dark slate with pale edges, like folded storm wings — a cape, not part of her body",
      "weapon": "a javelin of clear solar glass on a white composite shaft, its zigzag serpent-shaped blade holding a bright core of stored lightning",
      "look": {
-      "sil": "jumpsuit",
+      "sil": "hooded_shell",
       "hair": "bob",
       "bangs": "curtain",
       "chest": "cleavage"
@@ -18578,7 +18578,7 @@
       "scene": "a floating marine research station in a calm green bay of a solarpunk coastal city: white composite decks and glass domes, kelp forest visible in the clear water, a white hydrophone buoy bobbing nearby, forested islands and wind sails on the horizon.",
       "light": "soft silver morning light over calm water, gentle sparkles on the bay, a light sea mist lifting.",
       "aura": "a soft sea breeze lifts fine spray that glints like tiny sparks around her",
-      "sil": "coat_dress",
+      "sil": "sarong_knot",
       "hair": "chignon",
       "bangs": "wispy",
       "chest": "cleavage"
