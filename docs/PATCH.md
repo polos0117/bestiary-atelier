@@ -11,6 +11,9 @@ Total output lines: 1735
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-12 · gpt · 발키리 솔라펑크 4번 및 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 우리 2안 선택 4번 세계컷과 일상컷 1~11·90 도감·설명 색인 자동 등록 실행. 이미지 main 513f9f20d2178e5d9daf5ba62f50f492f6acb4b1, 기록 main 04cfd5f1cfc7b3d01ee3e02ce0279b7c3c966b0d. WebP 13장 규격·참고 해시·일상컷 묶음 검사 통과. 다른 세계 55컷·공방 기록 4716컷 대조. 공용 Git·전용 sparse worktree 재사용, 과거 기록은 메모리에서만 읽음. 정사각형 1·3·7·8·90번 전체 화면 보존 축소. 자유 설계·코스프레와 실제 구도·의상 차이 기록. 최신 main 자식 커밋 force=false 일반 반영, 생성 원본 보존과 기존 작업 유지.
+
 ## 2026-12-12 · gpt · 뱀파이어 솔라펑크 5번 및 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — GPT 1안 선택 5번 세계컷과 일상컷 1~11·90 도감·설명 색인 자동 등록 실행. 이미지 main 2eff7560c38fe431140dc155b8fd66730430b31c, 기록 main 02d69763e52e41d331a3221528951f3cc85bfb8c. WebP 13장 규격·참고 해시 및 일상컷 묶음 검사 통과. 다른 세계 55컷과 공방 사용 기록 비교, 최신 누락 요약 123개 추가 확인. 정사각형 1·2·4번 전체 화면 보존 축소. 생성 원본 보존, 실제 의상·자세·구도 차이를 기록하고 재생성 없음. 공용 Git·별도 sparse worktree 사용. 최신 main 자식 커밋 force=false 일반 반영, 기존 작업 보존.
 
