@@ -8,6 +8,12 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-12 · claude · 일상컷 계획기 — 사건 전용 금지 낱말(옛 장소에 인이어 모니터)
+- data/bestiary-casual.json — 사용자 「응 계획기 구멍만 고쳐줘」. GPT 일상컷 대조에서 주작 전승 4번(과 아난시 · 나가 전승 4번 API)이 고구려 논길 같은 옛 장소에 「빠진 인이어 모니터」 사건을 받았다 — 장소에 안 묶인 사건(옷 · 어디서나)의 현대 낱말이 금지 목록에 없었다. `banned_event` 새 칸: lore_old · fantasy 는 in-ear monitor · in-ear · bicycle · bike · taxi · vending machine, steampunk 는 in-ear monitor · in-ear · taxi(자전거 · 자판기 · 자동차는 그 시대에도 있다). `banned` 와 따로(그건 옷 · 장소 · 색에도 쓰여 bike 를 넣으면 바이크 쇼츠까지 빠진다)
+- tools/casual-plan.cjs — `EV_BANNED` · `eventWordOk`: 사건 고르기 · 묶음 검사(eventFits)가 장소 열쇠(옛 장소면 lore_old)로 사건 전용 목록도 본다. 이제 `--check` 가 그린 컷 열한 장을 잡는다(옛 장소 인이어 3 · 판타지 인이어 1 · 자전거 1 · 스팀펑크 인이어 6) — 그림은 그대로
+- tests/casual-plan.cjs — 세 세계 인이어 막힘 · 자전거는 옛 장소 · 판타지만 · 다른 세계 그대로
+- IMAGE_RULES.md — 4절 장소 묶음 줄에 사건 전용 금지 낱말
+
 ## 2026-12-12 · gpt · 가고일 스팀펑크 6번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — GPT 2안 선택 6번과 일상컷 1~11·90 자동 등록 요청. 이미지 main 7bf91af55639a0a2c41cb1b788a1afaaabccc916, 기록 main 33f42076280de6b50311d5ee1c0925fc8aa6ec24. WebP 13장 크기·참고 해시·11장 묶음 검사 통과. 정사각형 4·9번은 전체 화면 보존 후 1024×1024 축소. 실제 의상·구도·소품·숫자 생성 차이는 generation.actual_notes에 기록. 공용 Git·별도 sparse worktree·가고일 전승/판타지 22컷·다른 신수 메타데이터 및 예약 비교 사용. 완성 이미지 재생성·기존 작업 삭제·강제 push 없음. 연결된 GitHub로 최신 main을 부모로 한 force=false 갱신.
 

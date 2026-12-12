@@ -403,6 +403,12 @@ assert.equal(lo('2=bold').status, 2, '올리기를 못 막음');
   assert(fo.startsWith('Outfit: a black slip dress') && !fo.includes('navy blue and crisp white') && !fo.includes('each on its own piece'), 'colorFixed 옷엔 색 줄 없음: ' + fo);
 }
 function trimS(s) { return String(s).replace(/\s+/g, ' ').trim(); }
+/* 사건 전용 금지 낱말(2026-12-12 — 고구려 논길에 「빠진 인이어 모니터」): 옛 장소 · 판타지는 인이어 · 자전거 · 택시 · 자판기, 스팀펑크는 인이어 · 택시만 */
+{ const inear = 'her in-ear monitor has slipped out mid-step', bike = 'the chain of her bicycle has just slipped off — she is crouched beside the bike';
+  for (const w of ['lore_old', 'fantasy', 'steampunk']) assert(!M.eventWordOk(w, inear), w + ' 인이어 사건 막힘');
+  assert(!M.eventWordOk('lore_old', bike) && !M.eventWordOk('fantasy', bike) && M.eventWordOk('steampunk', bike), '자전거 — 옛 장소 · 판타지만 막힘(스팀펑크는 그 시대에도 있다)');
+  for (const w of ['cyberpunk', 'mecha', 'solarpunk', 'lore']) assert(M.eventWordOk(w, inear) && M.eventWordOk(w, bike), w + ' 은 그대로');
+  assert(!M.EV_BANNED.note && !('note' in M.EV_BANNED), '설명 칸은 낱말 목록 아님'); }
 
 fs.rmSync(tmp, { recursive: true, force: true });
 console.log(`일상컷 계획 검사 통과 — 여섯 세계 × 열한 장 + 90번(지시문 ${cutsSeen} 장)`);

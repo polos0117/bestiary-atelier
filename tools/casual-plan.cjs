@@ -281,6 +281,9 @@ const SEASONS = () => BC.seasons || [], WEATHERS = () => BC.weather || [], TIMES
 const esc = x => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const BANNED = Object.fromEntries(Object.entries(BC.banned || {}).filter(([k, v]) => Array.isArray(v) && v.length).map(([k, b]) => [k, new RegExp('\\b(?:' + b.map(esc).join('|') + ')s?\\b', 'i')]));
 const worldOk = (world, en) => !BANNED[world] || !BANNED[world].test(en || '');
+/* 사건 글에만 쓰는 금지 낱말(2026-12-12 — 옛 장소에 「빠진 인이어 모니터」, data/bestiary-casual.json banned_event) — banned 는 옷 · 장소 · 색에도 쓰여 따로 둔다 */
+const EV_BANNED = Object.fromEntries(Object.entries(BC.banned_event || {}).filter(([k, v]) => Array.isArray(v) && v.length).map(([k, b]) => [k, new RegExp('\\b(?:' + b.map(esc).join('|') + ')s?\\b', 'i')]));
+const eventWordOk = (world, en) => worldOk(world, en) && (!EV_BANNED[world] || !EV_BANNED[world].test(en || ''));
 /* 금지 낱말 열쇠 — 전승 세계의 옛 장소(전승의 땅 · 전승 목록)는 lore_old, 전승의 지금 장소는 없음, 다른 세계는 그 세계 */
 const wk = (world, place) => P.banKey(BC, world, place);
 const NOT_USES = world => { const w = world === 'lore_old' ? 'fantasy' : world; return Object.values(PROPS.props || {}).flatMap(p => ((p.worlds || {})[w] || {}).not_uses || []); };   /* 옛 장소는 판타지처럼(휴대폰 보기 · 셀카 없음) */
@@ -971,7 +974,7 @@ function eventFits(card, world0, r, place = '') {
   if (r.eras && BANNED[world]) return false;
   if (r.template && !P.propWorld(PROPS, r.prop, world0)) return false;
   const x = (P.eventOf && P.eventOf(T2, { event: r.key }, PROPS, world0)) || r;
-  if (!worldOk(world, [x.en, x.world].join(' '))) return false;
+  if (!eventWordOk(world, [x.en, x.world].join(' '))) return false;   /* 사건 전용 금지 낱말도(banned_event) */
   const pr = place ? placeRules(place) : { seasons: null }, seasonOk = k => (!pr.seasons || pr.seasons.includes(k)) && (!r.cseason || new RegExp(r.cseason).test(k));
   if (r.cseason && !SEASONS(card.city).some(s => seasonOk(s.key))) return false;
   if (r.cweather && !WEATHERS(card.city).some(w => new RegExp(r.cweather).test(w.key) && (pr.indoor || (w.seasons || SEASONS(card.city).map(s => s.key)).some(seasonOk)))) return false;
@@ -1735,7 +1738,7 @@ function main(argv) {
   }
   return 0;
 }
-module.exports = { stylize, worldize, wcolOk, wdetOk, WCOL_N, WDET_N, isCosplay, refSha, IMG_REPO, tree2raw, signize, charmSpots, wornKind, missingFor, EVENT_NEED, isGear, EV_GEAR, BC, T2, IMG_FILE, temperText, freeScenes, oftenMotifs, freeOften, OFTEN_N, OFTEN_MIN, OFTEN_MAX, OUTFIT_EVENT_RATE, FAM_EVENT_RATE, OUTFIT_CUT_LEAN, OF_TAGS, isItemEvent, isFamEvent, isTagEvent, tagEventsFit, CLOSE_EVENT_FRAMES, CLOSE_EVENT_MAX, isCloseEvent, eventCosOk, COS_EVENT_PROP_SKIP, momentSituOk, SITU_MOMENT_RATE, MOMENT_RATE, MOMENT_MAX, momentize, isReq, CASUAL_N_OLD, OLD_SIZE_STYLES, casualSize, KINDS_OLD, kindsOf, kindsLeft, isCharEvent, charEventCands, EVENT_N, EVENT_MIN, REQ_EVENT_MAX, TYPE_EVENT_MAX, EVENT_FRAMES, EVENT_KINDS, EV_WEATHER_HEAVY, evRow, evFamily, eventKind, eventSubject, eventFits, eventsAt, eventize, eventAmbience, eventKinds, aspectOf, BPLACES, PROPS, lifeOf, lifePlaces, lifeAmbience, placeRules, BANNED, worldOk, NOT_USES, famsAt, plainFams, placeCands, openPlaces, GEN, KINDS, kindOf, LIFE_FIRST, ownCut, ownRow, OWN_N, OWN_LEVELS, ambient, POSE_WEIGHT, cardOf, plan, colorize, denierize, situate, makeFree, sceneText, freeText, recentScenes, SITUS, DENIERS, outfitEn, COLORS, isMulti, shadeize, check, record, recordRel, oldCuts, freeSlots, registered, requiredType, propUsage, sceneUsage, CASUAL_N, STYLE, WEIGHT_UNUSED, EXPOSE_TYPES,
+module.exports = { eventWordOk, EV_BANNED, stylize, worldize, wcolOk, wdetOk, WCOL_N, WDET_N, isCosplay, refSha, IMG_REPO, tree2raw, signize, charmSpots, wornKind, missingFor, EVENT_NEED, isGear, EV_GEAR, BC, T2, IMG_FILE, temperText, freeScenes, oftenMotifs, freeOften, OFTEN_N, OFTEN_MIN, OFTEN_MAX, OUTFIT_EVENT_RATE, FAM_EVENT_RATE, OUTFIT_CUT_LEAN, OF_TAGS, isItemEvent, isFamEvent, isTagEvent, tagEventsFit, CLOSE_EVENT_FRAMES, CLOSE_EVENT_MAX, isCloseEvent, eventCosOk, COS_EVENT_PROP_SKIP, momentSituOk, SITU_MOMENT_RATE, MOMENT_RATE, MOMENT_MAX, momentize, isReq, CASUAL_N_OLD, OLD_SIZE_STYLES, casualSize, KINDS_OLD, kindsOf, kindsLeft, isCharEvent, charEventCands, EVENT_N, EVENT_MIN, REQ_EVENT_MAX, TYPE_EVENT_MAX, EVENT_FRAMES, EVENT_KINDS, EV_WEATHER_HEAVY, evRow, evFamily, eventKind, eventSubject, eventFits, eventsAt, eventize, eventAmbience, eventKinds, aspectOf, BPLACES, PROPS, lifeOf, lifePlaces, lifeAmbience, placeRules, BANNED, worldOk, NOT_USES, famsAt, plainFams, placeCands, openPlaces, GEN, KINDS, kindOf, LIFE_FIRST, ownCut, ownRow, OWN_N, OWN_LEVELS, ambient, POSE_WEIGHT, cardOf, plan, colorize, denierize, situate, makeFree, sceneText, freeText, recentScenes, SITUS, DENIERS, outfitEn, COLORS, isMulti, shadeize, check, record, recordRel, oldCuts, freeSlots, registered, requiredType, propUsage, sceneUsage, CASUAL_N, STYLE, WEIGHT_UNUSED, EXPOSE_TYPES,
   COSPLAY, ANIME, COS_LISTS, COS_SOURCES, COS_FAM, COS_SWIM, COS_COVERED, COS_WATER_ONLY, COS_ADULT_ITEMS, cosCutW, cosSrc, cosList, cosGame, cosChar, cosModest, cutsFor, isAdultItem, isWater, cosPlace, situKind,
   COSPLAY_ROOTS, cosplayReposOk, isCosplay, cosItem, cutOfItem, cosCutOk, cosplayRow, cosplayUsage, cosplayTally, cosplayOpen, cosplayFull, cosplayAgain, cosplayWeight, pickCosplay, cosplaySource, planCosplay, cosplayKo, normName };
 if (require.main === module) process.exit(main(process.argv.slice(2)));
