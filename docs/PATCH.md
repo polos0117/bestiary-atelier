@@ -8,6 +8,9 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-12 · gpt · 현무 사이버펑크 1번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 우리 1안 선택 1번과 일상컷 1~11·90의 도감·설명 색인 자동 등록 요청. 이미지 main 9b30ccb65628e55b8cdd9739ae71e084c1a11219, 기록 main 2616fe859b568ff3187b2512f7ef3fcc4f82aefd. WebP 13장 규격·참고 해시와 11장 묶음 검사 통과. 정사각형 2·8번 원본 전체 보존 축소. 현무 다른 세계 44컷·공방 사용 기록 4404컷 비교, 자유 설계·코스프레·실제 구도·의상·사건 차이를 기록. 생성 이미지 재생성·노출 하향·기존 작업 삭제·강제 갱신 없음. 공용 Git·전용 sparse worktree 재사용, 연결된 GitHub에서 최신 main을 부모로 force=false 일반 갱신.
+
 ## 2026-12-12 · gpt · 주작 사이버펑크 6번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — GPT 2안 선택 6번 세계컷과 일상컷 1~11·90의 도감·설명 색인 자동 등록 요청. 이미지 main 316dacf15bbe94fdad08d7d9a68bc5af30f5f2cb, 기록 main e9e6f61e4b699db98d2de64d0f45f55e8d1b79d5. WebP 13장 규격·참고 해시·11장 묶음 검사 통과. 1·2·7·9·90번 정사각형 원본은 전체 화면 보존 후 1024×1024로 축소. 실제 의상·자세·소품·인물 사건 우선 생성 차이는 generation.actual_notes에 기록. 공용 Git·별도 sparse worktree, 주작 전승·판타지·스팀펑크 각 11컷 및 공방 사용 기록 4413컷·예약 9컷 비교. 완성 이미지 재생성·삭제·강제 갱신 없음. 최신 main의 자식 커밋으로 force=false 일반 갱신.
 
