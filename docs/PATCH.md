@@ -8,6 +8,9 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-12 · gpt · 주작 메카 2번 및 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 우리 1안 선택 2번 세계컷과 일상컷 1~11·90의 도감·설명 색인 자동 등록 실행. 이미지 main d3e2dd59bb2e56372aa0d904e7c5f21d0c02e0b6, 기록 main 59503294901fad02cd5e4e8f87ddedd01350c951. WebP 13장 규격·참고 해시와 일상컷 묶음 검사 통과. 다른 세계 44컷·공방 기록 4584컷·예약 24컷 비교. 정사각형 4·7·8·90번은 원본 전체 보존 축소. 실제 의상·자세·구도·인물 사건 우선의 생성 차이를 기록. 공용 Git·별도 sparse worktree 사용, 최신 main 자식 커밋 force=false 일반 반영. 완성 이미지 재생성·기존 작업 삭제·강제 갱신 없음.
+
 ## 2026-12-12 · gpt · 현무 메카 1번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 우리 1안 선택 세계컷과 일상컷 1~11·90 도감·설명 색인 자동 등록 실행. WebP 13장 규격·참고 해시·일상컷 묶음 검사 통과. 공용 Git·별도 sparse worktree와 기존 사용 기록 요약 재사용. 생성 원본 보존, 자세·구도 차이 기록, 정사각형은 자르지 않고 축소. 이미지 main 9ad908bab44870c1f8904fdcb89a1e312f44121e, 기록 main 8a01ea9284eeb7dbac8d7610ef3fec25547f42ad. 최신 main 자식 커밋 force=false 일반 반영.
 
