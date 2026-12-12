@@ -41,14 +41,16 @@ LORE_V1 = {'gumiho': 'long_wrap', 'unicorn': 'fitted_gown', 'medusa': 'draped', 
            'phoenix': 'column', 'sphinx': 'two_piece', 'tengu': 'pleated_divided', 'wendigo': 'hunter', 'succubus': 'fitted_gown',
            'jinn': 'tunic_trousers', 'yakshini': 'two_piece', 'naga': 'long_wrap', 'asena': 'kaftan', 'huldra': 'tiered_skirts', 'rusalka': 'long_wrap', 'fae': 'cape_gown', 'balam': 'short_tunic', 'anansi': 'high_waist', 'baekho': 'period_armour',
            'haetae': 'high_waist', 'qilin': 'layered_robe', 'hyeonmu': 'period_armour', 'jujak': 'tunic_trousers', 'bulgasari': 'pleated_divided',
-           'yukionna': 'veil_mantle', 'valkyrie': 'hunter', 'peri': 'tunic_trousers', 'gargoyle': 'sideless_surcoat', 'vampire': 'fitted_gown'}
+           'yukionna': 'veil_mantle', 'valkyrie': 'hunter', 'peri': 'tunic_trousers', 'gargoyle': 'sideless_surcoat', 'vampire': 'fitted_gown',
+           'nekomata': 'sash_robe', 'baku': 'layered_robe', 'baishe': 'long_wrap', 'kalavinka': 'draped', 'selkie': 'fur_parka', 'banshee': 'cape_gown', 'melusine': 'sideless_surcoat', 'griffin': 'short_tunic', 'thunderbird': 'kaftan', 'rougarou': 'tiered_skirts'}   # 2026-12-12 새 신수 열 — 세계 80칸이라 실루엣마다 네 번까지(검사기)
 # 전승 2안 — 그 땅 옷으로 어색한 것만 손으로(텐구 기둥 드레스 → 겹옷, 스핑크스 겹옷 → 이집트 시스 드레스, 세이렌 겹옷 → 띠 두른 겉옷).
 # 2026-12-07 — 전승 2안 옷 글(alt.costume)은 손으로 쓴 그 땅 옷이라 실루엣을 옷 글에 맞춰 모두 박는다(유니콘 옆 트인 서코트 → sideless_surcoat, 봉황 주름 감싼 옷 → pleated_wrap)
 LORE_V2 = {'gumiho': 'short_tunic', 'unicorn': 'sideless_surcoat', 'medusa': 'hunter', 'siren': 'sash_robe', 'qinglong': 'cape_gown',
            'phoenix': 'pleated_wrap', 'sphinx': 'column', 'tengu': 'layered_robe', 'wendigo': 'cape_gown', 'succubus': 'sash_robe',
            'jinn': 'kaftan', 'yakshini': 'draped', 'naga': 'pleated_wrap', 'asena': 'period_armour', 'huldra': 'veil_mantle', 'rusalka': 'draped', 'fae': 'veil_mantle', 'balam': 'column', 'anansi': 'short_tunic', 'baekho': 'sash_robe',
            'haetae': 'layered_robe', 'qilin': 'pleated_wrap', 'hyeonmu': 'fur_parka', 'jujak': 'pleated_divided', 'bulgasari': 'work_apron',
-           'yukionna': 'fur_parka', 'valkyrie': 'fur_parka', 'peri': 'kaftan', 'gargoyle': 'tiered_skirts', 'vampire': 'sideless_surcoat'}
+           'yukionna': 'fur_parka', 'valkyrie': 'fur_parka', 'peri': 'kaftan', 'gargoyle': 'tiered_skirts', 'vampire': 'sideless_surcoat',
+           'nekomata': 'pleated_divided', 'baku': 'veil_mantle', 'baishe': 'tunic_trousers', 'kalavinka': 'high_waist', 'selkie': 'work_apron', 'banshee': 'fitted_gown', 'melusine': 'pleated_wrap', 'griffin': 'period_armour', 'thunderbird': 'hunter', 'rougarou': 'work_apron'}
 # 어두운 피부엔 도톰한 입술 없음(2026-12-07 사용자 「어두운톤 계열 피부일때는 도톰한입술과 붉은 립스틱 느낌은 안하는게 좋을거 같아」) — 검사기(tools/bestiary-design.py DARK_SKIN · DARK_NO_LIPS)와 같은 말
 DARK_SKIN = re.compile(r'\b(deep[- ]brown|dark[- ]brown|bronze|ebony|umber|mahogany|espresso|chocolate)\b', re.I)
 DARK_NO_LIPS = ('soft_full', 'heart')

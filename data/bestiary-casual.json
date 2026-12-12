@@ -514,7 +514,27 @@
    "peri": [],
    "vampire": [
     "eastern_europe"
-   ]
+   ],
+   "baku": [
+    "japan"
+   ],
+   "nekomata": [
+    "japan"
+   ],
+   "baishe": [
+    "china"
+   ],
+   "kalavinka": [
+    "korea"
+   ],
+   "banshee": [],
+   "selkie": [
+    "scotland"
+   ],
+   "griffin": [],
+   "melusine": [],
+   "rougarou": [],
+   "thunderbird": []
   }
  },
  "hide": {
@@ -911,7 +931,11 @@
       "qilin",
       "yukionna",
       "hyeonmu",
-      "jujak"
+      "jujak",
+      "baku",
+      "nekomata",
+      "baishe",
+      "kalavinka"
      ]
     },
     {
@@ -929,7 +953,11 @@
       "qilin",
       "yukionna",
       "hyeonmu",
-      "jujak"
+      "jujak",
+      "baku",
+      "nekomata",
+      "baishe",
+      "kalavinka"
      ],
      "times": [
       "commute_pm"
@@ -950,7 +978,11 @@
       "qilin",
       "yukionna",
       "hyeonmu",
-      "jujak"
+      "jujak",
+      "baku",
+      "nekomata",
+      "baishe",
+      "kalavinka"
      ],
      "times": [
       "night_out",
@@ -972,7 +1004,11 @@
       "fae",
       "gargoyle",
       "valkyrie",
-      "vampire"
+      "vampire",
+      "banshee",
+      "selkie",
+      "griffin",
+      "melusine"
      ],
      "times": [
       "dawn",
@@ -995,7 +1031,11 @@
       "fae",
       "gargoyle",
       "valkyrie",
-      "vampire"
+      "vampire",
+      "banshee",
+      "selkie",
+      "griffin",
+      "melusine"
      ]
     },
     {
@@ -1008,7 +1048,8 @@
       "medusa",
       "siren",
       "phoenix",
-      "succubus"
+      "succubus",
+      "griffin"
      ]
     },
     {
@@ -13336,6 +13377,4066 @@
      ],
      "types": [
       "vampire"
+     ]
+    }
+   ]
+  },
+  "baku": {
+   "land_en": "the palaces, moonlit gardens and misty country roads of Heian-period Japan",
+   "sign_en": "her dream charm — a small rounded pillow charm of night-blue silk stitched with a pale crescent",
+   "hide": {
+    "conceal": "a wide hat hung with a sheer veil hides her small rounded ears, a long skirt to the ankles hides her tufted tail, and long sleeves cover the pale spots on her forearms",
+    "giveaway": "the soft ivory tuft of a tail peeking out beneath her hem"
+   },
+   "lore_land": [
+    {
+     "key": "palace_gallery",
+     "ko": "궁궐 회랑",
+     "base": "street_park",
+     "en": "the roofed galleries of a Heian palace — raised wooden walkways with vermilion pillars, bamboo blinds over the chambers and a garden pond with a small arched bridge"
+    },
+    {
+     "key": "sleeping_chamber",
+     "ko": "발 드리운 침소",
+     "base": "home_bedroom",
+     "en": "a Heian lady's sleeping chamber — layered silk curtains hung on a standing frame, a low dais spread with quilted robes, a black-lacquered box-pillow and an oil lamp on a tall stand",
+     "indoor": true
+    },
+    {
+     "key": "moon_pond",
+     "ko": "달 비친 저택 연못",
+     "base": "park_pond",
+     "en": "the garden pond of a Heian mansion under the full moon — a small painted boat moored at the bank, autumn grasses and maples, and a thin mist lying on the water",
+     "times": [
+      "night_out",
+      "past_midnight"
+     ]
+    },
+    {
+     "key": "capital_avenue",
+     "ko": "헤이안 도성 큰길",
+     "base": "street_market",
+     "en": "a broad avenue of the Heian capital — long earthen walls capped with tiles, ox carts with woven roofs, willow trees and a great gate far down the road"
+    },
+    {
+     "key": "misty_ricefields",
+     "ko": "안개 낀 논둑길",
+     "base": "travel_trail",
+     "en": "a country path beyond the Heian capital — flooded rice fields, thatched farmhouses with thin smoke rising and blue hills fading into morning mist",
+     "times": [
+      "dawn"
+     ]
+    },
+    {
+     "key": "river_shallows",
+     "ko": "도성 옆 얕은 강 여울",
+     "base": "water_river",
+     "en": "the wide, shallow river beside the Heian capital — flat stepping stones across the current, tall reeds along the banks and the eastern hills beyond"
+    },
+    {
+     "key": "writing_room",
+     "ko": "궁녀의 글방",
+     "base": "library_reading",
+     "en": "a Heian court lady's writing room — a low lacquered desk with an inkstone and brushes, picture scrolls rolled shut in a lacquered box and a folding screen painted with autumn grasses",
+     "indoor": true
+    },
+    {
+     "key": "snow_garden",
+     "ko": "눈 덮인 궁궐 정원",
+     "base": "street_park",
+     "en": "a Heian palace garden under snow — a raked white courtyard, a snow-laden pine beside a stone lantern and the long palace roofs white under softly falling snow",
+     "seasons": [
+      "winter"
+     ]
+    }
+   ],
+   "events": [
+    {
+     "key": "bku_dream_scent",
+     "kind": "mishap",
+     "ko": "졸던 사람의 악몽 냄새에 끌려 가까이 기울었다가 그가 깨어 눈이 마주친다",
+     "en": "the dozing stranger beside her is having a bad dream and she has leaned in close, eyes half shut as if savouring a delicious smell — just as he wakes and finds her face a hand's width from his",
+     "world": "the stranger freezes, too startled to say a word",
+     "exprs": [
+      "flustered",
+      "surprised"
+     ],
+     "places": [
+      "ll_baku_capital_avenue",
+      "ul_last_train",
+      "ul_bus_stop_rain",
+      "wd_fantasy_tavern",
+      "wd_steampunk_grand_station",
+      "wd_cyberpunk_maglev_car",
+      "wd_mecha_spaceport",
+      "wd_solarpunk_solar_tram"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ],
+     "types": [
+      "baku"
+     ]
+    },
+    {
+     "key": "bku_own_likeness",
+     "kind": "discovery",
+     "ko": "베개 가게에서 제 모습이 수놓인 베개를 찾아 반갑고도 쑥스러워한다",
+     "en": "at a bedding stall she has found a pillow embroidered with a small sleeping dream-beast and holds it up at arm's length, delighted and a little embarrassed to be looking at her own likeness",
+     "world": "the stall keeper insists it brings very good sleep",
+     "exprs": [
+      "amused",
+      "soft_smile",
+      "flustered"
+     ],
+     "places": [
+      "ll_baku_capital_avenue",
+      "ul_night_market",
+      "wd_fantasy_market_square",
+      "wd_steampunk_shop_arcade",
+      "wd_cyberpunk_stair_market",
+      "wd_mecha_ring_cafe",
+      "wd_solarpunk_timber_market"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ],
+     "types": [
+      "baku"
+     ]
+    },
+    {
+     "key": "bku_sleepy_spell",
+     "kind": "stillness",
+     "ko": "단정히 앉은 채 잠들자 주위 사람들까지 꾸벅꾸벅 졸기 시작한다",
+     "en": "she has fallen asleep sitting perfectly upright with her hands folded in her lap, utterly composed — and one by one everyone around her has started to yawn and nod off too",
+     "world": "only one person is still awake, looking around in confusion",
+     "exprs": [
+      "calm",
+      "soft_smile"
+     ],
+     "places": [
+      "ll_baku_palace_gallery",
+      "ul_last_train",
+      "ul_laundromat",
+      "wd_fantasy_royal_library",
+      "wd_steampunk_tea_room",
+      "wd_cyberpunk_maglev_car",
+      "wd_mecha_star_window",
+      "wd_solarpunk_forest_cafe"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "baku"
+     ]
+    },
+    {
+     "key": "bku_eat_nightmare",
+     "kind": "encounter",
+     "ko": "악몽에서 깨어 떠는 이 곁에 앉아 머리 위 검은 안개를 손끝으로 거둬 준다",
+     "en": "a stranger has jolted awake from a nightmare, pale and shaking — she sits down beside him, draws a faint curl of dark mist from the air above his head with two fingers, and it melts away; his face eases at once",
+     "world": "he takes a long, shaky breath and finally smiles",
+     "exprs": [
+      "gentle",
+      "calm",
+      "soft_smile"
+     ],
+     "places": [
+      "ll_baku_sleeping_chamber",
+      "ul_bus_stop_rain",
+      "ul_night_diner",
+      "ul_stairwell",
+      "wd_fantasy_inn_room",
+      "wd_steampunk_grand_station",
+      "wd_cyberpunk_late_office",
+      "wd_mecha_crew_cabin",
+      "wd_solarpunk_green_flat"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "baku"
+     ]
+    },
+    {
+     "key": "bku_hiccup_smoke",
+     "kind": "mishap",
+     "ko": "악몽을 너무 먹은 밤, 딸꾹질과 함께 검은 연기가 퐁 새어 나온다",
+     "en": "after a night of eating too many nightmares she has let out a small hiccup and a little puff of dark smoke has escaped with it — she covers her mouth with her sleeve, deeply embarrassed",
+     "world": "the person across the table watches the tiny cloud drift away",
+     "exprs": [
+      "flustered",
+      "surprised"
+     ],
+     "places": [
+      "ll_baku_palace_gallery",
+      "ul_night_diner",
+      "ul_convenience_store",
+      "wd_fantasy_tavern",
+      "wd_steampunk_opera_foyer",
+      "wd_cyberpunk_noodle_bar",
+      "wd_mecha_mess_deck",
+      "wd_solarpunk_forest_cafe"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ],
+     "types": [
+      "baku"
+     ]
+    },
+    {
+     "key": "bku_mist_path",
+     "kind": "weather",
+     "ko": "짙은 아침 안개 속을 걷자 안개가 그에게 빨려 들어 길이 트인다",
+     "en": "a thick morning mist has rolled in and she walks slowly through it, the mist curling toward her and thinning wherever she passes, leaving a clear path behind her",
+     "world": "people step out of the fog into the clear lane she leaves",
+     "exprs": [
+      "calm",
+      "wistful"
+     ],
+     "places": [
+      "ll_baku_misty_ricefields",
+      "ll_baku_river_shallows",
+      "ul_overpass",
+      "wd_lore_bamboo_grove",
+      "wd_fantasy_harbour",
+      "wd_steampunk_canal_quay",
+      "wd_cyberpunk_hover_ferry",
+      "wd_mecha_colony_park",
+      "wd_solarpunk_garden_canal"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "baku"
+     ]
+    },
+    {
+     "key": "bku_good_dream",
+     "kind": "discovery",
+     "ko": "잠든 이에게서 빠져나온 좋은 꿈을 두 손에 받아 살며시 돌려놓는다",
+     "en": "a sleeper's happy dream has drifted out as a small glowing cloud — she catches it in her cupped hands, looks at it fondly for a moment, and gently puts it back",
+     "world": "the sleeper smiles in their sleep",
+     "exprs": [
+      "gentle",
+      "soft_smile",
+      "wistful"
+     ],
+     "places": [
+      "ll_baku_sleeping_chamber",
+      "ul_last_train",
+      "wd_fantasy_inn_room",
+      "wd_steampunk_tea_room",
+      "wd_cyberpunk_capsule_flat",
+      "wd_mecha_crew_cabin",
+      "wd_solarpunk_green_flat"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ],
+     "types": [
+      "baku"
+     ]
+    },
+    {
+     "key": "bku_pillow_queue",
+     "kind": "rush",
+     "ko": "소문이 나서 베개를 안은 불면증 손님들이 그 앞에 줄을 선다",
+     "en": "word has spread and a long queue of sleepless people has formed in front of her, each one hugging a pillow — she looks down the line, startled, then quietly rolls up her sleeves",
+     "world": "the queue stretches out of sight around the corner",
+     "exprs": [
+      "surprised",
+      "amused",
+      "determined"
+     ],
+     "places": [
+      "ll_baku_capital_avenue",
+      "ul_night_market",
+      "ul_convenience_store",
+      "wd_fantasy_guild_hall",
+      "wd_steampunk_market_hall",
+      "wd_cyberpunk_stair_market",
+      "wd_mecha_spaceport",
+      "wd_solarpunk_harvest_plaza"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "baku"
+     ]
+    },
+    {
+     "key": "bku_pillow_catch",
+     "kind": "challenge",
+     "ko": "베개 싸움 중 날아온 베개를 보지도 않고 한 손으로 받는다",
+     "en": "a pillow fight has broken out and a stray pillow is flying straight at her — she catches it with one hand without even looking up, the cup of tea in her other hand never spilling a drop",
+     "world": "the room goes quiet, then bursts out laughing",
+     "exprs": [
+      "calm",
+      "half_smile",
+      "amused"
+     ],
+     "places": [
+      "ll_baku_sleeping_chamber",
+      "wd_fantasy_inn_room",
+      "wd_steampunk_tea_room",
+      "wd_cyberpunk_capsule_flat",
+      "wd_mecha_crew_cabin",
+      "wd_solarpunk_green_flat"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "baku"
+     ]
+    },
+    {
+     "key": "bku_star_count",
+     "kind": "stillness",
+     "ko": "누워 별을 세다가 세는 도중에 스르르 잠든다",
+     "en": "she lies back on the grass counting stars, one hand raised to trace them across the sky, and has drifted off to sleep halfway through the count, her hand still lifted",
+     "world": "a cool night breeze stirs the grass around her",
+     "exprs": [
+      "calm",
+      "wistful",
+      "soft_smile"
+     ],
+     "places": [
+      "ll_baku_moon_pond",
+      "ul_rooftop_tank",
+      "wd_fantasy_herb_garden",
+      "wd_steampunk_observatory",
+      "wd_cyberpunk_roof_pool",
+      "wd_mecha_star_window",
+      "wd_solarpunk_wildflower_terrace"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "baku"
+     ]
+    },
+    {
+     "key": "bku_first_snow",
+     "kind": "weather",
+     "ko": "첫눈이 내리자 손바닥을 펴고 서서 거리 전체가 고요해진다",
+     "en": "the first snow has begun to fall and she stands quite still with one palm turned up, catching the flakes, and the whole street around her grows hushed and slow",
+     "world": "passers-by lower their voices without knowing why",
+     "exprs": [
+      "calm",
+      "wistful",
+      "gentle"
+     ],
+     "places": [
+      "ll_baku_snow_garden",
+      "ul_alley_lamp",
+      "wd_lore_mountain_shrine",
+      "wd_fantasy_castle_wall",
+      "wd_steampunk_clock_rooftops",
+      "wd_cyberpunk_sky_balcony",
+      "wd_mecha_colony_park",
+      "wd_solarpunk_sky_bridge"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "baku"
+     ]
+    },
+    {
+     "key": "bku_palace_night",
+     "kind": "stillness",
+     "ko": "깊은 밤 궁궐 회랑을 홀로 걸으며 침소마다 새어 나온 악몽을 거둔다",
+     "en": "deep in the night she walks the palace galleries alone, a faint dark mist drifting out from each sleeping chamber toward her and turning to soft silver light in her hand",
+     "world": "behind the blinds, the sleepers breathe slow and easy",
+     "exprs": [
+      "calm",
+      "gentle",
+      "pensive"
+     ],
+     "places": [
+      "ll_baku_palace_gallery",
+      "ll_baku_moon_pond",
+      "ll_baku_sleeping_chamber"
+     ],
+     "worlds": [
+      "lore"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "baku"
+     ]
+    }
+   ]
+  },
+  "nekomata": {
+   "land_en": "the lamplit merchant towns, back alleys and riverside show streets of Edo-period Japan",
+   "sign_en": "her ghost-fire lantern — a tiny round paper lantern charm glowing pale blue",
+   "hide": {
+    "conceal": "a cotton towel tied over her head hides her cat ears, and a long coat falling to her calves keeps both tails tucked out of sight",
+    "giveaway": "the pale cream tips of two tails flicking out below the hem of her coat"
+   },
+   "lore_land": [
+    {
+     "key": "merchant_veranda",
+     "ko": "상가 뒤뜰 툇마루",
+     "base": "home_living",
+     "en": "the back veranda of an old Edo rice merchant's house — a polished wooden engawa over a small moss garden, sliding paper screens and a tall paper andon lamp"
+    },
+    {
+     "key": "show_tents",
+     "ko": "강변 구경거리 천막 거리",
+     "base": "street_market",
+     "en": "a riverside street of Edo show tents — reed-screened booths with striped cloth awnings, a tightrope strung between tall bamboo poles and stalls of grilled dumplings"
+    },
+    {
+     "key": "back_alley",
+     "ko": "나가야 뒷골목 우물가",
+     "base": "street_alley",
+     "en": "a narrow Edo back alley of wooden row houses — lattice fronts, pots of morning glories, a shared well with a wooden bucket and laundry poles overhead"
+    },
+    {
+     "key": "tile_rooftops",
+     "ko": "달밤의 기와 지붕 위",
+     "base": "street_rooftop",
+     "en": "the dark tiled rooftops of an Edo town under a full moon — long ridges, a wooden fire-watch ladder and paper lanterns glowing in the streets below",
+     "times": [
+      "night_out",
+      "past_midnight"
+     ]
+    },
+    {
+     "key": "river_bridge",
+     "ko": "큰 강 나무 다리",
+     "base": "water_river",
+     "en": "a long wooden arched bridge over a wide river in Edo — flat boats hung with paper lanterns passing below and willows trailing along the banks"
+    },
+    {
+     "key": "teahouse",
+     "ko": "길가 찻집 평상",
+     "base": "street_cafe",
+     "en": "a roadside teahouse of Edo — red-cloth benches under a reed awning, an iron kettle steaming on a brazier and skewers of sweet dumplings on a lacquered tray"
+    },
+    {
+     "key": "lamp_oil_shop",
+     "ko": "등유 · 초 가게",
+     "base": "street_shop",
+     "en": "an Edo lamp-oil and candle shop — rows of glazed oil jars, bundles of rush wicks, paper andon lamps hanging from dark beams and a wooden counter worn smooth",
+     "indoor": true
+    },
+    {
+     "key": "summer_festival",
+     "ko": "여름 축제 춤마당",
+     "base": "street_park",
+     "en": "a summer festival dance ground in an Edo town — a wooden drum tower strung with rows of paper lanterns and townspeople in light cotton robes dancing in a wide ring",
+     "seasons": [
+      "summer"
+     ],
+     "times": [
+      "night_out"
+     ]
+    }
+   ],
+   "events": [
+    {
+     "key": "nk_lamp_oil",
+     "kind": "mishap",
+     "ko": "한밤에 등잔 기름을 손가락에 찍다가 들킨다",
+     "en": "she has been caught at midnight dipping one fingertip into the oil of a lamp, and she freezes with the glistening finger halfway to her lips, eyes very wide, while the flame flickers beside her",
+     "world": "someone holding a candle stares at her from the doorway",
+     "exprs": [
+      "flustered",
+      "surprised"
+     ],
+     "places": [
+      "ll_nekomata_merchant_veranda",
+      "ll_nekomata_lamp_oil_shop",
+      "wd_fantasy_inn_room",
+      "wd_fantasy_tavern",
+      "wd_steampunk_tea_room",
+      "wd_steampunk_opera_foyer"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ],
+     "types": [
+      "nekomata"
+     ]
+    },
+    {
+     "key": "nk_towel_dance",
+     "kind": "festival",
+     "ko": "수건을 머리에 쓰고 춤판에 끼자 모두가 따라 춤춘다",
+     "en": "she has tied a cotton towel over her head and slipped into the dance with light, perfect steps — within moments everyone around her is dancing in time with her without knowing why",
+     "world": "even the drummer has stood up to dance",
+     "exprs": [
+      "playful",
+      "amused",
+      "soft_smile"
+     ],
+     "places": [
+      "ll_nekomata_summer_festival",
+      "ul_night_market",
+      "wd_fantasy_midsummer_green",
+      "wd_steampunk_bandstand_park",
+      "wd_cyberpunk_lower_club",
+      "wd_mecha_colony_park",
+      "wd_solarpunk_harvest_plaza"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "nekomata"
+     ]
+    },
+    {
+     "key": "nk_fish_skewer",
+     "kind": "prank",
+     "ko": "노점 생선꼬치를 슬쩍하고 시치미 뗀 얼굴로 값을 내민다",
+     "en": "she has lifted a skewer of grilled fish from a stall while the cook looked away, and now holds out a coin with a perfectly innocent face — the skewer behind her back already half eaten",
+     "world": "the cook squints at her, then at the empty spot on his grill",
+     "exprs": [
+      "mischievous",
+      "knowing_smirk",
+      "playful"
+     ],
+     "places": [
+      "ll_nekomata_show_tents",
+      "ul_night_market",
+      "wd_fantasy_market_square",
+      "wd_steampunk_market_hall",
+      "wd_cyberpunk_noodle_bar",
+      "wd_mecha_ring_cafe",
+      "wd_solarpunk_harvest_plaza"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "nekomata"
+     ]
+    },
+    {
+     "key": "nk_ridge_walk",
+     "kind": "stillness",
+     "ko": "지붕 용마루를 길처럼 사뿐히 걷는다",
+     "en": "she is strolling along the ridge of a high roof as easily as down a street, never looking at her feet, a small lantern swinging from her fingers",
+     "world": "far below, someone points up at her and rubs his eyes",
+     "exprs": [
+      "calm",
+      "playful",
+      "soft_smile"
+     ],
+     "places": [
+      "ll_nekomata_tile_rooftops",
+      "ul_rooftop_tank",
+      "wd_fantasy_castle_wall",
+      "wd_steampunk_clock_rooftops",
+      "wd_cyberpunk_sky_balcony",
+      "wd_solarpunk_sky_bridge"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "nekomata"
+     ]
+    },
+    {
+     "key": "nk_sun_nap",
+     "kind": "stillness",
+     "ko": "볕 드는 자리에 몸을 말고 곤히 잠든다",
+     "en": "she has curled up in the one warm patch of afternoon sun on a bench and fallen fast asleep, one sleeve over her eyes and her knees drawn up",
+     "world": "a passer-by smiles and steps quietly around her",
+     "exprs": [
+      "calm",
+      "soft_smile"
+     ],
+     "places": [
+      "ll_nekomata_teahouse",
+      "ll_nekomata_merchant_veranda",
+      "wd_fantasy_herb_garden",
+      "wd_steampunk_tea_room",
+      "wd_cyberpunk_capsule_flat",
+      "wd_mecha_star_window",
+      "wd_solarpunk_wildflower_terrace"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "nekomata"
+     ]
+    },
+    {
+     "key": "nk_yarn_pounce",
+     "kind": "mishap",
+     "ko": "굴러가는 실뭉치에 저도 모르게 덤벼들었다가 시치미 뗀다",
+     "en": "a ball of yarn has rolled off a stall and she has pounced on it before she could stop herself — now she stands up holding it out to its owner, smoothing her hair as if nothing happened",
+     "world": "the stall keeper takes the yarn back with a puzzled look",
+     "exprs": [
+      "flustered",
+      "amused"
+     ],
+     "places": [
+      "ll_nekomata_back_alley",
+      "ul_laundromat",
+      "wd_fantasy_market_square",
+      "wd_steampunk_shop_arcade",
+      "wd_cyberpunk_stair_market",
+      "wd_mecha_parts_shop",
+      "wd_solarpunk_repair_shop"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "nekomata"
+     ]
+    },
+    {
+     "key": "nk_blue_wick",
+     "kind": "encounter",
+     "ko": "바람에 등불을 못 켜는 노점상 대신 손가락 끝으로 푸른 불을 붙여 준다",
+     "en": "a stall keeper has been fumbling to light his lantern in the wind — she snaps her fingers beside the wick and a small pale-blue flame blooms on it, and she walks on as if she had done nothing at all",
+     "world": "the stall keeper stares at the blue flame, then after her",
+     "exprs": [
+      "half_smile",
+      "calm",
+      "playful"
+     ],
+     "places": [
+      "ll_nekomata_back_alley",
+      "ul_night_market",
+      "ul_alley_lamp",
+      "wd_fantasy_tavern",
+      "wd_steampunk_canal_quay",
+      "wd_cyberpunk_stair_market",
+      "wd_solarpunk_garden_canal"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "nekomata"
+     ]
+    },
+    {
+     "key": "nk_well_gossip",
+     "kind": "encounter",
+     "ko": "우물가 수다에 턱을 괴고 끼어들어 한마디로 모두를 놀래킨다",
+     "en": "she is perched on the edge of a well listening to the neighbours' gossip with great interest, chin in her hand — and she has just added one quiet remark that makes them all gasp",
+     "world": "the neighbours lean in, demanding to know how she knew",
+     "exprs": [
+      "amused",
+      "curious",
+      "knowing_smirk"
+     ],
+     "places": [
+      "ll_nekomata_back_alley",
+      "ul_laundromat",
+      "wd_lore_village_well",
+      "wd_fantasy_bakery",
+      "wd_steampunk_tea_room",
+      "wd_cyberpunk_glow_laundromat",
+      "wd_mecha_mess_deck",
+      "wd_solarpunk_forest_cafe"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ],
+     "types": [
+      "nekomata"
+     ]
+    },
+    {
+     "key": "nk_rain_dash",
+     "kind": "weather",
+     "ko": "소나기에 누구보다 먼저 처마 밑으로 숨어 비가 그칠 때까지 버틴다",
+     "en": "a sudden shower has started and she has darted under the nearest eaves faster than anyone, shaking the drops from her sleeves with a small shiver and plainly refusing to step out until it stops",
+     "world": "others run past her through the rain",
+     "exprs": [
+      "mildly_annoyed",
+      "flustered"
+     ],
+     "places": [
+      "ll_nekomata_back_alley",
+      "ul_bus_stop_rain",
+      "wd_fantasy_harbour",
+      "wd_steampunk_grand_station",
+      "wd_cyberpunk_stair_market",
+      "wd_mecha_colony_park",
+      "wd_solarpunk_garden_canal"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "nekomata"
+     ]
+    },
+    {
+     "key": "nk_lantern_sway",
+     "kind": "prank",
+     "ko": "손을 한 번 젓자 거리의 등불이 모두 춤추듯 흔들린다",
+     "en": "she has given one lazy wave of her hand and every lantern along the street has begun to sway and bob in time, like a line of dancers — she watches with her chin raised, very pleased with herself",
+     "world": "people stop and look up at the dancing lanterns",
+     "exprs": [
+      "playful",
+      "amused",
+      "proud"
+     ],
+     "places": [
+      "ll_nekomata_summer_festival",
+      "ll_nekomata_river_bridge",
+      "ul_night_market",
+      "wd_fantasy_midsummer_green",
+      "wd_steampunk_canal_quay",
+      "wd_cyberpunk_stair_market",
+      "wd_mecha_colony_park",
+      "wd_solarpunk_garden_canal"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "nekomata"
+     ]
+    },
+    {
+     "key": "nk_tail_hem",
+     "kind": "mishap",
+     "ko": "옷자락이 걸려 들린 순간 두 꼬리가 드러나 황급히 덮는다",
+     "en": "the hem of her robe has caught on a nail as she turned and for one moment both tails showed beneath it — she sweeps the hem down with both hands and smiles far too calmly",
+     "world": "the young clerk behind the counter blinks and decides he imagined it",
+     "exprs": [
+      "flustered",
+      "half_smile"
+     ],
+     "places": [
+      "ll_nekomata_lamp_oil_shop",
+      "ll_nekomata_teahouse",
+      "ll_nekomata_back_alley"
+     ],
+     "worlds": [
+      "lore"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "nekomata"
+     ]
+    },
+    {
+     "key": "nk_moon_fires",
+     "kind": "stillness",
+     "ko": "달밤 지붕 위에 앉아 도깨비불을 거느리고 잠든 마을을 내려다본다",
+     "en": "she sits on a moonlit roof ridge with both tails curled behind her, a slow ring of small pale-blue ghost-fires circling around her as she looks down over the sleeping town",
+     "world": "below, a single night watchman's lantern moves along the empty street",
+     "exprs": [
+      "calm",
+      "wistful",
+      "soft_smile"
+     ],
+     "places": [
+      "ll_nekomata_tile_rooftops",
+      "ll_nekomata_river_bridge"
+     ],
+     "worlds": [
+      "lore"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "nekomata"
+     ]
+    }
+   ]
+  },
+  "baishe": {
+   "land_en": "the willow-lined West Lake of Southern Song Hangzhou — its causeways, arched stone bridges, herb shops, tea houses and lakeside pagodas in the spring rain",
+   "sign_en": "her white snake hairpin — a slim silver hairpin with a small white snake coiled around it",
+   "hide": {
+    "conceal": "her hair worn loose over the sides of her neck and long sleeves drawn over the backs of her hands hide the faint white scales, and she keeps her gaze lowered so no one notices the slit of her pupils",
+    "giveaway": "her pupils narrowing to thin slits for a moment when the light catches her eyes"
+   },
+   "lore_land": [
+    {
+     "key": "broken_bridge",
+     "ko": "봄비 내리는 서호 단교",
+     "base": "travel_lake",
+     "en": "the Broken Bridge on the West Lake of Hangzhou — a low arched stone bridge over misty jade water, willows trailing along the causeway and a pagoda faint on the far shore",
+     "weathers": [
+      "drizzle",
+      "shower"
+     ]
+    },
+    {
+     "key": "herb_shop",
+     "ko": "항저우 약방 안",
+     "base": "street_shop",
+     "en": "a Southern Song herbal medicine shop in Hangzhou — a tall wall of small wooden herb drawers, bundles of dried herbs hanging from the beams, a stone mortar and porcelain jars on a long counter",
+     "indoor": true
+    },
+    {
+     "key": "su_causeway",
+     "ko": "버들 늘어진 소제 둑길",
+     "base": "street_park",
+     "en": "the long Su Causeway across West Lake — a path of pale stone between rows of weeping willows and peach trees in blossom, small arched bridges and lake water on both sides",
+     "seasons": [
+      "spring"
+     ]
+    },
+    {
+     "key": "lotus_pavilion",
+     "ko": "연꽃 핀 호숫가 정자",
+     "base": "park_pond",
+     "en": "a small lakeside pavilion of red pillars and a curved tiled roof, its stone steps running down into a wide bed of lotus in full pink bloom",
+     "seasons": [
+      "summer"
+     ]
+    },
+    {
+     "key": "leifeng_pagoda",
+     "ko": "노을 진 뇌봉탑 아래",
+     "base": "travel_lookout",
+     "en": "the foot of the Leifeng Pagoda on its hill above West Lake — a tall octagonal pagoda of brick and timber eaves, pines on the slope and the lake glowing below in the evening sun",
+     "times": [
+      "commute_pm"
+     ]
+    },
+    {
+     "key": "tea_house",
+     "ko": "호숫가 찻집 이층",
+     "base": "street_cafe",
+     "en": "the upper floor of a lakeside tea house in Hangzhou — low lacquered tables, celadon tea bowls, lattice windows thrown open onto the willows and boats on West Lake",
+     "indoor": true
+    },
+    {
+     "key": "lake_boat",
+     "ko": "서호 놀잇배 위",
+     "base": "travel_ferry",
+     "en": "a small roofed pleasure boat on West Lake — a bamboo awning, cushions and a teapot on a low table, a boatman's long oar and green hills reflected in the still water"
+    },
+    {
+     "key": "riverside_market",
+     "ko": "청하방 저잣거리",
+     "base": "street_market",
+     "en": "a busy market street of Southern Song Hangzhou — two-storey timber shops with paper lanterns and cloth awnings, stalls of silk, fans, sweets and oil-paper umbrellas, crowds on the stone-paved road"
+    }
+   ],
+   "events": [
+    {
+     "key": "bsh_festival_wine",
+     "kind": "mishap",
+     "ko": "축제 술 한 모금에 어질어질해져 눈동자가 가늘어진다",
+     "en": "someone has pressed a cup of strong festival wine into her hands and a single sip has made her sway — she sets the cup down with exaggerated care, blinking hard as her pupils narrow to thin slits",
+     "world": "the person who poured it leans in, worried",
+     "exprs": [
+      "flustered",
+      "surprised"
+     ],
+     "places": [
+      "ul_night_diner",
+      "ul_night_market",
+      "ll_baishe_tea_house",
+      "ll_baishe_riverside_market",
+      "wd_fantasy_tavern",
+      "wd_steampunk_tea_room",
+      "wd_cyberpunk_noodle_bar",
+      "wd_mecha_ring_cafe",
+      "wd_solarpunk_harvest_plaza"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ],
+     "types": [
+      "baishe"
+     ]
+    },
+    {
+     "key": "bsh_umbrella_lend",
+     "kind": "romance",
+     "ko": "비에 젖은 낯선 이에게 우산을 내민다",
+     "en": "a stranger caught without an umbrella is huddled under a narrow awning, and she has stepped up and tilted her umbrella over him so that her own shoulder is left in the rain — she offers him the handle with a small smile",
+     "world": "he stares at her, rain dripping from his fringe",
+     "exprs": [
+      "gentle",
+      "soft_smile",
+      "calm"
+     ],
+     "places": [
+      "ul_bus_stop_rain",
+      "ul_crosswalk_crowd",
+      "ll_baishe_broken_bridge",
+      "ll_baishe_su_causeway",
+      "wd_fantasy_market_square",
+      "wd_steampunk_canal_quay",
+      "wd_cyberpunk_stair_market",
+      "wd_solarpunk_sky_bridge"
+     ],
+     "cweather": "shower|downpour|drizzle",
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "baishe"
+     ]
+    },
+    {
+     "key": "bsh_herb_packet",
+     "kind": "encounter",
+     "ko": "기침하는 상인에게 약초 꾸러미를 쥐여 준다",
+     "en": "a stall keeper has been coughing all afternoon, and she has quietly pressed a small paper packet of dried herbs into his hand, explaining how to brew it with one finger raised like a strict physician",
+     "world": "he bows his thanks, already looking a little better",
+     "exprs": [
+      "gentle",
+      "serious",
+      "soft_smile"
+     ],
+     "places": [
+      "ul_night_market",
+      "ul_convenience_store",
+      "ll_baishe_riverside_market",
+      "ll_baishe_herb_shop",
+      "wd_fantasy_market_square",
+      "wd_steampunk_market_hall",
+      "wd_cyberpunk_stair_market",
+      "wd_mecha_spaceport",
+      "wd_solarpunk_timber_market"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter"
+     ],
+     "types": [
+      "baishe"
+     ]
+    },
+    {
+     "key": "bsh_frog_stare",
+     "kind": "mishap",
+     "ko": "탁자에 뛰어오른 개구리를 너무 오래 뚫어지게 본다",
+     "en": "a little green frog has hopped up onto her table and she has gone perfectly still, staring at it far too intently — then she catches herself, flushes and looks pointedly at the ceiling",
+     "world": "the frog hops away, unbothered",
+     "exprs": [
+      "flustered",
+      "focused",
+      "amused"
+     ],
+     "places": [
+      "ul_night_diner",
+      "ll_baishe_lotus_pavilion",
+      "ll_baishe_tea_house",
+      "wd_fantasy_herb_garden",
+      "wd_steampunk_tea_room",
+      "wd_cyberpunk_sky_balcony",
+      "wd_mecha_colony_park",
+      "wd_solarpunk_forest_cafe"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ],
+     "types": [
+      "baishe"
+     ]
+    },
+    {
+     "key": "bsh_sun_stone",
+     "kind": "stillness",
+     "ko": "햇볕 든 돌 위에 앉아 눈을 감고 볕을 쬔다",
+     "en": "she has found a flat stone warmed by the sun and settled on it with her eyes closed and her face tipped up to the light, perfectly content and utterly still",
+     "world": "a passer-by smiles at how peaceful she looks",
+     "exprs": [
+      "calm",
+      "soft_smile"
+     ],
+     "places": [
+      "ll_baishe_su_causeway",
+      "ll_baishe_lotus_pavilion",
+      "ul_rooftop_tank",
+      "wd_lore_wild_spring",
+      "wd_fantasy_castle_wall",
+      "wd_steampunk_clock_rooftops",
+      "wd_cyberpunk_roof_pool",
+      "wd_mecha_colony_park",
+      "wd_solarpunk_wildflower_terrace"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "baishe"
+     ]
+    },
+    {
+     "key": "bsh_cool_hand",
+     "kind": "encounter",
+     "ko": "손이 닿은 사람이 그 차가움에 깜짝 놀란다",
+     "en": "someone has brushed her hand while passing her a cup and jumped at how cool her skin is — she draws her hand back into her sleeve with an apologetic little smile",
+     "world": "the other person rubs their fingers, puzzled",
+     "exprs": [
+      "half_smile",
+      "gentle",
+      "flustered"
+     ],
+     "places": [
+      "ul_last_train",
+      "ul_laundromat",
+      "ll_baishe_tea_house",
+      "wd_fantasy_inn_room",
+      "wd_steampunk_opera_foyer",
+      "wd_cyberpunk_maglev_car",
+      "wd_mecha_mess_deck",
+      "wd_solarpunk_solar_tram"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up"
+     ],
+     "types": [
+      "baishe"
+     ]
+    },
+    {
+     "key": "bsh_rain_sigh",
+     "kind": "weather",
+     "ko": "그가 한숨을 쉬자 맑은 하늘에서 가랑비가 내린다",
+     "en": "she has let out a small, wistful sigh and a soft drizzle has begun to fall out of a clear sky — she holds out one palm to the drops as if they were an old friend",
+     "world": "people around her look up in surprise and open their umbrellas",
+     "exprs": [
+      "calm",
+      "wistful",
+      "half_smile"
+     ],
+     "places": [
+      "ll_baishe_broken_bridge",
+      "ll_baishe_lake_boat",
+      "ul_overpass",
+      "ul_crosswalk_crowd",
+      "wd_lore_crossroads",
+      "wd_fantasy_harbour",
+      "wd_steampunk_canal_quay",
+      "wd_cyberpunk_hover_ferry",
+      "wd_mecha_star_window",
+      "wd_solarpunk_garden_canal"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "baishe"
+     ]
+    },
+    {
+     "key": "bsh_scent_test",
+     "kind": "challenge",
+     "ko": "눈 가리고 약초 향 맞히기에서 하나도 틀리지 않는다",
+     "en": "an apothecary has challenged her to name his herbs blindfolded by scent alone — she has named every one in the row without a single mistake and lifts the blindfold to his astonished face",
+     "world": "the onlookers count along and burst into applause",
+     "exprs": [
+      "confident",
+      "proud",
+      "half_smile"
+     ],
+     "places": [
+      "ll_baishe_herb_shop",
+      "ll_baishe_riverside_market",
+      "ul_night_market",
+      "wd_fantasy_herb_garden",
+      "wd_steampunk_market_hall",
+      "wd_cyberpunk_mod_shop",
+      "wd_mecha_parts_shop",
+      "wd_solarpunk_bio_lab"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter"
+     ],
+     "types": [
+      "baishe"
+     ]
+    },
+    {
+     "key": "bsh_dragon_boat",
+     "kind": "festival",
+     "ko": "단오 용선 경주에서 누구보다 크게 응원한다",
+     "en": "at the summer boat race she has forgotten all her poise and is cheering the boats on from the bank, waving a small paper fan high over her head",
+     "world": "the drums of the racing boats thunder across the water",
+     "exprs": [
+      "amused",
+      "playful",
+      "proud"
+     ],
+     "places": [
+      "ll_baishe_su_causeway",
+      "ll_baishe_lake_boat",
+      "ul_night_market",
+      "wd_fantasy_harbour",
+      "wd_steampunk_canal_quay",
+      "wd_cyberpunk_hover_ferry",
+      "wd_solarpunk_garden_canal"
+     ],
+     "cseason": "^summer$",
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "baishe"
+     ]
+    },
+    {
+     "key": "bsh_window_slit",
+     "kind": "discovery",
+     "ko": "유리창에 비친 제 눈동자가 가늘어진 걸 보고 얼른 깜박인다",
+     "en": "she has caught her own reflection in a dark window and noticed her pupils have narrowed to slits — she blinks quickly until they are round again and glances around to make sure no one saw",
+     "world": "behind her, the street goes on without noticing",
+     "exprs": [
+      "surprised",
+      "flustered"
+     ],
+     "places": [
+      "ul_last_train",
+      "ul_alley_lamp",
+      "ul_taxi_seat",
+      "ll_baishe_tea_house",
+      "wd_fantasy_inn_room",
+      "wd_steampunk_shop_arcade",
+      "wd_cyberpunk_capsule_flat",
+      "wd_mecha_crew_cabin",
+      "wd_solarpunk_green_flat"
+     ],
+     "frames": [
+      "face_close",
+      "chest_up",
+      "waist_up"
+     ],
+     "types": [
+      "baishe"
+     ]
+    },
+    {
+     "key": "bsh_pagoda_dusk",
+     "kind": "stillness",
+     "ko": "노을 속 뇌봉탑을 오래 올려다본다",
+     "en": "she stands alone at the foot of the pagoda as the evening sun sinks over the lake, one hand resting on its old brick base, gazing up at its tiers for a long, quiet moment",
+     "world": "the evening drums of the city drift faintly across the water",
+     "exprs": [
+      "wistful",
+      "pensive",
+      "calm"
+     ],
+     "places": [
+      "ll_baishe_leifeng_pagoda",
+      "ll_baishe_broken_bridge"
+     ],
+     "worlds": [
+      "lore"
+     ],
+     "times": [
+      "commute_pm"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "baishe"
+     ]
+    }
+   ]
+  },
+  "kalavinka": {
+   "land_en": "the royal capital of Unified Silla at Gyeongju — palace ponds and pavilions under grey tiled roofs, tile kilns on the hillsides, pine valleys and the bright East Sea coast",
+   "sign_en": "her end-tile pendant — a small round grey roof-tile charm with a winged figure in relief",
+   "hide": {
+    "conceal": "a long, loose travelling cape gathered over her folded wings, the long plumes of her tail tucked up and pinned beneath its hem",
+    "giveaway": "one curled ivory plume-tip peeking out below the hem of her cape"
+   },
+   "lore_land": [
+    {
+     "key": "palace_pond",
+     "ko": "월지 연못가 누각",
+     "base": "park_pond",
+     "en": "the palace pond of Silla at Gyeongju — a timber pavilion on a stone platform, grey tiled roofs, lotus pads on still water and small pine-covered islands"
+    },
+    {
+     "key": "tile_kiln",
+     "ko": "기와 가마터 작업장",
+     "base": "studio_art",
+     "en": "a royal tile workshop on a hillside outside Gyeongju — rows of grey clay end-tiles drying on wooden racks, round moulds, a domed brick kiln breathing warm smoke",
+     "indoor": true
+    },
+    {
+     "key": "palace_corridor",
+     "ko": "궁궐 처마 밑 회랑",
+     "base": "street_park",
+     "en": "a long roofed corridor of a Silla palace — red-painted pillars, grey tiles with round winged end-tiles along the eaves, a raked courtyard of pale sand beyond"
+    },
+    {
+     "key": "pine_valley",
+     "ko": "남산 소나무 골짜기",
+     "base": "travel_trail",
+     "en": "a pine valley on a granite hill south of Gyeongju — a stream over smooth boulders, twisted red-barked pines and azaleas among the rocks",
+     "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+     ]
+    },
+    {
+     "key": "capital_market",
+     "ko": "서라벌 저잣거리",
+     "base": "street_market",
+     "en": "a market street of the Silla capital — tiled and thatched shops, stalls of celadon-glazed pottery, silk, dried fish and glass beads, ox carts on the earthen road"
+    },
+    {
+     "key": "music_hall",
+     "ko": "궁중 음악 연습방",
+     "base": "stage_dance",
+     "en": "a practice hall of the Silla court musicians — a polished wooden floor, a long zither on a low stand, racks of bamboo pipes, drums and a folding screen painted with clouds",
+     "indoor": true
+    },
+    {
+     "key": "willow_stream",
+     "ko": "버들 늘어진 냇가",
+     "base": "water_river",
+     "en": "a willow-lined stream on the plain below the Silla capital — clear shallow water over pebbles, stepping stones, rice fields and low hills beyond"
+    },
+    {
+     "key": "east_sea_shore",
+     "ko": "동해 바닷가 솔숲",
+     "base": "travel_coast",
+     "en": "the East Sea shore beyond the Silla capital — a crescent of pale sand, wind-bent pines, rocks in the surf and a fishing boat drawn up on the beach"
+    }
+   ],
+   "events": [
+    {
+     "key": "kv_train_hush",
+     "kind": "encounter",
+     "ko": "무심코 흥얼거리자 칸 안이 조용해진다",
+     "en": "she has started humming to herself without noticing, and the whole carriage has gone quiet to listen — she suddenly realises everyone is looking at her and claps a hand over her mouth",
+     "world": "an old man in the next seat gestures for her to keep going",
+     "exprs": [
+      "flustered",
+      "surprised",
+      "soft_smile"
+     ],
+     "places": [
+      "ul_last_train",
+      "ul_taxi_seat",
+      "ul_bus_stop_rain",
+      "wd_fantasy_inn_room",
+      "wd_steampunk_grand_station",
+      "wd_cyberpunk_maglev_car",
+      "wd_mecha_crew_cabin",
+      "wd_solarpunk_solar_tram"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ],
+     "types": [
+      "kalavinka"
+     ]
+    },
+    {
+     "key": "kv_perfect_score",
+     "kind": "celebration",
+     "ko": "노래방 점수가 만점으로 터진다",
+     "en": "she has sung one song and the machine has burst into its perfect-score fanfare with confetti lights spinning — she lowers the microphone, blinking, as her friends leap up from the sofa",
+     "world": "the friends hammer the tambourine in triumph",
+     "exprs": [
+      "surprised",
+      "proud",
+      "amused"
+     ],
+     "places": [
+      "ul_karaoke_hall",
+      "ul_rooftop_bar",
+      "wd_fantasy_tavern",
+      "wd_steampunk_opera_foyer",
+      "wd_cyberpunk_lower_club",
+      "wd_mecha_mess_deck",
+      "wd_solarpunk_harvest_plaza"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter"
+     ],
+     "types": [
+      "kalavinka"
+     ]
+    },
+    {
+     "key": "kv_hiccup_trill",
+     "kind": "mishap",
+     "ko": "딸꾹질이 새소리 같은 지저귐으로 나온다",
+     "en": "she has the hiccups and every one of them comes out as a bright little birdsong trill — she presses both hands over her mouth as the next one escapes anyway",
+     "world": "the people around her look up for the bird",
+     "exprs": [
+      "flustered",
+      "surprised"
+     ],
+     "places": [
+      "ul_convenience_store",
+      "ul_stairwell",
+      "ll_kalavinka_capital_market",
+      "wd_fantasy_royal_library",
+      "wd_steampunk_tea_room",
+      "wd_cyberpunk_late_office",
+      "wd_mecha_sim_room",
+      "wd_solarpunk_forest_cafe"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up"
+     ],
+     "types": [
+      "kalavinka"
+     ]
+    },
+    {
+     "key": "kv_busker_duet",
+     "kind": "challenge",
+     "ko": "거리 가수의 노래 대결에 화음으로 답한다",
+     "en": "a street singer has playfully challenged her to a sing-off, and instead of competing she has joined his song in a soaring harmony that makes him stop strumming in awe",
+     "world": "a crowd gathers and coins rain into his open case",
+     "exprs": [
+      "playful",
+      "confident",
+      "soft_smile"
+     ],
+     "places": [
+      "ul_underpass",
+      "ul_overpass",
+      "ul_night_market",
+      "ll_kalavinka_capital_market",
+      "wd_fantasy_market_square",
+      "wd_steampunk_bandstand_park",
+      "wd_cyberpunk_stair_market",
+      "wd_mecha_spaceport",
+      "wd_solarpunk_harvest_plaza"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "kalavinka"
+     ]
+    },
+    {
+     "key": "kv_plume_escape",
+     "kind": "mishap",
+     "ko": "망토 밑에서 깃털 하나가 빠져나가 허둥지둥 붙잡는다",
+     "en": "a single curled ivory plume has slipped out from under her cape and is drifting away on the breeze — she lunges after it with both hands and snatches it out of the air just in time",
+     "world": "a passer-by blinks at the feather in her hands",
+     "exprs": [
+      "flustered",
+      "determined",
+      "relieved"
+     ],
+     "places": [
+      "ul_crosswalk_crowd",
+      "ul_rooftop_tank",
+      "ll_kalavinka_palace_corridor",
+      "wd_fantasy_castle_wall",
+      "wd_steampunk_mooring_tower",
+      "wd_cyberpunk_sky_balcony",
+      "wd_mecha_launch_deck",
+      "wd_solarpunk_sky_bridge"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "kalavinka"
+     ]
+    },
+    {
+     "key": "kv_chime_wind",
+     "kind": "weather",
+     "ko": "그가 흥얼거리자 바람이 일어 온 동네 풍경이 한 음으로 울린다",
+     "en": "a soft wind has risen the moment she began to hum, and every wind chime and hanging bell nearby has started ringing in tune with her — she looks around in wonder, still humming",
+     "world": "shopkeepers step out of their doors to listen",
+     "exprs": [
+      "curious",
+      "soft_smile",
+      "calm"
+     ],
+     "places": [
+      "ll_kalavinka_palace_corridor",
+      "ll_kalavinka_pine_valley",
+      "ul_overpass",
+      "ul_alley_lamp",
+      "wd_lore_crossroads",
+      "wd_fantasy_midsummer_green",
+      "wd_steampunk_clock_rooftops",
+      "wd_cyberpunk_sky_balcony",
+      "wd_mecha_colony_park",
+      "wd_solarpunk_wildflower_terrace"
+     ],
+     "cweather": "windy",
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "kalavinka"
+     ]
+    },
+    {
+     "key": "kv_kitten_lullaby",
+     "kind": "stillness",
+     "ko": "울어 대는 길고양이를 자장가로 재운다",
+     "en": "a tiny stray kitten has been mewing in a doorway, and she has crouched beside it singing a soft lullaby until it curled up asleep against her ankle",
+     "world": "a passer-by stops, smiling, and does not dare to make a sound",
+     "exprs": [
+      "gentle",
+      "soft_smile",
+      "calm"
+     ],
+     "places": [
+      "ul_alley_lamp",
+      "ul_laundromat",
+      "ul_rooftop_tank",
+      "ll_kalavinka_willow_stream",
+      "wd_lore_village_well",
+      "wd_fantasy_bakery",
+      "wd_steampunk_canal_quay",
+      "wd_cyberpunk_glow_laundromat",
+      "wd_mecha_colony_park",
+      "wd_solarpunk_green_flat"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "kalavinka"
+     ]
+    },
+    {
+     "key": "kv_speaker_pop",
+     "kind": "craft_fail",
+     "ko": "첫 음을 내자 스피커가 버티지 못하고 펑 꺼진다",
+     "en": "she has sung the first high note of her song into the microphone and the speaker beside her has given a loud pop and gone dead — she freezes mid-note, staring at the thin wisp of smoke",
+     "world": "the sound technician buries his face in his hands",
+     "exprs": [
+      "flustered",
+      "surprised",
+      "amused"
+     ],
+     "places": [
+      "ul_karaoke_hall",
+      "ul_rooftop_bar",
+      "wd_fantasy_tavern",
+      "wd_steampunk_bandstand_park",
+      "wd_cyberpunk_holo_arcade",
+      "wd_cyberpunk_lower_club",
+      "wd_mecha_ring_cafe",
+      "wd_solarpunk_harvest_plaza"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter"
+     ],
+     "types": [
+      "kalavinka"
+     ]
+    },
+    {
+     "key": "kv_tile_twin",
+     "kind": "discovery",
+     "ko": "처마 끝 수막새에서 자기 모습을 발견한다",
+     "en": "she has spotted a round end-tile on the eaves carved with a winged figure that looks just like her, and she stands beneath it tilting her head to match its pose, delighted",
+     "world": "a passer-by looks from the tile to her and back again",
+     "exprs": [
+      "curious",
+      "amused",
+      "proud"
+     ],
+     "places": [
+      "ll_kalavinka_palace_corridor",
+      "ll_kalavinka_palace_pond",
+      "ll_kalavinka_tile_kiln",
+      "ul_alley_lamp",
+      "wd_lore_village_well",
+      "wd_fantasy_royal_library",
+      "wd_steampunk_clock_rooftops"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "kalavinka"
+     ]
+    },
+    {
+     "key": "kv_lantern_parade",
+     "kind": "festival",
+     "ko": "등불 행렬 맨 앞에서 노래하며 걷는다",
+     "en": "she is walking at the head of the evening lantern parade, a paper lantern swinging from one hand, singing the old tune so clearly that the whole procession has fallen in step behind her",
+     "world": "the crowd along the street hums along",
+     "exprs": [
+      "soft_smile",
+      "playful",
+      "proud"
+     ],
+     "places": [
+      "ul_night_market",
+      "ll_kalavinka_capital_market",
+      "ll_kalavinka_palace_pond",
+      "wd_fantasy_midsummer_green",
+      "wd_steampunk_bandstand_park",
+      "wd_cyberpunk_stair_market",
+      "wd_mecha_colony_park",
+      "wd_solarpunk_harvest_plaza"
+     ],
+     "times": [
+      "night_out"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "kalavinka"
+     ]
+    },
+    {
+     "key": "kv_pond_song",
+     "kind": "stillness",
+     "ko": "달밤 연못가 누각 난간에 서서 홀로 노래한다",
+     "en": "she stands alone at the rail of the pond pavilion under the moon, wings half-raised and plumes trailing over the boards, singing softly across the still water as the lotus leaves tremble",
+     "world": "far off in the palace, a lamp is lit in a window",
+     "exprs": [
+      "calm",
+      "wistful",
+      "soft_smile"
+     ],
+     "places": [
+      "ll_kalavinka_palace_pond",
+      "ll_kalavinka_palace_corridor",
+      "wd_lore_moon_road"
+     ],
+     "worlds": [
+      "lore"
+     ],
+     "times": [
+      "night_out",
+      "past_midnight"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "kalavinka"
+     ]
+    }
+   ]
+  },
+  "banshee": {
+   "land_en": "the green hills and bogs of late-medieval Gaelic Ireland — stone tower houses of the old families, round grassy mounds, misty river fords and narrow lanes between dry-stone walls",
+   "sign_en": "her silver comb — a fine long-toothed comb of old silver tucked into her hair",
+   "hide": {
+    "conceal": "a long grey wool coat with the hood up and soft gloves cover the faint translucency at her fingertips, and her long hair is wound into a tight braid tucked under the collar so its misty ends stay hidden",
+    "giveaway": "a thin wisp of silver mist escaping from the end of her braid"
+   },
+   "lore_land": [
+    {
+     "key": "tower_hall",
+     "ko": "옛 가문 돌탑 집의 큰방",
+     "base": "home_living",
+     "en": "inside the hall of an old Gaelic tower house — thick stone walls hung with woven hangings, a peat fire on the hearth, carved wooden benches and a narrow arched window",
+     "indoor": true
+    },
+    {
+     "key": "misty_ford",
+     "ko": "안개 낀 여울",
+     "base": "water_river",
+     "en": "a misty river ford of flat stepping stones under alder trees, reeds along the banks and wet green fields fading into the mist beyond"
+    },
+    {
+     "key": "bog_road",
+     "ko": "토탄 늪 둑길",
+     "base": "travel_trail",
+     "en": "a raised track across a wide brown bog, cut turf stacked to dry, white tufts of cotton-grass and dark pools reflecting the sky"
+    },
+    {
+     "key": "green_mound",
+     "ko": "언덕 위 둥근 요정 무덤",
+     "base": "travel_lookout",
+     "en": "a round grassy mound on a hilltop ringed by a low stone bank, one old thorn tree bent by the wind and a view over misty green valleys"
+    },
+    {
+     "key": "feast_hall",
+     "ko": "족장의 잔칫날 큰 홀",
+     "base": "evening_gala",
+     "en": "the great hall of a Gaelic chieftain's castle on a feast night — long tables of food, a harper playing beside the fire and torches burning on the stone walls",
+     "indoor": true,
+     "times": [
+      "commute_pm",
+      "night_out"
+     ]
+    },
+    {
+     "key": "stone_lane",
+     "ko": "돌담 사이 오솔길",
+     "base": "street_park",
+     "en": "a narrow green lane between mossy dry-stone walls and hazel hedges, foxgloves along the verge and an old stone well at the bend"
+    },
+    {
+     "key": "west_cliffs",
+     "ko": "서쪽 바다 높은 절벽",
+     "base": "travel_coast",
+     "en": "the top of high grey sea cliffs on the western coast, Atlantic waves breaking far below, wildflowers in the short wind-blown grass"
+    },
+    {
+     "key": "fair_town",
+     "ko": "장 서는 작은 성벽 마을",
+     "base": "street_market",
+     "en": "a small walled Gaelic market town on fair day, stalls of wool, butter, baskets and pottery around a stone market house, people crowding the muddy lanes"
+    }
+   ],
+   "events": [
+    {
+     "key": "bs_comb_lost",
+     "kind": "mishap",
+     "ko": "은빗을 잃어버려 의자 밑까지 조용히 샅샅이 뒤진다",
+     "en": "her silver comb is gone from her hair and she is searching for it with quiet, desperate care — under the cushions, behind the curtain, down on one knee peering beneath a bench",
+     "world": "someone nearby holds up a silver glint they have just found by the door",
+     "exprs": [
+      "flustered",
+      "focused",
+      "relieved"
+     ],
+     "places": [
+      "ll_banshee_tower_hall",
+      "ul_laundromat",
+      "ul_night_diner",
+      "wd_fantasy_inn_room",
+      "wd_steampunk_tea_room",
+      "wd_cyberpunk_capsule_flat",
+      "wd_mecha_crew_cabin",
+      "wd_solarpunk_green_flat"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "banshee"
+     ]
+    },
+    {
+     "key": "bs_take_umbrella",
+     "kind": "weather",
+     "ko": "맑은 날 우산을 챙기라고 조용히 일러 준다 — 곧 소나기가 쏟아진다",
+     "en": "on a perfectly clear afternoon she quietly pressed an umbrella into a friend's hands — and now the sudden downpour is hammering down and the friend turns to stare at her from under it",
+     "world": "everyone else scatters for cover in the rain",
+     "exprs": [
+      "calm",
+      "knowing_smirk",
+      "half_smile"
+     ],
+     "places": [
+      "ul_bus_stop_rain",
+      "ul_crosswalk_crowd",
+      "ll_banshee_fair_town",
+      "wd_fantasy_market_square",
+      "wd_steampunk_shop_arcade",
+      "wd_cyberpunk_stair_market",
+      "wd_mecha_colony_park",
+      "wd_solarpunk_sky_bridge"
+     ],
+     "cweather": "shower|downpour",
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "banshee"
+     ]
+    },
+    {
+     "key": "bs_one_verse",
+     "kind": "stillness",
+     "ko": "한 소절 불렀을 뿐인데 방 안이 숨죽인 채 고요해졌다",
+     "en": "she was asked for a song and sang only one soft, old verse — and now the whole noisy room has gone utterly silent, people sitting very still with faraway eyes",
+     "world": "a cup hangs forgotten halfway to someone's lips",
+     "exprs": [
+      "calm",
+      "wistful",
+      "soft_smile"
+     ],
+     "places": [
+      "ul_karaoke_hall",
+      "ll_banshee_feast_hall",
+      "wd_fantasy_tavern",
+      "wd_steampunk_opera_foyer",
+      "wd_cyberpunk_lower_club",
+      "wd_mecha_mess_deck",
+      "wd_solarpunk_forest_cafe"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "banshee"
+     ]
+    },
+    {
+     "key": "bs_old_name",
+     "kind": "encounter",
+     "ko": "낯선 노신사의 성을 듣자 오래된 친척처럼 반가워한다",
+     "en": "an elderly gentleman has just told her his family name, and her face has lit with quiet recognition — she is telling him the names of his great-great-grandparents while he listens, astonished",
+     "world": "the old man leans in, hanging on every word",
+     "exprs": [
+      "gentle",
+      "soft_smile",
+      "surprised"
+     ],
+     "places": [
+      "ll_banshee_fair_town",
+      "ll_banshee_stone_lane",
+      "ul_night_diner",
+      "wd_fantasy_royal_library",
+      "wd_steampunk_grand_station",
+      "wd_cyberpunk_noodle_bar",
+      "wd_mecha_ring_cafe",
+      "wd_solarpunk_forest_cafe"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "banshee"
+     ]
+    },
+    {
+     "key": "bs_mist_indoors",
+     "kind": "mishap",
+     "ko": "안으로 들어오자 머리끝 안개가 따라 들어와 가게가 뿌옇게 찼다",
+     "en": "she has stepped in out of the night and a slow tide of silver mist has rolled in after her from the ends of her hair, filling the little shop to knee height — she stands in it, trying to look as if nothing is happening",
+     "world": "the shopkeeper waves a hand through the fog, baffled",
+     "exprs": [
+      "flustered",
+      "half_smile",
+      "calm"
+     ],
+     "places": [
+      "ul_convenience_store",
+      "ll_banshee_tower_hall",
+      "ll_banshee_fair_town",
+      "wd_lore_village_square"
+     ],
+     "worlds": [
+      "lore"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "banshee"
+     ]
+    },
+    {
+     "key": "bs_comb_salon",
+     "kind": "challenge",
+     "ko": "은빗 한 번에 엉킨 머리가 비단처럼 풀려 손님들이 줄을 섰다",
+     "en": "a friend's hopelessly tangled hair has met her silver comb, and one slow stroke has left it falling smooth as silk — now a whole line of hopeful people has formed behind the chair",
+     "world": "the queue of tangled heads waits its turn",
+     "exprs": [
+      "proud",
+      "amused",
+      "focused"
+     ],
+     "places": [
+      "hair_salon",
+      "ll_banshee_tower_hall",
+      "wd_fantasy_inn_room",
+      "wd_steampunk_steam_bath",
+      "wd_cyberpunk_glow_laundromat",
+      "wd_mecha_crew_cabin",
+      "wd_solarpunk_green_flat"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "banshee"
+     ]
+    },
+    {
+     "key": "bs_harp_duet",
+     "kind": "celebration",
+     "ko": "잔칫날 하프 연주자와 옛 노래를 함께 불러 모두 숨을 죽인다",
+     "en": "at the height of the feast the old harper has begun a tune only she knows the words to, and she sings softly beside him while the whole hall listens, cups lowered",
+     "world": "firelight flickers over the hushed faces at the long tables",
+     "exprs": [
+      "soft_smile",
+      "wistful",
+      "calm"
+     ],
+     "places": [
+      "ll_banshee_feast_hall",
+      "wd_fantasy_tavern",
+      "wd_steampunk_bandstand_park",
+      "wd_cyberpunk_lower_club",
+      "wd_mecha_mess_deck",
+      "wd_solarpunk_harvest_plaza"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "banshee"
+     ]
+    },
+    {
+     "key": "bs_wind_song",
+     "kind": "stillness",
+     "ko": "바람 소리가 그녀 노래처럼 들려 다들 돌아본다 — 입은 다물고 있다",
+     "en": "a long, sad wind is singing around the corner and everyone has turned to look at her, sure the voice is hers — she stands with her lips firmly closed, looking back at them",
+     "world": "the wind tugs at coats and scarves all along the street",
+     "exprs": [
+      "calm",
+      "mildly_annoyed",
+      "half_smile"
+     ],
+     "places": [
+      "ll_banshee_bog_road",
+      "ll_banshee_west_cliffs",
+      "ul_rooftop_tank",
+      "ul_overpass",
+      "wd_fantasy_castle_wall",
+      "wd_steampunk_clock_rooftops",
+      "wd_cyberpunk_sky_balcony",
+      "wd_mecha_launch_deck",
+      "wd_solarpunk_sky_bridge"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "banshee"
+     ],
+     "cweather": "windy"
+    },
+    {
+     "key": "bs_samhain_prize",
+     "kind": "festival",
+     "ko": "늦가을 축제 분장 대회 — 분장 안 했는데 일등 상을 받았다",
+     "en": "she only came to watch the autumn costume parade, but the judges have just pinned the first prize ribbon on her grey cloak — she holds it up, quietly bewildered, while the crowd claps",
+     "world": "the costumed contestants crowd around to admire her 'make-up'",
+     "exprs": [
+      "surprised",
+      "amused",
+      "half_smile"
+     ],
+     "places": [
+      "ll_banshee_fair_town",
+      "ul_night_market",
+      "wd_fantasy_market_square",
+      "wd_steampunk_market_hall",
+      "wd_cyberpunk_stair_market",
+      "wd_mecha_colony_park",
+      "wd_solarpunk_harvest_plaza"
+     ],
+     "cseason": "^autumn$",
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "banshee"
+     ]
+    },
+    {
+     "key": "bs_ford_rinse",
+     "kind": "seasonal",
+     "ko": "첫서리 내린 새벽 여울가에서 긴 머리를 헹구고 빗는다",
+     "en": "on the first frosty morning of the year she kneels on a flat stone at the ford, rinsing her long hair in the icy water and then combing it out with her silver comb, steam rising from the stream",
+     "world": "the frost on the reeds glitters in the low sun",
+     "exprs": [
+      "calm",
+      "pensive",
+      "gentle"
+     ],
+     "places": [
+      "ll_banshee_misty_ford",
+      "wd_lore_winter_lake",
+      "wd_fantasy_elf_bath",
+      "wd_solarpunk_garden_canal"
+     ],
+     "cseason": "^(autumn|winter)$",
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "banshee"
+     ]
+    },
+    {
+     "key": "bs_stopped_clock",
+     "kind": "discovery",
+     "ko": "몇십 년 멈춰 있던 집안 시계를 그녀가 빗질하듯 쓰다듬자 다시 돈다",
+     "en": "the old family clock in the hall has not ticked for fifty years — she has brushed its dusty face with her fingertips in passing, and now its pendulum is swinging again",
+     "world": "the household gathers in the doorway, listening to the tick",
+     "exprs": [
+      "curious",
+      "surprised",
+      "soft_smile"
+     ],
+     "places": [
+      "wd_fantasy_royal_library",
+      "wd_steampunk_grand_station",
+      "wd_steampunk_observatory",
+      "wd_cyberpunk_late_office",
+      "wd_mecha_star_window",
+      "wd_solarpunk_green_flat"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "banshee"
+     ]
+    }
+   ]
+  },
+  "selkie": {
+   "land_en": "the windswept islands of old Orkney and Shetland — black skerries and pale sand bays, stone crofts with turf roofs, standing stones on the heather and a cold grey northern sea",
+   "sign_en": "her sealskin — a folded wrap of dappled silver-grey sealskin she never lets out of reach",
+   "hide": {
+    "conceal": "a long wool coat and a thick knitted scarf hide the faint grey spots on her shoulders and arms, gloves cover the fine webbing at her fingers, and her folded sealskin is tucked away in a big shoulder bag she keeps one hand on",
+    "giveaway": "a corner of dappled grey fur peeking out of her bag"
+   },
+   "lore_land": [
+    {
+     "key": "skerry_beach",
+     "ko": "검은 암초 아래 모래 해변",
+     "base": "water_beach",
+     "en": "a pale sand bay below black skerries on an Orkney shore, sea-foam on the sand, kelp drying on the flat rocks and a long low island on the horizon"
+    },
+    {
+     "key": "croft_house",
+     "ko": "돌담 크로프트 집 안",
+     "base": "home_kitchen",
+     "en": "inside a stone crofthouse — a peat fire on an open hearth, a box bed in the wall, a spinning wheel and a heavy wooden chest with an iron lock by the wall",
+     "indoor": true
+    },
+    {
+     "key": "island_harbour",
+     "ko": "섬마을 돌 부두",
+     "base": "travel_ferry",
+     "en": "a small stone harbour of a northern island town, tarred wooden fishing boats tied up, creels and nets piled on the quay and a grey sea beyond the breakwater"
+    },
+    {
+     "key": "stone_ring",
+     "ko": "히스 벌판의 선돌 고리",
+     "base": "travel_trail",
+     "en": "a great ring of tall grey standing stones on a heather moor between two lochs, wide sky and wind-flattened grass"
+    },
+    {
+     "key": "sea_cliffs",
+     "ko": "붉은 사암 바다 절벽",
+     "base": "travel_lookout",
+     "en": "the top of high red-sandstone sea cliffs beside a lone sea stack, pink sea thrift in the short grass and waves booming far below"
+    },
+    {
+     "key": "net_green",
+     "ko": "그물 말리는 언덕 풀밭",
+     "base": "drying_terrace",
+     "en": "a grassy drying green above the harbour, brown fishing nets stretched on wooden poles and washing flapping in the sea wind"
+    },
+    {
+     "key": "winter_dance",
+     "ko": "겨울밤 농가 춤판",
+     "base": "stage_dance",
+     "en": "a big farmhouse kitchen cleared for a winter dance, a fiddler on a chair beside the peat fire and dancers on the flagstone floor under oil lamps",
+     "indoor": true,
+     "times": [
+      "commute_pm",
+      "night_out"
+     ],
+     "seasons": [
+      "winter"
+     ]
+    },
+    {
+     "key": "midsummer_shore",
+     "ko": "한밤에도 밝은 하지 바닷가",
+     "base": "travel_coast",
+     "en": "a long white shell-sand beach on a midsummer night in the northern isles, the sky still pale and glowing at midnight, a small driftwood fire on the sand",
+     "times": [
+      "night_out",
+      "past_midnight"
+     ],
+     "seasons": [
+      "summer"
+     ]
+    }
+   ],
+   "events": [
+    {
+     "key": "sk_bag_check",
+     "kind": "breakdown",
+     "ko": "괜히 불안해져 가방 속 가죽이 그대로 있는지 또 확인한다",
+     "en": "for the third time in an hour she has slipped a hand into her shoulder bag just to touch the soft fur folded inside — and lets out a small, relieved breath",
+     "world": "the person beside her glances at the bag, puzzled",
+     "exprs": [
+      "relieved",
+      "calm",
+      "soft_smile"
+     ],
+     "places": [
+      "ul_last_train",
+      "ul_bus_stop_rain",
+      "ul_night_diner",
+      "ll_selkie_island_harbour",
+      "wd_lore_village_square",
+      "wd_fantasy_tavern",
+      "wd_steampunk_grand_station",
+      "wd_cyberpunk_maglev_car",
+      "wd_mecha_spaceport",
+      "wd_solarpunk_solar_tram"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ],
+     "types": [
+      "selkie"
+     ]
+    },
+    {
+     "key": "sk_sea_call",
+     "kind": "stillness",
+     "ko": "파도 소리에 하던 일을 멈추고 바다 쪽을 오래 바라본다",
+     "en": "the sound of the surf has reached her and she has stopped in the middle of what she was doing, turned toward the sea, quite still, her eyes far away",
+     "world": "the wind tugs at her hair and the waves keep coming in",
+     "exprs": [
+      "wistful",
+      "pensive",
+      "calm"
+     ],
+     "places": [
+      "ll_selkie_skerry_beach",
+      "ll_selkie_sea_cliffs",
+      "ll_selkie_net_green",
+      "wd_fantasy_harbour",
+      "wd_steampunk_canal_quay",
+      "wd_cyberpunk_hover_ferry",
+      "wd_mecha_star_window",
+      "wd_solarpunk_garden_canal"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "selkie"
+     ]
+    },
+    {
+     "key": "sk_cold_swim",
+     "kind": "challenge",
+     "ko": "얼음장 바다 수영 내기 — 혼자 한참 헤엄치고 태연히 걸어 나온다",
+     "en": "the dare was one quick dip in the freezing water — she has swum out past the point and back and now walks calmly out of the waves, not even shivering, while the others hop on the shore wrapped in towels",
+     "world": "the shivering challengers stare at her, teeth chattering",
+     "exprs": [
+      "confident",
+      "amused",
+      "half_smile"
+     ],
+     "places": [
+      "ll_selkie_skerry_beach",
+      "ll_selkie_midsummer_shore",
+      "wd_fantasy_harbour",
+      "wd_cyberpunk_roof_pool",
+      "wd_solarpunk_swim_pond",
+      "wd_mecha_colony_park"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "selkie"
+     ]
+    },
+    {
+     "key": "sk_fish_doorstep",
+     "kind": "encounter",
+     "ko": "문 앞에 누군가 싱싱한 생선 바구니를 또 두고 갔다",
+     "en": "she has opened her door to find another basket of fresh herring left on the step, still wet with seawater, and no footprints but a trail of drips leading back toward the shore",
+     "world": "a neighbour peers over the fence at the mysterious basket",
+     "exprs": [
+      "surprised",
+      "amused",
+      "gentle"
+     ],
+     "places": [
+      "ll_selkie_croft_house",
+      "ll_selkie_net_green",
+      "wd_fantasy_inn_room",
+      "wd_steampunk_canal_quay",
+      "wd_cyberpunk_capsule_flat",
+      "wd_mecha_crew_cabin",
+      "wd_solarpunk_green_flat"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "selkie"
+     ]
+    },
+    {
+     "key": "sk_wet_prints",
+     "kind": "mishap",
+     "ko": "바닷가에서 집 문까지 젖은 맨발 자국이 줄지어 들켰다",
+     "en": "she slipped home quietly — but a neat line of wet bare footprints runs all the way from the shore to her door, and she stands in the doorway looking down at them, caught",
+     "world": "a passer-by follows the footprints with their eyes, right up to her",
+     "exprs": [
+      "flustered",
+      "half_smile",
+      "surprised"
+     ],
+     "places": [
+      "ll_selkie_croft_house",
+      "ll_selkie_island_harbour",
+      "wd_lore_village_square",
+      "wd_fantasy_market_square",
+      "wd_steampunk_shop_arcade",
+      "wd_cyberpunk_stair_market",
+      "wd_mecha_ring_cafe",
+      "wd_solarpunk_sky_bridge"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "selkie"
+     ]
+    },
+    {
+     "key": "sk_seven_tears",
+     "kind": "romance",
+     "ko": "바닷가에서 우는 낯선 이 — 눈물 일곱 방울이 바다에 떨어지자 그녀가 나타났다",
+     "en": "a stranger sitting alone on the shore has let seven tears fall into the sea, and when they look up she is standing there in the shallows, sealskin over her shoulders, holding out a hand",
+     "world": "the stranger stares, tears forgotten",
+     "exprs": [
+      "gentle",
+      "soft_smile",
+      "calm"
+     ],
+     "places": [
+      "ll_selkie_skerry_beach",
+      "ll_selkie_midsummer_shore",
+      "wd_lore_moon_road",
+      "dr_moon_lake"
+     ],
+     "worlds": [
+      "lore"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "selkie"
+     ]
+    },
+    {
+     "key": "sk_coat_mixup",
+     "kind": "mishap",
+     "ko": "옷걸이의 남의 회색 털코트를 제 가죽인 줄 알고 꼭 끌어안았다",
+     "en": "she has spotted a grey fur coat on the cloakroom rail, gasped and hugged it tight to her chest — only to realise it is someone else's, and its owner is standing right there",
+     "world": "the coat's owner raises an eyebrow, holding out a hand for it",
+     "exprs": [
+      "flustered",
+      "surprised",
+      "half_smile"
+     ],
+     "places": [
+      "ul_karaoke_hall",
+      "ul_night_diner",
+      "wd_fantasy_tavern",
+      "wd_steampunk_opera_foyer",
+      "wd_cyberpunk_lower_club",
+      "wd_mecha_mess_deck",
+      "wd_solarpunk_forest_cafe"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "selkie"
+     ]
+    },
+    {
+     "key": "sk_fog_guide",
+     "kind": "weather",
+     "ko": "짙은 바다 안개 속에서 혼자 길을 알아 사람들을 이끈다",
+     "en": "a thick sea fog has rolled in and nobody can see past arm's length — except her: she walks calmly ahead through the grey, leading a little chain of people holding hands behind her",
+     "world": "the line of people shuffles after her, clutching each other's hands",
+     "exprs": [
+      "calm",
+      "focused",
+      "gentle"
+     ],
+     "places": [
+      "ll_selkie_island_harbour",
+      "ll_selkie_stone_ring",
+      "ul_overpass",
+      "wd_fantasy_castle_wall",
+      "wd_steampunk_canal_quay",
+      "wd_cyberpunk_hover_ferry",
+      "wd_mecha_colony_park",
+      "wd_solarpunk_sky_bridge"
+     ],
+     "cweather": "fog",
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "selkie"
+     ]
+    },
+    {
+     "key": "sk_first_reel",
+     "kind": "festival",
+     "ko": "처음 춰 보는 겨울 춤인데 파도처럼 술술 이끈다",
+     "en": "she swore she had never danced a reel before, yet she is gliding through every turn as smoothly as a wave, and now the whole line is following her lead",
+     "world": "the fiddler grins and plays faster",
+     "exprs": [
+      "amused",
+      "soft_smile",
+      "surprised"
+     ],
+     "places": [
+      "ll_selkie_winter_dance",
+      "ll_selkie_midsummer_shore",
+      "wd_fantasy_midsummer_green",
+      "wd_steampunk_bandstand_park",
+      "wd_solarpunk_harvest_plaza",
+      "wd_mecha_colony_park"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "selkie"
+     ]
+    },
+    {
+     "key": "sk_salt_tea",
+     "kind": "craft_fail",
+     "ko": "차에 설탕 대신 소금을 듬뿍 — 혼자만 맛있다며 마신다",
+     "en": "she has stirred two big spoons of salt into everyone's tea instead of sugar — the others splutter, but she sips hers happily and cannot see the problem",
+     "world": "her guests set their cups down very carefully",
+     "exprs": [
+      "amused",
+      "curious",
+      "half_smile"
+     ],
+     "places": [
+      "ll_selkie_croft_house",
+      "ul_night_diner",
+      "wd_fantasy_bakery",
+      "wd_steampunk_tea_room",
+      "wd_cyberpunk_noodle_bar",
+      "wd_mecha_ring_cafe",
+      "wd_solarpunk_forest_cafe"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ],
+     "types": [
+      "selkie"
+     ]
+    },
+    {
+     "key": "sk_chest_key",
+     "kind": "discovery",
+     "ko": "낡은 궤짝 밑바닥에서 잃어버린 줄 알았던 제 가죽을 찾았다",
+     "en": "clearing out an old wooden chest she has lifted a false bottom and found a folded dappled sealskin beneath it — she kneels very still, both hands resting on the fur",
+     "world": "dust drifts slowly in the light from the window",
+     "exprs": [
+      "surprised",
+      "wistful",
+      "relieved"
+     ],
+     "places": [
+      "ll_selkie_croft_house",
+      "wd_fantasy_inn_room",
+      "wd_steampunk_market_hall"
+     ],
+     "worlds": [
+      "lore",
+      "fantasy",
+      "steampunk"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "selkie"
+     ]
+    }
+   ]
+  },
+  "griffin": {
+   "land_en": "the gold-bearing mountains beyond Scythia and the Greek colonies of the Black Sea coast, as the archaic Greeks imagined them",
+   "sign_en": "her gold feather — a small gold pendant shaped like a single eagle feather",
+   "hide": {
+    "conceal": "a long, heavy hooded travelling cloak hangs from her shoulders to her ankles over her folded eagle wings and her tail, and the deep hood hides her feathered ears",
+    "giveaway": "the black tuft of a lion's tail flicking out from under the hem of her cloak"
+   },
+   "lore_land": [
+    {
+     "key": "gold_gully",
+     "ko": "금맥 흐르는 황토 협곡",
+     "base": "travel_trail",
+     "en": "a sun-baked mountain gully of pale ochre rock veined with gold, a goat path climbing between boulders and nuggets glinting in the dry stream bed"
+    },
+    {
+     "key": "griffin_nest",
+     "ko": "절벽 위 금 깔린 둥지",
+     "base": "travel_lookout",
+     "en": "a great nest of branches on a high cliff ledge, lined with gold nuggets and loose eagle feathers, the steppe spreading endlessly far below"
+    },
+    {
+     "key": "olbia_agora",
+     "ko": "올비아 아고라 장터",
+     "base": "street_market",
+     "en": "the agora of the Greek colony of Olbia — stoas of pale stone, stacked amphorae of wine and grain, Greek merchants and Scythian traders in felt caps bargaining under awnings"
+    },
+    {
+     "key": "steppe_camp",
+     "ko": "초원의 스키타이 천막 마을",
+     "base": "travel_camp",
+     "en": "a Scythian camp on the open steppe — felt tents raised on wagons, horses grazing in the long grass, a cooking fire and bright woven saddle cloths drying on a rope"
+    },
+    {
+     "key": "goldsmith_shop",
+     "ko": "올비아 금세공 공방",
+     "base": "studio_art",
+     "en": "a Greek goldsmith's workshop in Olbia — small anvils, crucibles on a charcoal hearth, and gold plaques of stags and griffins in the animal style laid out on the bench",
+     "indoor": true
+    },
+    {
+     "key": "black_sea_shore",
+     "ko": "흑해 하구 갈대 해변",
+     "base": "travel_coast",
+     "en": "the sandy shore of the estuary below Olbia — reed beds, gulls and Greek merchant ships with painted eyes on their prows drawn up on the sand"
+    },
+    {
+     "key": "symposium",
+     "ko": "그리스 향연의 방",
+     "base": "evening_gala",
+     "en": "a Greek symposium room — couches along painted walls, a great mixing bowl of wine in the centre, black-figure cups and oil lamps glowing on low tables",
+     "indoor": true,
+     "times": [
+      "commute_pm",
+      "night_out"
+     ]
+    },
+    {
+     "key": "gold_stream",
+     "ko": "사금 반짝이는 산골 시내",
+     "base": "water_river",
+     "en": "a cold mountain stream running over pale gravel that sparkles with gold dust, wild apricot trees on the banks and snow peaks above"
+    }
+   ],
+   "events": [
+    {
+     "key": "gf_gold_sense",
+     "kind": "discovery",
+     "ko": "걷다 멈춰 돌 틈을 짚으니 잃어버린 금화가 나온다",
+     "en": "she has stopped mid-step, turned her head sharply and walked straight to a loose paving stone — beneath it lies a forgotten gold coin, and she holds it up between two fingers",
+     "world": "the people around her blink at the coin",
+     "exprs": [
+      "curious",
+      "proud",
+      "half_smile"
+     ],
+     "places": [
+      "wd_lore_village_square",
+      "ll_griffin_olbia_agora",
+      "wd_fantasy_market_square",
+      "wd_steampunk_shop_arcade",
+      "wd_cyberpunk_stair_market",
+      "wd_mecha_spaceport",
+      "wd_solarpunk_timber_market"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "griffin"
+     ]
+    },
+    {
+     "key": "gf_wing_shake",
+     "kind": "mishap",
+     "ko": "소나기 뒤 날개를 털다가 주위 사람을 흠뻑 적셨다",
+     "en": "after a sudden shower she has shaken out her wings like a great bird, spraying everyone around her — she folds them again with a small, apologetic nod",
+     "world": "the bystanders wipe water from their faces",
+     "exprs": [
+      "flustered",
+      "half_smile",
+      "surprised"
+     ],
+     "places": [
+      "ll_griffin_olbia_agora",
+      "wd_lore_village_square",
+      "ul_bus_stop_rain",
+      "ul_underpass"
+     ],
+     "worlds": [
+      "lore"
+     ],
+     "cweather": "shower|downpour|drizzle",
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "griffin"
+     ]
+    },
+    {
+     "key": "gf_hoard_rows",
+     "kind": "stillness",
+     "ko": "반짝이는 작은 보물을 선반에 줄 맞춰 늘어놓는다",
+     "en": "she is arranging her little hoard of shiny trinkets — coins, buttons, a brass key — on a shelf in perfectly straight rows, utterly absorbed",
+     "world": "a friend leans in the doorway, watching with a smile",
+     "exprs": [
+      "focused",
+      "calm",
+      "soft_smile"
+     ],
+     "places": [
+      "ll_griffin_griffin_nest",
+      "wd_fantasy_inn_room",
+      "wd_steampunk_workshop",
+      "wd_cyberpunk_capsule_flat",
+      "wd_mecha_crew_cabin",
+      "wd_solarpunk_green_flat"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ],
+     "types": [
+      "griffin"
+     ]
+    },
+    {
+     "key": "gf_arm_wrestle",
+     "kind": "challenge",
+     "ko": "금화 한 닢 내기 팔씨름 — 덩치 큰 용병을 가볍게 눕혔다",
+     "en": "a burly mercenary bet a gold coin he could beat her at arm-wrestling; she has just pinned his arm to the table without effort and pockets the coin with a calm nod",
+     "world": "the crowd around the table roars",
+     "exprs": [
+      "confident",
+      "proud",
+      "calm"
+     ],
+     "places": [
+      "ll_griffin_symposium",
+      "wd_fantasy_tavern",
+      "wd_steampunk_market_hall",
+      "wd_cyberpunk_noodle_bar",
+      "wd_mecha_mess_deck",
+      "wd_solarpunk_forest_cafe"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "griffin"
+     ]
+    },
+    {
+     "key": "gf_pickpocket",
+     "kind": "encounter",
+     "ko": "지갑으로 뻗은 소매치기 손목을 돌아보지도 않고 잡았다",
+     "en": "a pickpocket reached for her purse in the crowd and she has caught his wrist without even looking round, holding it up in the air while she finishes her conversation",
+     "world": "the thief squirms, caught fast",
+     "exprs": [
+      "calm",
+      "serious",
+      "half_smile"
+     ],
+     "places": [
+      "ul_crosswalk_crowd",
+      "ul_night_market",
+      "ll_griffin_olbia_agora",
+      "wd_fantasy_market_square",
+      "wd_steampunk_grand_station",
+      "wd_cyberpunk_maglev_car",
+      "wd_mecha_spaceport",
+      "wd_solarpunk_solar_tram"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "griffin"
+     ]
+    },
+    {
+     "key": "gf_feather_gust",
+     "kind": "weather",
+     "ko": "돌풍에 깃털이 흩날려 금빛 낙엽처럼 주위를 맴돈다",
+     "en": "a gust of wind has torn a handful of loose feathers from her and they whirl around her like golden leaves while she shields her eyes",
+     "world": "people reach up to catch the drifting feathers",
+     "exprs": [
+      "surprised",
+      "amused",
+      "soft_smile"
+     ],
+     "places": [
+      "ll_griffin_griffin_nest",
+      "ll_griffin_gold_gully",
+      "wd_fantasy_castle_wall",
+      "wd_steampunk_mooring_tower",
+      "wd_cyberpunk_sky_balcony",
+      "wd_mecha_launch_deck",
+      "wd_solarpunk_sky_bridge",
+      "ul_rooftop_tank"
+     ],
+     "cweather": "windy",
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "griffin"
+     ]
+    },
+    {
+     "key": "gf_lumpy_pendant",
+     "kind": "craft_fail",
+     "ko": "처음 만든 그리핀 펜던트가 울퉁불퉁한 오리처럼 나왔다",
+     "en": "she tried her hand at the goldsmith's bench and her first little griffin pendant has come out looking like a lumpy duck — she holds it up to the light with great dignity",
+     "world": "the master craftsman beside her bites back a smile",
+     "exprs": [
+      "flustered",
+      "amused",
+      "half_smile"
+     ],
+     "places": [
+      "ll_griffin_goldsmith_shop",
+      "wd_fantasy_armoury",
+      "wd_steampunk_workshop",
+      "wd_cyberpunk_mod_shop",
+      "wd_mecha_parts_shop",
+      "wd_solarpunk_repair_shop"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ],
+     "types": [
+      "griffin"
+     ]
+    },
+    {
+     "key": "gf_horse_ring",
+     "kind": "mishap",
+     "ko": "천막 마을 말들이 모두 슬금슬금 물러나 둥글게 비켜선다",
+     "en": "every horse in the camp has backed away from her into a nervous ring, and she stands very still in the middle holding out an apple on her open palm",
+     "world": "the herders scratch their heads",
+     "exprs": [
+      "gentle",
+      "flustered",
+      "soft_smile"
+     ],
+     "places": [
+      "ll_griffin_steppe_camp",
+      "ll_griffin_black_sea_shore"
+     ],
+     "worlds": [
+      "lore"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "griffin"
+     ]
+    },
+    {
+     "key": "gf_sun_bask",
+     "kind": "stillness",
+     "ko": "딱 한 군데 볕 드는 자리를 찾아 사자처럼 느긋이 쬔다",
+     "en": "she has found the one patch of hot sun and is basking in it, eyes half-closed and shoulders loose, as lazy and content as a lion on a warm rock",
+     "world": "people step quietly around her",
+     "exprs": [
+      "calm",
+      "soft_smile",
+      "gentle"
+     ],
+     "places": [
+      "ll_griffin_gold_gully",
+      "wd_lore_marble_cliff",
+      "wd_fantasy_castle_wall",
+      "wd_steampunk_clock_rooftops",
+      "wd_cyberpunk_roof_pool",
+      "wd_mecha_star_window",
+      "wd_solarpunk_wildflower_terrace"
+     ],
+     "times": [
+      "commute_am",
+      "midday",
+      "commute_pm"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "griffin"
+     ]
+    },
+    {
+     "key": "gf_torch_relay",
+     "kind": "festival",
+     "ko": "축제 횃불 이어달리기의 마지막 주자로 달린다",
+     "en": "she has been handed the torch for the last stretch of the festival relay race and is running flat out, the flame streaming behind her and the crowd cheering on both sides",
+     "world": "the crowd cheers her down the final stretch",
+     "exprs": [
+      "determined",
+      "confident",
+      "proud"
+     ],
+     "places": [
+      "ll_griffin_olbia_agora",
+      "wd_lore_marble_cliff",
+      "wd_fantasy_midsummer_green",
+      "wd_steampunk_bandstand_park",
+      "wd_cyberpunk_stair_market",
+      "wd_mecha_colony_park",
+      "wd_solarpunk_harvest_plaza"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "griffin"
+     ]
+    },
+    {
+     "key": "gf_shiny_climb",
+     "kind": "rush",
+     "ko": "탑 꼭대기 반짝이는 것을 보고 이미 반쯤 올라가 있다",
+     "en": "she has spotted something glittering at the very top of a tower and is already halfway up the wall after it, the friend she was walking with left calling from below",
+     "world": "her friend shouts up at her from the ground",
+     "exprs": [
+      "determined",
+      "curious",
+      "playful"
+     ],
+     "places": [
+      "ll_griffin_griffin_nest",
+      "wd_fantasy_castle_wall",
+      "wd_steampunk_clock_rooftops",
+      "ul_overpass",
+      "wd_cyberpunk_sky_balcony",
+      "wd_mecha_frame_hangar",
+      "wd_solarpunk_sky_bridge"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "griffin"
+     ]
+    }
+   ]
+  },
+  "melusine": {
+   "land_en": "the oak forests, springs and new-built castles of 14th-century Poitou in western France",
+   "sign_en": "her winged-serpent brooch — a small silver serpent with folded wings coiled around a drop of clear crystal",
+   "hide": {
+    "conceal": "a long, full gown with a deep trailing hem and a long hooded mantle hide her serpent tail and her folded wings",
+    "giveaway": "the glossy sea-green tip of a scaled tail slipping out from under her hem"
+   },
+   "lore_land": [
+    {
+     "key": "lusignan_hall",
+     "ko": "뤼지냥 성 큰 홀",
+     "base": "home_living",
+     "en": "inside the great hall of Lusignan castle — a tall stone hearth, painted ceiling beams, hunting tapestries on the walls and a long oak table laid with silver cups",
+     "indoor": true
+    },
+    {
+     "key": "fountain_thirst",
+     "ko": "쿨롱비에 숲 목마름의 샘",
+     "base": "park_pond",
+     "en": "the Fountain of Thirst in the oak forest of Coulombiers — clear water welling into a round basin of mossy grey stone, ferns and great oaks all around"
+    },
+    {
+     "key": "bath_chamber",
+     "ko": "성탑 안 토요일 목욕실",
+     "base": "spa_hammam",
+     "en": "a vaulted stone bath chamber high in a castle tower — a great round tub of polished stone filled with spring water, a heavy bolted oak door and steam drifting under the vault",
+     "indoor": true
+    },
+    {
+     "key": "oak_forest",
+     "ko": "멧돼지 사냥길 참나무 숲",
+     "base": "travel_trail",
+     "en": "an old oak forest in Poitou, a narrow hunting track winding between moss-covered trunks, acorns underfoot and shafts of light through the leaves"
+    },
+    {
+     "key": "vonne_valley",
+     "ko": "성 아래 본 강 골짜기",
+     "base": "water_river",
+     "en": "the green Vonne river valley below the castle spur, a stone mill on the bank, willows trailing in the water and the pale towers of Lusignan on the rock above"
+    },
+    {
+     "key": "castle_ramparts",
+     "ko": "새로 세운 성탑 성벽 길",
+     "base": "travel_lookout",
+     "en": "the wall-walk of Lusignan's new towers, pale limestone crenellations, banners without emblems snapping in the wind and the forest spreading to the horizon"
+    },
+    {
+     "key": "poitiers_market",
+     "ko": "푸아티에 장터 광장",
+     "base": "street_market",
+     "en": "the market square of medieval Poitiers — timber-framed houses, stalls of cloth, cheeses and pottery, and the tall front of a Romanesque church behind"
+    },
+    {
+     "key": "castle_garden",
+     "ko": "성 안 장미 정원",
+     "base": "street_park",
+     "en": "a walled castle garden with a small stone fountain, climbing roses, square herb beds and a turf bench under an apple tree",
+     "seasons": [
+      "spring",
+      "summer"
+     ]
+    }
+   ],
+   "events": [
+    {
+     "key": "ml_saturday_door",
+     "kind": "mishap",
+     "ko": "토요일, 목욕실 문을 잠그며 웃는데 치맛자락이 꿈틀댄다",
+     "en": "it is Saturday and she is bolting the bath-chamber door with a gracious smile for the household, while the hem of her gown twitches and ripples suspiciously behind her",
+     "world": "a maid in the corridor tilts her head at the moving hem",
+     "exprs": [
+      "flustered",
+      "half_smile",
+      "calm"
+     ],
+     "places": [
+      "ll_melusine_bath_chamber",
+      "ll_melusine_lusignan_hall"
+     ],
+     "worlds": [
+      "lore"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "melusine"
+     ]
+    },
+    {
+     "key": "ml_overnight_tower",
+     "kind": "challenge",
+     "ko": "하룻밤에 탑을 세우겠다더니 새벽에 정말 다 지어 놓았다",
+     "en": "she promised a new tower by morning — the workers arrive at first light to find it finished, and she is calmly brushing stone dust from her sleeves",
+     "world": "the workers stand open-mouthed at the foot of the new tower",
+     "exprs": [
+      "proud",
+      "confident",
+      "soft_smile"
+     ],
+     "places": [
+      "ll_melusine_castle_ramparts",
+      "wd_lore_village_square",
+      "wd_fantasy_castle_wall",
+      "wd_steampunk_clock_rooftops",
+      "wd_cyberpunk_sky_balcony",
+      "wd_mecha_launch_deck",
+      "wd_solarpunk_sky_bridge"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "melusine"
+     ]
+    },
+    {
+     "key": "ml_spring_taste",
+     "kind": "stillness",
+     "ko": "샘물을 손에 떠서 눈을 감고 물맛을 가늠한다",
+     "en": "she has paused at a fountain, cupped a little water in her palm and tasted it with her eyes closed, judging the spring as seriously as a vintner judges wine",
+     "world": "a passer-by stops to watch, puzzled",
+     "exprs": [
+      "calm",
+      "pensive",
+      "gentle"
+     ],
+     "places": [
+      "ll_melusine_fountain_thirst",
+      "ll_melusine_castle_garden",
+      "wd_fantasy_herb_garden",
+      "wd_steampunk_tea_room",
+      "wd_cyberpunk_noodle_bar",
+      "wd_mecha_colony_park",
+      "wd_solarpunk_garden_canal"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ],
+     "types": [
+      "melusine"
+     ]
+    },
+    {
+     "key": "ml_wing_flare",
+     "kind": "breakdown",
+     "ko": "천둥에 놀라 접은 날개가 펴지며 두건이 벗겨졌다",
+     "en": "a sudden thunderclap has startled her and her folded wings have flared open under her mantle, flipping the hood clean off her head — she sets it straight again with great dignity",
+     "world": "the people under the awning turn to stare",
+     "exprs": [
+      "surprised",
+      "flustered",
+      "half_smile"
+     ],
+     "places": [
+      "ll_melusine_poitiers_market",
+      "wd_lore_village_square",
+      "ul_bus_stop_rain",
+      "ul_crosswalk_crowd"
+     ],
+     "worlds": [
+      "lore"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "melusine"
+     ],
+     "cweather": "shower|downpour|drizzle"
+    },
+    {
+     "key": "ml_ring_gift",
+     "kind": "romance",
+     "ko": "이름을 묻는 젊은 기사에게 대답 대신 반지를 쥐여 준다",
+     "en": "a nervous young knight has stopped to ask her name; instead of answering she presses a small gold ring into his palm and smiles",
+     "world": "the young man stares at the ring in his open hand",
+     "exprs": [
+      "gentle",
+      "soft_smile",
+      "half_smile"
+     ],
+     "places": [
+      "ll_melusine_fountain_thirst",
+      "wd_lore_crossroads",
+      "wd_fantasy_harbour",
+      "wd_steampunk_canal_quay",
+      "wd_cyberpunk_hover_ferry",
+      "wd_mecha_star_window",
+      "wd_solarpunk_garden_canal"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "melusine"
+     ]
+    },
+    {
+     "key": "ml_stag_hide",
+     "kind": "challenge",
+     "ko": "사슴 가죽 한 장 넓이의 땅 — 가죽을 실처럼 가늘게 잘라 골짜기를 두른다",
+     "en": "granted as much land as one stag's hide can cover, she has had the hide cut into a single endless thin thong and is calmly unrolling it around half the valley",
+     "world": "the count's stewards trail behind her, holding the thong and losing count",
+     "exprs": [
+      "confident",
+      "amused",
+      "proud"
+     ],
+     "places": [
+      "ll_melusine_vonne_valley",
+      "ll_melusine_oak_forest",
+      "wd_lore_oak_stones"
+     ],
+     "worlds": [
+      "lore"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "melusine"
+     ]
+    },
+    {
+     "key": "ml_fountain_leap",
+     "kind": "mishap",
+     "ko": "분수를 칭찬하며 살짝 만졌더니 물줄기가 두 배로 솟는다",
+     "en": "she only touched the fountain to admire it, and now every jet is leaping twice as high and showering the whole square — she steps back, hands clasped, looking innocent",
+     "world": "people scatter laughing from the spray",
+     "exprs": [
+      "surprised",
+      "flustered",
+      "amused"
+     ],
+     "places": [
+      "wd_lore_village_square",
+      "ll_melusine_castle_garden",
+      "wd_fantasy_market_square",
+      "wd_steampunk_bandstand_park",
+      "wd_cyberpunk_stair_market",
+      "wd_mecha_colony_park",
+      "wd_solarpunk_wildflower_terrace"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "melusine"
+     ]
+    },
+    {
+     "key": "ml_rain_welcome",
+     "kind": "weather",
+     "ko": "소나기 속에 일부러 서서 얼굴을 들고 비를 맞는다",
+     "en": "a soft rain has begun and she stands out in it on purpose, face tilted up and eyes closed, letting it run through her hair as if she were home in her spring",
+     "world": "people hurry past under cloaks and umbrellas",
+     "exprs": [
+      "calm",
+      "soft_smile",
+      "wistful"
+     ],
+     "places": [
+      "ll_melusine_castle_ramparts",
+      "ul_bus_stop_rain",
+      "ul_overpass",
+      "wd_fantasy_castle_wall",
+      "wd_steampunk_grand_station",
+      "wd_cyberpunk_stair_market",
+      "wd_mecha_colony_park",
+      "wd_solarpunk_sky_bridge"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "melusine"
+     ],
+     "cweather": "shower|downpour|drizzle"
+    },
+    {
+     "key": "ml_carole_lead",
+     "kind": "celebration",
+     "ko": "잔치의 둥근 춤 줄을 어느새 맨 앞에서 이끈다",
+     "en": "at the feast she was drawn into the long chain dance and now she is leading it through the hall, her train sweeping behind her and the whole line following her steps",
+     "world": "the dancers wind after her hand in hand",
+     "exprs": [
+      "soft_smile",
+      "confident",
+      "amused"
+     ],
+     "places": [
+      "ll_melusine_lusignan_hall",
+      "wd_fantasy_tavern",
+      "wd_steampunk_opera_foyer",
+      "wd_cyberpunk_lower_club",
+      "wd_mecha_mess_deck",
+      "wd_solarpunk_harvest_plaza"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "melusine"
+     ]
+    },
+    {
+     "key": "ml_apprentices",
+     "kind": "encounter",
+     "ko": "석공 견습생들이 하룻밤 탑 비결을 묻겠다고 줄줄이 따라온다",
+     "en": "a line of apprentice builders has been following her all morning, begging to know how she raised a tower in one night; she only smiles and walks a little faster",
+     "world": "the apprentices trot after her in single file",
+     "exprs": [
+      "amused",
+      "half_smile",
+      "calm"
+     ],
+     "places": [
+      "wd_lore_village_square",
+      "ll_melusine_poitiers_market",
+      "wd_fantasy_guild_hall",
+      "wd_steampunk_workshop",
+      "wd_cyberpunk_mod_shop",
+      "wd_mecha_parts_shop",
+      "wd_solarpunk_repair_shop"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "melusine"
+     ]
+    },
+    {
+     "key": "ml_reflection",
+     "kind": "discovery",
+     "ko": "물에 비친 모습이 잠깐 날개 뱀으로 일렁여 얼른 물을 흐린다",
+     "en": "leaning over still water, she sees her reflection flicker for a moment into a winged serpent — and quickly ruffles the surface with her fingertips",
+     "world": "only the ripples are left when anyone looks",
+     "exprs": [
+      "surprised",
+      "pensive",
+      "half_smile"
+     ],
+     "places": [
+      "ll_melusine_fountain_thirst",
+      "ll_melusine_vonne_valley",
+      "wd_fantasy_elf_bath",
+      "wd_steampunk_canal_quay",
+      "wd_cyberpunk_roof_pool",
+      "wd_mecha_star_window",
+      "wd_solarpunk_swim_pond"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ],
+     "types": [
+      "melusine"
+     ]
+    },
+    {
+     "key": "ml_high_battlement",
+     "kind": "stillness",
+     "ko": "해 질 녘 가장 높은 성벽에 홀로 서서 먼 하늘을 본다",
+     "en": "she lingers alone on the highest battlement at dusk, the wind tugging at her veil, gazing out over the land as if remembering a day she flew away",
+     "world": "the guards below leave her to the quiet",
+     "exprs": [
+      "wistful",
+      "calm",
+      "pensive"
+     ],
+     "places": [
+      "ll_melusine_castle_ramparts",
+      "wd_fantasy_castle_wall",
+      "wd_steampunk_clock_rooftops",
+      "ul_rooftop_tank",
+      "wd_cyberpunk_sky_balcony",
+      "wd_mecha_launch_deck",
+      "wd_solarpunk_sky_bridge"
+     ],
+     "times": [
+      "commute_pm"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "melusine"
+     ]
+    }
+   ]
+  },
+  "rougarou": {
+   "land_en": "the bayous, cypress swamps and Lake Pontchartrain shores of 19th-century Cajun Louisiana",
+   "sign_en": "a tiny pierced-tin lantern charm with a crescent-moon cut-out",
+   "hide": {
+    "conceal": "a wide straw hat tied down with a kerchief covers her wolf ears, and a long, full skirt with a shawl knotted low at her hips hides her bushy tail",
+    "giveaway": "the dark brindled tip of a tail flicking out beneath her hem"
+   },
+   "lore_land": [
+    {
+     "key": "cypress_swamp",
+     "ko": "스페인 이끼 늘어진 사이프러스 늪",
+     "base": "travel_lake",
+     "en": "a cypress swamp off the bayou — bald cypress trees hung with long Spanish moss, cypress knees rising from black, still water and a thin mist over duckweed"
+    },
+    {
+     "key": "bayou_landing",
+     "ko": "통나무 쪽배 매어 둔 바이우 나루",
+     "base": "water_river",
+     "en": "a small wooden landing on a slow brown bayou, narrow pirogues tied to the posts, live oaks hung with moss leaning over the water"
+    },
+    {
+     "key": "stilt_camp",
+     "ko": "폰차트레인 호숫가 기둥 위 어부 막사",
+     "base": "travel_coast",
+     "en": "a fishing camp of weathered cypress-plank shacks on stilts at the edge of Lake Pontchartrain, cast nets drying on poles, wooden crab traps stacked on the boardwalk and marsh grass stretching to the flat horizon"
+    },
+    {
+     "key": "acadian_kitchen",
+     "ko": "아카디아 오두막 부엌",
+     "base": "home_kitchen",
+     "en": "inside an Acadian cottage kitchen — whitewashed cypress walls, a black iron pot of gumbo over the hearth, strings of dried peppers and onions, a plank table with a checked cloth",
+     "indoor": true
+    },
+    {
+     "key": "dance_hall",
+     "ko": "토요일 밤 시골 춤판",
+     "base": "stage_dance",
+     "en": "a plank-floored country dance hall on a Saturday night, lit by oil lamps, a fiddler and an accordion player on a low stage and couples two-stepping across the boards",
+     "indoor": true,
+     "times": [
+      "commute_pm",
+      "night_out"
+     ]
+    },
+    {
+     "key": "levee_market",
+     "ko": "강둑 아래 장터",
+     "base": "street_market",
+     "en": "a market below the river levee — stalls of crawfish in baskets, okra, peppers and sugarcane, mule carts on the dirt road and paddle steamers moored beyond the levee"
+    },
+    {
+     "key": "cane_field",
+     "ko": "사탕수수밭 사잇길",
+     "base": "travel_trail",
+     "en": "a dirt path between tall green sugarcane fields, a line of moss-hung live oaks along the edge and high white summer clouds",
+     "seasons": [
+      "summer",
+      "autumn"
+     ]
+    },
+    {
+     "key": "moon_levee",
+     "ko": "보름달 뜬 밤 둑길",
+     "base": "travel_lookout",
+     "en": "the top of a grassy levee at night under a huge full moon, the swamp silver and black on one side, fog lying on the water and frogs singing",
+     "times": [
+      "night_out",
+      "past_midnight"
+     ]
+    }
+   ],
+   "events": [
+    {
+     "key": "rg_moon_howl",
+     "kind": "breakdown",
+     "ko": "보름달이 뜨자 저도 모르게 길게 울어 버렸다",
+     "en": "the full moon has just slid out from behind the clouds and a long, clear howl has escaped her before she could stop it — she has clapped a hand over her mouth and stands very still",
+     "world": "every dog in earshot answers from the dark",
+     "exprs": [
+      "flustered",
+      "surprised",
+      "half_smile"
+     ],
+     "places": [
+      "ll_rougarou_moon_levee",
+      "ll_rougarou_cypress_swamp",
+      "wd_lore_moon_road",
+      "ul_rooftop_tank",
+      "ul_alley_lamp"
+     ],
+     "worlds": [
+      "lore"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ],
+     "types": [
+      "rougarou"
+     ]
+    },
+    {
+     "key": "rg_tail_wag",
+     "kind": "breakdown",
+     "ko": "부댕 소시지를 내밀자 치마 밑 꼬리가 마구 흔들린다",
+     "en": "someone has offered her a hot link of boudin and, though her face stays perfectly polite, her tail is wagging so hard under her skirt that the hem swishes from side to side",
+     "world": "the person offering it stares at the swaying skirt",
+     "exprs": [
+      "calm",
+      "flustered",
+      "half_smile"
+     ],
+     "places": [
+      "ll_rougarou_levee_market",
+      "ll_rougarou_acadian_kitchen",
+      "wd_lore_village_square",
+      "ul_night_market",
+      "ul_night_diner"
+     ],
+     "worlds": [
+      "lore"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "rougarou"
+     ]
+    },
+    {
+     "key": "rg_lantern_lead",
+     "kind": "encounter",
+     "ko": "안개 속에서 길 잃은 일행이 그녀의 등불을 따라온다",
+     "en": "a group lost in the thick fog has spotted her lantern and is trailing after it in a hopeful line, and she walks ahead without looking back, holding the light a little higher for them",
+     "world": "the lost party follows the small light in single file",
+     "exprs": [
+      "calm",
+      "gentle",
+      "soft_smile"
+     ],
+     "places": [
+      "ll_rougarou_cypress_swamp",
+      "ll_rougarou_moon_levee",
+      "wd_lore_crossroads",
+      "ul_underpass",
+      "wd_fantasy_castle_wall",
+      "wd_steampunk_canal_quay",
+      "wd_cyberpunk_stair_market",
+      "wd_mecha_spaceport",
+      "wd_solarpunk_garden_canal"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "rougarou"
+     ]
+    },
+    {
+     "key": "rg_dog_line",
+     "kind": "encounter",
+     "ko": "동네 개들이 줄지어 앉아 그녀를 올려다본다",
+     "en": "every stray dog in the neighbourhood has followed her and now sits in a neat row at her feet, gazing up as if waiting for orders — she looks down at them with a quiet sigh",
+     "world": "the dogs' owners call and whistle, ignored",
+     "exprs": [
+      "calm",
+      "amused",
+      "mildly_annoyed"
+     ],
+     "places": [
+      "ll_rougarou_bayou_landing",
+      "ll_rougarou_levee_market",
+      "ul_convenience_store",
+      "ul_crosswalk_crowd",
+      "wd_fantasy_market_square",
+      "wd_steampunk_market_hall",
+      "wd_cyberpunk_noodle_bar",
+      "wd_mecha_colony_park",
+      "wd_solarpunk_harvest_plaza"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "rougarou"
+     ]
+    },
+    {
+     "key": "rg_two_step",
+     "kind": "festival",
+     "ko": "피들과 아코디언 가락에 투스텝을 이끈다",
+     "en": "the fiddle and accordion have struck up a fast two-step and she has taken the lead, spinning her partner across the floor in quick, light steps, her skirt flaring",
+     "world": "the dancers clap along in a ring around them",
+     "exprs": [
+      "playful",
+      "soft_smile",
+      "confident"
+     ],
+     "places": [
+      "ll_rougarou_dance_hall",
+      "wd_fantasy_tavern",
+      "wd_steampunk_opera_foyer",
+      "wd_cyberpunk_lower_club",
+      "wd_mecha_mess_deck",
+      "wd_solarpunk_harvest_plaza",
+      "ul_karaoke_hall"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "rougarou"
+     ]
+    },
+    {
+     "key": "rg_gumbo_pot",
+     "kind": "celebration",
+     "ko": "큰 솥 가득 끓인 검보에 사람들이 줄을 섰다",
+     "en": "she has cooked an enormous pot of gumbo and the whole street has lined up with bowls — she ladles it out steadily, steam curling around her face",
+     "world": "a long, happy line of people holds out their bowls",
+     "exprs": [
+      "proud",
+      "soft_smile",
+      "gentle"
+     ],
+     "places": [
+      "ll_rougarou_acadian_kitchen",
+      "ll_rougarou_levee_market",
+      "ul_night_market",
+      "wd_fantasy_tavern",
+      "wd_steampunk_market_hall",
+      "wd_cyberpunk_noodle_bar",
+      "wd_mecha_mess_deck",
+      "wd_solarpunk_forest_cafe"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ],
+     "types": [
+      "rougarou"
+     ]
+    },
+    {
+     "key": "rg_scent_find",
+     "kind": "discovery",
+     "ko": "코를 킁킁거려 잃어버린 반지를 찾아냈다",
+     "en": "she has sniffed the air once, walked straight to a crack between the boards and fished out the ring someone lost an hour ago, holding it up between two fingers",
+     "world": "the owner gasps and pats their empty pockets",
+     "exprs": [
+      "curious",
+      "confident",
+      "half_smile"
+     ],
+     "places": [
+      "ll_rougarou_stilt_camp",
+      "ll_rougarou_bayou_landing",
+      "ul_laundromat",
+      "ul_night_diner",
+      "wd_fantasy_inn_room",
+      "wd_steampunk_grand_station",
+      "wd_cyberpunk_capsule_flat",
+      "wd_mecha_crew_cabin",
+      "wd_solarpunk_timber_market"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ],
+     "types": [
+      "rougarou"
+     ]
+    },
+    {
+     "key": "rg_gator_stare",
+     "kind": "challenge",
+     "ko": "길을 막은 악어를 눈빛 한 번으로 물러나게 했다",
+     "en": "a big alligator has hauled itself across the path and refuses to move — she has simply crouched to meet its eyes for a long, quiet moment, and it is now sliding backwards into the water",
+     "world": "the people waiting behind her let out their breath",
+     "exprs": [
+      "serious",
+      "calm",
+      "confident"
+     ],
+     "places": [
+      "ll_rougarou_bayou_landing",
+      "ll_rougarou_cypress_swamp",
+      "ll_rougarou_cane_field",
+      "wd_fantasy_herb_garden",
+      "wd_steampunk_canal_quay",
+      "wd_solarpunk_garden_canal"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "rougarou"
+     ]
+    },
+    {
+     "key": "rg_fog_walk",
+     "kind": "weather",
+     "ko": "짙은 안개가 깔린 밤, 등불 하나 들고 걷는다",
+     "en": "a thick, warm fog has rolled in over everything and she walks through it unhurried with a small lantern, the light making a soft round room around her",
+     "world": "shapes of people pass by as grey shadows in the fog",
+     "exprs": [
+      "calm",
+      "pensive",
+      "wistful"
+     ],
+     "places": [
+      "ll_rougarou_moon_levee",
+      "ll_rougarou_cypress_swamp",
+      "ul_alley_lamp",
+      "ul_overpass",
+      "wd_lore_moon_road",
+      "wd_fantasy_harbour",
+      "wd_steampunk_canal_quay",
+      "wd_cyberpunk_hover_ferry",
+      "wd_mecha_colony_park",
+      "wd_solarpunk_garden_canal"
+     ],
+     "times": [
+      "night_out",
+      "past_midnight"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "rougarou"
+     ]
+    },
+    {
+     "key": "rg_last_beignet",
+     "kind": "prank",
+     "ko": "친구 접시의 마지막 베녜를 슬쩍 집어 먹었다",
+     "en": "while her friend looked away she has quietly lifted the last powdered-sugar beignet off their plate and eaten it, and now sits with a perfectly innocent face and a dusting of sugar on her fingers",
+     "world": "her friend turns back to an empty plate",
+     "exprs": [
+      "half_smile",
+      "playful",
+      "amused"
+     ],
+     "places": [
+      "ul_night_diner",
+      "ll_rougarou_acadian_kitchen",
+      "wd_fantasy_bakery",
+      "wd_steampunk_tea_room",
+      "wd_cyberpunk_noodle_bar",
+      "wd_mecha_ring_cafe",
+      "wd_solarpunk_forest_cafe"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ],
+     "types": [
+      "rougarou"
+     ]
+    },
+    {
+     "key": "rg_crawfish_boil",
+     "kind": "seasonal",
+     "ko": "봄 가재 철, 긴 상에 삶은 가재를 한가득 쏟는다",
+     "en": "it is spring crawfish season and she is tipping a steaming basket of red crawfish, corn and potatoes out across a long table, the spicy steam rising around her",
+     "world": "everyone at the table reaches in at once",
+     "exprs": [
+      "proud",
+      "amused",
+      "soft_smile"
+     ],
+     "places": [
+      "ll_rougarou_stilt_camp",
+      "ll_rougarou_bayou_landing",
+      "ul_night_market",
+      "wd_fantasy_midsummer_green",
+      "wd_steampunk_bandstand_park",
+      "wd_cyberpunk_stair_market",
+      "wd_mecha_colony_park",
+      "wd_solarpunk_harvest_plaza"
+     ],
+     "cseason": "^spring$",
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "rougarou"
+     ]
+    }
+   ]
+  },
+  "thunderbird": {
+   "land_en": "the cedar rainforests, sea cliffs and storm-swept beaches of the old Pacific Northwest Coast",
+   "sign_en": "a lightning-fork pendant — a tiny zigzag of pale silver like a frozen spark",
+   "hide": {
+    "conceal": "a heavy, oversized hooded rain cape of woven cedar bark hangs from her shoulders to her calves, its stiff bulk folding her great wings flat beneath it",
+    "giveaway": "the pale-edged tip of one dark flight feather slipping out below the hem of her cape"
+   },
+   "lore_land": [
+    {
+     "key": "cedar_forest",
+     "ko": "이끼 낀 붉은 삼나무 숲",
+     "base": "travel_trail",
+     "en": "an old-growth cedar rainforest — giant red cedars and hemlocks hung with moss, sword ferns and salal along a narrow trail, mist drifting between the trunks"
+    },
+    {
+     "key": "sea_cliff",
+     "ko": "폭풍 몰려오는 바다 절벽",
+     "base": "travel_lookout",
+     "en": "a high sea cliff above the grey Pacific, wind-bent spruce clinging to the rock, surf booming on the reef far below and storm clouds piling up over the horizon"
+    },
+    {
+     "key": "canoe_beach",
+     "ko": "통나무배 올려 둔 자갈 해변",
+     "base": "travel_coast",
+     "en": "a curving shingle beach in a sheltered cove, plain cedar dugout canoes drawn up above the tide line, driftwood logs and forested islands in the mist offshore"
+    },
+    {
+     "key": "salmon_river",
+     "ko": "연어 거슬러 오르는 강",
+     "base": "water_river",
+     "en": "a clear green river running through cedar forest, salmon fishing weirs of woven branches across the shallows and smooth river stones along the bank",
+     "seasons": [
+      "autumn"
+     ]
+    },
+    {
+     "key": "plank_house",
+     "ko": "삼나무 판자 집 화덕 가",
+     "base": "home_living",
+     "en": "inside a cedar-plank house — a long sunken hearth with a low fire, woven cedar mats on the sleeping platforms, bentwood storage boxes and strips of smoked salmon drying in the rafters",
+     "indoor": true
+    },
+    {
+     "key": "rain_waterfall",
+     "ko": "빗속 이끼 폭포",
+     "base": "water_waterfall",
+     "en": "a tall white waterfall dropping into a mossy rainforest gorge, ferns dripping with spray, rain falling softly through the canopy",
+     "weathers": [
+      "drizzle",
+      "shower"
+     ]
+    },
+    {
+     "key": "tide_flats",
+     "ko": "썰물 갯벌과 조수 웅덩이",
+     "base": "water_beach",
+     "en": "wide tide flats at low water, rock pools full of sea stars and anemones, kelp drying on the rocks and sea stacks rising from the shallows"
+    },
+    {
+     "key": "storm_headland",
+     "ko": "번개 치는 밤 곶",
+     "base": "travel_lookout",
+     "en": "a bare rocky headland at night in a storm, rain sweeping in sheets across the sea and lightning splitting the clouds over the water",
+     "times": [
+      "night_out",
+      "past_midnight"
+     ]
+    }
+   ],
+   "events": [
+    {
+     "key": "tb_static_spark",
+     "kind": "mishap",
+     "ko": "문고리를 잡자 파란 불꽃이 탁 튀었다",
+     "en": "she reached for a handle and a loud blue spark snapped from her fingertip — every loose hair nearby is standing on end and she lowers her hand very slowly",
+     "world": "the people beside her pat down their frizzing hair",
+     "exprs": [
+      "flustered",
+      "surprised",
+      "half_smile"
+     ],
+     "places": [
+      "ul_convenience_store",
+      "ul_laundromat",
+      "ll_thunderbird_plank_house",
+      "wd_fantasy_royal_library",
+      "wd_steampunk_workshop",
+      "wd_cyberpunk_late_office",
+      "wd_mecha_locker_room",
+      "wd_solarpunk_repair_shop"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ],
+     "types": [
+      "thunderbird"
+     ]
+    },
+    {
+     "key": "tb_wing_doorway",
+     "kind": "breakdown",
+     "ko": "낮은 문을 지나다 날개가 문틀에 걸렸다",
+     "en": "she has ducked through a low doorway but her great wings have caught on both sides of the frame — she stands wedged, calmly folding one wing at a time",
+     "world": "someone inside holds the door and tries not to laugh",
+     "exprs": [
+      "flustered",
+      "calm",
+      "half_smile"
+     ],
+     "places": [
+      "ll_thunderbird_plank_house",
+      "wd_lore_lakeside_camp",
+      "ul_night_diner",
+      "ul_convenience_store"
+     ],
+     "worlds": [
+      "lore"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "thunderbird"
+     ]
+    },
+    {
+     "key": "tb_thunder_sneeze",
+     "kind": "mishap",
+     "ko": "재채기 한 번에 맑은 하늘에서 천둥이 울렸다",
+     "en": "she sneezed once and a deep roll of thunder answered from a perfectly clear sky — she covers her nose and glances up apologetically",
+     "world": "people stop and look up at the empty blue sky",
+     "exprs": [
+      "flustered",
+      "surprised",
+      "amused"
+     ],
+     "places": [
+      "ul_crosswalk_crowd",
+      "ul_rooftop_bar",
+      "ll_thunderbird_canoe_beach",
+      "wd_fantasy_market_square",
+      "wd_steampunk_bandstand_park",
+      "wd_cyberpunk_stair_market",
+      "wd_mecha_colony_park",
+      "wd_solarpunk_sky_bridge"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ],
+     "types": [
+      "thunderbird"
+     ]
+    },
+    {
+     "key": "tb_shared_shelter",
+     "kind": "romance",
+     "ko": "갑작스런 소나기에 망토 자락을 낯선 이에게 씌워 줬다",
+     "en": "a sudden downpour has caught a stranger without cover and she has quietly lifted the edge of her cape over both of them, looking straight ahead as if nothing happened",
+     "world": "the stranger glances up at her, surprised and grateful",
+     "exprs": [
+      "calm",
+      "gentle",
+      "soft_smile"
+     ],
+     "places": [
+      "ul_bus_stop_rain",
+      "ul_overpass",
+      "ll_thunderbird_cedar_forest",
+      "wd_fantasy_harbour",
+      "wd_steampunk_canal_quay",
+      "wd_cyberpunk_hover_ferry",
+      "wd_mecha_spaceport",
+      "wd_solarpunk_garden_canal"
+     ],
+     "cweather": "shower|downpour|drizzle",
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "thunderbird"
+     ]
+    },
+    {
+     "key": "tb_storm_watch",
+     "kind": "stillness",
+     "ko": "몰려오는 폭풍을 홀로 말없이 바라본다",
+     "en": "she stands alone at the edge, watching a storm front roll in over the water, perfectly still, a faint flicker of lightning reflected in her eyes",
+     "world": "the wind rises and the first heavy drops begin to fall",
+     "exprs": [
+      "calm",
+      "pensive",
+      "serious"
+     ],
+     "places": [
+      "ll_thunderbird_sea_cliff",
+      "ll_thunderbird_storm_headland",
+      "ul_rooftop_tank",
+      "wd_fantasy_castle_wall",
+      "wd_steampunk_clock_rooftops",
+      "wd_cyberpunk_sky_balcony",
+      "wd_mecha_star_window",
+      "wd_solarpunk_sky_bridge"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "thunderbird"
+     ]
+    },
+    {
+     "key": "tb_eagle_bow",
+     "kind": "encounter",
+     "ko": "커다란 독수리가 내려앉아 고개를 숙인다",
+     "en": "a huge eagle has glided down onto the rail beside her and lowered its head as if greeting someone far above it in rank — she gives it a small, solemn nod back",
+     "world": "passers-by freeze mid-step to watch",
+     "exprs": [
+      "calm",
+      "proud",
+      "soft_smile"
+     ],
+     "places": [
+      "ll_thunderbird_sea_cliff",
+      "ll_thunderbird_canoe_beach",
+      "ul_rooftop_bar",
+      "wd_fantasy_castle_wall",
+      "wd_steampunk_mooring_tower",
+      "wd_cyberpunk_sky_balcony",
+      "wd_mecha_launch_deck",
+      "wd_solarpunk_wildflower_terrace"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "thunderbird"
+     ]
+    },
+    {
+     "key": "tb_kite_storm",
+     "kind": "festival",
+     "ko": "연날리기 대회에서 그녀의 연만 먹구름 속까지 올라갔다",
+     "en": "at the kite festival her plain dark kite has climbed straight up into the storm clouds far above all the others, and she holds the line steady with one hand as it hums",
+     "world": "the other kite-flyers stop and crane their necks",
+     "exprs": [
+      "confident",
+      "proud",
+      "calm"
+     ],
+     "places": [
+      "ll_thunderbird_tide_flats",
+      "ll_thunderbird_canoe_beach",
+      "wd_fantasy_midsummer_green",
+      "wd_steampunk_bandstand_park",
+      "wd_cyberpunk_roof_pool",
+      "wd_mecha_colony_park",
+      "wd_solarpunk_harvest_plaza"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "thunderbird"
+     ]
+    },
+    {
+     "key": "tb_washing_rush",
+     "kind": "rush",
+     "ko": "폭풍이 오기 전에 널어 둔 빨래를 걷으러 뛴다",
+     "en": "she can feel the storm coming before anyone else and is hurrying along the line, pulling the washing down into her arms just as the first gust hits",
+     "world": "neighbours look up only now as the sky goes dark",
+     "exprs": [
+      "determined",
+      "focused",
+      "flustered"
+     ],
+     "places": [
+      "ul_rooftop_tank",
+      "ll_thunderbird_canoe_beach",
+      "wd_lore_village_well",
+      "wd_fantasy_inn_room",
+      "wd_steampunk_clock_rooftops",
+      "wd_cyberpunk_capsule_flat",
+      "wd_mecha_crew_cabin",
+      "wd_solarpunk_green_flat"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "thunderbird"
+     ]
+    },
+    {
+     "key": "tb_salmon_bet",
+     "kind": "challenge",
+     "ko": "맨손으로 연어를 잡겠다는 내기에서 단번에 건져 올렸다",
+     "en": "they bet she could not catch a fish with her bare hands — she has just lifted a big silver salmon clean out of the water in one smooth motion and holds it out, unimpressed",
+     "world": "the people who took the bet stare, open-mouthed",
+     "exprs": [
+      "confident",
+      "proud",
+      "half_smile"
+     ],
+     "places": [
+      "ll_thunderbird_salmon_river",
+      "ll_thunderbird_tide_flats",
+      "wd_fantasy_harbour",
+      "wd_steampunk_canal_quay",
+      "wd_cyberpunk_hover_ferry",
+      "wd_solarpunk_garden_canal",
+      "ul_night_market"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "types": [
+      "thunderbird"
+     ]
+    },
+    {
+     "key": "tb_power_out",
+     "kind": "weather",
+     "ko": "번개에 불이 다 꺼졌는데 그녀 손끝만 은은히 빛난다",
+     "en": "a lightning strike has knocked every light out, and in the dark she has raised one hand so a soft glow of static gathers at her fingertips, lighting the way for the people around her",
+     "world": "the people around her follow the small glow, relieved",
+     "exprs": [
+      "calm",
+      "gentle",
+      "soft_smile"
+     ],
+     "places": [
+      "ul_last_train",
+      "ul_stairwell",
+      "ul_karaoke_hall",
+      "ll_thunderbird_plank_house",
+      "wd_fantasy_tavern",
+      "wd_steampunk_grand_station",
+      "wd_cyberpunk_maglev_car",
+      "wd_mecha_mess_deck",
+      "wd_solarpunk_solar_tram"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ],
+     "types": [
+      "thunderbird"
+     ]
+    },
+    {
+     "key": "tb_rain_walk",
+     "kind": "weather",
+     "ko": "폭우 속을 우산도 없이 태연히 걷는다",
+     "en": "rain is pouring down and everyone is running for cover, but she walks on slowly through it with her face tipped a little toward the sky, completely at ease",
+     "world": "people under the awnings watch her pass",
+     "exprs": [
+      "calm",
+      "soft_smile",
+      "pensive"
+     ],
+     "places": [
+      "ll_thunderbird_rain_waterfall",
+      "ll_thunderbird_cedar_forest",
+      "ul_crosswalk_crowd",
+      "wd_lore_crossroads",
+      "wd_fantasy_market_square",
+      "wd_steampunk_shop_arcade",
+      "wd_cyberpunk_stair_market",
+      "wd_mecha_spaceport",
+      "wd_solarpunk_sky_bridge"
+     ],
+     "cweather": "shower|downpour|drizzle",
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "types": [
+      "thunderbird"
      ]
     }
    ]
