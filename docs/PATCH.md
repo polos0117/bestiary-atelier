@@ -11,6 +11,9 @@ Total output lines: 1735
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-12 · gpt · 백사 전승 3번 및 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 우리 2안 선택 3번 세계컷과 일상컷 1~11·90의 도감·설명 색인 자동 등록 요청. 이미지 main 9fa64ed0a2cb8afbfbff725a076339c9e188931d, 기록 main 933eb5a0e4a27b60c412bd33e521f669cf31d219. WebP 13장 규격·참고 해시 및 11장 묶음 검사 통과. 공방 사용 기록 4980컷 대조. 정사각형 3·4·7·90번은 원본 전체를 유지해 비례 축소. 자유 설계·코스프레와 실제 의상·구도 차이를 기록하고 원본 보존. 차단·재생성 없음. 공용 Git·별도 sparse worktree 사용, 최신 main 자식 커밋으로 force=false 일반 반영.
+
 ## 2026-12-12 · gpt · 네코마타 전승 4번과 일상컷 등록
 - .github/workflows/register-images.yml — 선택한 우리 2안과 일상컷 1~11·90의 도감·썸네일 자동 등록을 요청. 원본 보존, 실제 의상·귀·숨기 차이 기록, 정사각형 사본만 무자르기 축소.
 
