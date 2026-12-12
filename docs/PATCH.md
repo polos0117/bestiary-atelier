@@ -11,6 +11,9 @@ Total output lines: 1735
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-13 · gpt · 그리핀 전승 5번 및 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 선택한 GPT 1안 세계컷과 일상컷 1~11·90의 자동 도감·설명 색인 등록 실행. WebP 13장 규격·참고 SHA256·일상컷 묶음 검사 통과. 공방 사용 기록 5076컷 및 진행 계획 12컷 대조, 7·90번 정사각 출력은 전체 화면 보존 축소. 자유 설계·코스프레와 실제 의상·구도 차이를 기록하고 생성 원본 보존, 재생성 없음. 이미지 main c24ffd6e0ee7e0e486f7f70edc7c97da47dc88db, 기록 main 1866f446daf527ef0da2d4844757225174cba95e. 공용 Git·전용 sparse worktree 재사용, force=false 일반 반영.
+
 ## 2026-12-13 · gpt · 셀키 전승 1번 및 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 선택한 우리 1안 세계컷과 일상컷 1~11·90의 자동 도감·설명 색인 등록 실행. WebP 13장 규격·참고 SHA256·일상컷 묶음 검사 통과. 공방 사용 기록 5064컷 비교, 3·9번 정사각 출력은 전체 화면 보존 축소. 자유 설계·코스프레와 실제 의상·구도 차이를 기록하고 생성 원본 보존, 재생성 없음. 이미지 main f8b61696d8cecfd7bb82e37742760efc6fcc235b, 기록 main e46cc01ae309f1dfc5d3bcaef69f2b68eb8e2cd1. 공용 Git·전용 sparse worktree 사용, force=false 일반 반영.
 
