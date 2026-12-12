@@ -11,6 +11,9 @@ Total output lines: 1735
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-12 · gpt · 바쿠 전승 6번과 일상컷 자동 등록 요청
+- .github/workflows/register-images.yml — 세계컷 6번(gpt2)과 일상컷 1~11·90의 이미지·기록 main 반영 후 자동 등록 실행. 생성 원본 보존, 실제 구도 차이 기록.
+
 ## 2026-12-12 · gpt · 불가사리 솔라펑크 6번 및 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — GPT 2안 선택 6번 세계컷과 일상컷 1~11·90 도감·설명 색인 자동 등록 요청. 이미지 main 8d75af2f47585777040aba0367a69047ba2f38e3, 기록 main 6ba3d648ac17a94e528cbbb6a5d3ba7dbc9fee8f. WebP 13장 규격·참고 해시 및 11장 묶음 검사 통과. 다른 세계 55컷·공방 사용 기록 4704컷 대조. 공용 Git과 별도 sparse worktree 재사용, 정사각형 4·7·8번은 전체 화면 유지 축소. 완성 원본 보존, 실제 자세·소품·구도 차이와 자유 설계·코스프레 기록. 차단·재생성 없음. 최신 main 자식 커밋으로 force=false 일반 반영.
 
