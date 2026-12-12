@@ -10019,8 +10019,8 @@
       "skin": "cool, pale ivory skin",
       "build": "level, composed shoulders",
       "hair": {
-       "main": "glossy blue-black",
-       "accent": "electric teal"
+       "main": "deep electric-teal",
+       "accent": "blue-black"
       },
       "face_shape": "round",
       "eyes": "monolid",
@@ -10118,7 +10118,7 @@
      "weapon": "a hydro-cannon — a long white cannon whose muzzle is shaped like the head of a single-horned beast, firing a pressurised beam of glowing blue water, coolant lines coiling to a tank at her hip",
      "alt": {
       "person": {
-       "eye_color": "clear jade-green",
+       "eye_color": "clear aquamarine",
        "hair": {
         "main": "deep navy-blue",
         "accent": "silver-white"
@@ -10155,7 +10155,7 @@
     },
     "solarpunk": {
      "person": {
-      "eye_color": "soft brown",
+      "eye_color": "clear soft violet",
       "lip": "light rose",
       "skin": "fair skin with a light sun-warmth",
       "mark": "a few light freckles across her cheeks",
@@ -10477,7 +10477,7 @@
     },
     "cyberpunk": {
      "person": {
-      "eye_color": "clear lavender-grey",
+      "eye_color": "clear lavender",
       "lip": "glossy soft pink",
       "skin": "pale porcelain skin with a cool glow",
       "build": "gently sloping shoulders",
@@ -10553,7 +10553,7 @@
       "skin": "smooth fair skin with a warm glow",
       "build": "gently sloping, level shoulders",
       "hair": {
-       "main": "soft lilac-silver",
+       "main": "soft silver-lilac",
        "accent": "gold"
       },
       "face_shape": "round",
@@ -10588,7 +10588,7 @@
      },
      "alt": {
       "person": {
-       "eye_color": "deep warm brown",
+       "eye_color": "soft rose-pink",
        "hair": {
         "main": "warm caramel-brown",
         "accent": "jade-green"
@@ -10619,7 +10619,7 @@
     },
     "solarpunk": {
      "person": {
-      "eye_color": "clear warm grey",
+      "eye_color": "clear turquoise",
       "lip": "light peach-pink",
       "skin": "fair skin with a light sun-warmth",
       "mark": "a few light freckles across her nose and cheeks",
@@ -10982,8 +10982,8 @@
       "person": {
        "eye_color": "deep violet",
        "hair": {
-        "main": "jet-black",
-        "accent": "frost-lilac"
+        "main": "deep midnight-violet",
+        "accent": "frost-white"
        },
        "lip": "soft rose",
        "brows": "lifted",
@@ -11088,7 +11088,7 @@
       "mark": "a small beauty mark beneath her right eye",
       "build": "slender, relaxed shoulders",
       "hair": {
-       "main": "soft charcoal-black",
+       "main": "soft glacier-blue",
        "accent": "pale silver"
       },
       "face_shape": "petite",
@@ -11122,7 +11122,7 @@
      },
      "alt": {
       "person": {
-       "eye_color": "soft dark brown",
+       "eye_color": "pale icy violet",
        "hair": {
         "main": "pale platinum-blonde",
         "accent": "ice-blue"
@@ -11446,9 +11446,9 @@
      },
      "alt": {
       "person": {
-       "eye_color": "pale ice-grey",
+       "eye_color": "pale violet",
        "hair": {
-        "main": "ice-white",
+        "main": "deep sea-teal",
         "accent": "bright teal"
        },
        "lip": "soft natural pink",
@@ -11517,7 +11517,7 @@
      },
      "alt": {
       "person": {
-       "eye_color": "dark jade-green",
+       "eye_color": "deep teal",
        "hair": {
         "main": "glossy black",
         "accent": "frost-white"
@@ -11942,7 +11942,7 @@
     },
     "mecha": {
      "person": {
-      "eye_color": "deep brown",
+      "eye_color": "deep ember-red",
       "lip": "pale coral-pink",
       "skin": "smooth light skin",
       "build": "light, squared shoulders",
@@ -12012,13 +12012,13 @@
     },
     "solarpunk": {
      "person": {
-      "eye_color": "warm brown",
+      "eye_color": "warm rose-pink",
       "lip": "light coral",
       "skin": "light skin with a warm summer glow",
       "mark": "a few light freckles across her nose",
       "build": "light, relaxed shoulders",
       "hair": {
-       "main": "sunlit cinnamon-brown",
+       "main": "sunlit coral-orange",
        "accent": "vermilion"
       },
       "face_shape": "petite",
@@ -12447,7 +12447,7 @@
      },
      "alt": {
       "person": {
-       "eye_color": "soft lilac-grey",
+       "eye_color": "soft grey-lilac",
        "hair": {
         "main": "dusky lilac",
         "accent": "silver"
@@ -12518,7 +12518,7 @@
      },
      "alt": {
       "person": {
-       "eye_color": "soft blue-grey",
+       "eye_color": "soft sea-teal",
        "hair": {
         "main": "warm chestnut-brown",
         "accent": "sage-green"
@@ -12915,7 +12915,7 @@
       "person": {
        "eye_color": "deep blue",
        "hair": {
-        "main": "deep auburn-red",
+        "main": "deep storm-blue",
         "accent": "pale gold"
        },
        "lip": "soft coral-pink",
@@ -12984,9 +12984,9 @@
      },
      "alt": {
       "person": {
-       "eye_color": "soft sea-green",
+       "eye_color": "soft seafoam-teal",
        "hair": {
-        "main": "soft ash-brown",
+        "main": "soft heather-lilac",
         "accent": "pale gold"
        },
        "lip": "soft peach",
@@ -13373,7 +13373,7 @@
      "weapon": "a mist-cannon — a long cannon of white and lapis ceramic whose slender barrel curves like the neck of a rose-water sprinkler, a gold-ringed nozzle glowing turquoise",
      "alt": {
       "person": {
-       "eye_color": "deep blue",
+       "eye_color": "soft orchid-pink",
        "hair": {
         "main": "silver-white",
         "accent": "turquoise"
@@ -13446,8 +13446,8 @@
       "person": {
        "eye_color": "clear aqua",
        "hair": {
-        "main": "jet-black",
-        "accent": "rose-pink"
+        "main": "warm peony-pink",
+        "accent": "pale turquoise"
        },
        "lip": "soft coral",
        "face_shape": "heart",
@@ -13842,7 +13842,7 @@
       "person": {
        "eye_color": "pale silver-grey",
        "hair": {
-        "main": "pearl-white",
+        "main": "deep wine-violet",
         "accent": "garnet"
        },
        "lip": "soft rose-pink",
@@ -13882,8 +13882,8 @@
       "skin": "very fair, cool skin with a faint rosy warmth",
       "build": "slender, relaxed shoulders",
       "hair": {
-       "main": "ash-blonde",
-       "accent": "rose-red"
+       "main": "pale blush-pink",
+       "accent": "garnet"
       },
       "face_shape": "round",
       "eyes": "double_lid",
@@ -13911,7 +13911,7 @@
      "weapon": "a sword cane — a slim walking cane of black bio-resin with a silver rose handle that draws a slender blade of clear garnet-red solar glass",
      "alt": {
       "person": {
-       "eye_color": "warm soft brown",
+       "eye_color": "soft violet",
        "hair": {
         "main": "dark mahogany-brown",
         "accent": "silver"

@@ -1,5 +1,6 @@
 """신수 설계표 검사기 — python -I -X utf8 tools/bestiary-design.py check [표 경로]
 나이 나누기 — python -I -X utf8 tools/bestiary-design.py ages [--dry]  (look.age — 다시 돌리면 0)
+머리 · 눈 색 갈래 세기 — python -I -X utf8 tools/bestiary-design.py colors  (* 는 덜 쓴 갈래 — 새 칸 규칙)
 
 본다: 세계 사전 여섯 · 신수마다 필수 칸 · 전승은 몸 특징 칸만, 다섯 세계는 세 표지(head · worn · weapon)만 ·
 열쇠 꼴 · 근거 주소 · 얼굴 · 머리 겹침 · 금지 낱말(어린 · 알몸) · 글자 그리기 말 · 실사로 끄는 얼굴 말 · 진한 입술 ·
@@ -195,6 +196,102 @@ def drawn_cells():
             for w, f in (st.get('byForm') or {}).items() if f}
 
 
+# 머리 · 눈 색 고루(2026-12-12 사용자 「머리색이랑 눈색 많이 안쓴것도 좀 쓰게 바꿔줘. 지금 남은거랑 신규추가에서」) — 360 칸을 맨 끝 색 낱말로 셌을 때
+# 머리 주색은 검정 20.8 · 갈색 13.9 · 흰·은 11.1 · 빨강 10.3 · 금발 9.7%, 눈은 갈색 20.8 · 초록 20.6 · 회색·은 17.2 · 파랑 16.9 · 호박·금 14.4% 에 몰렸다.
+# 그래서 새 칸은 1안 · 2안 중 하나 이상이 덜 쓴 갈래(RARE_*)를 쓰고, 눈은 호박 · 금 갈래 없이(AGENTS 「노란 계열 줄인다」). 갈래는 글의 맨 끝 색 낱말로 본다(「lilac-grey」 는 회색).
+# 갈래 목록은 그날 센 값으로 박아 둔다 — 다시 세려면 `bestiary-design.py colors`.
+HAIR_FAMILY = {
+    'black': 'black jet ink raven charcoal graphite onyx ebony',
+    'brown': 'brown chestnut caramel mahogany cinnamon chocolate espresso walnut umber tawny cocoa',
+    'blonde': 'blonde blond gold golden honey beige flaxen wheat champagne',
+    'white': 'white silver platinum pearl ivory frost snow cream',
+    'grey': 'grey gray ash slate dove smoke pewter',
+    'red': 'red auburn scarlet crimson burgundy cherry copper vermilion garnet ruby wine magenta',
+    'orange': 'orange coral tangerine ginger apricot rust flame amber',
+    'pink': 'pink rose blush peony fuchsia',
+    'purple': 'purple violet lilac lavender plum heather orchid mauve amethyst',
+    'blue': 'blue navy azure cobalt sapphire indigo lapis cerulean midnight',
+    'teal': 'teal aqua turquoise cyan seafoam aquamarine',
+    'green': 'green mint jade sage emerald moss olive',
+    'yellow': 'yellow lemon saffron',
+}
+EYE_FAMILY = {
+    'brown': 'brown chestnut umber cocoa chocolate',
+    'amber': 'amber gold golden honey hazel topaz',
+    'green': 'green emerald jade sage moss olive mint',
+    'blue': 'blue indigo azure cobalt sapphire navy cornflower',
+    'grey': 'grey gray silver white ash slate steel pewter smoke',
+    'purple': 'violet purple lilac lavender plum amethyst orchid heather mauve',
+    'red': 'red garnet crimson ruby scarlet wine',
+    'teal': 'aqua turquoise aquamarine teal cyan seafoam',
+    'pink': 'pink rose blush peony',
+    'black': 'black onyx jet',
+    'orange': 'orange coral tangerine copper',
+}
+RARE_HAIR = {'grey', 'green', 'blue', 'orange', 'purple', 'pink', 'teal', 'yellow'}
+RARE_EYE = {'purple', 'teal', 'red', 'pink', 'orange', 'black'}
+NO_EYE = {'amber'}
+
+
+def _family_re(F):
+    m = {w: k for k, ws in F.items() for w in ws.split()}
+    return m, re.compile(r'\b(' + '|'.join(sorted(m, key=len, reverse=True)) + r')\b', re.I)
+
+
+HAIR_FAM, HAIR_FAM_RE = _family_re(HAIR_FAMILY)
+EYE_FAM, EYE_FAM_RE = _family_re(EYE_FAMILY)
+
+
+def colour_family(t, eye=False):
+    """맨 끝 색 낱말의 갈래 — 모르는 말이면 None"""
+    m, r = (EYE_FAM, EYE_FAM_RE) if eye else (HAIR_FAM, HAIR_FAM_RE)
+    ws = r.findall(str(t or ''))
+    return m[ws[-1].lower()] if ws else None
+
+
+def colour_cells(D):
+    """(신수, 세계, 안, 머리 주색 글, 눈색 글) — 2안은 alt.person 이 없으면 1안 값"""
+    for c in D.get('creatures') or []:
+        for w, x in (c.get('worlds') or {}).items():
+            P1 = x.get('person') or {}
+            P2 = {**P1, **((x.get('alt') or {}).get('person') or {})}
+            for n, P in (('1안', P1), ('2안', P2)):
+                yield c.get('key', '?'), w, n, (P.get('hair') or {}).get('main', ''), P.get('eye_color', '')
+
+
+def colour_errors(D, drawn):
+    err = []
+    cells = {}
+    for k, w, n, hm, ey in colour_cells(D):
+        if (k, w) in drawn:
+            continue
+        hf, ef = colour_family(hm), colour_family(ey, eye=True)
+        if not hf:
+            err.append(f'[{k}] {w} {n} 머리 주색 「{hm}」 — 갈래를 모르는 색 낱말(HAIR_FAMILY 에 더하거나 흔한 색 말로)')
+        if not ef:
+            err.append(f'[{k}] {w} {n} 눈색 「{ey}」 — 갈래를 모르는 색 낱말(EYE_FAMILY 에 더하거나 흔한 색 말로)')
+        if ef in NO_EYE:
+            err.append(f'[{k}] {w} {n} 눈색 「{ey}」 — 새 칸 눈은 호박 · 금 · 꿀 · 개암(노란 계열) 없이(2026-12-12)')
+        cells.setdefault((k, w), []).append((hf, ef))
+    for (k, w), v in cells.items():
+        if not any(h in RARE_HAIR for h, _ in v):
+            err.append(f'[{k}] {w} 머리 주색 — 1안 · 2안 중 하나는 덜 쓴 갈래({" · ".join(sorted(RARE_HAIR))})로(2026-12-12): {[h for h, _ in v]}')
+        if not any(e in RARE_EYE for _, e in v):
+            err.append(f'[{k}] {w} 눈색 — 1안 · 2안 중 하나는 덜 쓴 갈래({" · ".join(sorted(RARE_EYE))})로(2026-12-12): {[e for _, e in v]}')
+    return err
+
+
+def colour_report(D):
+    from collections import Counter
+    rows = list(colour_cells(D))
+    out = []
+    for name, i, eye, rare in (('머리 주색', 3, False, RARE_HAIR), ('눈색', 4, True, RARE_EYE)):
+        n = Counter(colour_family(r[i], eye) or '?' for r in rows)
+        out.append(f'{name} ({len(rows)}칸): ' + ' · '.join(f'{k}{"*" if k in rare else ""} {v} ({v * 100 / len(rows):.1f}%)' for k, v in n.most_common()))
+    out.append('* 덜 쓴 갈래(새 칸 규칙 RARE_HAIR · RARE_EYE)')
+    return out
+
+
 def new_cell_errors(D, drawn=None):
     """새 칸(그림 없는 신수 · 세계) 규칙 — 오류 목록(2026-12-10)"""
     drawn = drawn_cells() if drawn is None else drawn
@@ -217,7 +314,7 @@ def new_cell_errors(D, drawn=None):
                     err.append(f'{wat}.{hn} — 새 칸은 두 손이 다 하는 일을 쓴다(2026-12-10): {str(hv or "")[:60]}')
             if not all(b.get(f) for f in STAGE_ALT):
                 err.append(f'{wat}.alt 역할 · 손 · 장면 · 빛 — 새 칸은 2안을 1안과 다르게 넷 다 쓴다(2026-12-10)')
-    return err
+    return err + colour_errors(D, drawn)
 
 
 def check(D, V=None):
@@ -555,6 +652,10 @@ def main(argv):
         if ch and '--dry' not in argv:
             open(path, 'w', encoding='utf-8').write(json.dumps(D, ensure_ascii=False, indent=1) + '\n')
         print(f'바꾼 신수 {len(ch)}')
+        return 0
+    if len(argv) >= 2 and argv[1] == 'colors':
+        D = json.load(open(argv[2] if len(argv) > 2 else 'data/bestiary-design.json', encoding='utf-8'))
+        print('\n'.join(colour_report(D)))
         return 0
     if len(argv) < 2 or argv[1] != 'check':
         print(__doc__)

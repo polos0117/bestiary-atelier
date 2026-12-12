@@ -45,7 +45,12 @@ const bad = [
       ['새 신수 2안 긴 얼굴', t => nw(t, c => { c.worlds.mecha.alt.person.face_shape = 'long'; }), /mecha 2안 얼굴형 long — 새 칸엔/],
       ['새 신수 한 손', t => nw(t, c => { c.worlds.cyberpunk.held = 'a glowing fan'; }), /cyberpunk\.held — 새 칸은 두 손/],
       ['새 신수 2안 장면 없음', t => nw(t, c => { delete c.worlds.steampunk.alt.scene; }), /steampunk\.alt 역할 · 손 · 장면 · 빛 — 새 칸은/],
-      ['새 신수 과장된 표정', t => nw(t, c => { c.expression = 'a wicked grin'; }), /기본 표정에 과장된 말/]
+      ['새 신수 과장된 표정', t => nw(t, c => { c.expression = 'a wicked grin'; }), /기본 표정에 과장된 말/],
+      /* 머리 · 눈 색 고루(2026-12-12 「많이 안쓴것도 좀 쓰게」) — 1안 · 2안 중 하나는 덜 쓴 갈래, 눈은 호박 · 금 없이, 모르는 색 낱말 없이 */
+      ['새 신수 흔한 머리색만', t => nw(t, c => { const W = c.worlds.mecha; W.person.hair.main = 'jet-black'; W.alt.person.hair = { main: 'warm chestnut-brown', accent: 'gold' }; }), /mecha 머리 주색 — 1안 · 2안 중 하나는 덜 쓴/],
+      ['새 신수 흔한 눈색만', t => nw(t, c => { const W = c.worlds.solarpunk; W.person.eye_color = 'soft brown'; W.alt.person.eye_color = 'clear green'; }), /solarpunk 눈색 — 1안 · 2안 중 하나는 덜 쓴/],
+      ['새 신수 호박 눈', t => nw(t, c => { c.worlds.fantasy.person.eye_color = 'warm amber'; }), /fantasy 1안 눈색 「warm amber」 — 새 칸 눈은 호박/],
+      ['새 신수 모르는 눈색', t => nw(t, c => { c.worlds.cyberpunk.alt.person.eye_color = 'clear starlight'; }), /cyberpunk 2안 눈색 「clear starlight」 — 갈래를 모르는/]
     ];
   })(),
   /* 2안 색 구성(2026-12-07) — 같은 계열 안에서 주색 · 금속 · 덧색 세 칸 모두 1안과 다르게 */
