@@ -500,10 +500,12 @@ def check(D, V=None):
             if BANNED.search(str(c.get(f, ''))):
                 err.append(f'{at}.{f} 금지 낱말')
     alt_person_errors(D, V, picked2, err)
+    ncs = len(D.get('creatures') or [])
     for w, n in sil_use.items():
+        cap = max(3, -(-2 * ncs // len(V['SIL'][w])))   # 2026-12-12 신수 마흔 — 한 세계 80칸이 실루엣 수 × 3 을 넘어 고르게 나눈 몫(올림)까지
         for k, v in n.items():
-            if v > 3:
-                err.append(f'{w} 실루엣 {k} 를 {v} 번 썼다 — 세 번까지(tools/look-spread.py)')
+            if v > cap:
+                err.append(f'{w} 실루엣 {k} 를 {v} 번 썼다 — {cap} 번까지(tools/look-spread.py)')
     lim = max(2, -(-len(D.get('creatures') or []) // len(V['BODY'])))   # 2026-12-11 신수 서른 — 몸 열하나라 고르게 나눠도 셋은 겹친다(신수 수 ÷ 몸 수 올림까지)
     for w, n in bodies.items():
         for k, v in n.items():
