@@ -8,6 +8,9 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-12 · gpt · 가고일 스팀펑크 6번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — GPT 2안 선택 6번과 일상컷 1~11·90 자동 등록 요청. 이미지 main 7bf91af55639a0a2c41cb1b788a1afaaabccc916, 기록 main 33f42076280de6b50311d5ee1c0925fc8aa6ec24. WebP 13장 크기·참고 해시·11장 묶음 검사 통과. 정사각형 4·9번은 전체 화면 보존 후 1024×1024 축소. 실제 의상·구도·소품·숫자 생성 차이는 generation.actual_notes에 기록. 공용 Git·별도 sparse worktree·가고일 전승/판타지 22컷·다른 신수 메타데이터 및 예약 비교 사용. 완성 이미지 재생성·기존 작업 삭제·강제 push 없음. 연결된 GitHub로 최신 main을 부모로 한 force=false 갱신.
+
 ## 2026-12-12 · gpt · 주작 스팀펑크 3번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 우리 2안 선택 3번과 일상컷 1~11·90의 도감·설명 색인 자동 등록 요청. 이미지 main 0df33952e17489b647535f85672ace27d13a1117, 기록 main b0fb58037e2b7a8856baebcc8d081311634a78b3. WebP 13장 규격·참고 해시·11장 묶음 검사 통과. 정사각형 3·10번은 전체 화면 보존 후 1024×1024 축소, 10번은 실제 정사각형 구도를 기록. 장면·자세·의상·소품·생성된 숫자 차이는 generation.actual_notes에 보존. 공용 Git·별도 sparse worktree, 필요한 장면·코스프레 요약 4,248건으로 중복 확인, 주작 전승·판타지 각 11컷 비교. 생성 이미지 재생성·기존 작업 삭제·강제 갱신 없이 연결된 GitHub에서 최신 main의 자식 커밋으로 일반 갱신.
 
