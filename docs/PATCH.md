@@ -11,6 +11,9 @@ Total output lines: 1735
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-13 · gpt · 썬더버드 전승 5번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 선택한 GPT 1안 세계컷과 일상컷 1~11·90의 도감·설명 색인 자동 등록 실행. 이미지 main 0f0afb2d0a6474414fdfe2f743e64606fc4e501e, 기록 main 766aca1b24e26201fc894f4dbbdd6e2c7f6bb974. WebP 13장 규격·참고 해시·묶음 검사 통과, 사용 기록 5172컷·진행 계획 12컷 대조. 정사각 3·6·9·90번은 전체 화면 유지 축소, 실제 의상·구도 차이와 미완료 요청 재시도 기록. 완성 원본 재생성 없음. 공용 Git·전용 sparse worktree, force=false 일반 반영.
+
 ## 2026-12-13 · gpt · 루가루 전승 1번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 선택한 우리 1안 세계컷과 일상컷 1~11·90의 자동 도감·설명 색인 등록 실행. WebP 13장 규격·참고 SHA256·원본 해시·묶음 검사 통과. 공방 장면 사용 기록 5160컷 비교, 3번 정사각 출력은 전체 화면 보존 축소. 5번 최초 생성 차단 후 단계별 시도와 한 차례 재계획으로 겨울 코스프레 완성. 실제 의상·자세·시대 소품 차이를 기록하고 완성 원본 보존, 재생성 없음. 이미지 main 02bbc20ef484999e5362a94698d7226206475058, 기록 main e5cb77f6ea1cb28993442497268c6876d74569ba. 공용 Git·전용 sparse worktree 재사용, force=false 일반 반영.
 
