@@ -8,6 +8,9 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-12 · gpt · 뱀파이어 스팀펑크 1번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 우리 1안 선택 1번과 일상컷 1~11·90의 도감·설명 색인 자동 등록 요청. 이미지 main a0b86a9753a9931385187d961b7acf171a76edd2, 기록 main 4619cb3803bab5b7d3cf3c163f82acfbd3a6c96c. WebP 13장 크기·참고 해시·11장 묶음 검사 통과. 정사각형 8·9·90번 전체 화면 보존 후 1024×1024 축소. 의상·구도·문자 모양·90번 지팡이 등 생성 차이는 generation.actual_notes에 기록. 5번은 첫 출력 차단 후 같은 글로 한 번 더 시도해 완성. 공용 Git·별도 sparse worktree, 공방 장면 4293건·뱀파이어 전승/판타지 22컷·예약 9컷 비교. 완성 이미지 재생성·삭제·강제 갱신 없이 연결된 GitHub에서 최신 main을 부모로 일반 갱신.
+
 ## 2026-12-12 · gpt · 발키리 스팀펑크 6번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — GPT 2안 6번 세계컷과 일상컷 1~11·90 자동 도감·설명 색인 등록 요청. 이미지 main 0a1e7a7dde852f9fe3355a2a05211a49df72e541, 기록 main a27a0435e8ec3bd373c37b95d41ab9b35afb221d. 13장 WebP 크기·참고 해시·11장 묶음 검사 통과. 정사각형 원본은 전체 화면 보존 후 1024×1024 축소, 완성 원본 재생성 없음. 11번 첫 생성 차단 후 같은 지시문 재시도 성공, 수위 변경 없음. 실제 구도·의상·시간·문자 생성 차이는 generation.actual_notes 기록. 공용 Git·별도 sparse worktree·발키리 전승/판타지 22컷 및 공방 사용 요약 비교. 최신 main 부모·force=false 일반 갱신, 다른 작업 보존.
 
