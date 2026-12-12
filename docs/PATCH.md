@@ -8,6 +8,9 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-12 · gpt · 페리 사이버펑크 1번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 우리 1안 선택 1번과 일상컷 1~11·90 자동 도감·설명 색인 등록 요청. 이미지 main 0a65e950c30dfb1144f67303529502dd02fb6a7d, 기록 main bcfd93699003f15a183858b09d2090640ba344ee. WebP 13장 크기·참고 해시·11장 묶음 검사 통과. 정사각형 4·7·90번은 전체 화면 보존 후 1024×1024 축소. 10번은 자유 설계 Framing과 고정 Output 충돌로 정사각형 생성되어 원본 전체를 보존해 비율 축소 후 위아래 단색 여백으로 계획 규격 1024×1536에 맞춤. 실제 의상·구도·소품 차이는 generation.actual_notes에 기록. 공용 Git·별도 sparse worktree, 다른 신수 사용 기록 4320컷·예약 12컷과 페리 전승·판타지 각 11컷 비교. 완성본 재생성·기존 작업 삭제·강제 갱신 없음. 연결된 GitHub에서 최신 main의 자식 커밋으로 force=false 갱신.
+
 ## 2026-12-12 · gpt · 뱀파이어 사이버펑크 4번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 우리 2안 선택 4번과 일상컷 1~11·90 자동 도감·설명 색인 등록 요청. 이미지 main ecf7bc51505e3149dbf0cc3c7b59531b3d122132, 기록 main 53f9ef4795edf49bbe17d022569b62dc7fb9423d. 13장 WebP 크기·참고 해시·11장 묶음 검사 통과. 정사각형 3·8·9·90번 원본은 전체 화면 보존 후 1024×1024 축소. 실제 의상·구도·소품·동작 차이는 generation.actual_notes에 보존. 공용 Git·별도 sparse worktree와 기존 장면 요약 4,316건, 미완료 예약 21컷, 뱀파이어 전승·판타지 각 11컷 및 스팀펑크 계획 11컷 비교. 완성본 재생성·기존 작업 삭제·강제 push 없음. 연결된 GitHub에서 최신 main을 부모로 한 force=false 일반 갱신.
 
