@@ -11,6 +11,9 @@ Total output lines: 1735
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-12 · gpt · 뱀파이어 솔라펑크 5번 및 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — GPT 1안 선택 5번 세계컷과 일상컷 1~11·90 도감·설명 색인 자동 등록 실행. 이미지 main 2eff7560c38fe431140dc155b8fd66730430b31c, 기록 main 02d69763e52e41d331a3221528951f3cc85bfb8c. WebP 13장 규격·참고 해시 및 일상컷 묶음 검사 통과. 다른 세계 55컷과 공방 사용 기록 비교, 최신 누락 요약 123개 추가 확인. 정사각형 1·2·4번 전체 화면 보존 축소. 생성 원본 보존, 실제 의상·자세·구도 차이를 기록하고 재생성 없음. 공용 Git·별도 sparse worktree 사용. 최신 main 자식 커밋 force=false 일반 반영, 기존 작업 보존.
+
 ## 2026-12-12 · gpt · 페리 솔라펑크 5번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — GPT 1안 선택 5번 세계컷과 일상컷 1~11·90의 도감·설명 색인 자동 등록 실행. WebP 13장 규격·참고 해시 및 일상컷 묶음 검사 통과. 페리 다른 세계 55컷·공방 사용 이력 4585컷 비교. 정사각형 7·8번 원본 전체 보존 축소. 실제 의상·구도·사건 차이 기록, 원본 재생성 없음. 공용 Git·별도 sparse worktree 사용, 최신 main 자식 커밋 force=false 일반 반영. 이미지 main 1b796fbfdefcc2bb1db565b0e9256285931a3f75, 기록 main b5b482ea410f88e82c8ffa124bb26891c04e5948.
 
