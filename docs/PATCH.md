@@ -11,6 +11,9 @@ Total output lines: 1735
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-12 · gpt · 네코마타 전승 4번과 일상컷 등록
+- .github/workflows/register-images.yml — 선택한 우리 2안과 일상컷 1~11·90의 도감·썸네일 자동 등록을 요청. 원본 보존, 실제 의상·귀·숨기 차이 기록, 정사각형 사본만 무자르기 축소.
+
 ## 2026-12-12 · gpt · 바쿠 전승 6번과 일상컷 자동 등록 요청
 - .github/workflows/register-images.yml — 세계컷 6번(gpt2)과 일상컷 1~11·90의 이미지·기록 main 반영 후 자동 등록 실행. 생성 원본 보존, 실제 구도 차이 기록.
 
