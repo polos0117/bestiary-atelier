@@ -11,6 +11,9 @@ Total output lines: 1735
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-13 · gpt · 바쿠 스팀펑크 1번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 선택한 우리 1안 세계컷 및 일상컷 1~11·90 도감·설명 색인 자동 등록 요청. 이미지 main 8d197d549c51827740b9a206806ed77485ff6b1b, 기록 main 492f8c144febc5047310c60e75c118c18a3f79b2. WebP 13장 크기·참고 해시·묶음 검사 통과. 공방 기록 5424컷·진행 계획 12컷·전승 11컷 대조. 정사각 1·6·7·90번 전체 화면 유지 축소, 실제 의상·자세·배경 차이 기록. 생성 원본 보존·재생성 없음. 공용 Git·전용 sparse worktree, force=false 일반 반영.
+
 ## 2026-12-13 · gpt · 바쿠 판타지 3번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 바쿠 판타지 세계컷 ours2(3번)와 일상컷 1~11·90 자동 등록 실행. 이미지 main 94fd1895de21d89feb39f551da549bd74a9e147a, 기록 main 8f8c22d994c512e7805d7d6054469e5413ecda0d. WebP 13장 규격·12개 참고 해시·일상컷 묶음 검사 통과. 전승 11컷과 공방 사용 기록 5394컷 대조. 4번 최초 출력 차단 후 동일문 재시도 성공, 정사각 2·3·6번 전체 보존 축소. 원본·실제 의상 및 자세 차이 보존, 완성 원본 재생성 없음. 공용 Git·별도 sparse worktree 사용, force=false 일반 반영.
 
