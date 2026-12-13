@@ -1,3 +1,7 @@
+## 2026-12-13 · gpt · 가릉빈가 스팀펑크 등록
+- 세계컷 5번(gpt1)과 일상컷 1~11·90을 등록한다. 원본을 보존하며 재생성하지 않았고, 실제 표현 차이와 정사각형 비례 축소를 생성 기록에 남겼다.
+- .github/workflows/register-images.yml — 그림·기록 main 반영 후 도감 자동 등록을 요청한다. data/img.json은 워크플로가 작성한다.
+
 Warning: truncated output (original token count: 68349)
 Total output lines: 1735
 
