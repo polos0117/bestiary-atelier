@@ -6378,6 +6378,166 @@
     "ko": "재야생 동물원 데크길",
     "en": "a leafy rewilded zoo boardwalk with a low rammed-earth wall and a timber railing, giraffes and zebras grazing in a wide savanna paddock far behind, solar-cloth shade sails overhead"
    }
+  },
+  "lavender_field": {
+   "mecha": {
+    "ko": "정착지 돔 라벤더 들판",
+    "en": "a colony garden dome planted with rolling lavender and tall sunflowers — a white composite bench, a low curved hull-panel wall and a narrow path between the purple rows under the bright dome"
+   },
+   "solarpunk": {
+    "ko": "초록 도시 라벤더 들판",
+    "en": "a bright lavender field edged with tall sunflowers beside a green city — a mass-timber bench, a low planted wall and a clean path between the purple rows, solar canopies glinting at the edge"
+   }
+  },
+  "blossom_lane": {
+   "mecha": {
+    "ko": "정착지 운하 벚꽃길",
+    "en": "a long colony canal path under arching cherry blossom trees — petals drifting onto a white composite bench, a low curved railing with soft indicator lights and a short flight of steps down to the water"
+   },
+   "solarpunk": {
+    "ko": "초록 도시 벚꽃 운하길",
+    "en": "a long canal lane under arching cherry blossom trees in a green city — petals drifting onto a mass-timber bench, a low planted railing and a short flight of steps down to clear water"
+   }
+  },
+  "ginkgo_avenue": {
+   "mecha": {
+    "ko": "정착지 은행나무 대로",
+    "en": "a wide colony boulevard lined with golden ginkgo trees in autumn — fallen yellow leaves across clean white paving, a composite bench, a low curved wall and a slim indicator-light post"
+   },
+   "solarpunk": {
+    "ko": "초록 도시 은행나무길",
+    "en": "a wide green-city avenue lined with golden ginkgo trees in autumn — fallen yellow leaves across clean paving, a mass-timber bench, a low planted wall and a solar lamp post"
+   }
+  },
+  "orchard_pick": {
+   "mecha": {
+    "ko": "정착지 과수원 데크",
+    "en": "a colony orchard deck at harvest — low branches heavy with fruit, a white composite picking ladder, stacked cargo crates to sit on and a mesh basket, hull panels curving overhead"
+   },
+   "solarpunk": {
+    "ko": "공동체 과수원",
+    "en": "a bright community orchard at harvest — low branches heavy with fruit, a mass-timber picking ladder, stacked crates to sit on and a basket on the grass, solar canopies beyond"
+   }
+  },
+  "vineyard_rows": {
+   "mecha": {
+    "ko": "정착지 돔 포도밭",
+    "en": "a colony vineyard terrace under a bright dome — long trellised rows heavy with grapes, a white composite rail at waist height, a cask-shaped seat and a clean walkway"
+   },
+   "solarpunk": {
+    "ko": "초록 도시 포도밭",
+    "en": "a sunlit hillside vineyard beside a green city — long trellised rows heavy with grapes, a timber rail at waist height, an upturned barrel to sit on and a clean path, solar panels along the ridge"
+   }
+  },
+  "lighthouse_cliff": {
+   "mecha": {
+    "ko": "정착지 항로 표지 곶",
+    "en": "a colony headland beside a white navigation beacon above an alien sea — a low curved wall at the edge, a composite bench facing the water and steps up to the beacon hatch"
+   },
+   "solarpunk": {
+    "ko": "태양판 등대 절벽",
+    "en": "a grassy clifftop beside a white lighthouse crowned with solar panels above the sea — a low planted wall at the edge, a timber bench facing the water and steps up to the door"
+   }
+  },
+  "harbour_jetty": {
+   "mecha": {
+    "ko": "정착지 항구 잔교",
+    "en": "a long docking jetty in a colony harbour — white mooring bollards to sit on, a waist-high rail with indicator lights, a ladder down to the water and small shuttle boats alongside"
+   },
+   "solarpunk": {
+    "ko": "태양광 배 잔교",
+    "en": "a long timber jetty in a green harbour — mooring bollards to sit on, a waist-high rope rail, a ladder down to clear water and small solar boats rocking alongside"
+   }
+  },
+  "rock_pools": {
+   "mecha": {
+    "ko": "정착지 해안 갯바위",
+    "en": "a rocky colony shoreline at low tide — flat sun-warmed rocks to sit and lie on, clear shallow rock pools with pale alien shells, a white survey buoy beyond the gentle waves"
+   },
+   "solarpunk": {
+    "ko": "풍차 너머 갯바위",
+    "en": "a rocky shoreline at low tide beside a green city — flat sun-warmed rocks to sit and lie on, clear shallow rock pools with shells and seaweed, gentle waves and wind turbines beyond"
+   }
+  },
+  "pottery_studio": {
+   "mecha": {
+    "ko": "정착지 공작실 도예",
+    "en": "a colony craft bay — a white potter's wheel with a low stool, a clay-dusted worktable, tall shelves of drying bowls and a wide viewport of soft daylight"
+   },
+   "solarpunk": {
+    "ko": "목조 유리 도예 공방",
+    "en": "a bright pottery studio of mass timber and glass — a potter's wheel with a low stool, a clay-dusted worktable, tall shelves of drying bowls and a window onto green terraces"
+   }
+  },
+  "piano_room": {
+   "mecha": {
+    "ko": "함선 음악실",
+    "en": "a quiet music cabin on a starship — a white upright piano with a padded bench, a music stand by a curved viewport, a soft rug on the deck and a shelf of scores"
+   },
+   "solarpunk": {
+    "ko": "목조 피아노 연습실",
+    "en": "a quiet piano practice room of mass timber — an upright piano with a padded bench, a music stand by a window onto greenery, a soft rug and a shelf of scores"
+   }
+  },
+  "record_shop": {
+   "mecha": {
+    "ko": "정착지 음반 가게",
+    "en": "a small music shop on a colony concourse — white crates of records in plain colour-block sleeves, a listening counter with a turntable and a stool, and shelves up the bulkhead"
+   },
+   "solarpunk": {
+    "ko": "목조 레코드 가게",
+    "en": "a small record shop of mass timber and glass — wooden crates of records in plain colour-block sleeves, a listening counter with a turntable and a stool, and plant-lined shelves"
+   }
+  },
+  "vintage_shop": {
+   "mecha": {
+    "ko": "정착지 빈티지 가게",
+    "en": "a cosy vintage clothing shop on a colony concourse — packed rails of old coats and dresses, a tall mirror, a velvet armchair, a white counter and a curtained fitting nook"
+   },
+   "solarpunk": {
+    "ko": "목조 중고 옷가게",
+    "en": "a bright secondhand clothing shop of mass timber — packed rails of mended coats and dresses, a tall mirror, a velvet armchair, a glass counter and a curtained fitting nook"
+   }
+  },
+  "rooftop_cinema": {
+   "mecha": {
+    "ko": "정착지 옥상 영화관",
+    "en": "an open-deck cinema on a colony roof at night — rows of white loungers and floor cushions, a large blank screen glowing with soft light, small indicator lights and a low curved parapet"
+   },
+   "solarpunk": {
+    "ko": "정원 옥상 영화관",
+    "en": "a planted rooftop cinema at night — rows of timber deck chairs and floor cushions, a large blank screen glowing with soft light, warm string lights among planters and a low parapet"
+   }
+  },
+  "planetarium": {
+   "mecha": {
+    "ko": "함선 관측 돔",
+    "en": "a starship observation dome with the real starfield across the curved ceiling — rows of reclining padded seats, a soft aisle with low indicator lights and a central navigation console"
+   },
+   "solarpunk": {
+    "ko": "목조 천문관 돔",
+    "en": "a mass-timber planetarium dome with a starry sky projected across the ceiling — rows of reclining padded seats, a soft aisle with low warm step lights and a central star projector"
+   }
+  },
+  "wine_cellar": {
+   "mecha": {
+    "ko": "함선 와인 저장실",
+    "en": "a climate-sealed wine store on a colony ship — racks of bottles up the white bulkheads, composite casks, a tasting table with tall stools and soft indicator light on the curved arches"
+   },
+   "solarpunk": {
+    "ko": "흙벽 와인 셀러",
+    "en": "a cool earth-sheltered wine cellar — racks of bottles up the rammed-earth walls, oak barrels, a tasting table with tall stools and warm light on the arches"
+   }
+  },
+  "candle_workshop": {
+   "mecha": {
+    "ko": "정착지 향 공방",
+    "en": "a cosy aroma workshop in a colony craft bay — a long white worktable with jars of scented wax, wicks and dried flowers, tall shelves of finished wax lights, stools and a viewport"
+   },
+   "solarpunk": {
+    "ko": "목조 향초 공방",
+    "en": "a bright candle workshop of mass timber — a long worktable with jars of plant wax, wicks and dried flowers, tall shelves of finished candles, stools and a sunny window"
+   }
   }
  },
  "creatures": {
