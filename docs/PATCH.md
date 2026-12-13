@@ -25,6 +25,15 @@ Total output lines: 1735
 ## 2026-12-14 · gpt · 멜뤼진 스팀펑크 5번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — GPT 1안 세계컷과 일상컷 1~11·90 자동 도감 등록 요청. 13 WebP 규격·12개 참고 해시·묶음 검사 통과. 정사각 2·4·7·90번 비례 축소, 원본과 실제 의상·자세 차이 기록 보존. 재생성 없음. 공용 Git·별도 sparse worktree, force=false 일반 반영.
 
+## 2026-12-13 · claude · 신수 열 더 — 도깨비 · 옥토끼 · 타누키 · 얄리 · 라마수 · 닌키 난카 · 엔칸타두 · 살라만더 · 페가수스 · 켈피
+
+- data/bestiary-design.json — 사용자 「신수 추가작업 해줘」. 마흔 → 쉰. 동쪽 셋(한 · 중 · 일), 남인도 · 아시리아 · 만딩카 · 아마존 하나씩, 서쪽 셋(연금술 · 그리스 · 스코틀랜드). 나이는 AGE_SHARE 쉰 목표(19세 10 · 동안 10 · 20대 초 13 · 중 10 · 후 7)에 맞춰 박아 `ages --dry` 0. 세계마다 1안 · 2안 중 하나는 덜 쓴 머리 · 눈 갈래, 노란 눈 없음. 얼굴은 look-spread 가 채운 뒤 다른 신수와 셋 이상 겹친 새 칸 일곱만 덜 쓴 값으로 한두 칸 바꿨다(옛 신수 칸은 그대로). 실루엣은 look-spread 가 덜 쓴 새 꼴을 몰아 줘서 역할 · 장면과 어긋난 칸(열대 다리 기사에 극지 털옷, 주전자 땜장이에 수영복, 사막 관문 건축가에 수영복 랩스커트 등)과 지닌 망토 위에 망토 실루엣이 겹친 칸을 손으로 다시 짝지었다.
+- data/bestiary-casual.json — 열의 땅 여덟 곳 · 사건 열둘 안팎. 유산 묶음: 도깨비 korea · 옥토끼 china · 타누키 japan · 얄리 south_asia · 닌키 난카 west_africa · 켈피 scotland. 동 · 서쪽 일반 전승 장소에 붙이고 페가수스는 marble_cliff 에도.
+- data/casual-own.json — 열의 90번(세계마다 다른 일). 앉기 · 쪼그리기 자세가 계획기에서 깨지던 칸은 서기 · 가장자리 자세와 sig_* 로.
+- lib/look-bestiary.js — 스팀펑크 내열 가죽 작업복(foundry_leathers, 용광로 앞 살라만더). 오늘 넣은 뮤직홀 무희형에서 짧은 망토를 빼고 오페라 장갑으로(지닌 망토와 겹쳐서).
+- index.html — DESIGN_V 8, look-bestiary.js ?v=7.
+- README.md · AGENTS.md — 신수 쉰, 실루엣 갈래 수와 새 신수 실루엣 손질.
+
 ## 2026-12-13 · gpt · 썬더버드 솔라펑크 1번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 우리 1안 세계컷 1번과 일상컷 1~11·90 자동 도감·설명 색인 등록 실행. 이미지 main 7f94cd6ecb79abae4c8e4be3de577e15e3c29a86, 기록 main 69bc2e5999cc44bea2b258907c2f37c17d6b40de. WebP 13장 규격·참고 해시 12개·묶음 검사 통과. 기존 네 세계 각 11컷과 사용 기록 6048컷·진행 계획 36컷 대조. 3번은 미생성 차단 후 한 차례 장면 재계획하여 생성. 정사각 8·9·90번 전체 화면 보존 비례 축소, 실제 의상·자세·머리 차이는 기록. 생성된 원본은 재생성 없이 보존. 공용 Git·별도 sparse worktree와 force=false 일반 반영. data/img.json은 등록 워크플로가 작성한다.
 
