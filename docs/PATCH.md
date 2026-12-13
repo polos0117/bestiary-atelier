@@ -23,6 +23,9 @@ Total output lines: 1735
 ## 2026-12-14 · gpt · 멜뤼진 스팀펑크 5번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — GPT 1안 세계컷과 일상컷 1~11·90 자동 도감 등록 요청. 13 WebP 규격·12개 참고 해시·묶음 검사 통과. 정사각 2·4·7·90번 비례 축소, 원본과 실제 의상·자세 차이 기록 보존. 재생성 없음. 공용 Git·별도 sparse worktree, force=false 일반 반영.
 
+## 2026-12-13 · gpt · 그리핀 메카 선택 4번과 일상컷 등록
+- .github/workflows/register-images.yml — 세계컷과 일상컷 1~11·90 자동 등록 요청, 원본 보존·임의 재생성 없음.
+
 ## 2026-12-13 · gpt · 셀키 메카 1번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 우리 1안 세계컷과 일상컷 1~11·90 도감·설명 색인 자동 등록 실행. 이미지 main eb07211954772160bbe30c8939fc9596dc411da4, 기록 main 31b6e4ee72d089c24f1928d8c75398db9d659bf1. 13 WebP 규격·12 참고 해시·일상 묶음 검사 통과. 전승·판타지·스팀펑크·사이버펑크 각 11컷과 사용 기록 5928컷 대조. 정사각 4·7·9·90번 전체 화면 보존 비례 축소. 실제 의상·자세·장비 차이 기록 및 원본 보존, 재생성 없음. 공용 Git·별도 sparse worktree, force=false 일반 반영. data/img.json은 워크플로가 작성한다.
 
