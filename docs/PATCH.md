@@ -11,11 +11,15 @@ Total output lines: 1735
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+
 ## 2026-12-14 · gpt · 썬더버드 스팀펑크 6번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 선택한 GPT 2안 세계컷과 일상컷 1~11·90 도감 및 설명 색인 자동 등록 실행. 이미지 main d10d4e301086371161f25f24d0d1b63f74df1c25, 기록 main a686c260c03ca995c72301972223f67759184b23. WebP 13장 규격·참고 해시 12개·묶음 검사 통과. 전승·판타지 각 11컷과 사용 기록 5652컷·진행 계획 12컷 대조. 정사각형 2·7·8·90번 전체 화면 보존 비례 축소. 실제 자세·의상 차이와 8번 손가락 표현 불명확을 기록. 원본 보존·재생성 없음. 공용 Git·전용 sparse worktree, force=false 일반 반영.
 
 ## 2026-12-14 · gpt · 멜뤼진 스팀펑크 5번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — GPT 1안 세계컷과 일상컷 1~11·90 자동 도감 등록 요청. 13 WebP 규격·12개 참고 해시·묶음 검사 통과. 정사각 2·4·7·90번 비례 축소, 원본과 실제 의상·자세 차이 기록 보존. 재생성 없음. 공용 Git·별도 sparse worktree, force=false 일반 반영.
+
+## 2026-12-13 · gpt · 썬더버드 사이버펑크 3번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 설계 2안 세계컷과 일상컷 1~11·90 도감·설명 색인 자동 등록 실행. 이미지 main 7ea13db6af7d7e747dacdcc7669446736bdee6cd, 기록 main aaf724c9d8236c2b7c669cc9857d5d72f707d0ef. WebP 13장 규격·참고 해시 12개·일상컷 묶음 검사 통과. 정사각 6·7·9번은 원본 보존 비례 축소. 일부 자세·소품 차이는 기록하고 생성 이미지는 재생성하지 않음. 공용 Git·전용 sparse worktree·force=false 반영.
 
 ## 2026-12-13 · gpt · 루가루 스팀펑크 6번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 선택한 GPT 2안 세계컷과 일상컷 1~11·90의 도감·설명 색인 자동 등록을 실행한다. 이미지 main c4f4119dac0e8e9e3a898bbcb2739320c8cbba5e, 기록 main f23eaaab4a41b6924758cdc77af9dc4cca92627a. WebP 13장·참고 해시 12개·묶음 검사 통과. 전승·판타지 각 11컷, 사용 기록 5652컷과 진행 계획 12컷을 대조했다. 정사각 3·8번 전체 화면 보존 비례 축소, 실제 자세·의상·구도 차이와 원본 해시를 기록했다. 재생성 없음. 공용 Git·별도 sparse worktree, force=false 일반 반영.
