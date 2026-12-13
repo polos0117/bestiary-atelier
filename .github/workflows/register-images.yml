@@ -491,3 +491,5 @@ jobs:
 
 # Registration request: nekomata steampunk bestiary_cine_gloss_r2 gpt1 selection 5 + casual 1-11,90; images main 93ea11a799135331aa83a28a45e96715dce193a8; records main 2730db0dcb57940fc95cf6c76b108b14b87db4cd; original images preserved, no regeneration; force=false (2026-12-13 KST).
 # Registration request: kalavinka steampunk bestiary_cine_gloss_r2 gpt1 selection 5 + casual 1-11,90; images main 45c78c8c3d488a5e1b70ac0f008a9a07434c5459; records main d8f4c0f342399509b170dce01e45e1274e5a33ec; originals preserved without regeneration; square outputs 1,7,8,90 proportionally resized without crop; observed deviations recorded; force=false (2026-12-13 KST).
+
+# Registration request: selkie steampunk bestiary_cine_gloss_r2 gpt1 selection 5 + casual 1-11,90; originals preserved, no regeneration; square 1,6,7,90 resized proportionally without crop; force=false (2026-12-13 KST).
