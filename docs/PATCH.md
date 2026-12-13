@@ -11,6 +11,9 @@ Total output lines: 1735
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-13 · gpt · 멜뤼진 판타지 4번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 선택한 우리 2안 세계컷과 일상컷 1~11·90의 도감·설명 색인 자동 등록 요청. 이미지 main 41cbe2da5425f4ff241a9569ae35f909fa5e285e, 기록 main 041abafc7f317eb3037be191a5d95a996af37aa5. WebP 13장 규격·참고 해시·원본 해시·묶음 검사 통과, 공방 기록 5244컷과 진행 중 12컷 및 전승 11컷 대조. 정사각 3·9번 전체 화면 유지 비례 축소. 생성 원본 보존, 실제 의상·자세·소품 차이 기록, 재생성 없음. 공용 Git·전용 sparse worktree, force=false 일반 반영.
+
 ## 2026-12-13 · gpt · 루가루 판타지 6번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 선택한 GPT 2안 세계컷 및 일상컷 1~11·90의 도감·설명 색인 자동 등록 실행. 이미지 main 036ace1c8340b349e51a072e541c462b9ffecd41, 기록 main b189b6e5e2b413a60ef91e9ad0a56ff22b2a6c22. WebP 13장 규격·참고 해시·묶음 검사 통과. 기존 사용 기록 5232컷과 전승 일상컷 대조. 정사각 8·9·90번은 전체 화면 보존 축소. 자유 설계·코스프레 및 실제 구도·소품 차이를 기록하고 생성 원본 보존, 재생성 없음. 공용 Git·별도 sparse worktree 사용, force=false 일반 반영.
 
