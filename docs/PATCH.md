@@ -18,6 +18,9 @@ Total output lines: 1735
 ## 2026-12-14 · gpt · 멜뤼진 스팀펑크 5번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — GPT 1안 세계컷과 일상컷 1~11·90 자동 도감 등록 요청. 13 WebP 규격·12개 참고 해시·묶음 검사 통과. 정사각 2·4·7·90번 비례 축소, 원본과 실제 의상·자세 차이 기록 보존. 재생성 없음. 공용 Git·별도 sparse worktree, force=false 일반 반영.
 
+## 2026-12-13 · gpt · 루가루 사이버펑크 5번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 선택한 GPT 1안 세계컷과 일상컷 1~11·90 도감·설명 색인 자동 등록 실행. 이미지 main a486caaf032093f855123cbb8d97bd2252eea192, 기록 main 19241e159abadd002b2eef008b304eb353f1ca8f. WebP 13장 크기·참고 해시 12개 통과. 정사각 4·90번 전체 보존 비례 축소. 최종 다른 세계 대조에서 2번 의상·7번 구도 반복 발견, 실제 표현 차이와 함께 기록하고 생성 원본을 재생성 없이 보존. 공용 Git·전용 sparse worktree 사용, force=false 일반 반영. data/img.json은 워크플로가 작성한다.
+
 ## 2026-12-13 · gpt · 썬더버드 사이버펑크 3번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 설계 2안 세계컷과 일상컷 1~11·90 도감·설명 색인 자동 등록 실행. 이미지 main 7ea13db6af7d7e747dacdcc7669446736bdee6cd, 기록 main aaf724c9d8236c2b7c669cc9857d5d72f707d0ef. WebP 13장 규격·참고 해시 12개·일상컷 묶음 검사 통과. 정사각 6·7·9번은 원본 보존 비례 축소. 일부 자세·소품 차이는 기록하고 생성 이미지는 재생성하지 않음. 공용 Git·전용 sparse worktree·force=false 반영.
 
