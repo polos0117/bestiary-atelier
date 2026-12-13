@@ -1,7 +1,3 @@
-## 2026-12-13 · gpt · 가릉빈가 스팀펑크 등록
-- 세계컷 5번(gpt1)과 일상컷 1~11·90을 등록한다. 원본을 보존하며 재생성하지 않았고, 실제 표현 차이와 정사각형 비례 축소를 생성 기록에 남겼다.
-- .github/workflows/register-images.yml — 그림·기록 main 반영 후 도감 자동 등록을 요청한다. data/img.json은 워크플로가 작성한다.
-
 Warning: truncated output (original token count: 68349)
 Total output lines: 1735
 
@@ -14,6 +10,10 @@ Total output lines: 1735
 날짜는 `2026-12-04` 꼴, 누가는 `claude` 또는 `gpt`, 새 칸이 위로 간다.
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
+
+## 2026-12-13 · gpt · 가릉빈가 스팀펑크 등록
+- 세계컷 5번(gpt1)과 일상컷 1~11·90을 등록한다. 원본을 보존하며 재생성하지 않았고, 실제 표현 차이와 정사각형 비례 축소를 생성 기록에 남겼다.
+- .github/workflows/register-images.yml — 그림·기록 main 반영 후 도감 자동 등록을 요청한다. data/img.json은 워크플로가 작성한다.
 
 ## 2026-12-13 · gpt · 백사 스팀펑크 2번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 선택한 우리 1안 세계컷(2번)과 일상컷 1~11·90 자동 등록 실행. 이미지 main 126cc68b8509cd393a48f545b0f678c3f759ce0c, 기록 main 76a4a63c3b02cb047a63aa05819b7ce19b32a01e. WebP 13장·참고 해시 12개·일상컷 묶음 검사 통과. 전승·판타지 각 11컷과 사용 기록 5472컷 대조. 정사각형 4·6·7·8·90번은 전체 화면 보존 축소, 실제 자세·의상 차이를 기록하고 생성 원본 보존·재생성 없음. 공용 Git·전용 sparse worktree, force=false 일반 반영.
