@@ -34291,6 +34291,251 @@
    ]
   },
   {
+   "key": "w_me_wrong_tray",
+   "kind": "mishap",
+   "ko": "엉뚱한 쟁반을 내미는 서빙 로봇",
+   "en": "a small serving robot has just rolled up to her table holding out the wrong tray, a towering dessert she never ordered — she is looking from the tray to the robot, one hand half raised to wave it off",
+   "world": "the crew member at the next table eyes the dessert with interest",
+   "exprs": [
+    "amused",
+    "mildly_annoyed",
+    "surprised"
+   ],
+   "needs": [
+    "table",
+    "indoor"
+   ],
+   "worlds": [
+    "mecha"
+   ]
+  },
+  {
+   "key": "w_me_grav_flicker",
+   "kind": "breakdown",
+   "ko": "잠깐 흔들린 인공 중력",
+   "en": "the station's gravity has just flickered for a heartbeat — her hair is lifting off her shoulders and the drink in her cup has risen into a trembling dome above the rim; she is steadying the cup with both hands, eyes on it",
+   "world": "someone nearby catches a napkin floating past",
+   "exprs": [
+    "surprised",
+    "flustered",
+    "curious"
+   ],
+   "needs": [
+    "indoor"
+   ],
+   "frames": [
+    "chest_up",
+    "waist_up",
+    "three_quarter",
+    "full_body",
+    "environmental"
+   ],
+   "worlds": [
+    "mecha"
+   ]
+  },
+  {
+   "key": "w_me_sky_glitch",
+   "kind": "discovery",
+   "ko": "노을 인공 하늘이 한순간 아침으로",
+   "en": "the colony's artificial sky has just glitched — the sunset overhead has flipped to bright morning for a second and is sliding back to orange — she has stopped and is looking up, shading her eyes",
+   "world": "people on the path pause and look up too",
+   "exprs": [
+    "curious",
+    "amused",
+    "calm"
+   ],
+   "needs": [
+    "sky"
+   ],
+   "times": [
+    "commute_pm"
+   ],
+   "worlds": [
+    "mecha"
+   ]
+  },
+  {
+   "key": "w_me_drill_amber",
+   "kind": "rush",
+   "ko": "호박색 불빛이 도는 비상 훈련",
+   "en": "a drill has just begun — soft amber lights are pulsing along the bulkhead and the exit markers have lit up — she has set down what she was holding and is turning toward the exit, unhurried",
+   "world": "crew members file past toward the exit in an orderly line",
+   "exprs": [
+    "calm",
+    "focused",
+    "mildly_annoyed"
+   ],
+   "needs": [
+    "indoor",
+    "wall"
+   ],
+   "worlds": [
+    "mecha"
+   ]
+  },
+  {
+   "key": "w_me_misters",
+   "kind": "weather",
+   "ko": "옆 화단에서 켜진 수경 분무기",
+   "en": "the hydroponic misters in the planters beside her have just switched on, a fine cool spray drifting over her — she is leaning away with one hand over her hair, a small smile at the mist",
+   "exprs": [
+    "amused",
+    "surprised",
+    "soft_smile"
+   ],
+   "needs": [
+    "k_nature"
+   ],
+   "worlds": [
+    "mecha"
+   ]
+  },
+  {
+   "key": "w_me_frame_shadow",
+   "kind": "encounter",
+   "ko": "돔 유리 위로 지나가는 거대 기체의 그림자",
+   "en": "a huge armoured frame is drifting past outside the dome, its shadow sliding slowly across the glass and over her — she has gone still mid-step, looking up as the light dims and returns",
+   "world": "a few people glance up, then go back to their day",
+   "exprs": [
+    "calm",
+    "wistful",
+    "curious"
+   ],
+   "needs": [
+    "sky"
+   ],
+   "worlds": [
+    "mecha"
+   ]
+  },
+  {
+   "key": "w_so_pollen_gust",
+   "kind": "weather",
+   "ko": "살아 있는 벽에서 날린 꽃가루 바람",
+   "en": "a warm gust off the living wall has just shaken loose a cloud of golden pollen around her — she is blinking it from her lashes, one hand brushing yellow dust off her shoulder",
+   "exprs": [
+    "flustered",
+    "amused",
+    "mildly_annoyed"
+   ],
+   "needs": [
+    "wall",
+    "sky"
+   ],
+   "worlds": [
+    "solarpunk"
+   ]
+  },
+  {
+   "key": "w_so_bee_pass",
+   "kind": "encounter",
+   "ko": "어깨 높이로 스쳐 가는 벌 떼",
+   "en": "a small swarm of bees on its way to the rooftop hives has just drifted past at shoulder height, circling her for a moment — she is standing very still, arms close, watching them go",
+   "world": "a beekeeper further along waves an unhurried hand",
+   "exprs": [
+    "calm",
+    "curious",
+    "surprised"
+   ],
+   "needs": [
+    "k_nature"
+   ],
+   "worlds": [
+    "solarpunk"
+   ]
+  },
+  {
+   "key": "w_so_rain_overflow",
+   "kind": "mishap",
+   "ko": "길로 넘친 레인가든 물",
+   "en": "the rain garden beside the path has just brimmed over after the shower, a thin clear sheet of water spreading across the paving toward her shoes — she is stepping up onto the edging stone, glancing down at her feet",
+   "world": "a cyclist slows and rolls carefully around the water",
+   "exprs": [
+    "flustered",
+    "mildly_annoyed",
+    "amused"
+   ],
+   "needs": [
+    "k_street"
+   ],
+   "worlds": [
+    "solarpunk"
+   ]
+  },
+  {
+   "key": "w_so_panel_flash",
+   "kind": "discovery",
+   "ko": "기울어진 태양광 판이 비춘 빛 띠",
+   "en": "a row of solar panels overhead has just tilted to follow the sun, and a bright band of reflected light is sweeping across her — she is squinting into it, one hand raised to shade her eyes",
+   "exprs": [
+    "surprised",
+    "curious",
+    "soft_smile"
+   ],
+   "needs": [
+    "sky"
+   ],
+   "times": [
+    "commute_am",
+    "midday",
+    "commute_pm"
+   ],
+   "frames": [
+    "chest_up",
+    "waist_up",
+    "three_quarter",
+    "full_body",
+    "environmental"
+   ],
+   "worlds": [
+    "solarpunk"
+   ]
+  },
+  {
+   "key": "w_so_bell_parade",
+   "kind": "festival",
+   "ko": "꽃 단 자전거들의 벨 행렬",
+   "en": "a slow parade of shared bikes with flower-decked handlebars has just rolled past ringing their bells in a cheerful ripple — she has turned to watch them, one hand lifted in a small wave",
+   "world": "riders at the back ring their bells at her",
+   "exprs": [
+    "soft_smile",
+    "amused",
+    "playful"
+   ],
+   "needs": [
+    "k_street"
+   ],
+   "worlds": [
+    "solarpunk"
+   ]
+  },
+  {
+   "key": "w_so_seed_fluff",
+   "kind": "stillness",
+   "ko": "손바닥에 내려앉은 씨앗 솜털",
+   "en": "a drift of downy seed fluff from the meadow planters is floating all around her, catching the light — one seed has settled on her open palm and she is holding very still, looking at it",
+   "exprs": [
+    "calm",
+    "soft_smile",
+    "wistful"
+   ],
+   "needs": [
+    "sky"
+   ],
+   "frames": [
+    "face_close",
+    "chest_up",
+    "waist_up",
+    "three_quarter",
+    "full_body",
+    "environmental"
+   ],
+   "worlds": [
+    "solarpunk"
+   ]
+  },
+  {
    "key": "sp_tkd_board",
    "kind": "challenge",
    "ko": "송판 격파가 한 번에 안 깨짐",

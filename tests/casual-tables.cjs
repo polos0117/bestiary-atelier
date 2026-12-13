@@ -42,6 +42,7 @@ for (const r of BC.places.world.lore) assert(!reOld.test(r.en), 'world.lore.' + 
 /* 일반 장소 세계 글(general_worlds, 2026-12-13) — 트리 일반 장소(세계 전용 자리 빼고)만, 트리에 이미 있는 세계 글은 다시 쓰지 않는다, 다섯 세계 · ko · en · 금지 낱말 */
 const GW = BC.general_worlds || {}, GEN = [...tree.places, ...(tree2.extra_places || [])].filter(p => !p.worlds_only);
 for (const [k, ws] of Object.entries(GW)) {
+  if (k === 'note') continue;
   const p = GEN.find(x => x.key === k);
   assert(p, 'general_worlds.' + k + ': 트리 일반 장소가 아니다');
   for (const [w, x] of Object.entries(ws)) {
