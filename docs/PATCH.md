@@ -15,8 +15,6 @@ Total output lines: 1735
 
 
 
-## 2026-12-13 · gpt · 썬더버드 메카 5번과 일상컷 12장 등록 요청
-- .github/workflows/register-images.yml — GPT 1안 세계컷 5번과 일상컷 1~11·90 자동 도감·설명 색인 등록 실행. 이미지 main d0cecb2ac60a7206878938f418eb418902b777a0, 기록 main 864ec3ac91c837d9750c3ad79387fa64848824da. 13 WebP 규격·12 참고 해시·묶음 검사 통과. 다른 네 세계 각 11컷·공용 사용 기록 6012컷 대조. 정사각 3·8·9번 전체 화면 보존 비례 축소. 실제 자세·구도·의상 차이 기록 및 원본 보존, 재생성 없음. 공용 Git·별도 sparse worktree, force=false 일반 반영. data/img.json은 워크플로가 작성한다.
 
 ## 2026-12-14 · gpt · 반시 메카 2번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 우리 1안 세계컷 2번과 일상컷 1~11·90 자동 도감·설명 색인 등록 실행. 이미지 main a92971e7c8fac912eb75120757eda3cd60bd60d0, 기록 main 29ba321888dbca080f5990165a21a0d4172bf581. 13 WebP 규격·12 참고 해시·묶음 검사 통과. 다른 네 세계 각 11컷과 사용 기록 5940컷·진행 계획 12컷 대조. 정사각 2·6·7·9·90번 전체 화면 보존 비례 축소. 생성 차이는 기록하고 원본은 재생성 없이 보존. 공용 Git·별도 sparse worktree, force=false 일반 반영. data/img.json은 워크플로가 작성한다.
@@ -26,6 +24,9 @@ Total output lines: 1735
 
 ## 2026-12-14 · gpt · 멜뤼진 스팀펑크 5번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — GPT 1안 세계컷과 일상컷 1~11·90 자동 도감 등록 요청. 13 WebP 규격·12개 참고 해시·묶음 검사 통과. 정사각 2·4·7·90번 비례 축소, 원본과 실제 의상·자세 차이 기록 보존. 재생성 없음. 공용 Git·별도 sparse worktree, force=false 일반 반영.
+
+## 2026-12-13 · gpt · 썬더버드 메카 5번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — GPT 1안 세계컷 5번과 일상컷 1~11·90 자동 도감·설명 색인 등록 실행. 이미지 main d0cecb2ac60a7206878938f418eb418902b777a0, 기록 main 864ec3ac91c837d9750c3ad79387fa64848824da. 13 WebP 규격·12 참고 해시·묶음 검사 통과. 다른 네 세계 각 11컷·공용 사용 기록 6012컷 대조. 정사각 3·8·9번 전체 화면 보존 비례 축소. 실제 자세·구도·의상 차이 기록 및 원본 보존, 재생성 없음. 공용 Git·별도 sparse worktree, force=false 일반 반영. data/img.json은 워크플로가 작성한다.
 
 ## 2026-12-13 · gpt · 루가루 메카 2번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 선택한 우리 1안 세계컷과 일상컷 1~11·90 도감 및 설명 색인 자동 등록 실행. 이미지 main 02fe899720d3b3905cf6ea1321c58db56220cb22, 기록 main 14a90458fdaf5e6a673a643168e4affd9020524e. 13 WebP 규격·12개 참고 해시·일상컷 묶음 검사 통과. 다른 네 세계 각 11컷과 공방 기록 6012컷 대조. 정사각 3·7·9번 전체 화면 보존 비례 축소. 실제 자세·의상·구도 차이를 기록하고 원본 보존·재생성 없음. 공용 Git·별도 sparse worktree 사용, force=false 일반 반영. data/img.json은 워크플로가 작성한다.
