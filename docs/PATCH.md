@@ -11,6 +11,9 @@ Total output lines: 1735
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-14 · gpt · 멜뤼진 스팀펑크 5번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — GPT 1안 세계컷과 일상컷 1~11·90 자동 도감 등록 요청. 13 WebP 규격·12개 참고 해시·묶음 검사 통과. 정사각 2·4·7·90번 비례 축소, 원본과 실제 의상·자세 차이 기록 보존. 재생성 없음. 공용 Git·별도 sparse worktree, force=false 일반 반영.
+
 ## 2026-12-13 · gpt · 그리핀 스팀펑크 6번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 선택한 GPT 2안 세계컷과 일상컷 1~11·90 도감 및 설명 색인 자동 등록 실행. 이미지 main 70c376d7ca076e42bd3802a6a01a62ab3c4d218b, 기록 main c1a75d848269cfadf0a8085ffe45448a92380390. WebP 13장 규격·참고 해시 12개·일상컷 묶음 검사 통과. 전승·판타지 각 11컷과 사용 기록 5592컷·진행 계획 12컷 대조. 정사각 1·4번 전체 보존 비례 축소, 실제 의상·자세·구도 차이는 기록. 재생성 없음. 공용 Git·전용 sparse worktree, force=false 일반 반영.
 
