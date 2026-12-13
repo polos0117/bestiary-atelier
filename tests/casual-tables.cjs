@@ -12,11 +12,11 @@ const CARDS = D.creatures.map(c => c.key), FRAMES = ['face_close', 'chest_up', '
 const T2 = C2.make(P.bestiaryTree(tree2, tree, BC, D), tree);
 const treeHas = k => !!C2.place(T2, k);
 
-/* 장소 묶음 — 도시괴담 · 꿈 · 여섯 세계 목록은 12~20 */
+/* 장소 묶음 — 도시괴담 · 꿈 · 여섯 세계 목록은 12~32(2026-12-13 세계 목록을 25 · 전승 31 로 늘렸다) */
 const lists = { urban_legend: BC.places.urban_legend, dream: BC.places.dream, ...Object.fromEntries(WORLDS.map(w => ['world.' + w, BC.places.world[w]])) };
 const seen = new Set();
 for (const [name, rows] of Object.entries(lists)) {
-  assert(Array.isArray(rows) && rows.length >= 12 && rows.length <= 20, name + ': 장소 12~20 — ' + (rows || []).length);
+  assert(Array.isArray(rows) && rows.length >= 12 && rows.length <= 32, name + ': 장소 12~32 — ' + (rows || []).length);
   for (const r of rows) {
     const at = name + '.' + r.key;
     for (const k of ['key', 'ko', 'base', 'en']) assert(r[k], at + ': ' + k);
@@ -38,6 +38,21 @@ for (const w of ['fantasy', 'steampunk', 'solarpunk']) {
 }
 const reOld = P.bannedRe(BC, 'lore_old');
 for (const r of BC.places.world.lore) assert(!reOld.test(r.en), 'world.lore.' + r.key + ': 옛 장소 금지 낱말');
+
+/* 일반 장소 세계 글(general_worlds, 2026-12-13) — 트리 일반 장소(세계 전용 자리 빼고)만, 트리에 이미 있는 세계 글은 다시 쓰지 않는다, 다섯 세계 · ko · en · 금지 낱말 */
+const GW = BC.general_worlds || {}, GEN = [...tree.places, ...(tree2.extra_places || [])].filter(p => !p.worlds_only);
+for (const [k, ws] of Object.entries(GW)) {
+  const p = GEN.find(x => x.key === k);
+  assert(p, 'general_worlds.' + k + ': 트리 일반 장소가 아니다');
+  for (const [w, x] of Object.entries(ws)) {
+    const at = 'general_worlds.' + k + '.' + w;
+    assert(WORLDS.includes(w) && w !== 'lore', at + ': 다섯 세계만');
+    assert(!(p.worlds || {})[w], at + ': 트리에 이미 그 세계 글이 있다');
+    assert(x.ko && x.en, at + ': ko · en');
+    if (['fantasy', 'steampunk', 'solarpunk'].includes(w)) { const re = P.bannedRe(BC, w); assert(!re.test(x.en), at + ': 금지 낱말 「' + (x.en.match(re) || [''])[0] + '」'); }
+    assert.equal(P.placeEn(C2.place(T2, k), w, BC), x.en, at + ': 조립기가 이 글을 쓴다');
+  }
+}
 
 /* 신수 칸 — 열 신수 모두 틀(sign_en · hide.giveaway), 구미호는 채움 */
 assert.deepEqual(Object.keys(BC.creatures).sort(), CARDS.slice().sort(), '설계표 신수와 일상컷 신수가 같다');

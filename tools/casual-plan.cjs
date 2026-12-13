@@ -48,6 +48,8 @@ const LIFE_FIRST = 0.5;
 /* 도시 사건 장소 먼저(2026-11-29 사용자 「도시쪽 고유사건 비율 높여줘」) — 도시 사건(events[].types)은 그 도시 생활 장면 장소(places)에만 걸려 묶음 넷에 하나꼴로만 붙었다.
    세계 묶음에 아직 그 장소가 없으면 생활 장면 · 보통 칸이 CITY_EVENT_PLACE 확률로 그 장소에서 고른다(사건 고르기 eventize 는 첫 도시 사건을 조금 먼저) */
 const CITY_EVENT_PLACE = 0.8;
+/* 장소 갈래 무게(2026-12-13 진단 — 시뮬 2,160 장면에 길거리(street) 갈래가 21%, 다음 갈래의 두 배라 배경이 골목 · 거리로 몰렸다). 일반 장소 · 세계 목록 · 전승 장소 모두 base 갈래로 본다 */
+const GROUP_WEIGHT = { street: 0.5 };
 
 const EXPOSE_TYPES = ['lingerie', 'swimwear', 'roleplay'];   /* 노출 갈래 — 셋 다 필수(2026-11-20, 전엔 세계마다 하나씩 돌려 가며) */
 /* 묶음 칸 차례 — 생활 장면 컷(먼저) · 노출 갈래 셋 · 게임 코스프레 · 보통 넷(2026-11-30, 전엔 셋 — 옛 판 KINDS_OLD) · 옷 자유 · 갈래 자유 */
@@ -315,7 +317,7 @@ const famHerOk = (city, fam) => { const f = (tree.outfits || []).find(o => o.key
    열람실 · 온실 · 빵집 작업실 · 야간열차 침대칸 · 의상 수선실 … 24곳이 도시 일상컷에만 빠져 있었다). 세계 전용 자리(worlds_only — 궤도 정거장은 사이버펑크만)는 C2.choices 가 거른다 */
 const GEN = new Set([...(tree.places || []), ...(tree2raw.extra_places || [])].map(p => p.key));
 /* 일반 장소의 그 세계 글(트리 장소 worlds — 2026-11-24 탈 것, 조립기 placeEn 과 같다) — 금지 낱말은 그 세계 글로 본다 */
-const placeText = (k, world) => P.placeEn(C2.place(T2, k), world);
+const placeText = (k, world) => P.placeEn(C2.place(T2, k), world, BC);
 /* 그 세계 그 도시의 장소 풀 — 생활 장면(그 도시) · 일반 장소(그 세계 금지 낱말이 글에 없는 곳) */
 const POOL = new Map();
 function poolOf(card) {
@@ -354,7 +356,7 @@ function pickPlace(r, card, kind, { cut = '', taken = new Set(), others = [], U 
     if (pe.length && ![...taken].some(p => EP.has(p)) && r() < CITY_EVENT_PLACE) pool = pe;
   }
   const nZ = pool.filter(p => ZG_PLACES.has(p)).length;
-  return lean(r, pool, U.place, x => x, p => ZG_PLACES.has(p) ? ZG_TOTAL / Math.max(1, nZ) : 1);
+  return lean(r, pool, U.place, x => x, p => (ZG_PLACES.has(p) ? ZG_TOTAL / Math.max(1, nZ) : 1) * (GROUP_WEIGHT[(C2.place(T2, p) || {}).group] || 1));
 }
 const MEMO = new Map();
 function presetsAt(sc, g) {
@@ -1215,7 +1217,7 @@ function sceneText(sc, hold = '', world = '') {
   /* 소품은 그 세계 글(세계 소품 사전 — 「a bright plastic water gun」 같은 일반 글이 스팀펑크 자유 설계 칸에 금지 낱말로 실렸다, 2026-11-25) */
   const act = u && pr ? u.en.replace('{prop}', pr.signature ? (String(hold).split(/ with |, /)[0] || 'her own object') : (P.propWorld(PROPS, pr.key, world) || pr.en)) : (po && po.en) || '';
   const short = t => String(t).split(/ — |, /)[0].replace(/\s+/g, ' ').trim();   /* 짧게 — 첫 덩어리만(「a mine gallery of rough rock walls, timber props, …」 → 앞 말) */
-  return short(P.placeEn(p, world)) + (act ? ' — ' + short(act) : '');   /* 장소는 그 세계 글(트리 장소 worlds, 2026-11-24) */
+  return short(P.placeEn(p, world, BC)) + (act ? ' — ' + short(act) : '');   /* 장소는 그 세계 글(트리 장소 worlds, 2026-11-24) */
 }
 /* 자유 설계 기록의 장면 — 채운 덩어리의 Place · Activity 줄(「…」 그대로면 없음) */
 function freeText(text) {
