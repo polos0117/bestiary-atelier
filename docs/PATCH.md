@@ -11,6 +11,9 @@ Total output lines: 1735
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-12-13 · gpt · 백사 판타지 4번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 선택한 우리 2안 세계컷과 일상컷 1~11·90의 도감·설명 색인 자동 등록 요청. 이미지 main 85f92803bbf2b37c3a26e3c32f2aae6f14fa5d89, 기록 main ca3a4953db6f179eb8148b4550c47f7fd526f597. WebP 13장 규격·12개 참고 해시·묶음 검사 통과. 공방 사용 기록 5316컷·진행 계획 24컷·전승 일상컷 11컷 대조. 정사각 2·3번은 전체 화면 유지 비례 축소, 실제 의상·자세·장면 차이 기록. 생성 원본 보존, 완성 이미지 재생성 없음. 공용 Git·별도 sparse worktree, 최신 main 위 force=false 일반 반영.
+
 ## 2026-12-13 · gpt · 가릉빈가 판타지 4번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 선택한 우리 2안 세계컷 및 일상컷 1~11·90의 도감·설명 색인 자동 등록 실행. 이미지 main b971828c00d82f7190f6980edd22d56338710a0e, 기록 main 7f3c189514974a26fb5924b9325b6bad5ca82246. WebP 13장 규격·참고 해시·묶음 검사 통과. 공방 사용 기록 5292컷과 전승 11컷 대조. 정사각 1·4·8·9·90번은 전체 화면 비례 축소, 실제 자세·소품·의상·시간대 차이 기록. 원본 보존·재생성 없음. 공용 Git·전용 sparse worktree 사용, force=false 일반 반영.
 
