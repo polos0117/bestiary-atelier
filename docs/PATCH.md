@@ -16,6 +16,9 @@ Total output lines: 1735
 
 
 
+## 2026-12-14 · gpt · 그리핀 솔라펑크 1번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 우리 1안 세계컷 1번 및 일상컷 1~11·90 도감·설명 색인 자동 등록 실행. 이미지 main 4d8127180cdd1178b0f65f30998d31b73a91a7a1, 기록 main 6bf4b6a613a31de67f8532704e0c64e0253a7d32. 13 WebP 규격·12 참고 해시·묶음 검사 통과. 다른 다섯 세계 각 11컷과 사용 기록 6108컷 대조. 정사각형 6·7·8번 전체 화면 보존 비례 축소. 실제 자세·표정·장식 차이는 기록하고 원본 보존·재생성 없음. 공용 Git·별도 sparse worktree, force=false 일반 반영. data/img.json은 워크플로가 작성한다.
+
 ## 2026-12-14 · gpt · 루가루 솔라펑크 5번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 선택한 GPT 1안 세계컷과 일상컷 1~11·90 자동 도감·설명 색인 등록 실행. 이미지 main 496289ea16e8683990a379eeaf3c3520526a9b1c, 기록 main 91b148fc08325f2646cdd15854067f5725226256. WebP 13장 규격·참고 해시 12개·묶음 검사 통과. 기존 다섯 세계 각 11컷과 타 신수 사용 장면 6108컷 대조. 정사각형 2·7·9·90번 전체 화면 보존 비례 축소, 실제 의상·자세 차이는 기록. 원본 보존·재생성 없음. 공용 Git·별도 sparse worktree, force=false 일반 반영. data/img.json은 등록 워크플로가 작성한다.
 
