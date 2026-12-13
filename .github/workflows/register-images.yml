@@ -475,3 +475,5 @@ jobs:
 # Registration request: selkie lore bestiary_cine_gloss_r2 ours1 selection 1 + casual 1-11,90; images main f8b61696d8cecfd7bb82e37742760efc6fcc235b; records main e46cc01ae309f1dfc5d3bcaef69f2b68eb8e2cd1; originals preserved without regeneration (2026-12-13 KST).
 
 # Registration request: melusine lore bestiary_cine_gloss_r2 ours2 selection 3 + casual 1-11,90; images main f60b42dc47db72abf9151f14fde8e5a17365dd69; records main 49cfa1dfc94a6fd8e6c1b44bd046772c383c4e69; originals retained, no regeneration; fast-forward only (2026-12-13 KST).
+
+# Registration request: rougarou fantasy bestiary_cine_gloss_r2 gpt2 selection 6 + casual 1-11,90; images main 036ace1c8340b349e51a072e541c462b9ffecd41; records main b189b6e5e2b413a60ef91e9ad0a56ff22b2a6c22; original images preserved without regeneration; force=false (2026-12-13 KST).
