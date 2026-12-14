@@ -7,11 +7,13 @@
 일상컷(2026-12-05) — <신수>_<세계>_<화풍>_f_casualN.webp(캐릭터만의 컷은 N=90). 크기는 1024×1536 · 1024×1024 · 1536×1024(화면비 2:3 · 1:1 · 3:2).
 그 세계 그림(_f.webp)이 없는 일상컷은 실패한다(세계 그림이 참고 그림). byForm.<세계>.casual 에 파일 이름 목록(번호 차례)으로 적는다 — tools/casual-plan.cjs 가 읽는다.
 
-    python3 -I -X utf8 tools/register-images.py [--img ../bestiary-atelier-img] [--img2 ../bestiary-atelier-img-2] [--check]
+    python3 -I -X utf8 tools/register-images.py [--img ../bestiary-atelier-img] [--img2 ../bestiary-atelier-img-2] [--img3 ../bestiary-atelier-img-3] [--check]
 
 그림 저장소가 둘(2026-12-09 사용자 「신수공방 이미지 저장소 2번으로 바꿔줘」) — SHARDS 차례(lib/img.js · lib/dex.js BASES 와 같다).
 0 번은 닫혔다(이미 적힌 이름의 교체만), 새 그림은 1 번. 기록(records/)은 0 번 한 곳. 두 저장소에 같은 이름이 있으면 실패.
 어느 파일이 몇 번에 있는지는 img.json 의 where(0 번은 안 적는다). 1 번을 못 받았는데 where 에 1 번 그림이 적혀 있으면 쓰지 않는다(지우면 404).
+2026-12-14 셋 — 1 번(약 1.4 GB)도 닫고(교체만), 새 그림은 2 번 bestiary-atelier-img-3(사용자 「원소, 신수, 삼국지 공방의 그림 저장소 윗 버전으로 올려줘. pages랑 secret  작업은 다 해놨어.」).
+새 그림은 받은 저장소 가운데 번호가 가장 큰 것(열린 저장소)에만 — 앞 번호에 새 이름이 오면 실패.
 
 added 에 {파일: 등록한 날} — 이번에 새로 적힌 파일만 오늘 날짜를 받는다.
 기록(records/<신수>/<세계>.<화풍>-ui.json)이 있으면 그 design(ours1 · ours2 · gpt1 · gpt2)도 byForm 에 적는다 — 도감이 어느 안이 뽑혔는지 보인다.
@@ -24,7 +26,7 @@ STYLES = ['bestiary_cine_gloss_r2', 'bestiary_api25', 'bestiary_cine_gloss', 'be
 SIZE = (1024, 1536)
 PAT = re.compile(r'^([a-z0-9_]+)_f(?:_casual(\d+))?\.webp$')
 CASUAL_SIZES = [(1024, 1536), (1024, 1024), (1536, 1024)]
-SHARDS = ['bestiary-atelier-img', 'bestiary-atelier-img-2']
+SHARDS = ['bestiary-atelier-img', 'bestiary-atelier-img-2', 'bestiary-atelier-img-3']
 
 
 def webp_size(path):
@@ -146,7 +148,8 @@ def render(found, D, added, img_root=None, casual=None, where=None):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--img', default=os.path.join(ROOT, '..', 'bestiary-atelier-img'))
-    ap.add_argument('--img2', default=os.path.join(ROOT, '..', 'bestiary-atelier-img-2'), help='둘째 그림 저장소(새 그림)')
+    ap.add_argument('--img2', default=os.path.join(ROOT, '..', 'bestiary-atelier-img-2'), help='둘째 그림 저장소(2026-12-14 부터 닫힘 — 교체만)')
+    ap.add_argument('--img3', default=os.path.join(ROOT, '..', 'bestiary-atelier-img-3'), help='셋째 그림 저장소(새 그림, 2026-12-14 부터)')
     ap.add_argument('--check', action='store_true')
     a = ap.parse_args()
     D = json.load(open(os.path.join(ROOT, 'data', 'bestiary-design.json'), encoding='utf-8'))
@@ -157,7 +160,7 @@ def main():
     out = os.path.join(ROOT, 'data', 'img.json')
     old = json.load(open(out, encoding='utf-8')) if os.path.exists(out) else {}
     dirs, missing = [(0, img_dir)], []
-    for i, root in enumerate([a.img2], 1):
+    for i, root in enumerate([a.img2, a.img3], 1):
         d = os.path.join(root, 'img')
         if os.path.isdir(d):
             dirs.append((i, d))

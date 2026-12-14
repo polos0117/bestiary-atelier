@@ -16,6 +16,15 @@ Total output lines: 1735
 
 
 
+## 2026-12-14 · claude · 새 그림은 셋째 그림 저장소(bestiary-atelier-img-3)로
+- tools/register-images.py — 사용자 「신수 공방의 그림 저장소 윗 버전으로 올려줘」: 저장소 목록에 img-3 · `--img3` 를 더하고 둘째를 닫는다(닫힌 저장소의 새 이름은 등록 실패). 기록은 그대로 첫 저장소
+- tools/prompt-pack.cjs · tools/api-draw.cjs — 그림 저장소 셋을 한 곳(imgRepos)에서 풀고, 새 webp 는 열린 셋째 저장소로. 옆에 img-3 이 없으면 받으라고 멈춘다
+- tools/casual-plan.cjs — 참고 그림 찾기에 셋째 저장소(BESTIARY_IMG_REPO3)를 먼저 본다
+- lib/img.js · lib/dex.js · index.html — 그림 주소 목록에 img-3(where 2), dex.js ?v=13
+- .github/workflows/register-images.yml — img-3 을 받아(없어도 계속) `--img3` 로 등록
+- tests/prompt-pack.cjs — 새 그림이 셋째 저장소 · where 2 로 가는지, 닫힌 둘째 저장소에 새 이름이 있으면 멈추는지 본다
+- IMAGE_RULES.md · AGENTS.md · docs/GPT_WORLD.md — 셋째 저장소를 받고 쓰는 법(GPT 세션은 img-3 을 옆에 받아야 한다). 그림 저장소 뼈대는 bestiary-atelier-img-3 f5dd665. 바꾸기 전 둘째 저장소의 백사 메카 13장은 54b8df7 로 먼저 등록
+
 ## 2026-12-14 · claude · 외형 낱말 · 조립기 스크립트가 안 서면 다시 받기
 - lib/dex.js — 사용자 휴대폰에서 「Cannot read properties of undefined (reading 'STYLES')」: look-bestiary.js 가 안 서면(받기 실패 · 잘린 캐시 사본) 조립기도 못 서서 목록이 통째로 안 뜬다(재현: look-bestiary.js 404 · 오류 → 같은 문구). 설계표를 받은 뒤 둘 중 하나라도 없으면 캐시를 건너뛰어 look → prompt 차례로 한 번 더 받고, 그래도 없으면 어느 파일인지 적는다
 - index.html — look-bestiary.js ?v=8 · prompt-bestiary.js ?v=12(12-09 · 12-10 에 글이 바뀌었는데 판이 그대로 11 이었다) · dex.js ?v=12

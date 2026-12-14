@@ -381,7 +381,7 @@ name: 그림 등록
 
 # 등록 확인: unicorn lore bestiary_cine_gloss — 세계컷 5번 · 일상컷 1~11·90 (2026-12-07)
 
-# 그림 저장소(bestiary-atelier-img · 새 그림은 bestiary-atelier-img-2)의 img/ 를 읽어 data/img.json 에 적고 되커밋한다(도시 공방 같은 워크플로를 줄였다, 2026-12-04).
+# 그림 저장소(bestiary-atelier-img · bestiary-atelier-img-2 · 새 그림은 bestiary-atelier-img-3 — 2026-12-14 부터)의 img/ 를 읽어 data/img.json 에 적고 되커밋한다(도시 공방 같은 워크플로를 줄였다, 2026-12-04).
 # GPT 세션은 그림 저장소에만 올린다 — 이 저장소의 data/img.json 은 여기서만 고친다.
 #   schedule          — 한 시간마다(GitHub 시간표는 자주 밀린다).
 #   workflow_dispatch — 기다리기 싫으면 Actions 에서 "Run workflow".
@@ -421,6 +421,13 @@ jobs:
           repository: polos0117/bestiary-atelier-img-2
           path: img-repo-2
 
+      # 셋째 그림 저장소(새 그림, 2026-12-14 — 둘째는 닫힘, 교체만). 못 받으면 앞 저장소만으로 등록한다 — 셋째에 적힌 그림이 있으면 등록기가 쓰지 않고 멈춘다
+      - uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          repository: polos0117/bestiary-atelier-img-3
+          path: img-repo-3
+
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -430,7 +437,7 @@ jobs:
         run: |
           git pull --ff-only origin main
           mkdir -p img-repo/img
-          python3 -I -X utf8 tools/register-images.py --img img-repo --img2 img-repo-2
+          python3 -I -X utf8 tools/register-images.py --img img-repo --img2 img-repo-2 --img3 img-repo-3
 
       # 일상컷 한글 설명 색인(도감 크게 보기 · 공방 모음 즐겨찾기가 읽는다, 2026-12-05)
       - name: 일상컷 색인
