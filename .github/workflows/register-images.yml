@@ -548,3 +548,5 @@ jobs:
 # Registration request: salamander lore bestiary_cine_gloss_r2 ours1 selection 1 + casual 1-11,90; images main deadcee5ac6f365f8e157866f84a0b2c6c0c7078; records main 609d75722f0eb92e7b0378ae2f057f77f1e51de1; 13 WebPs and 12 reference hashes verified; squares 4,7,9 proportionally resized without crop; originals preserved without regeneration; observed pose/outfit differences recorded; force=false.
 
 # Registration request: kelpie lore bestiary_cine_gloss_r2 ours1 selection 2 + casual 1-11,90; images main 2b1f1fcfddc68116b6e20a21591cbaf9952b210c; records main fe95bae6e6b99c4d175597478b62844e9b0022e1; originals preserved, observed deviations recorded; square 2,9 proportionally resized without crop; force=false (2026-12-14 KST).
+
+# Registration request: kelpie fantasy bestiary_cine_gloss_r2 ours2 selection 4 + casual 1-11,90; images main 03809ecc3ec9c7d0d15832fe6fd3a49e65e72211; records main 506a27a9fb3948d963883e15e2681232eae0f819; 13 WebPs and 12 reference hashes verified; originals preserved without regeneration; square 4,7,90 proportionally resized without crop; observed deviations recorded; force=false.
