@@ -350,7 +350,8 @@ assert.equal(lo('2=bold').status, 2, '올리기를 못 막음');
   const colors = T.CASUAL.colors, by = k => colors.find(c => c.key === k), NEW = ['twotone', 'tonal', 'pop', 'block'];
   assert.equal(colors.length, 16, '옷 색 묶음 열여섯(옛 열둘 + 새 넷)');
   assert.deepEqual(colors.filter(c => c.multi).map(c => c.key), ['pattern', ...NEW], '여러 색 묶음 — 무늬 + 새 넷');
-  assert(!by('pattern').line && !by('pattern').shades, '무늬는 기존 colorLine · 묶음 en 그대로');
+  assert(!by('pattern').line && by('pattern').shades.length === 7, '무늬는 colorLine 그대로 · shade 일곱(2026-12-14 삼국 shade 옮김)');
+  assert.equal(colors.reduce((a, c) => a + (c.shades || []).length, 0), 96, '구체 색(shade) 아흔여섯 — 옛 열둘 묶음에도 삼국 · 원소와 같은 70(2026-12-14)');
   assert(colors.every(c => !('weight' in c)), 'weight 칸 없음(2판 — 갈래 먼저 반반)');
   assert.deepEqual(NEW.map(k => by(k).shades.length), [8, 6, 7, 5], 'shade 수 — 8 · 6 · 7 · 5');
   const HUES = ['pink', 'red', 'orange', 'yellow', 'green', 'teal', 'blue', 'purple', 'brown', 'black', 'white', 'grey'];
@@ -379,7 +380,7 @@ assert.equal(lo('2=bold').status, 2, '올리기를 못 막음');
   const steam = { ...M.cardOf('gumiho'), world: 'steampunk' };
   const bl = M.shadeize(Array.from({ length: 5 }, (_, i) => ({ n: i + 1, color: 'block' })), steam, 'steampunk', [], [], () => 0.5).map(c => c.shade);
   assert(!bl.includes('block_mustard'), '스팀펑크 금지 낱말 rust 든 shade 거름 — ' + bl);
-  assert.deepEqual(M.shadeize([{ n: 1, color: 'pastel', shade: 'navy_white' }], cyb, 'cyberpunk')[0].shade, undefined, 'shade 표 없는 묶음엔 shade 없음');
+  { const ps = M.shadeize([{ n: 1, color: 'pastel', shade: 'navy_white' }], cyb, 'cyberpunk')[0].shade; assert(by('pastel').shades.some(x => x.key === ps), '다른 묶음 shade 는 그 묶음 shade 로 다시 — ' + ps); }
   assert(M.check([{ ...colorCut.cut, color: 'pastel', shade: 'navy_white' }], colorCut.card, []).some(e => /shade navy_white/.test(e)), '검사 — shade 는 그 묶음 것');
   /* (a) 새 묶음은 line 글 + shade en, 말이 두 번 나오지 않음 · 옛 묶음은 colorLine + 묶음 en 그대로 */
   assert(colorCut, '옷 색이 붙은 보통 컷이 있어야 한다');
@@ -395,7 +396,8 @@ assert.equal(lo('2=bold').status, 2, '올리기를 못 막음');
     const h1 = outfitOf({ color: k, shade: undefined }), h2 = outfitOf({ color: k, shade: undefined });
     assert(h1 === h2 && by(k).shades.some(x => h1.includes(pre + x.en)), k + ' — 계획에 shade 가 없으면 hash 로 늘 같은 shade');
   }
-  for (const k of ['pastel', 'pattern']) assert(outfitOf({ color: k }).includes(' — in ' + by(k).en), k + ' — 기존 colorLine');
+  /* 옛 열둘(line 없음 — 2026-12-14 삼국 shade 70 옮김)은 colorLine + shade en, 묶음 en(「such as …」)은 안 실림 */
+  for (const k of ['pastel', 'pattern']) for (const x of by(k).shades) { const o = outfitOf({ color: k, shade: x.key }); assert(o.includes(' — in ' + x.en) && !o.includes(by(k).en), k + '.' + x.key + ' — colorLine + shade en: ' + o); }
   /* (c) 색이 박힌 옷(colorFixed)엔 안 붙는다 — 계획기도 조립기도 */
   const fixed = { ...cut, outfit: 'a black slip dress', item: '', color: 'twotone', shade: 'navy_white' };
   assert.equal(M.colorize([{ ...fixed }])[0].color, undefined, 'colorFixed 옷엔 계획기가 색을 안 단다');

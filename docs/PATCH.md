@@ -16,6 +16,10 @@ Total output lines: 1735
 
 
 
+## 2026-12-14 · claude · 옷 색 옛 열둘 묶음에 구체 색 70(삼국 공방 shade 옮김)
+- lib/casual-text.js — 사용자 「응 순서대로 진행해줘」(일상컷 · 색 검토 1번): 파스텔 · 비비드 … 열둘 묶음이 「such as …」 예시 글 그대로라 맨 앞 색(분홍)이 몰렸다. 삼국 · 원소 · 도시와 같은 shade 70 — 색 갈래 16 · 구체 색 96. 계획기 · 조립부는 이미 shade 를 다룬다(덜 쓴 것 · 머리 갈래 피함 · 세계 금지 낱말 거름 · 없으면 hash)
+- tests/casual-plan.cjs — 무늬 · 옛 묶음도 shade(96), 옛 묶음 지시문은 colorLine + shade en
+
 ## 2026-12-14 · claude · 새 그림은 셋째 그림 저장소(bestiary-atelier-img-3)로
 - tools/register-images.py — 사용자 「신수 공방의 그림 저장소 윗 버전으로 올려줘」: 저장소 목록에 img-3 · `--img3` 를 더하고 둘째를 닫는다(닫힌 저장소의 새 이름은 등록 실패). 기록은 그대로 첫 저장소
 - tools/prompt-pack.cjs · tools/api-draw.cjs — 그림 저장소 셋을 한 곳(imgRepos)에서 풀고, 새 webp 는 열린 셋째 저장소로. 옆에 img-3 이 없으면 받으라고 멈춘다
