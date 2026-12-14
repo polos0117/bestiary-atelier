@@ -16,6 +16,10 @@ Total output lines: 1735
 
 
 
+## 2026-12-14 · claude · 외형 낱말 · 조립기 스크립트가 안 서면 다시 받기
+- lib/dex.js — 사용자 휴대폰에서 「Cannot read properties of undefined (reading 'STYLES')」: look-bestiary.js 가 안 서면(받기 실패 · 잘린 캐시 사본) 조립기도 못 서서 목록이 통째로 안 뜬다(재현: look-bestiary.js 404 · 오류 → 같은 문구). 설계표를 받은 뒤 둘 중 하나라도 없으면 캐시를 건너뛰어 look → prompt 차례로 한 번 더 받고, 그래도 없으면 어느 파일인지 적는다
+- index.html — look-bestiary.js ?v=8 · prompt-bestiary.js ?v=12(12-09 · 12-10 에 글이 바뀌었는데 판이 그대로 11 이었다) · dex.js ?v=12
+
 ## 2026-12-14 · claude · 설계표를 한 번 못 받아도 다시 받기 · 못 읽은 까닭 보이기
 - lib/dex.js — 사용자 「신수공방 들어가면 … 설계표를 못 읽었다는 메시지만」. 지금 판은 444 가지 주소(보기 설정 · 신수 50 × 세계 6)에서 오류 0 이라 배포된 쪽에서 설계표를 받는 데서 넘어진 것(Pages 429 · 잘린 캐시 사본)으로 보고, 첫 받기가 실패하면 1.5 초 뒤 캐시를 건너뛰어(cache: reload) 한 번 더 받는다. 그래도 못 읽으면 까닭(HTTP 몇 · 글 깨짐 · 화면 오류)을 문구 뒤에 붙인다
 - index.html — dex.js ?v=11
