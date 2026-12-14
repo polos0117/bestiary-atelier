@@ -16,6 +16,9 @@ Total output lines: 1735
 
 
 
+## 2026-12-15 · gpt · 얄리 판타지 5번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 선택 GPT 1안 세계컷과 일상컷 1~11·90의 도감·설명 색인 자동 등록 실행. WebP 13장·참고 해시 12개·묶음 검사 통과. 공방 사용 6816컷과 전승 11컷 대조. 정사각 3·7·9·90 전체 화면 보존 비례 축소. 실제 구도·자세·의상 차이 기록, 원본 보존·재생성 없음. 공용 Git과 sparse worktree, force=false 일반 반영. data/img.json은 워크플로가 작성한다.
+
 ## 2026-12-15 · gpt · 닌키난카 판타지 6번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 선택 GPT 2안 세계컷과 일상컷 1~11·90의 도감·설명 색인 자동 등록 실행. WebP 13장 규격·참고 해시 12개·묶음 검사 통과. 사용 장면 6744컷과 전승 11컷 대조. 정사각 1·8번 전체 화면 보존 비례 축소. 실제 자세·구도 차이 기록, 생성 원본 보존·재생성 없음. 공용 Git·전용 sparse worktree, force=false 일반 반영. data/img.json은 워크플로가 작성한다.
 
