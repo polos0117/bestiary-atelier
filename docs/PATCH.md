@@ -16,6 +16,10 @@ Total output lines: 1735
 
 
 
+## 2026-12-14 · claude · 코스튬 고르기 캐릭터 위주(사용자 「케릭터 위주로 변경해줘」)
+- tools/casual-plan.cjs — 작품을 남은 인원의 제곱근 무게로 먼저 뽑던 것(11-15 B — 큰 작품 캐릭터는 덜, 주인공 하나 작품은 5~6배 자주)을 캐릭터 한 줄에서 바로: 안 입은 캐릭터가 어디든 남았으면 그 가운데(여자 2 · 남자 1), 다 입었으면 덜 입은 캐릭터(cosplayPool). cosplayWeight 뺌
+- data/game-cosplay.json — 게임공방 원본 사본(주인공 female)
+
 ## 2026-12-14 · claude · 공통 옷 11 · 장소 4 · 자세 · 세계 원단 · 배색 위치(사용자 xlsx 검토 「응 순서대로 진행해줘」 2번)
 - data/casual-tree.json · data/casual-tree-v2.json · data/bestiary-casual.json — 화풍공방 공통 원본 동기화(장소 4 · 옷 11 · 자세 · 손 · 추천 · start_median, 메카 · 솔라펑크 글), 세계 원단 18 · 배색 위치 축
 - data/bestiary-casual.json back_cover — 날개 · 꼬리 신수(전승 traits)의 전승 세계 컷엔 망토 · 긴 코트 · 로브 · 배낭 같은 등 덮는 옷 없음(숨기 · 코스프레 · 자유 칸 빼고)
