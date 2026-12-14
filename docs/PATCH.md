@@ -16,6 +16,10 @@ Total output lines: 1735
 
 
 
+## 2026-12-14 · claude · 동물 무늬 · 가죽 · 페이크 퍼 옷 열일곱(사용자 「레오파드 가죽이랑 털옷 넣어줘. 비슷한 계열 옷 더 넣어도 좋을거 같은데」)
+- data/casual-tree.json · data/casual-tree-v2.json — 화풍공방 공통 원본 동기화(레오파드 아홉 · 지브라 · 파이톤 · 스네이크 · 크록 · 타이거 · 카우 · 화이트 폭스 · 밍크 — 털은 faux-fur, start_median)
+- data/bestiary-casual.json back_cover — 「long … coat」 · 스윙코트 · 파카도 등 덮는 옷(새 퍼 롱코트 · 밍크 코트 · 스윙코트 · 파카가 날개 · 꼬리 신수의 전승 컷에 안 오게)
+
 ## 2026-12-14 · gpt · 옥토끼 전승 2번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 선택한 우리 1안 세계컷과 일상컷 1~11·90 도감·설명 색인 자동 등록 실행. WebP 13장 규격·참고 해시 12개·일상컷 묶음 검사 통과. 장면 기록 6408컷과 진행 계획 12컷 대조. 정사각형 2·90번 전체 화면 비례 축소, 자유 11번 가로 원본 보존. 실제 자세·의상·소품 차이 기록, 생성 원본 보존·재생성 없음. 공용 Git·전용 sparse worktree와 force=false 일반 반영. data/img.json은 워크플로가 작성한다.
 

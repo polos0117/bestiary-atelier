@@ -597,7 +597,7 @@
  "back_cover": {
   "ko": "등 덮는 옷",
   "note": "2026-12-14 사용자 xlsx 검토 「응 순서대로 진행해줘」 — 전승(lore) 세계는 날개 · 꼬리가 몸 특징 줄에 늘 남는다(숨기 컷 말고). 망토 · 긴 코트 · 로브 · 배낭처럼 등을 덮는 옷은 날개 · 꼬리가 있는 신수(설계표 worlds.lore.traits 에 traits_re)의 전승 세계 컷에서 안 쓴다 — 계획기 check 가 잡고, 옷 꾸밈(겹쳐 입기 · 장신구)은 고를 때 뺀다. 숨기 · 코스프레 · 자유 설계 칸은 그대로",
-  "re": "\\b(cape|capelet|cloak|poncho|trench|duster|long coat|greatcoat|robe|kimono|haori|backpack|rucksack)\\b",
+  "re": "\\b(cape|capelet|cloak|poncho|trench|duster|long coat|long [a-z -]{0,30}coat|swing coat|parka|greatcoat|robe|kimono|haori|backpack|rucksack)\\b",
   "traits_re": "\\b(wings?|tails?)\\b"
  },
  "place_times": {
