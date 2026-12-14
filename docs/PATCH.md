@@ -16,6 +16,9 @@ Total output lines: 1735
 
 
 
+## 2026-12-15 · gpt · 살라만더 판타지 6번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 선택 GPT 2안 세계컷과 일상컷 1~11·90 도감·설명 색인 자동 등록 실행. WebP 13장 규격·참고 해시 12개·묶음 검사 통과. 사용 기록 6720컷 대조. 정사각 4·6·8·9번 전체 화면 보존 비례 축소. 실제 자세·의상·소품 차이를 기록하고 원본 재생성 없음. 공용 Git·전용 sparse worktree, force=false 일반 반영. data/img.json은 워크플로가 작성한다.
+
 ## 2026-12-15 · gpt · 라마수 전승 5번과 일상컷 12장 등록 요청
 - .github/workflows/register-images.yml — 선택 GPT 1안 세계컷과 일상컷 1~11·90 자동 도감·설명 색인 등록 실행. WebP 13장 규격·참고 해시 12개·묶음 검사 통과. 사용 기록 6466컷과 진행 계획 21컷 대조. 정사각 2·6·8·90번 전체 화면 보존 비례 축소. 실제 자세·의상·소품 차이는 생성 기록에 보존하고 원본 재생성 없음. 공용 Git·전용 sparse worktree, force=false 일반 반영. data/img.json은 워크플로가 작성한다.
 
