@@ -285,6 +285,10 @@ const BANNED = Object.fromEntries(Object.entries(BC.banned || {}).filter(([k, v]
 const worldOk = (world, en) => !BANNED[world] || !BANNED[world].test(en || '');
 /* 사건 글에만 쓰는 금지 낱말(2026-12-12 — 옛 장소에 「빠진 인이어 모니터」, data/bestiary-casual.json banned_event) — banned 는 옷 · 장소 · 색에도 쓰여 따로 둔다 */
 const EV_BANNED = Object.fromEntries(Object.entries(BC.banned_event || {}).filter(([k, v]) => Array.isArray(v) && v.length).map(([k, b]) => [k, new RegExp('\\b(?:' + b.map(esc).join('|') + ')s?\\b', 'i')]));
+/* 등 덮는 옷(2026-12-14 — data/bestiary-casual.json back_cover): 전승 세계는 날개 · 꼬리가 늘 보이니 그런 신수의 전승 컷엔 망토 · 긴 코트 · 로브 · 배낭을 안 입힌다 */
+const BACK = BC.back_cover || null, BACK_RE = BACK && BACK.re ? new RegExp(BACK.re, 'i') : null, BACK_TRAITS = BACK && BACK.traits_re ? new RegExp(BACK.traits_re, 'i') : null;
+const backTraits = (key, world) => world === 'lore' && !!BACK_RE && !!BACK_TRAITS && BACK_TRAITS.test(String((((((D.creatures || []).find(x => x.key === key) || {}).worlds || {}).lore || {}).traits) || ''));
+const backCovered = en => !!BACK_RE && BACK_RE.test(en || '');
 const eventWordOk = (world, en) => worldOk(world, en) && (!EV_BANNED[world] || !EV_BANNED[world].test(en || ''));
 /* 금지 낱말 열쇠 — 전승 세계의 옛 장소(전승의 땅 · 전승 목록)는 lore_old, 전승의 지금 장소는 없음, 다른 세계는 그 세계 */
 const wk = (world, place) => P.banKey(BC, world, place);
@@ -542,6 +546,7 @@ function check(cuts, card, base = [], others = [], { size = CASUAL_N, noChar = f
   over('프레이밍', c => c.frame, Math.max(1, Math.ceil(Math.max(SCENE_N, sAll.length) / FRAMES.length)));   /* 장면 컷 여덟 · 프레이밍 여섯 — 한 가지 두 번까지 */
   over('자세 추천', c => c.preset, 1);
   for (const gk of Object.keys(ONCE)) over('한 장까지(' + (ONCE[gk].ko || gk) + ')', c => onceOf(c).includes(gk) && gk, 1);   /* 표 once_groups(2026-11-25) */
+  if (backTraits(card.key, card.world || '')) for (const c of cuts) if (!c.sfree && !c.ofree && !c.hide && !isCosplay(c) && backCovered(outfitEn(c))) errs.push(`칸 ${c.n || '?'}: 등 덮는 옷(back_cover) — ${card.key} 는 전승 세계에서 날개 · 꼬리가 보여야 한다`);
   for (const c of cuts) {
     if (c.expr && !c.event && exprPool(c).length < EXPRS.length && !exprPool(c).includes(c.expr)) errs.push(`칸 ${c.n || '?'}: 표정 ${c.expr} 는 이 동작 · 추천에 안 맞는다(exprs)`);
     if (kidsAt(c.place) && (C2.features(T2, c.ofam, c.item).includes('cleavage') || c.situ)) errs.push(`칸 ${c.n || '?'}: 놀이터 — 목선이 열린 옷 · 상황 노출은 안 쓴다`);
@@ -786,7 +791,7 @@ function worldize(cuts, old = [], rr = Math.random) {
   for (const c of cuts) {
     if (!c.wcol) continue;
     delete c.color; delete c.shade;
-    if (c.ostyle && c.ostyle.pattern) { const { pattern, ...rest } = c.ostyle; if (Object.keys(rest).length) c.ostyle = rest; else delete c.ostyle; }
+    if (c.ostyle && (c.ostyle.pattern || c.ostyle.placement)) { const { pattern, placement, ...rest } = c.ostyle; if (Object.keys(rest).length) c.ostyle = rest; else delete c.ostyle; }   /* 배색 위치(2026-12-14)도 옷 색 줄 몫 */
   }
   pick('wdet', wdetOk, WDET_N, c => c.worn ? 1 : 0);
   return cuts;
@@ -1447,7 +1452,8 @@ function plan(card, slots, old, { seed = Date.now(), usage = {}, others = [], re
     if (cuts.length !== slots.length || check(cuts, card, old, others, opts).filter(e => !MUST.test(e)).length) continue;
     colorize(cuts, old, others, rng((seed ^ mix ^ 0x27d4eb2f) >>> 0), card.world || ''); shadeize(cuts, card, card.world || '', old, others, rng((seed ^ mix ^ 0x2545f491) >>> 0)); denierize(cuts, rng((seed ^ mix ^ 0x165667b1) >>> 0));
     /* 옷 꾸밈(2026-11-23 — 공용 모듈 spreadStyles, 사용자 「1,3,4,5,6번까지해서 공통으로 해줘」): 소재 · 입은 모양 · 핏 · 겹쳐 입기 · 장신구를 묶음 안에서 덜 쓴 것부터. 코스프레 · 자유 설계 · 직접 쓴 옷 글은 모듈이 뺀다. 두꺼운 겉옷 · 장갑은 눈 · 겨울일 때만 */
-    if (C2.spreadStyles) C2.spreadStyles(T2, cuts.filter(c => !c.sfree), rng((seed ^ mix ^ 0x5bd1e995) >>> 0), old, { ok: en => worldOk(card.world || '', en), cold: sc => /snow|winter|cold|frost|freez/.test([sc.season, sc.weather, sc.cityWeather].join(' ')) });
+    /* 세계 원단(2026-12-14 사용자 「재질은 100% 다 그 세계쪽으로 몰기보다는 일정 비로 적용하는게 나을거 같아」): 소재 축의 그 세계 값(worlds)이 world_rate 몫으로 — 이 공방 컷은 다 그 세계 안 */
+    if (C2.spreadStyles) C2.spreadStyles(T2, cuts.filter(c => !c.sfree), rng((seed ^ mix ^ 0x5bd1e995) >>> 0), old, { ok: en => worldOk(card.world || '', en) && !(backTraits(card.key, card.world || '') && backCovered(en)), world: card.world || '', cold: sc => /snow|winter|cold|frost|freez/.test([sc.season, sc.weather, sc.cityWeather].join(' ')) });
     /* 상황 노출 — 보통 컷 한 장(얼굴 클로즈업이 아닌, 맞는 상황이 있는 컷)에 늘. 그 세계에 이미 상황 컷이 있으면 없음, 보통 칸이 있는데 맞는 컷이 없으면 다른 묶음으로 */
     const rs = rng((seed ^ mix ^ 0x3c6ef372) >>> 0), plainAt = cuts.map((c, i) => i).filter(i => situKind(cuts[i]) && !cuts[i].hide && !isGear(cuts[i]));   /* 숨기 · 무기 손질 컷엔 상황 노출 없음 */   /* 성인 캐릭터 코스프레 컷도(2026-12-01) */
     let sPool = old.some(c => c.situ) ? [] : plainAt.filter(i => !SITU_NO_FRAME.includes(cuts[i].frame) && P.situsFor(outfitEn(cuts[i])).some(k => situAtPlace(k, cuts[i])));

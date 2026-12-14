@@ -594,6 +594,12 @@
   "lore": "HIDING AMONG PEOPLE: she is passing as an ordinary woman in the crowd — {conceal}. Her {label} stay tucked away out of sight except one small giveaway: {giveaway}. The people around her notice nothing.",
   "world": "HIDING AMONG PEOPLE: she blends into an ordinary crowd and everyday work of her world — nothing in her outfit says who she is; only her two small signs (the hair item and the small accessory) give her away. The people around her notice nothing."
  },
+ "back_cover": {
+  "ko": "등 덮는 옷",
+  "note": "2026-12-14 사용자 xlsx 검토 「응 순서대로 진행해줘」 — 전승(lore) 세계는 날개 · 꼬리가 몸 특징 줄에 늘 남는다(숨기 컷 말고). 망토 · 긴 코트 · 로브 · 배낭처럼 등을 덮는 옷은 날개 · 꼬리가 있는 신수(설계표 worlds.lore.traits 에 traits_re)의 전승 세계 컷에서 안 쓴다 — 계획기 check 가 잡고, 옷 꾸밈(겹쳐 입기 · 장신구)은 고를 때 뺀다. 숨기 · 코스프레 · 자유 설계 칸은 그대로",
+  "re": "\\b(cape|capelet|cloak|poncho|trench|duster|long coat|greatcoat|robe|kimono|haori|backpack|rucksack)\\b",
+  "traits_re": "\\b(wings?|tails?)\\b"
+ },
  "place_times": {
   "note": "장소 글에 시간이 박힌 곳(sunny · sunset · morning …) — 장소 줄 times 가 없으면 계획기가 이 표로 그 장소가 받는 시간대를 좁힌다(맞는 줄이 여럿이면 겹치는 것만). 밤 컷에 「a sunny beach」 · 「sunlight through the leaves」 가 나오던 것(2026-12-06 청룡 · 세이렌 솔라펑크 기록). 글은 장소 en 과 세계별 en 모두",
   "rows": [
@@ -6537,6 +6543,46 @@
    "solarpunk": {
     "ko": "목조 향초 공방",
     "en": "a bright candle workshop of mass timber — a long worktable with jars of plant wax, wicks and dried flowers, tall shelves of finished candles, stools and a sunny window"
+   }
+  },
+  "lighthouse_stair": {
+   "mecha": {
+    "ko": "정착지 비컨탑 나선 계단",
+    "en": "inside a white colony navigation beacon — a composite spiral staircase winding up the round hull wall, a smooth rail, small round viewports with alien sea light and a soft beacon glow far above"
+   },
+   "solarpunk": {
+    "ko": "초록 등대 나선 계단",
+    "en": "inside a bright green-city lighthouse — a mass-timber spiral staircase winding up a round wall hung with trailing plants, a wooden handrail, wide windows with sea light and a solar beacon far above"
+   }
+  },
+  "sea_cave_skylight": {
+   "mecha": {
+    "ko": "외계 바다 해식동굴",
+    "en": "a sea cave on a colony world with a round opening in its rock ceiling — a shaft of pale sunlight onto a clear pool of alien turquoise water, flat wet rocks and a small survey marker at the edge"
+   },
+   "solarpunk": {
+    "ko": "초록 해안 해식동굴",
+    "en": "a sea cave on a green coast with a round opening in its rock ceiling — a shaft of sunlight onto a clear turquoise pool, flat wet rocks and ferns trailing down through the opening"
+   }
+  },
+  "skylight_attic": {
+   "mecha": {
+    "ko": "함선 상층 다락 침실",
+    "en": "a cosy upper-deck crew loft under a sloped hull ceiling — a large skylight viewport with stars above a low bunk piled with quilts, ribbed beams, a floor cushion and a small shelf"
+   },
+   "solarpunk": {
+    "ko": "초록 지붕 다락 침실",
+    "en": "a cosy attic bedroom under a sloped mass-timber ceiling — a large skylight framed by rooftop plants above a low bed piled with quilts, a floor cushion and a small bookshelf under the eaves"
+   }
+  },
+  "conductor_podium": {
+   "mecha": {
+    "ko": "함선 연주홀 지휘대",
+    "en": "a starship concert deck seen from the conductor's podium — a white railed podium with a score panel, a semicircle of empty chairs and stands, soft stage light and a curved viewport beyond"
+   },
+   "solarpunk": {
+    "ko": "숲 음악당 지휘대",
+    "en": "a timber-and-glass music hall seen from the conductor's podium — a wooden railed podium with a score stand, a semicircle of empty chairs and stands, daylight through planted galleries beyond"
    }
   }
  },

@@ -412,5 +412,28 @@ function trimS(s) { return String(s).replace(/\s+/g, ' ').trim(); }
   for (const w of ['cyberpunk', 'mecha', 'solarpunk', 'lore']) assert(M.eventWordOk(w, inear) && M.eventWordOk(w, bike), w + ' 은 그대로');
   assert(!M.EV_BANNED.note && !('note' in M.EV_BANNED), '설명 칸은 낱말 목록 아님'); }
 
+/* 등 덮는 옷(2026-12-14 — data/bestiary-casual.json back_cover): 날개 · 꼬리가 있는 신수의 전승 세계 컷엔 망토 · 긴 코트 · 로브 · 배낭이 없다.
+   숨기 · 코스프레 칸 · 다른 세계 · 날개 · 꼬리 없는 신수는 그대로. 옷 꾸밈(겹쳐 입기 시스루 로브)도 고를 때 빠진다 */
+{ const BRE = new RegExp(M.BC.back_cover.re, 'i'), slots = Array.from({ length: 11 }, (_, i) => i + 1);
+  let seen = 0;
+  for (const key of ['gumiho', 'unicorn', 'medusa']) for (const seed of [3, 7]) {
+    const card = { ...M.cardOf(key), world: 'lore' }, res = M.plan(card, slots, [], { seed, size: 11, cosplayUsed: [] });
+    assert.deepEqual(M.check(res.cuts, card, []), [], key + ' 전승 묶음 규칙');
+    const winged = key !== 'medusa';
+    for (const c of res.cuts) {
+      if (winged && !c.sfree && !c.ofree && !c.hide && !M.isCosplay(c)) { seen++; assert(!BRE.test(c.outfit || ''), key + ' ' + c.n + '번 등 덮는 옷'); }
+      if (winged && c.ostyle && c.ostyle.layer) assert.notEqual(c.ostyle.layer, 'sheer_robe', key + ' 겹쳐 입기 로브');
+    }
+    const plain = res.cuts.find(c => !c.sfree && !c.ofree && !c.hide && !M.isCosplay(c));
+    const errs = M.check(res.cuts.map(c => c === plain ? { ...c, outfit: 'a wool cape coat over a fine knit dress with ankle boots' } : c), card, []).filter(e => /back_cover/.test(e));
+    assert.equal(errs.length, winged ? 1 : 0, key + ' 망토 코트를 넣으면 ' + (winged ? '잡는다' : '그대로'));
+    const hid = res.cuts.find(c => c.hide);
+    if (hid) assert.equal(M.check(res.cuts.map(c => c === hid ? { ...c, outfit: 'a long trench coat over a knit dress' } : c), card, []).filter(e => /back_cover/.test(e)).length, 0, key + ' 숨기 컷은 긴 코트 그대로');
+  }
+  const solar = { ...M.cardOf('gumiho'), world: 'solarpunk' }, sres = M.plan(solar, slots, [], { seed: 3, size: 11, cosplayUsed: [] }), sp = sres.cuts.find(c => !c.sfree && !c.ofree && !M.isCosplay(c));
+  assert.equal(M.check(sres.cuts.map(c => c === sp ? { ...c, outfit: 'a wool cape coat over a fine knit dress' } : c), solar, []).filter(e => /back_cover/.test(e)).length, 0, '다른 세계는 그대로');
+  assert(seen > 20, '본 컷 ' + seen);
+}
+
 fs.rmSync(tmp, { recursive: true, force: true });
 console.log(`일상컷 계획 검사 통과 — 여섯 세계 × 열한 장 + 90번(지시문 ${cutsSeen} 장)`);

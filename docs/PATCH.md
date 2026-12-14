@@ -16,6 +16,13 @@ Total output lines: 1735
 
 
 
+## 2026-12-14 · claude · 공통 옷 11 · 장소 4 · 자세 · 세계 원단 · 배색 위치(사용자 xlsx 검토 「응 순서대로 진행해줘」 2번)
+- data/casual-tree.json · data/casual-tree-v2.json · data/bestiary-casual.json — 화풍공방 공통 원본 동기화(장소 4 · 옷 11 · 자세 · 손 · 추천 · start_median, 메카 · 솔라펑크 글), 세계 원단 18 · 배색 위치 축
+- data/bestiary-casual.json back_cover — 날개 · 꼬리 신수(전승 traits)의 전승 세계 컷엔 망토 · 긴 코트 · 로브 · 배낭 같은 등 덮는 옷 없음(숨기 · 코스프레 · 자유 칸 빼고)
+- tools/casual-plan.cjs — back_cover 검사 · 옷 꾸밈에서 등 덮는 값 빼기, 옷 꾸밈에 세계 넘김(전승은 세계 원단 없음), 세계컷 색 컷은 배색 위치도 지움
+- lib/casual-tree-v2.js — 공용 모듈 사본
+- tests/casual-plan.cjs — 등 덮는 옷 검사(구미호 · 유니콘 · 메두사, 숨기 컷 · 다른 세계 그대로)
+
 ## 2026-12-14 · claude · 옷 색 옛 열둘 묶음에 구체 색 70(삼국 공방 shade 옮김)
 - lib/casual-text.js — 사용자 「응 순서대로 진행해줘」(일상컷 · 색 검토 1번): 파스텔 · 비비드 … 열둘 묶음이 「such as …」 예시 글 그대로라 맨 앞 색(분홍)이 몰렸다. 삼국 · 원소 · 도시와 같은 shade 70 — 색 갈래 16 · 구체 색 96. 계획기 · 조립부는 이미 shade 를 다룬다(덜 쓴 것 · 머리 갈래 피함 · 세계 금지 낱말 거름 · 없으면 hash)
 - tests/casual-plan.cjs — 무늬 · 옛 묶음도 shade(96), 옛 묶음 지시문은 colorLine + shade en
