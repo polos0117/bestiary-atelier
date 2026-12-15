@@ -16,6 +16,11 @@ Total output lines: 1735
 
 
 
+## 2026-12-15 · gpt · 닌키난카 스팀펑크 6번과 일상컷 등록
+- 선택 6번(gpt2) 세계컷 1장과 일상컷 1~11·90(12장)을 그림 저장소 main에 추가. 기존 그림과 원본은 보존하고 재생성하지 않았다.
+- 13개 WebP와 12개 참고 이미지 해시를 확인. 정사각형 1·2·7·8번은 자르지 않고 비율대로 축소. 3·5·8번의 기존 의상·장소·구도 중복 4건과 실제 자세·소품 차이는 생성 기록에 남겼다.
+- .github/workflows/register-images.yml — 등록 요청을 추가해 도감과 일상컷 색인을 자동 생성한다(data/img.json 직접 편집 없음).
+
 ## 2026-12-15 · claude · 검사 고르개 — 바꾼 파일에 걸린 검사만(사용자 「검사 비율 줄여줘」)
 - tools/check.cjs — 새 도구(화풍공방 `shared/tools/` 사본). `node tools/check.cjs` 한 줄이 바꾼 파일(origin/main 과 견줘 커밋한 것 + 아직 안 한 것)에 걸린 검사만 골라 돌린다. 걸린 파일은 검사 글에 적힌 파일 이름을 따라가 찾고(실제로 읽는 파일과 견줘 놓친 것 없음), 같은 입력으로 이미 통과한 검사는 건너뛰고(`.git/atelier-check.json` — 커밋 안 됨), 무거운 검사는 바뀐 파일의 짝일 때만 돌고 나머지는 「미룸」 으로 이름만 알린다(`--heavy` · `--all` · `--list` · `--why`). 전체 10개 76초 — 직업컷 표 하나를 바꾸면 5개 54초 → 4개 21초
 - tests/check.json — 이 공방 설정: 무거운 검사(10초 넘는 것) 3개와 잰 시간 · 짝(pair) — lib/prompt-*.js → pose-scan.cjs · data/casual-own.json → pose-scan.cjs/own-check.cjs
