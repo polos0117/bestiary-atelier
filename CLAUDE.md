@@ -10,4 +10,5 @@
 - 설계표 글 몇 마디(낱말 · 문장 교체) — `python3 -I -X utf8 tools/bestiary-design.py check` 하나. 바뀐 지시문을 직접 뽑아 새 글이 들어갔는지 본다.
 - 지시문 조립 코드(`lib/prompt-bestiary.js`) — `node tests/prompt-bestiary.cjs` 만.
 - 화면 코드 — `node tests/screen.cjs` 만.
+- 기질 · 상황 노출 · 소품 동작 · 자세 추천 · 직업컷 글 — `node tests/own-check.cjs` · `node tests/pose-scan.cjs`(2026-12-15 자세 모순 고치기 H-2).
 - 여러 구조를 크게 바꿀 때만 전체 검사(`tests/*.cjs`).
