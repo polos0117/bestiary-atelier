@@ -16,6 +16,9 @@ Total output lines: 1735
 
 
 
+## 2026-12-15 · gpt · 도깨비 스팀펑크 5번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 선택 GPT 1안 세계컷과 일상컷 1~11·90 도감·설명 색인 자동 등록 실행. WebP 13장·참고 해시 12개·묶음 검사 통과. 기존 장면 6912컷과 전승·판타지 각 11컷 대조. 정사각 3·6·8·9·90번 전체 화면 보존 비례 축소. 생성 원본 보존·재생성 없음, 실제 자세·의상·구도 차이 기록. 공용 Git·전용 sparse worktree, force=false 일반 반영. data/img.json은 워크플로가 작성한다.
+
 ## 2026-12-15 · claude · 자세 모순 고치기 5 — 남은 직업컷 줄 · 시선(C-7)(사용자 「남은것 작업해줘」)
 - tests/own-check.cjs — 공용 원본(화풍공방 shared/tests) 맞춤: C-7 시선 규칙을 더했다. 자세 추천 시선이 카메라인데 글이 「watching · surveying · looking over …」, 든 것인데 「watching the …」, 위인데 「looking down」 이면 틀림(하이픈 낱말 「bird-watching」 은 뺀다)
 - data/casual-own.json — C-3 자세 바꾸기로 생긴 시선 어긋남 6줄(naga · balam · baekho · banshee 둘 · thunderbird — 자세 추천 시선이 든 것이라 「looking down over the city」 · 「looking out at the nebula」 같은 글을 든 소품을 보는 글로)
