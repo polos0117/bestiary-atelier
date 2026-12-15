@@ -1,3 +1,8 @@
+## 2026-12-15 · gpt · 닌키난카 스팀펑크 6번과 일상컷 등록
+- 선택 6번(gpt2) 세계컷 1장과 일상컷 1~11·90(12장)을 그림 저장소 main에 추가. 기존 그림과 원본은 보존하고 재생성하지 않았다.
+- 13개 WebP와 12개 참고 이미지 해시를 확인. 정사각형 1·2·7·8번은 자르지 않고 비율대로 축소. 3·5·8번의 기존 의상·장소·구도 중복 4건과 실제 자세·소품 차이는 생성 기록에 남겼다.
+- .github/workflows/register-images.yml — 등록 요청을 추가해 도감과 일상컷 색인을 자동 생성한다(data/img.json 직접 편집 없음).
+
 Warning: truncated output (original token count: 68349)
 Total output lines: 1735
 
