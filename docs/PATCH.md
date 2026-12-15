@@ -16,6 +16,12 @@ Total output lines: 1735
 
 
 
+## 2026-12-15 · claude · 자세 모순 고치기 4 — 쥐는 법(G) · 뒷모습 코스프레 상징 줄 · jog_env 이름(사용자 「추천대로 진행」)
+- lib/casual-tree-v2.js — 공용 원본 동기화: farSignTail — 뒤쪽 몸(뒤 3/4 · 등) 코스프레 컷의 상징 줄 끝에 「뒤에서 보이는 것으로만(머리 장식 · 등 문장 · 망토 · 메거나 든 것), 앞을 렌즈로 비틀지 않는다」
+- lib/prompt-casual-bestiary.js — 코스프레 상징 줄에 farSignTail
+- data/casual-tree-v2.json — jog_env 한글 이름 「조깅 — 풍경 속 옆모습」 → 「조깅 — 풍경 속 뒷모습, 어깨 너머 돌아보기」(값이 뒤 3/4 + 어깨 너머)
+- tests/own-check.cjs — 공용 원본 동기화: jog_env 를 빼던 줄을 없앰
+
 ## 2026-12-15 · claude · 자세 모순 고치기 3 — 직업컷 글 · 소품 동작(C-3 · C-4 · C-5) · 재발 방지 검사와 일하는 법(H-1 · H-3 · H-4)(사용자 작업 지시문 「자세-모순-고치기」)
 - lib/casual-tree-v2.js · data/casual-tree-v2.json — 공용 원본 동기화: 소품 동작 sig_work(「works with {prop}」 · 손 자리는 직업컷 장면 메모가 정한다, own_only — 직업컷만), useFits 가 own_only 동작은 ownProp 있는 컷만
 - data/casual-own.json — (C-3) 도구 글인데 소품 동작이 없던 38줄: 그 장소에서 되는 소품 추천 + 동작으로(prop_detail · counter_cup · stand_use · counter_work … — 계획기가 줄마다 직업컷을 짓는지 확인, 돌아보는 추천은 글이 돌아볼 때만), tengu/mecha · griffin/solarpunk 글을 한 손 동작에 맞추고 succubus/mecha 는 태블릿을 안 든 글로 · prop 뺌, naga/cyberpunk 돌아보기 · balam/cyberpunk 웅크림 글을 추천에 맞춤, (C-4) sig_both → sig_work 61줄
