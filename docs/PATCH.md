@@ -43,6 +43,8 @@ Total output lines: 1735
 - tools/casual-plan.cjs — 직업컷(ownCut) 표정에서 입술 내밀기(EXPR_PRESET_ONLY)를 뺀다 — 자세의 시선 줄과 「눈 감고 입술」 이 부딪혔다(검토 S202 · E024)
 - data/casual-tree-v2.json — 손 hip 글 「rests on her hip」 → 「rests at her waist, elbow out」(허리 위 컷의 「골반은 화면 밖」 과 부딪혔다)
 - lib/casual-text.js — 상황 knot · waist_tied 는 허리 위 이상 구도만, waist_tied 옷 조건에서 coat · parka · trench 빼기
+## 2026-12-15 · claude · 임시 화면 폭 살피기(?vp)
+- index.html — 폴드 덮개에서 처음 열 때 확대돼 맨 위로 단추가 잘린다는 말(사용자 2026-12-15). 내 쪽 크롬 흉내로는 안 나와 폰에서 숫자를 본다. 주소에 ?vp 가 있을 때만 왼쪽 위에 폭 · 배율 · 넘친 칸을 띄운다. 원인 찾으면 지운다
 
 ## 2026-12-15 · claude · 거르기 풀기가 보기 · 화풍도 되돌림
 - lib/dex.js — 사용자 「같이 풀기」. 풀기가 찾기 · 지역 · 세계 · 그림만 되돌려, 보기나 화풍을 바꿔 둔 채 풀면 거르기 단추가 「거르기 · 1」 로 남았다. 보기(md) · 화풍(st)도 기본값으로.
