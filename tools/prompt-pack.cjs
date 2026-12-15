@@ -7,6 +7,7 @@
 
    node tools/prompt-pack.cjs build <신수> --out <폴더> [--world <세계>]       지시문 · 기록 바탕 · GPT 설계 주문 · INDEX.md
    node tools/prompt-pack.cjs check <신수> <세계> <채운 글> [--other <다른 채운 글>]   GPT 설계 글이 틀을 지켰나(그리기 전에 꼭)
+   node tools/prompt-pack.cjs submit <채운 일상컷 지시문> [--out <파일>]            자유 칸(2026-12-15) — 설계 주문 줄을 뺀 제출본 <파일>-submit.txt. 이 글로 그리고 기록 free_prompt(채운 통째) · submitted_prompt(이 글)
    node tools/prompt-pack.cjs stage <신수> <세계> <png> --design ours1|ours2|gpt1|gpt2 --pack <폴더> [--free <채운 글>]
                                     [--img ../bestiary-atelier-img] [--img2 ../bestiary-atelier-img-2] [--img3 ../bestiary-atelier-img-3] [--model <모델>] [--by <누가>]
                                                                                고른 한 장 → 둘째 그림 저장소 img/ webp(품질 90) + 첫째 records/<신수>/<세계>.<화풍>-ui.json,
@@ -21,6 +22,7 @@
 const fs = require('node:fs'), path = require('node:path'), crypto = require('node:crypto'), cp = require('node:child_process');
 const ROOT = path.join(__dirname, '..');
 const P = require('../lib/prompt-bestiary.js'), L = require('../lib/look-bestiary.js'), C = require('../lib/prompt-casual-bestiary.js');
+const C2 = globalThis.AtelierCasualTreeV2;   /* 자유 설계 제출본 · 검사(2026-12-15) */
 const D = JSON.parse(fs.readFileSync(process.env.PACK_DESIGN || path.join(ROOT, 'data', 'bestiary-design.json'), 'utf8'));
 const MAX_WORDS = 1050;   /* 2026-12-06 세계마다 화장 · 피부 표시 · 기운 줄(열 신수) — 가장 긴 우리 글 983 */
 const TOK = /\[([A-Z_]+)\]/g;
@@ -382,11 +384,24 @@ function parse(argv) {
   }
   return o;
 }
+/* 자유 설계 제출본(2026-12-15 지시문 검토 4묶음, 사용자 「4번 묶음 진행」) — 「…」 를 채운 일상컷 지시문 → 그림 모델에 보낼 글(설계 주문 줄 — 머리 · 피할 최근 장면 · 자주 쓴 소품 · 사건 종류 · 기질 · 옷 갈래 … — 을 뺀 것,
+   lib/casual-tree-v2.js freeSubmit). 채운 줄이 빠졌거나 Framing 이 출력과 다른 비율 · 방향을 말하면(freeCheck — 검토 I118) 쓰지 않고 1. 기록: free_prompt = 채운 지시문 통째, submitted_prompt = 이 글 */
+function submit(file, out) {
+  const text = fs.readFileSync(file, 'utf8').replace(/\s+$/, '');
+  if (!/^FREE DESIGN: /m.test(text)) { console.error('FREE DESIGN 덩어리가 없다 — 자유 설계 칸만 제출본을 만든다: ' + file); return 1; }
+  const errs = C2.freeCheck(text);
+  if (errs.length) { console.error('틀림\n  ' + errs.join('\n  ')); return 1; }
+  const sub = C2.freeSubmit(text), dst = out || file.replace(/(\.txt)?$/, '-submit.txt'), w = s => s.split(/\s+/).filter(Boolean).length;
+  fs.writeFileSync(dst, sub + '\n');
+  console.log('→ ' + dst + ' — ' + w(sub) + ' 낱말(채운 지시문 ' + w(text) + ')');
+  return 0;
+}
 function main() {
   const [cmd, ...rest] = process.argv.slice(2), o = parse(rest);
   if (cmd === 'build') { cmdBuild(o); return 0; }
   if (cmd === 'stage') { cmdStage(o); return 0; }
   if (cmd === 'stage-casual') { cmdStageCasual(o); return 0; }
+  if (cmd === 'submit') return submit(o._[0], o.out);
   if (cmd === 'check') {
     const [card, world, file] = o._, text = fs.readFileSync(file, 'utf8');
     const errs = fillErrors(card, world, text, o.other ? fs.readFileSync(o.other, 'utf8') : null);

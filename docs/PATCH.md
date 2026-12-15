@@ -16,6 +16,13 @@ Total output lines: 1735
 
 
 
+## 2026-12-15 · claude · 지시문 검토 4묶음 — 자유 설계 제출본 분리 · 비율 · 구도 규칙(사용자 「4번 묶음 진행」)
+- lib/casual-tree-v2.js — 공용 원본 동기화: freeSubmit(채운 자유 설계 지시문에서 설계 주문 줄 — 머리 · 피할 최근 장면 · 자주 쓴 소품 · 사건 종류 · 사건 거리 · 기질 · 옷 갈래 · 같은 묶음 옷 말고 · 열린 상황 목록 — 을 뺀 제출본), freeCheck(안 채운 줄, Framing 이 Output · FRAME 줄과 다른 비율 · 방향 — 검토 I118)
+- lib/casual-text.js — FREE_DESIGN head 자유 설계 머리말 끝에 네 문장 — 한 순간만(검토 C059), 출력 비율로 Framing(I118), 활동 물건이 다 보이는 구도(S216), 그림 모델엔 채운 줄만 간다
+- tools/api-draw.cjs — 자유 칸은 freeCheck 로 거르고 제출본으로 그린다, 기록 submitted_prompt
+- tools/prompt-pack.cjs — submit 명령
+- IMAGE_RULES.md · docs/GPT_WORLD.md — 자유 칸은 제출본으로 그리고 기록 submitted_prompt
+
 ## 2026-12-15 · claude · 지시문 검토 3묶음 — 구도 범위 + 구도 비율(사용자 「3번 묶음 진행」 · 구도 제안 · 「전신 하나를 줄이고 허리 위를 하나 늘려줘」)
 - lib/casual-tree-v2.js — 공용 원본 동기화: 구도 몫 frameQuota · frameAlloc · frameCap(가까이 13 · 허리 22 · 무릎 25 · 전신 25 · 배경 15 — 여덟 장 1 · 2 · 2 · 2 · 1, 열한 장 1 · 2 · 3 · 3 · 2), 발이 안 보이는 구도면 옷 글에서 신발 조각 빼기(fitOutfit), 얼굴 클로즈업엔 팔 한 줄(armText) 없음, 다리가 특징인 옷(미니 · 반바지 · 높은 트임 · 스타킹)은 가까운 컷에 안 고름(코스프레 빼고)
 - data/casual-tree-v2.json — 허리 · 무릎에서 일어나는 사건(매듭 다시 묶기 · 벨트 · 무릎 위 뜨개 · 고양이 …)은 그 부위가 보이는 구도만, 걷기는 무릎 위 이상 · 한 발 올리기는 허리 위 빼고, 전신 구도 글에 「화면 높이를 크게 채운다」

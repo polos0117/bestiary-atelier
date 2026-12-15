@@ -23,6 +23,7 @@
 const fs = require('node:fs'), path = require('node:path'), crypto = require('node:crypto'), cp = require('node:child_process');
 const ROOT = path.join(__dirname, '..');
 const P = require('../lib/prompt-bestiary.js');
+require('../lib/casual-tree-v2.js'); const C2 = globalThis.AtelierCasualTreeV2;   /* 자유 설계 제출본 · 검사(2026-12-15 freeSubmit · freeCheck) */
 const DESIGN = process.env.API_DRAW_DESIGN || path.join(ROOT, 'data', 'bestiary-design.json');
 const D = JSON.parse(fs.readFileSync(DESIGN, 'utf8'));
 const BASE = process.env.API_DRAW_BASE || 'https://api.openai.com/v1';
@@ -125,6 +126,10 @@ async function cmdCasual(o) {
     const rec = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')), name = world + '-casual' + n;
     const prompt = free[n] ? fs.readFileSync(free[n], 'utf8').trim() : rec.prompt;
     if (/: …/.test(prompt)) { console.log(name + ' — 자유 칸이 비었다(--free ' + n + '=<채운 지시문>) · 건너뜀'); blocked.push(name); continue; }
+    const bad = free[n] ? C2.freeCheck(prompt) : [];   /* 출력과 다른 비율 · 방향(2026-12-15 검토 I118) */
+    if (bad.length) { console.log(name + ' — 자유 설계 덩어리: ' + bad.join(' · ') + ' · 건너뜀'); blocked.push(name); continue; }
+    /* 그림 모델에 보낼 글(2026-12-15 지시문 검토 4묶음) — 자유 칸은 설계 주문 줄(머리 · 피할 최근 장면 · 사건 종류 · 옷 갈래 …)을 뺀 제출본. 채운 지시문은 기록 free_prompt, 보낸 글은 submitted_prompt */
+    const send = free[n] ? C2.freeSubmit(prompt) : prompt;
     const ref = rec.ref && R.find(rec.ref); if (!ref) throw new Error('참고 그림이 그림 저장소에 없다: ' + rec.ref);
     let sent = ref;
     if (refSize) { sent = path.join(o.out, '.ref-' + refSize + '-' + path.basename(ref, '.webp') + '.png');
@@ -135,13 +140,13 @@ async function cmdCasual(o) {
       const t0 = Date.now();
       try {
         const fd = new FormData();
-        fd.append('model', o.model); fd.append('prompt', prompt); fd.append('size', size); fd.append('quality', o.quality); fd.append('n', '1');
+        fd.append('model', o.model); fd.append('prompt', send); fd.append('size', size); fd.append('quality', o.quality); fd.append('n', '1');
         fd.append('image[]', new Blob([fs.readFileSync(sent)], { type: 'image/png' }), path.basename(sent));
         const j = await call(BASE + '/images/edits', fd, true), png = Buffer.from(j.data[0].b64_json, 'base64');
         fs.writeFileSync(path.join(o.out, name + '.png'), png); retries.push({ n: k, status: 'ok' });
         gen = { tool: 'tools/api-draw.cjs', model: o.model, endpoint: 'images/edits', size: size.split('x').map(Number), quality: o.quality, usage: j.usage || null,
-          seconds: (Date.now() - t0) / 1000, png_sha256: sha(png), prompt_sha256: sha(prompt), ref_sent: sent === ref ? null : { size: [refSize, Math.round(refSize * 1.5)], sha256: sha(fs.readFileSync(sent)) }, retries, date: today() };
-        if (free[n]) gen.free_prompt = prompt;
+          seconds: (Date.now() - t0) / 1000, png_sha256: sha(png), prompt_sha256: sha(send), ref_sent: sent === ref ? null : { size: [refSize, Math.round(refSize * 1.5)], sha256: sha(fs.readFileSync(sent)) }, retries, date: today() };
+        if (free[n]) { gen.free_prompt = prompt; if (send !== prompt) gen.submitted_prompt = send; }
         logUsage(o.out, { name, model: o.model, endpoint: 'images/edits', output_tokens: (j.usage || {}).output_tokens || null, input_tokens: (j.usage || {}).input_tokens || null, seconds: gen.seconds, at: new Date().toISOString() });
         console.log(name + ' 받았다 ' + gen.seconds.toFixed(1) + '초');
       } catch (e) {
