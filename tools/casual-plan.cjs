@@ -880,7 +880,7 @@ function textTimes(place) {
   const ls = lifeOf(place), g = [...(tree.places || []), ...(tree2raw.extra_places || [])].find(x => x.key === place);
   const texts = ls ? [ls.en] : g ? [g.en, ...Object.values(g.worlds || {}).map(w => w && w.en)] : [];
   let out = null;
-  PLACE_TIMES.forEach(r => { if (texts.some(t => t && r.re.test(t))) out = out ? out.filter(k => r.times.includes(k)) : r.times.slice(); });
+  PLACE_TIMES.forEach(r => { if (texts.some(t => t && r.re.test(t))) { const x = out ? out.filter(k => r.times.includes(k)) : r.times.slice(); out = x.length ? x : out; } });   /* 겹치는 시간대가 없으면 앞 것을 둔다(2026-12-15 밤 줄) */
   TEXT_TIMES.set(place, out); return out;
 }
 const andTimes = (a, b) => { if (!a) return b; if (!b) return a; const x = a.filter(k => b.includes(k)); return x.length ? x : a; };

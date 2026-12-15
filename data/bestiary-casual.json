@@ -44,7 +44,7 @@
   {
    "key": "rainy",
    "ko": "초여름 장마",
-   "en": "the rainy weeks of early summer — warm, humid air under low grey skies"
+   "en": "the rainy weeks of early summer — warm, humid air"
   },
   {
    "key": "summer",
@@ -199,7 +199,7 @@
   }
  },
  "banned": {
-  "note": "일상컷 그 세계 금지 낱말 — 판타지 · 스팀펑크는 city-atelier 설계표 banned_en + casual_banned_en 그대로, 솔라펑크는 이 공방 세계 constraint 에서, 전승 세계는 옛 장소(old — 전승의 땅 · 전승 목록)에서만 lore_old",
+  "note": "일상컷 그 세계 금지 낱말 — 판타지 · 스팀펑크는 city-atelier 설계표 banned_en + casual_banned_en 그대로, 솔라펑크는 이 공방 세계 constraint 에서, 전승 세계는 옛 장소(old — 전승의 땅 · 전승 목록)에서만 lore_old · 2026-12-15 판타지 · 스팀펑크 · 옛 장소에 vinyl · latex · PVC(plastic 을 금지하는 세계에 비닐 치마가 나오던 것 — 지시문 검토 C001, 도시 casual_banned_en 과 같이)",
   "fantasy": [
    "smartphone",
    "mobile phone",
@@ -240,7 +240,10 @@
    "bucket hat",
    "beanie",
    "sun visor",
-   "acetate"
+   "acetate",
+   "vinyl",
+   "latex",
+   "PVC"
   ],
   "steampunk": [
    "smartphone",
@@ -284,7 +287,10 @@
    "bucket hat",
    "beanie",
    "sun visor",
-   "acetate"
+   "acetate",
+   "vinyl",
+   "latex",
+   "PVC"
   ],
   "solarpunk": [
    "neon",
@@ -338,7 +344,10 @@
    "bucket hat",
    "beanie",
    "sun visor",
-   "acetate"
+   "acetate",
+   "vinyl",
+   "latex",
+   "PVC"
   ]
  },
  "banned_event": {
@@ -601,7 +610,7 @@
   "traits_re": "\\b(wings?|tails?)\\b"
  },
  "place_times": {
-  "note": "장소 글에 시간이 박힌 곳(sunny · sunset · morning …) — 장소 줄 times 가 없으면 계획기가 이 표로 그 장소가 받는 시간대를 좁힌다(맞는 줄이 여럿이면 겹치는 것만). 밤 컷에 「a sunny beach」 · 「sunlight through the leaves」 가 나오던 것(2026-12-06 청룡 · 세이렌 솔라펑크 기록). 글은 장소 en 과 세계별 en 모두",
+  "note": "장소 글에 시간이 박힌 곳(sunny · sunset · morning …) — 장소 줄 times 가 없으면 계획기가 이 표로 그 장소가 받는 시간대를 좁힌다(맞는 줄이 여럿이면 겹치는 것만). 밤 컷에 「a sunny beach」 · 「sunlight through the leaves」 가 나오던 것(2026-12-06 청룡 · 세이렌 솔라펑크 기록). 글은 장소 en 과 세계별 en 모두 · 2026-12-15 밤 줄(night · midnight · starry · moonlit … — 「하룻밤 만에」 · night robe 는 빼고) — 꿈 장면 「별 사이를 달리는 밤기차」 에 아침 출근길이 붙던 것(검토 I510). 맞는 줄끼리 겹치는 시간대가 없으면 앞 줄들의 것을 둔다",
   "rows": [
    {
     "re": "\\bmidday\\b|\\bnoon\\b",
@@ -642,6 +651,13 @@
      "commute_am",
      "midday",
      "commute_pm"
+    ]
+   },
+   {
+    "re": "(?<!(?:single|one|whole|all) )\\bnight\\b(?! (?:robe|gown|shirt|cream|light))|\\bmidnight\\b|\\bstarry\\b|\\bstarlit\\b|\\bmoonlit\\b|\\bmoonlight\\b|under the stars|after dark",
+    "times": [
+     "night_out",
+     "past_midnight"
     ]
    }
   ]
