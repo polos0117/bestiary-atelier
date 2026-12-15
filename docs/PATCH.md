@@ -43,6 +43,15 @@ Total output lines: 1735
 - tools/casual-plan.cjs — 직업컷(ownCut) 표정에서 입술 내밀기(EXPR_PRESET_ONLY)를 뺀다 — 자세의 시선 줄과 「눈 감고 입술」 이 부딪혔다(검토 S202 · E024)
 - data/casual-tree-v2.json — 손 hip 글 「rests on her hip」 → 「rests at her waist, elbow out」(허리 위 컷의 「골반은 화면 밖」 과 부딪혔다)
 - lib/casual-text.js — 상황 knot · waist_tied 는 허리 위 이상 구도만, waist_tied 옷 조건에서 coat · parka · trench 빼기
+## 2026-12-15 · claude · 좁은 화면 세계 · 화풍 고르기 칸 한 줄
+- lib/dex.js — 사용자 「세계 고르는 탭을 … 셀렉트박스로」 · 「화풍고르기는 도감 메인으로」 → 「A안으로」. 좁은 화면(600px 이하)은 세계 탭 대신 막대에 세계 · 화풍 고르기 칸 두 개, 화풍은 시트에서 뺐다. 넓은 화면은 그대로(「넓은 화면에서는 그대로두고」). 화풍이 막대에 보이니 거르기 숫자에서 뺐다(「숫자에서 빼줘」)
+- lib/bestiary.css — .duo 두 칸 · 자체 화살표를 둥근 끝 안쪽(오른쪽 16px)에(「화살표 위치가 너무 밖에 있어서」)
+- tests/screen.cjs — 덮개에 세계 탭 · 시트 속 화풍 없음, 화풍은 숫자에 안 셈, 세계 칸 고르기, 칸 44px · 화살표 안쪽
+- index.html — bestiary.css v9 · dex.js v16
+
+## 2026-12-15 · claude · 임시 화면 폭 살피기(?vp) 걷기
+- index.html — 사용자 폰에서 inner 344 · scroll 344 · 넘친 칸 없음을 확인해 ?vp 표시를 지웠다
+
 ## 2026-12-15 · claude · 폰 크롬에서 거르기 막대가 화면 밖으로 밀리던 것
 - lib/bestiary.css — 사용자 폰 ?vp: client 344 · scroll 391, 범인 div.bar-top. 막대(grid) 한 칸이 속 내용 폭을 따라가 크롬이 글자를 키우면 찾기 칸이 넓어져 391px까지 밀렸다. 한 칸을 minmax(0, 1fr) 로 묶었다
 - tests/screen.cjs — 덮개 화면에서 찾기 칸 · 거르기 단추 글자를 20px 로 키워도 가로로 안 넘치는지

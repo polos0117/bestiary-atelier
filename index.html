@@ -8,7 +8,7 @@
 <title>신수 공방</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap">
-<link rel="stylesheet" href="lib/bestiary.css?v=8">
+<link rel="stylesheet" href="lib/bestiary.css?v=9">
 </head>
 <body>
 <div class="wrap">
@@ -40,20 +40,6 @@
 <script src="lib/cnote.js?v=1"></script>
 <script src="lib/patch.js?v=1"></script>
 <script src="lib/fresh.js?v=cdn1"></script>
-<script src="lib/dex.js?v=15"></script>
-<script>/* 임시 — 폴드 덮개에서 처음 열 때 확대돼 보이는 까닭 살피기(2026-12-15). 주소에 ?vp 가 있을 때만 숫자를 띄운다. 원인 찾으면 지운다 */
-if (/[?&]vp\b/.test(location.search)) (function () {
-  var box = document.createElement('pre'), max = 0, who = '', t0 = Date.now();
-  box.style.cssText = 'position:fixed;left:4px;top:4px;z-index:999;margin:0;padding:6px;font:11px/1.35 monospace;background:rgba(0,0,0,.85);color:#9f9;pointer-events:none;white-space:pre-wrap;max-width:300px';
-  function wide() { var cw = document.documentElement.clientWidth; return [].slice.call(document.querySelectorAll('body *')).filter(function (e) { if (e === box || e.getBoundingClientRect().right <= cw + .5) return false; for (var a = e.parentElement; a && a !== document.body; a = a.parentElement) if (getComputedStyle(a).overflowX !== 'visible') return false; return true; }).slice(0, 3).map(function (e) { return e.tagName.toLowerCase() + (e.id ? '#' + e.id : '') + (e.className && e.className.baseVal === undefined ? '.' + e.className.split(' ').join('.') : '') + ' R' + Math.round(e.getBoundingClientRect().right); }).join('\n') || '-'; }
-  function show() {
-    var d = document.documentElement, v = window.visualViewport || {}, sw = d.scrollWidth;
-    if (sw > max) { max = sw; who = ((Date.now() - t0) / 1000).toFixed(1) + 's ' + wide(); }
-    box.textContent = 'inner ' + innerWidth + ' · client ' + d.clientWidth + ' · scroll ' + sw + '\nscreen ' + screen.width + ' · dpr ' + devicePixelRatio + '\nvv ' + (v.width || 0).toFixed(1) + ' · scale ' + (v.scale || 0).toFixed(3) + ' · left ' + (v.offsetLeft || 0).toFixed(0) + ' · scrollX ' + scrollX + '\nnow: ' + wide() + '\nmax ' + max + ' @ ' + who;
-    if (!box.isConnected && document.body) document.body.appendChild(box);
-  }
-  show(); setInterval(show, 300);
-})();
-</script>
+<script src="lib/dex.js?v=16"></script>
 </body>
 </html>

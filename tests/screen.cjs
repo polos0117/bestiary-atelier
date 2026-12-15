@@ -271,6 +271,14 @@ const server = http.createServer((req, res) => {
     assert.equal(await cover.locator('.filter-open.on').textContent(), '거르기 · 1', '거르기 단추에 걸린 수(그림 · 보기 · 화풍 · 지역)');
     await cover.keyboard.press('Escape');
     assert.equal(await cover.locator('#tools-panel.open').count(), 0, 'Esc 로 시트 닫힘');
+    /* 세계 · 화풍은 막대의 고르기 칸 두 개(2026-12-15 「A안으로」) — 세계 탭 · 시트 속 화풍은 없고, 화풍은 거르기 숫자에 안 센다 */
+    assert.equal(await cover.locator('.bar .chips').count(), 0, '덮개엔 세계 탭 대신 고르기 칸');
+    assert.equal(await cover.locator('#tools-panel select[data-k="st"]').count(), 0, '화풍은 시트가 아니라 막대에');
+    await cover.selectOption('.bar .duo select[data-k="st"]', 'all');
+    assert.equal(await cover.locator('.filter-open.on').textContent(), '거르기 · 1', '화풍은 거르기 숫자에 안 센다');
+    await cover.selectOption('.bar .duo select[data-k="wf"]', 'fantasy');
+    assert.equal(await cover.locator('.bar .duo select[data-k="wf"]').inputValue(), 'fantasy', '세계 고르기 칸이 고른 채로');
+    assert(await cover.evaluate(() => [...document.querySelectorAll('.bar .duo .pick')].every(l => { const r = l.getBoundingClientRect(), a = getComputedStyle(l, '::after'); return r.height >= 44 && parseFloat(a.right) >= 14; })), '고르기 칸 44px · 화살표는 둥근 끝 안쪽');
     await cover.evaluate(() => window.scrollTo(0, 3000));
     assert(await cover.evaluate(() => Math.abs(document.querySelector('#tools').getBoundingClientRect().top) < 1), '내려도 거르기 띠가 위에 붙어 있다');
     assert(await cover.evaluate(() => document.documentElement.scrollWidth - window.innerWidth) <= 0, '덮개 화면이 가로로 넘친다');

@@ -273,6 +273,11 @@ body.lb-open { overflow: hidden; }
   .filter-open.on { background: var(--ui-on); color: var(--ui-on-fg); font-weight: 700; }
   .tools .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
   .tools .chips::-webkit-scrollbar { display: none; }
+  .tools .duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; }   /* 세계 · 화풍 고르기 칸 한 줄 */
+  .tools .duo .pick { position: relative; display: flex; align-items: center; min-width: 0; padding-left: 12px; border: 1px solid var(--ui-line); border-radius: 22px; background: var(--ui-bg); }
+  .tools .duo .pick span { flex: none; font-size: 12px; color: var(--head-muted); }
+  .tools .duo select { flex: 1; min-width: 0; min-height: 44px; padding: 0 28px 0 6px; border: 0; border-radius: 0 22px 22px 0; background: transparent; font-size: 13px; -webkit-appearance: none; appearance: none; text-overflow: ellipsis; }
+  .tools .duo .pick::after { content: ''; position: absolute; right: 16px; top: 50%; width: 7px; height: 7px; border-right: 2px solid var(--head-muted); border-bottom: 2px solid var(--head-muted); transform: translateY(-70%) rotate(45deg); pointer-events: none; }   /* 화살표는 둥근 끝보다 안쪽(사용자 「박스를 뚫고 나올거 같으니」) */
   .tools .chips button { flex: none; padding: 0 14px; font-size: 14px; }
   .tools .dim { display: block; position: fixed; inset: 0; z-index: 30; background: rgba(0, 0, 0, .5); }
   .tools .dim[hidden] { display: none; }
