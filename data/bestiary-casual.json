@@ -8833,7 +8833,6 @@
      "en": "she has stopped in a single shaft of sunlight with her eyes closed and her face tipped up, the warmth gathering on her as a faint golden shimmer in the air around her",
      "world": "a cat nearby has crept closer to share the warm spot",
      "exprs": [
-      "calm",
       "wistful",
       "soft_smile"
      ],
@@ -9068,8 +9067,8 @@
      "en": "she has dozed off in a warm patch of sunlight like a great cat, curled on her side on a sunny ledge with one hand tucked under her cheek",
      "world": "a real cat has curled up against her back, asleep too",
      "exprs": [
-      "calm",
-      "gentle"
+      "gentle",
+      "sleepy"
      ],
      "places": [
       "ll_sphinx_nile_barge",
@@ -10279,7 +10278,6 @@
      "en": "the clock has just struck midnight and every person around her has fallen asleep on their feet, eyes closed mid-step — she alone is mid-stride between them, trailing a finger through the still air",
      "world": "the whole crowd stands dozing where it stopped",
      "exprs": [
-      "calm",
       "knowing_smirk",
       "half_smile"
      ],
@@ -14835,8 +14833,8 @@
      "en": "on a blazing summer day a small cloud has gathered right above her and a cool, fine drizzle falls only around where she stands — she tilts her face up to it, eyes half closed",
      "world": "sweating passers-by drift closer to stand in her shade",
      "exprs": [
-      "calm",
-      "soft_smile"
+      "soft_smile",
+      "relieved"
      ],
      "places": [
       "ll_haetae_fire_jars",
@@ -16136,8 +16134,8 @@
      "en": "she has sat so long and so peacefully in a steaming outdoor bath on a winter night that a fine frost has formed on the ends of her hair, and she sits with her eyes half closed, entirely content",
      "world": "steam rises around her into the cold air",
      "exprs": [
-      "calm",
-      "soft_smile"
+      "soft_smile",
+      "relieved"
      ],
      "places": [
       "wd_lore_wild_spring",
@@ -16593,8 +16591,8 @@
      "en": "she has found the single sunniest spot around and dozed off sitting in it with her face turned up to the sun and her eyes closed, perfectly content in the blazing heat everyone else is hiding from",
      "world": "the people in the shade look at her in disbelief",
      "exprs": [
-      "calm",
-      "soft_smile"
+      "soft_smile",
+      "sleepy"
      ],
      "places": [
       "ll_jujak_silk_tree_hill",
@@ -17802,7 +17800,6 @@
      "world": "the perfumer's assistants exchange looks",
      "exprs": [
       "confident",
-      "proud",
       "half_smile"
      ],
      "places": [
@@ -18455,8 +18452,8 @@
      "en": "she has fallen asleep sitting perfectly upright with her hands folded in her lap, utterly composed — and one by one everyone around her has started to yawn and nod off too",
      "world": "only one person is still awake, looking around in confusion",
      "exprs": [
-      "calm",
-      "soft_smile"
+      "soft_smile",
+      "sleepy"
      ],
      "places": [
       "ll_baku_palace_gallery",
@@ -18934,8 +18931,8 @@
      "en": "she has curled up in the one warm patch of afternoon sun on a bench and fallen fast asleep, one sleeve over her eyes and her knees drawn up",
      "world": "a passer-by smiles and steps quietly around her",
      "exprs": [
-      "calm",
-      "soft_smile"
+      "soft_smile",
+      "sleepy"
      ],
      "places": [
       "ll_nekomata_teahouse",
@@ -19357,8 +19354,8 @@
      "en": "she has found a flat stone warmed by the sun and settled on it with her eyes closed and her face tipped up to the light, perfectly content and utterly still",
      "world": "a passer-by smiles at how peaceful she looks",
      "exprs": [
-      "calm",
-      "soft_smile"
+      "soft_smile",
+      "relieved"
      ],
      "places": [
       "ll_baishe_su_causeway",
@@ -19818,8 +19815,7 @@
      "world": "a passer-by stops, smiling, and does not dare to make a sound",
      "exprs": [
       "gentle",
-      "soft_smile",
-      "calm"
+      "soft_smile"
      ],
      "places": [
       "ul_alley_lamp",
@@ -21276,7 +21272,6 @@
      "en": "she has paused at a fountain, cupped a little water in her palm and tasted it with her eyes closed, judging the spring as seriously as a vintner judges wine",
      "world": "a passer-by stops to watch, puzzled",
      "exprs": [
-      "calm",
       "pensive",
       "gentle"
      ],
@@ -21421,7 +21416,6 @@
      "en": "a soft rain has begun and she stands out in it on purpose, face tilted up and eyes closed, letting it run through her hair as if she were home in her spring",
      "world": "people hurry past under cloaks and umbrellas",
      "exprs": [
-      "calm",
       "soft_smile",
       "wistful"
      ],
@@ -23631,7 +23625,6 @@
      "en": "she sits alone on a rock in the pampas field under the full moon, tapping a slow, soft rhythm on a small hand drum in her lap, eyes half closed and her tail curled around her",
      "world": "the silver grass sways in time with her beat",
      "exprs": [
-      "calm",
       "wistful",
       "soft_smile"
      ],
@@ -24659,7 +24652,6 @@
      "en": "a street musician has handed her his kora with a challenging look, and she has settled it against her hip and begun to play a slow, rippling river song that quiets the whole crowd",
      "world": "the musician sits back on his heels, listening with his eyes closed",
      "exprs": [
-      "calm",
       "soft_smile",
       "focused"
      ],
@@ -25124,9 +25116,8 @@
      "en": "she has tilted her head at a faint sound only she can hear and, eyes half closed, found exactly where a lost ring slipped between the floorboards",
      "world": "the ring's owner gasps as she points straight at it",
      "exprs": [
-      "curious",
-      "calm",
-      "soft_smile"
+      "soft_smile",
+      "relieved"
      ],
      "places": [
       "ll_encantado_stilt_kitchen",
@@ -25590,8 +25581,8 @@
      "en": "she has fallen asleep curled on a bench right beside the roaring furnace, perfectly comfortable, while everyone else keeps their distance from the heat",
      "world": "the workers tiptoe past at a careful distance",
      "exprs": [
-      "calm",
-      "soft_smile"
+      "soft_smile",
+      "sleepy"
      ],
      "places": [
       "ll_salamander_glassworks",
@@ -26025,7 +26016,6 @@
      "en": "it has started to pour and everyone else is running for cover — she has stopped right in the middle of it, face tipped up to the rain, eyes closed, utterly content",
      "world": "people under the awnings watch her in disbelief",
      "exprs": [
-      "calm",
       "soft_smile",
       "relieved"
      ],

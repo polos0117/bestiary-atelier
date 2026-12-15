@@ -16,6 +16,10 @@ Total output lines: 1735
 
 
 
+## 2026-12-15 · claude · 지시문 검토 2묶음 — 눈 · 손 · 기질 반응(사용자 「2번 묶음 진행」)
+- data/bestiary-casual.json · data/casual-tree-v2.json — 눈 감은 사건 열아홉(볕 쬐며 졸기 · 눈 감고 비 맞기 …)의 표정 후보에서 눈 뜬 calm · curious · proud 빼고, 둘이 안 되면 sleepy · relieved(검토 I245 · I432)
+- lib/casual-text.js · lib/prompt-casual-bestiary.js — 사건 글이 눈을 감게 하면 사건 시선 줄을 gazeClosed 로
+
 ## 2026-12-15 · claude · 지시문 검토 1묶음 — 작은 확실한 수정(사용자 「1번부터 시작」)
 - tools/casual-plan.cjs — 직업컷(ownCut) 표정에서 입술 내밀기(EXPR_PRESET_ONLY)를 뺀다 — 자세의 시선 줄과 「눈 감고 입술」 이 부딪혔다(검토 S202 · E024)
 - data/casual-tree-v2.json — 손 hip 글 「rests on her hip」 → 「rests at her waist, elbow out」(허리 위 컷의 「골반은 화면 밖」 과 부딪혔다)
