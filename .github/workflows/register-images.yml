@@ -571,3 +571,5 @@ jobs:
 # Registration request: moon_rabbit steampunk bestiary_cine_gloss_r2 gpt2 selection 6 + casual 1-11,90; images b13da443f51cbcf7f2583ec284eeb2b4a0fbe58a; records 10a21d395381527ae4a9f0424d2f145e108d2b71; 13 WebPs and 12 reference hashes verified; squares 1,6,7,8 proportionally resized without crop; originals preserved; observed deviations recorded; force=false (2026-12-15 KST).
 
 # Registration request: ninki_nanka steampunk bestiary_cine_gloss_r2 gpt2 selection 6 + casual 1-11,90; images main 952838431a99b9403cd6ee1516128924beef3279; records main 07836e9be5e9cf088eeb66de10bec3fa9506b345; 13 WebPs and 12 reference hashes verified; square 1,2,7,8 proportionally resized without crop; originals preserved without regeneration; four cross-world duplication findings and visual deviations recorded; force=false (2026-12-15 KST).
+
+# Registration request: salamander steampunk bestiary_cine_gloss_r2 gpt2 selection 6 + casual 1-11,90; 13 WebPs, 12 reference hashes and bundle verified; squares 3,4,8,9,90 resized proportionally without crop; original images preserved without regeneration; observed deviations recorded; force=false (2026-12-15 KST).
