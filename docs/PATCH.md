@@ -16,6 +16,9 @@ Total output lines: 1735
 
 
 
+## 2026-12-15 · gpt · 타누키 스팀펑크 선택 5번 · 세계컷과 일상컷 등록 요청
+- .github/workflows/register-images.yml — 세계컷 1장과 일상컷 12장의 이미지·기록 main 반영 후 자동 등록 실행. 생성 원본 보존, 재생성 없음
+
 ## 2026-12-15 · gpt · 옥토끼 스팀펑크 세계컷 6번과 일상컷 자동 등록 요청
 - .github/workflows/register-images.yml — 세계컷 1장·일상컷 12장 및 생성 기록 커밋을 등록 워크플로로 반영, 원본 보존·비례 축소·참고 해시 검사 완료
 
