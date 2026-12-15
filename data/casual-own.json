@@ -514,7 +514,7 @@
      "base": "ll_phoenix_spice_market",
      "place": "a perfume stall in the spice market of ancient Heliopolis — a linen awning, alabaster jars of scented oil, heaps of cinnamon bark and resin on woven trays",
      "activity": "she blends scented oils, tilting a small alabaster jar of warm cinnamon oil into a mixing bowl as the fragrance curls up around her",
-     "preset": "counter_work",
+     "preset": "wrap_close",
      "use": "sig_both",
      "ofam": "workwear",
      "prop": "a small alabaster jar of cinnamon oil",
@@ -574,7 +574,7 @@
      "base": "wd_mecha_parts_shop",
      "place": "a thruster test bay beside the hangar — a wing-thruster mounted on a test stand, a warm orange glow in its nozzle, armour plates on racks and diagnostics glowing on a tablet",
      "activity": "she tests thrusters, holding a diagnostics tablet up beside the stand as the nozzle blooms with a steady orange flame",
-     "preset": "stand_use",
+     "preset": "camera_shot",
      "ofam": "workwear",
      "prop": "a slim diagnostics tablet",
      "outfit": {
@@ -673,7 +673,7 @@
      "base": "wd_mecha_spaceport",
      "place": "an entry gate on a busy spaceport concourse — a curved scanning arch glowing amber, travellers and cargo bots waiting in line and departure light boards without readable text",
      "activity": "she clears arrivals, standing at the scanning arch with one hand raised to stop the next traveller while she asks her question",
-     "preset": "prop_detail",
+     "preset": "stand_raise_3q",
      "ofam": "workwear",
      "prop": "a slim scanning wand",
      "outfit": {
@@ -741,8 +741,8 @@
      "job_ko": "글라이더 시험 비행사",
      "base": "glider_launch",
      "place": "a glider test ramp on a mountain shoulder above a steam-age town — a wooden launch rail running to the cliff edge, a black canvas glider on brass ribs waiting on its cradle, wind socks of striped silk and clock towers far below",
-     "activity": "she test-flies new gliders, checking the wind with a raised hand before her run down the launch rail, goggles pulled down and a quick confident grin",
-     "preset": "prop_detail",
+     "activity": "she test-flies new gliders, reading the wind with her chin lifted before her run down the launch rail, goggles pulled down and a quick confident grin",
+     "preset": "stand_hold_full",
      "ofam": "workwear",
      "prop": "the control bar of a black canvas glider",
      "outfit": {
@@ -750,7 +750,7 @@
       "moderate": "a test-pilot look — a fitted oxblood leather flight jacket over a corset top, knee-length flight breeches, a brass-buckled harness and tall laced boots",
       "low": "a test-pilot look — a long oxblood leather flight coat buttoned to the collar, full breeches, gauntlet gloves, a brass-buckled harness and tall laced boots"
      },
-     "use": "sig_raise"
+     "use": "sig_low"
     },
     "cyberpunk": {
      "job_ko": "옥상 가상 무술 도장 사범",
@@ -772,7 +772,7 @@
      "base": "wd_mecha_launch_deck",
      "place": "the open launch deck of a carrier at dawn — catapult rails lit with red guide lights, a black winged frame crouched at the launch line and deck crew in the wind, the sea far below",
      "activity": "she directs launches, one arm raised high with a glowing signal wand to send the next frame down the rail, her hair whipped by the jet wash",
-     "preset": "prop_detail",
+     "preset": "raise_chest",
      "ofam": "workwear",
      "prop": "two glowing red signal wands",
      "outfit": {
@@ -1007,7 +1007,7 @@
      "base": "ll_jinn_bazaar",
      "place": "a lamp-seller's stall in the covered bazaar of Abbasid Baghdad — rows of hammered brass oil lamps hanging from the arches, carpets underfoot and shafts of light through the vaulted roof",
      "activity": "she sells lamps, polishing a brass oil lamp with a cloth for a customer while a curl of blue smoke slips teasingly out of its spout",
-     "preset": "counter_work",
+     "preset": "wrap_close",
      "use": "sig_work",
      "ofam": "workwear",
      "prop": "a brass oil lamp and a soft polishing cloth",
@@ -1364,7 +1364,7 @@
      "base": "wd_mecha_launch_deck",
      "place": "the launch deck of a deep-space carrier — a long runway of blue guide lights, a giant frame crouched at the catapult and the open bay mouth onto the stars",
      "activity": "she guides each frame out to launch, standing side-on to the runway and waving a glowing baton high to send the next frame through the bay mouth",
-     "preset": "stand_use",
+     "preset": "light_check",
      "ofam": "workwear",
      "prop": "a pair of glowing guide batons",
      "outfit": {
@@ -1372,7 +1372,7 @@
       "moderate": "a deck-crew look — a fitted grey high-visibility vest over a short-sleeved undersuit top, knee-length utility trousers, a harness belt and deck boots",
       "low": "a deck-crew look — a long-sleeved grey high-visibility jacket closed to the collar, full utility trousers, gloves, a harness belt and deck boots"
      },
-     "use": "sig_both"
+     "use": "sig_raise"
     },
     "solarpunk": {
      "job_ko": "태양광 초원 목장 관리인",
@@ -1661,7 +1661,7 @@
      "base": "wd_mecha_crew_cabin",
      "place": "the cryosleep cabin of a deep-space carrier — a row of upright sleep pods rimmed with frost, soft violet indicator lights without readable text and a dim corridor of sleeping crew",
      "activity": "she watches over the sleepers, standing at a pod and gazing through its frosted window at a crew member who will wake many years from now",
-     "preset": "stand_use",
+     "preset": "camera_shot",
      "ofam": "workwear",
      "prop": "a slim handheld pod monitor",
      "outfit": {
@@ -1744,8 +1744,8 @@
      "job_ko": "옥상 야간 추적 탐정",
      "base": "neon_roof",
      "place": "a rain-wet rooftop at the edge of a neon megacity's overgrown lower district — vines spilling over the parapet, humming vents, teal and gold signs without readable text glowing in the haze below",
-     "activity": "she tracks a target across the rooftops, leaning at the parapet with a small obsidian-glass scope held to one eye, perfectly still",
-     "preset": "counter_cup",
+     "activity": "she tracks a target across the rooftops, standing side-on at the parapet with a small obsidian-glass scope held to one eye, perfectly still",
+     "preset": "light_check",
      "ofam": "workwear",
      "prop": "a small obsidian-glass monocular scope",
      "outfit": {
@@ -2324,7 +2324,7 @@
      "base": "street_cafe",
      "place": "a small steam-age tea room with a brass shaved-ice machine on the counter, glass bowls of syrup, iron tables by a fogged window and a gas lamp glowing overhead",
      "activity": "she makes a bowl of shaved ice for a customer, turning the brass crank of the ice machine with one hand while she holds the glass bowl beneath it with the other",
-     "preset": "counter_work",
+     "preset": "camera_shot",
      "use": "sig_work",
      "ofam": "workwear",
      "prop": "a glass bowl of shaved ice",
@@ -3146,7 +3146,7 @@
      "base": "wd_mecha_mess_deck",
      "place": "the crew mess deck of a deep-space carrier at night shift — long white tables, a stainless galley counter with a hotplate, a round viewport onto the stars and soft blue strip lights",
      "activity": "she cooks a late meal for the night crew, turning skewers of grilled fish on the galley hotplate with a pair of long tongs",
-     "preset": "stand_use",
+     "preset": "camera_shot",
      "use": "sig_both",
      "ofam": "workwear",
      "prop": "a pair of long steel tongs",
@@ -3442,8 +3442,8 @@
      "job_ko": "콜로니 전망 갑판 야간 관측원",
      "base": "wd_mecha_star_window",
      "place": "the observation deck of a space colony — a vast curved window onto the stars and a drifting violet nebula, low benches and soft floor lights",
-     "activity": "she keeps the night watch for incoming storms of space dust, leaning on the rail before the great window, checking her slim handheld scope as the nebula drifts beyond the glass",
-     "preset": "counter_cup",
+     "activity": "she keeps the night watch for incoming storms of space dust, standing at the rail before the great window, checking her slim handheld scope as the nebula drifts beyond the glass",
+     "preset": "prop_detail",
      "ofam": "workwear",
      "prop": "a slim handheld scope",
      "outfit": {
@@ -3938,7 +3938,7 @@
      "base": "wd_mecha_frame_hangar",
      "place": "the frame hangar of a deep-space carrier — a storm-grey frame with folded wing vanes in its gantry, armament racks, work lights and pale guide lines on the deck",
      "activity": "she inspects her rail-javelin before a sortie, holding it level in both hands to sight down its rails under the hangar lights",
-     "preset": "stand_use",
+     "preset": "camera_shot",
      "use": "sig_work",
      "ofam": "workwear",
      "prop": "a long armoured rail-javelin",

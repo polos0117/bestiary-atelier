@@ -16,6 +16,8 @@ Total output lines: 1735
 
 
 
+## 2026-12-15 · claude · 직업컷 자세 겹침 풀기(사용자 「신수 직업컷 수정」)
+- data/casual-own.json — 자세 모순 고치기로 자세를 옮기면서 한 신수의 여섯 세계 90번 자세가 겹친 열한 신수 열세 줄을 안 쓴 자세로(`tests/casual-tables.cjs` 「90번 자세는 세계마다 다르다」가 깨져 있었다). 손 모양 · 몸 방향이 같은 갈래에서 그 줄 장소에 되는 것만 골랐다: phoenix lore · jinn lore → wrap_close, phoenix · fae · nekomata · thunderbird mecha · yukionna steampunk → camera_shot, sphinx mecha → stand_raise_3q, tengu mecha → raise_chest, tengu steampunk → stand_hold_full(손 sig_low), asena mecha → light_check(손 sig_raise), balam cyberpunk → light_check, banshee mecha → prop_detail. 바뀐 자세와 안 맞는 글 세 줄만 고쳤다 — tengu steampunk 「reading the wind with her chin lifted」, balam cyberpunk 「standing side-on at the parapet」, banshee mecha 「standing at the rail before the great window」
 ## 2026-12-15 · gpt · 라마수 스팀펑크 2번과 일상컷 12장 자동 등록 요청
 - .github/workflows/register-images.yml — 세계컷·일상컷 이미지와 생성 기록 main 반영 뒤 도감·일상컷 색인 자동 등록 실행. 13장 크기·12개 참고 해시 확인, 정사각 3·7·8·90번 전체 화면 비례 축소, 생성 원본 보존·재생성 없음. 묶음 검사에서 다른 세계와 장소·자세 중복 알림 5건은 생성 기록에 보존
 
