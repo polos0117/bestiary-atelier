@@ -43,6 +43,11 @@ Total output lines: 1735
 - tools/casual-plan.cjs — 직업컷(ownCut) 표정에서 입술 내밀기(EXPR_PRESET_ONLY)를 뺀다 — 자세의 시선 줄과 「눈 감고 입술」 이 부딪혔다(검토 S202 · E024)
 - data/casual-tree-v2.json — 손 hip 글 「rests on her hip」 → 「rests at her waist, elbow out」(허리 위 컷의 「골반은 화면 밖」 과 부딪혔다)
 - lib/casual-text.js — 상황 knot · waist_tied 는 허리 위 이상 구도만, waist_tied 옷 조건에서 coat · parka · trench 빼기
+## 2026-12-15 · claude · 폰 크롬에서 거르기 막대가 화면 밖으로 밀리던 것
+- lib/bestiary.css — 사용자 폰 ?vp: client 344 · scroll 391, 범인 div.bar-top. 막대(grid) 한 칸이 속 내용 폭을 따라가 크롬이 글자를 키우면 찾기 칸이 넓어져 391px까지 밀렸다. 한 칸을 minmax(0, 1fr) 로 묶었다
+- tests/screen.cjs — 덮개 화면에서 찾기 칸 · 거르기 단추 글자를 20px 로 키워도 가로로 안 넘치는지
+- index.html — bestiary.css v8
+
 ## 2026-12-15 · claude · 임시 화면 폭 살피기(?vp)
 - index.html — 폴드 덮개에서 처음 열 때 확대돼 맨 위로 단추가 잘린다는 말(사용자 2026-12-15). 내 쪽 크롬 흉내로는 안 나와 폰에서 숫자를 본다. 주소에 ?vp 가 있을 때만 왼쪽 위에 폭 · 배율 · 넘친 칸을 띄운다. 원인 찾으면 지운다
 

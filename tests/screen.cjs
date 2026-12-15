@@ -274,6 +274,9 @@ const server = http.createServer((req, res) => {
     await cover.evaluate(() => window.scrollTo(0, 3000));
     assert(await cover.evaluate(() => Math.abs(document.querySelector('#tools').getBoundingClientRect().top) < 1), '내려도 거르기 띠가 위에 붙어 있다');
     assert(await cover.evaluate(() => document.documentElement.scrollWidth - window.innerWidth) <= 0, '덮개 화면이 가로로 넘친다');
+    /* 폰 크롬의 글자 키우기(사용자 폰 ?vp 2026-12-15 — 찾기 칸이 넓어져 막대가 391px까지 밀렸다)를 흉내: 글자가 커도 막대는 화면 폭 안 */
+    await cover.addStyleTag({ content: '.tools input[type=search], .filter-open { font-size: 20px !important }' });
+    assert(await cover.evaluate(() => document.documentElement.scrollWidth - window.innerWidth) <= 0, '글자가 커지면 거르기 막대가 가로로 넘친다');
     await cover.close();
     assert.deepEqual(errors, [], '화면 오류');
     console.log('PASS 화면: 카드 ' + D.creatures.length + ' · 탭 6 · 그림 · 1안/2안 · 세 표지 · 주소 · 뒤로 · 크게 보기(넘기기 · 밀기 · 즐겨찾기 · 설명) · 새 그림 · 최근 띠 · 뒤로 가기 · 목록 자리 · 다음 세계/신수 · 채우기 · 확대 · 거르기 · 목록형 · 모든 판 · 패치 · 바탕 · 좁은 화면');

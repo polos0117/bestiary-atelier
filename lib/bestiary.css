@@ -257,7 +257,7 @@ body.lb-open { overflow: hidden; }
   .lb-note { max-height: 26vh; }
 }
 /* 거르기 막대 · 판(2026-12-15 — 폴드 덮개에서 첫 화면에 신수가 보이게). 넓은 화면은 판을 막대 아래에 펼치고, 600px 아래에선 판이 아래에서 올라오는 시트 */
-.tools .bar, .tools .panel { display: grid; gap: 8px; }
+.tools .bar, .tools .panel { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }   /* 한 칸이 속 내용만큼 넓어지지 않게 — 폰 크롬이 글자를 키우면 찾기 칸이 넓어져 막대가 화면 밖으로 밀렸다(2026-12-15 ?vp) */
 .tools .bar-top { display: flex; gap: 8px; }
 .filter-open, .tools .grab, .tools .sheet-act, .tools .dim { display: none; }
 .room { min-height: 44px; }
