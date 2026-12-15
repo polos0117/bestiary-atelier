@@ -16,6 +16,12 @@ Total output lines: 1735
 
 
 
+## 2026-12-15 · claude · 검사 고르개 — 바꾼 파일에 걸린 검사만(사용자 「검사 비율 줄여줘」)
+- tools/check.cjs — 새 도구(화풍공방 `shared/tools/` 사본). `node tools/check.cjs` 한 줄이 바꾼 파일(origin/main 과 견줘 커밋한 것 + 아직 안 한 것)에 걸린 검사만 골라 돌린다. 걸린 파일은 검사 글에 적힌 파일 이름을 따라가 찾고(실제로 읽는 파일과 견줘 놓친 것 없음), 같은 입력으로 이미 통과한 검사는 건너뛰고(`.git/atelier-check.json` — 커밋 안 됨), 무거운 검사는 바뀐 파일의 짝일 때만 돌고 나머지는 「미룸」 으로 이름만 알린다(`--heavy` · `--all` · `--list` · `--why`). 전체 10개 76초 — 직업컷 표 하나를 바꾸면 5개 54초 → 4개 21초
+- tests/check.json — 이 공방 설정: 무거운 검사(10초 넘는 것) 3개와 잰 시간 · 짝(pair) — lib/prompt-*.js → pose-scan.cjs · data/casual-own.json → pose-scan.cjs/own-check.cjs
+- AGENTS.md — 「검사」 절 머리에 규칙: 검사는 이 한 줄로 일 한 묶음 끝에 한 번, 고치는 중간마다 돌리지 않고 아래 목록을 줄줄이 돌리지 않는다(「바꾼 만큼만」 이 CLAUDE.md 에만 있어 GPT 세션이 읽는 이 문서에는 검사 목록만 있었다)
+- CLAUDE.md — 같은 규칙 한 줄
+
 ## 2026-12-15 · claude · 직업컷 자세 겹침 풀기(사용자 「신수 직업컷 수정」)
 - data/casual-own.json — 자세 모순 고치기로 자세를 옮기면서 한 신수의 여섯 세계 90번 자세가 겹친 열한 신수 열세 줄을 안 쓴 자세로(`tests/casual-tables.cjs` 「90번 자세는 세계마다 다르다」가 깨져 있었다). 손 모양 · 몸 방향이 같은 갈래에서 그 줄 장소에 되는 것만 골랐다: phoenix lore · jinn lore → wrap_close, phoenix · fae · nekomata · thunderbird mecha · yukionna steampunk → camera_shot, sphinx mecha → stand_raise_3q, tengu mecha → raise_chest, tengu steampunk → stand_hold_full(손 sig_low), asena mecha → light_check(손 sig_raise), balam cyberpunk → light_check, banshee mecha → prop_detail. 바뀐 자세와 안 맞는 글 세 줄만 고쳤다 — tengu steampunk 「reading the wind with her chin lifted」, balam cyberpunk 「standing side-on at the parapet」, banshee mecha 「standing at the rail before the great window」
 ## 2026-12-15 · gpt · 라마수 스팀펑크 2번과 일상컷 12장 자동 등록 요청
