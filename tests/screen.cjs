@@ -254,6 +254,25 @@ const server = http.createServer((req, res) => {
     await phone.goto(base + '?view=list');
     await phone.waitForSelector('.row');
     assert(await phone.evaluate(() => document.documentElement.scrollWidth - window.innerWidth) <= 0, '좁은 화면 목록형이 넘친다');
+    await phone.close();
+    /* 폴드 덮개(344×882, 2026-12-15) — 첫 화면에 카드 · 크기를 안 골랐으면 작게(두 줄) · 막대 누르는 자리 44px · 거르기 시트 열고 Esc 로 닫기 · 붙는 띠 */
+    const cover = await browser.newPage({ viewport: { width: 344, height: 882 } });
+    await cover.route(/fonts\.(googleapis|gstatic)\.com/, r => r.fulfill({ status: 200, contentType: 'text/css', body: '' }));
+    await cover.goto(base); await cover.waitForSelector('#grid .card');
+    assert(await cover.evaluate(() => document.querySelector('#grid .card').getBoundingClientRect().top < innerHeight / 2), '덮개 첫 화면 위쪽 반에 카드가 없다');
+    assert.equal(await cover.evaluate(() => document.querySelector('#grid').className), 'grid small', '덮개 기본 카드는 작게');
+    assert.equal(await cover.evaluate(() => [...document.querySelectorAll('#tools .bar button, #tools .bar input, .room')].filter(e => e.getBoundingClientRect().height < 44).length), 0, '막대 누르는 자리 44px');
+    await cover.click('.filter-open');
+    assert.equal(await cover.locator('#tools-panel.open').count(), 1, '거르기 시트 열림');
+    await cover.selectOption('#tools-panel select[data-k="art"]', 'has');
+    assert.equal(await cover.locator('#tools-panel.open').count(), 1, '시트 안에서 고르면 열린 채로');
+    assert.equal(await cover.locator('.filter-open.on').textContent(), '거르기 · 1', '거르기 단추에 걸린 수(그림 · 보기 · 화풍 · 지역)');
+    await cover.keyboard.press('Escape');
+    assert.equal(await cover.locator('#tools-panel.open').count(), 0, 'Esc 로 시트 닫힘');
+    await cover.evaluate(() => window.scrollTo(0, 3000));
+    assert(await cover.evaluate(() => Math.abs(document.querySelector('#tools').getBoundingClientRect().top) < 1), '내려도 거르기 띠가 위에 붙어 있다');
+    assert(await cover.evaluate(() => document.documentElement.scrollWidth - window.innerWidth) <= 0, '덮개 화면이 가로로 넘친다');
+    await cover.close();
     assert.deepEqual(errors, [], '화면 오류');
     console.log('PASS 화면: 카드 ' + D.creatures.length + ' · 탭 6 · 그림 · 1안/2안 · 세 표지 · 주소 · 뒤로 · 크게 보기(넘기기 · 밀기 · 즐겨찾기 · 설명) · 새 그림 · 최근 띠 · 뒤로 가기 · 목록 자리 · 다음 세계/신수 · 채우기 · 확대 · 거르기 · 목록형 · 모든 판 · 패치 · 바탕 · 좁은 화면');
   } finally {
