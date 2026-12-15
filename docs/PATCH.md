@@ -1,6 +1,3 @@
-## 2026-12-15 · gpt · 페가수스 사이버펑크 1번과 일상컷 등록 요청
-- .github/workflows/register-images.yml — 선택한 세계컷 1장과 일상컷 1~11·90의 자동 도감 등록을 요청. 원본 보존, 임의 재생성 없음. WebP 13장·참고 해시 12개 검증, 실제 자세·의상·구도 차이는 기록에 보존.
-
 Warning: truncated output (original token count: 68349)
 Total output lines: 1735
 
@@ -18,6 +15,9 @@ Total output lines: 1735
 
 
 
+
+## 2026-12-15 · gpt · 페가수스 사이버펑크 1번과 일상컷 등록 요청
+- .github/workflows/register-images.yml — 선택한 세계컷 1장과 일상컷 1~11·90의 자동 도감 등록을 요청. 원본 보존, 임의 재생성 없음. WebP 13장·참고 해시 12개 검증, 실제 자세·의상·구도 차이는 기록에 보존.
 
 ## 2026-12-15 · gpt · 페가수스 스팀펑크 5번과 일상컷 자동 등록
 - .github/workflows/register-images.yml — 세계컷 5번(gpt1)과 일상컷 1~11·90번의 이미지·생성 기록 main 반영을 확인하고 자동 도감 등록을 실행한다. 원본 보존, 재생성 없음.
