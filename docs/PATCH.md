@@ -16,6 +16,12 @@ Total output lines: 1735
 
 
 
+## 2026-12-15 · claude · 지시문 검토 3묶음 — 구도 범위 + 구도 비율(사용자 「3번 묶음 진행」 · 구도 제안 · 「전신 하나를 줄이고 허리 위를 하나 늘려줘」)
+- lib/casual-tree-v2.js — 공용 원본 동기화: 구도 몫 frameQuota · frameAlloc · frameCap(가까이 13 · 허리 22 · 무릎 25 · 전신 25 · 배경 15 — 여덟 장 1 · 2 · 2 · 2 · 1, 열한 장 1 · 2 · 3 · 3 · 2), 발이 안 보이는 구도면 옷 글에서 신발 조각 빼기(fitOutfit), 얼굴 클로즈업엔 팔 한 줄(armText) 없음, 다리가 특징인 옷(미니 · 반바지 · 높은 트임 · 스타킹)은 가까운 컷에 안 고름(코스프레 빼고)
+- data/casual-tree-v2.json — 허리 · 무릎에서 일어나는 사건(매듭 다시 묶기 · 벨트 · 무릎 위 뜨개 · 고양이 …)은 그 부위가 보이는 구도만, 걷기는 무릎 위 이상 · 한 발 올리기는 허리 위 빼고, 전신 구도 글에 「화면 높이를 크게 채운다」
+- tools/casual-plan.cjs — 구도를 여섯 가지 고루 대신 공용 frameQuota 몫으로, 묶음 규칙 · 둘째 판 거르기의 구도 한도도 frameCap 으로(하반신이 보이는 구도: 실측 49~64% → 시험 70~82%)
+- lib/prompt-casual-bestiary.js - 조립부 — Outfit 줄에 fitO(발이 안 보이는 구도면 신발 조각 빼기 — 직업컷 · 코스프레 원문은 그대로), 얼굴 클로즈업이면 팔꿈치 꼬리 없음
+
 ## 2026-12-15 · claude · 지시문 검토 2묶음 — 눈 · 손 · 기질 반응(사용자 「2번 묶음 진행」)
 - data/bestiary-casual.json · data/casual-tree-v2.json — 눈 감은 사건 열아홉(볕 쬐며 졸기 · 눈 감고 비 맞기 …)의 표정 후보에서 눈 뜬 calm · curious · proud 빼고, 둘이 안 되면 sleepy · relieved(검토 I245 · I432)
 - lib/casual-text.js · lib/prompt-casual-bestiary.js — 사건 글이 눈을 감게 하면 사건 시선 줄을 gazeClosed 로
