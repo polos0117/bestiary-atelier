@@ -239,6 +239,8 @@ const server = http.createServer((req, res) => {
     await flt.selectOption('select[data-k="md"]', 'casual');
     assert.equal(await flt.locator('.row-slots').count(), 0, '일상컷만 — 세계 칸 없이');
     assert.equal(await flt.locator('.row-cas .shot').count(), 2);
+    await flt.locator('.reset').click();
+    assert.equal(await flt.locator('select[data-k="md"]').inputValue(), 'all', '거르기 풀기는 보기 · 화풍도 되돌린다');
     await flt.locator('.patch-open').click();
     await flt.waitForSelector('.patch-entry');
     await flt.locator('#room').click();
