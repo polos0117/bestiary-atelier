@@ -493,7 +493,7 @@ function slot(r, card, kind = 'plain', { frame = '', wantSig = false, usage = {}
     if (!sig.length) return null;
     sc = { ...sc, use: pick(r, sig) };
   }
-  const items0 = C2.choices(T2, sc, 'item', g).filter(k => worldOk(bw, (C2.item(T2, sc.ofam, k) || {}).en) && herOk(card.city, k) && (!VENUE_ITEMS.has(k) || sportVenue(sc.place, g).includes(k)));
+  const items0 = C2.choices(T2, sc, 'item', g).filter(k => worldOk(bw, (C2.item(T2, sc.ofam, k) || {}).en) && (kind === 'cosplay' || hide || !backTraits(card.key, world) || !backCovered((C2.item(T2, sc.ofam, k) || {}).en)) && herOk(card.city, k) && (!VENUE_ITEMS.has(k) || sportVenue(sc.place, g).includes(k)));
   const items = prune && kind !== 'cosplay' ? items0.filter(k => !prune.outfits.has(sc.ofam + '/' + k)) : items0;   /* prune — 다른 세계 · 묶음이 입은 옷은 처음부터 안 고른다(check 와 같은 규칙) */
   if (prune && items0.length && !items.length) return null;
   if (!items.length && (!worldOk(bw, (C2.family(T2, sc.ofam) || {}).en) || !famHerOk(card.city, sc.ofam))) return null;
