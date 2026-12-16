@@ -4954,6 +4954,996 @@
      }
     }
    }
+  },
+  "samjoko": {
+   "root": {
+    "ko": "삼족오 — 해 속에 산다는 세 발 까마귀, 고구려 고분벽화의 둥근 해 안에 그려져 달 속 두꺼비와 짝을 이루는 해의 새 이야기에서",
+    "from": "story"
+   },
+   "mode": "per_world",
+   "worlds": {
+    "lore": {
+     "job_ko": "금동 해 장식 장인",
+     "base": "ll_samjoko_bronze_workshop",
+     "place": "a gilt-bronze workshop in the Goguryeo capital — a low workbench of chisels and fine files, a small charcoal furnace glowing in the corner, pierced round ornaments hanging to cool and a lacquer box of gold leaf",
+     "activity": "she finishes a round openwork sun ornament at her bench, turning the gilt-bronze disc with one hand while the other works a fine file through its flame-shaped cuts",
+     "preset": "bench_fix",
+     "use": "sig_work",
+     "ofam": "workwear",
+     "prop": "a round openwork gilt-bronze disc and a fine file",
+     "outfit": {
+      "bold": "a metalworker look fitted to her body — a short black hemp wrap jacket with vermilion bands tied open off one shoulder over a wrapped chest band, a short pleated wrap skirt slit to the thigh, a leather work apron tied at the hip and soft leather shoes",
+      "moderate": "a metalworker look — a fitted black hemp wrap jacket with vermilion bands and the sleeves tied back by a cord, a knee-length pleated skirt, a leather work apron and soft leather shoes",
+      "low": "a metalworker look — a long-sleeved black hemp wrap jacket with vermilion bands closed at the collar, a full ankle-length pleated skirt, a long leather apron and soft leather shoes"
+     }
+    },
+    "fantasy": {
+     "job_ko": "마법 학원 해시계지기",
+     "base": "wd_fantasy_herb_garden",
+     "place": "the sundial court in the walled garden of a wizards' academy — a great bronze dial set among beds of shimmering herbs, small brass instruments on a stone table and glass bell jars catching the sun",
+     "activity": "she checks the hour before the noon bell, holding a small brass ring-sundial up by its cord so that a point of sunlight falls through it onto the scale",
+     "preset": "light_check",
+     "use": "sig_raise",
+     "ofam": "workwear",
+     "prop": "a small brass ring-sundial on a cord",
+     "outfit": {
+      "bold": "a timekeeper look fitted to her body — a cropped black leather bodice laced over a vermilion bandeau, a short split skirt of black and gold panels, a belt of small brass instruments and soft boots",
+      "moderate": "a timekeeper look — a fitted black leather vest over a vermilion blouse with rolled sleeves, a knee-length split skirt of black and gold panels, a belt of small brass instruments and soft boots",
+      "low": "a timekeeper look — a long-sleeved vermilion blouse buttoned to the collar under a black leather waistcoat, a full ankle-length black skirt, gloves and soft boots"
+     }
+    },
+    "steampunk": {
+     "job_ko": "정오 시보 시계 맞춤공",
+     "base": "wd_steampunk_workshop",
+     "place": "a chronometer workshop under a glass roof in a steam-age city — a long brass-fitted bench of clock movements under glass domes, a noon-mark line of sunlight falling across the bench and tools hung in neat rows",
+     "activity": "she sets a ship's chronometer by the noon sun, working at the bench to hold the open brass case steady with one hand while the other turns its setting key a hair at a time",
+     "preset": "counter_work",
+     "use": "sig_work",
+     "ofam": "workwear",
+     "prop": "an open brass chronometer and a small setting key",
+     "outfit": {
+      "bold": "a clock-setter look fitted to her body — a cropped black wool waistcoat with vermilion piping laced over a cream bandeau, short high-waisted black shorts, a leather tool apron tied at the hip and laced boots",
+      "moderate": "a clock-setter look — a fitted black wool waistcoat with vermilion piping over a cream shirt with rolled sleeves, knee-length black breeches, a leather tool apron and laced boots",
+      "low": "a clock-setter look — a long-sleeved cream shirt buttoned to the collar, a buttoned black wool waistcoat with vermilion piping, full black trousers, a long leather apron and laced boots"
+     }
+    },
+    "cyberpunk": {
+     "job_ko": "옥상 해돋이 방송 진행자",
+     "base": "wd_cyberpunk_sky_balcony",
+     "place": "a rooftop broadcast deck high on an arcology in a neon megacity — antenna masts and dish arrays, a small glass studio booth, planters under grow lights and the glowing city falling away below without readable text",
+     "activity": "she hosts the sunrise broadcast from the rooftop deck, standing before a hovering camera drone with a slim microphone in one hand and her other hand on her hip",
+     "preset": "stand_hold_full",
+     "use": "sig_hold",
+     "ofam": "workwear",
+     "prop": "a slim wireless microphone",
+     "outfit": {
+      "bold": "a broadcaster look fitted to her body — a cropped glossy black jacket with vermilion edging over a white mesh bandeau, short high-waisted black shorts, a slim headset and platform boots",
+      "moderate": "a broadcaster look — a fitted glossy black jacket with vermilion edging over a white mesh top, a knee-length black skirt, a slim headset and platform boots",
+      "low": "a broadcaster look — a long glossy black coat with vermilion edging closed to the neck, full black trousers, a slim headset and boots"
+     }
+    },
+    "mecha": {
+     "job_ko": "격납고 태양돛 정비사",
+     "base": "wd_mecha_frame_hangar",
+     "place": "the frame hangar of a fleet carrier — a black scout frame in its gantry with one gold solar sail unfolded across the deck for repair, tool carts and amber warning lights",
+     "activity": "she patches a small tear in the unfolded solar sail, half-kneeling on the hangar deck and pressing a strip of gold mending film along the seam with one hand",
+     "preset": "half_kneel_use",
+     "use": "sig_hold",
+     "ofam": "workwear",
+     "prop": "a strip of gold mending film",
+     "outfit": {
+      "bold": "a sail-technician look fitted to her body — a cropped black padded work vest over a fitted sleeveless vermilion top, short black work shorts, a tool harness and armoured boots",
+      "moderate": "a sail-technician look — a fitted black padded work vest over a short-sleeved vermilion top, knee-length black work trousers, a tool harness and armoured boots",
+      "low": "a sail-technician look — a full-length black work coverall with vermilion trim zipped to the collar, work gloves, a tool harness and armoured boots"
+     }
+    },
+    "solarpunk": {
+     "job_ko": "마을 부엌 태양열 조리사",
+     "base": "wd_solarpunk_community_kitchen",
+     "place": "a community kitchen opening onto a sunny terrace in a bright solarpunk city — long timber worktables, baskets of garden vegetables, and a round mirror-dish solar cooker with a pot at its focus under the skylight",
+     "activity": "she cooks the neighbourhood lunch on the mirror-dish solar cooker, lifting the glass lid of the pot high to let a cloud of steam escape",
+     "preset": "stand_raise_3q",
+     "use": "sig_raise",
+     "ofam": "workwear",
+     "prop": "the glass lid of a solar cooking pot",
+     "outfit": {
+      "bold": "a solar-cook look fitted to her body — a cropped vermilion technical-knit wrap top, short black canvas shorts, a cream half apron tied at the hip and light composite sandals",
+      "moderate": "a solar-cook look — a vermilion short-sleeved technical-knit shirt, knee-length black culottes, a cream apron and light composite sandals",
+      "low": "a solar-cook look — a long-sleeved vermilion technical-knit shirt buttoned at the neck, full black trousers, a long cream apron and light composite shoes"
+     }
+    }
+   }
+  },
+  "bulgae": {
+   "root": {
+    "ko": "불개 — 까막나라 임금의 심부름으로 해와 달을 물어 오려다 해는 뜨겁고 달은 차가워 번번이 놓쳐 일식 · 월식이 생긴다는 불개 이야기에서",
+    "from": "story"
+   },
+   "mode": "per_world",
+   "worlds": {
+    "lore": {
+     "job_ko": "산마루 숯장이",
+     "base": "ll_bulgae_charcoal_kiln",
+     "place": "the stacking shed beside a charcoal kiln on a Joseon mountain ridge — a thatched lean-to, straw sacks half filled, split oak stacked to the eaves and the domed earthen kiln breathing thin smoke behind",
+     "activity": "she sorts fresh charcoal beside the kiln, snapping a black stick clean in two with both hands to hear whether it rings true",
+     "preset": "stand_use",
+     "use": "sig_work",
+     "ofam": "workwear",
+     "prop": "a stick of fresh oak charcoal",
+     "outfit": {
+      "bold": "a charcoal-burner look fitted to her body — a short sleeveless black cotton vest open over a wrapped chest band, wide grey cotton trousers rolled high on the thigh, an orange cord at the waist and straw sandals",
+      "moderate": "a charcoal-burner look — a fitted black cotton vest over a short-sleeved undyed cotton jacket, wide grey cotton trousers tied at the calf, an orange cord at the waist and straw sandals",
+      "low": "a charcoal-burner look — a long-sleeved undyed cotton jacket closed at the collar under a black quilted vest, full grey cotton trousers tied at the ankle, a headcloth and straw sandals"
+     }
+    },
+    "fantasy": {
+     "job_ko": "해 없는 왕국의 등불지기",
+     "base": "wd_fantasy_market_square",
+     "place": "the market square of a sunless high-fantasy city — striped awnings in deep violet dusk, a dragon-carved fountain and rows of unlit lanterns hanging from iron brackets over the stalls",
+     "activity": "she lights the lanterns of the square one by one, raising a long lighting pole so that the small flame at its tip touches the wick of a hanging lantern",
+     "preset": "stand_raise_3q",
+     "use": "sig_raise",
+     "ofam": "workwear",
+     "prop": "a long lighting pole with a small flame at its tip",
+     "outfit": {
+      "bold": "a lamplighter look fitted to her body — a cropped black leather bodice laced over a grey linen bandeau, short split black shorts, a belt with an oil flask and a tinderbox, and soft boots",
+      "moderate": "a lamplighter look — a fitted black leather vest over a grey linen blouse with rolled sleeves, knee-length black breeches, a belt with an oil flask and soft boots",
+      "low": "a lamplighter look — a long-sleeved grey linen blouse buttoned to the collar under a black leather waistcoat, full black trousers, gloves and soft boots"
+     }
+    },
+    "steampunk": {
+     "job_ko": "시장 얼음 배달부",
+     "base": "wd_steampunk_market_hall",
+     "place": "the fish and dairy aisle of a covered iron market hall in a steam-age city — marble slabs, zinc-lined ice chests, a handcart of sawdust-packed ice blocks and gaslight on the wet tiles",
+     "activity": "she delivers block ice to the stalls, carrying a clear block low at her side in a pair of iron ice tongs, her other hand on her hip as she waits for the stallholder",
+     "preset": "stand_hold_full",
+     "use": "sig_low",
+     "ofam": "workwear",
+     "prop": "a clear block of ice gripped in a pair of iron ice tongs",
+     "outfit": {
+      "bold": "an ice-carrier look fitted to her body — a cropped black leather waistcoat laced over a cream bandeau, short high-waisted blue canvas shorts, a padded leather shoulder guard, a canvas apron tied at the hip and laced boots",
+      "moderate": "an ice-carrier look — a fitted black leather waistcoat over a cream work shirt with rolled sleeves, knee-length blue canvas breeches, a padded leather shoulder guard, a canvas apron and laced boots",
+      "low": "an ice-carrier look — a long-sleeved cream work shirt buttoned to the collar, a buttoned black leather waistcoat, full blue canvas trousers, a long canvas apron, leather gloves and laced boots"
+     }
+    },
+    "cyberpunk": {
+     "job_ko": "야시장 숯불 꼬치구이 요리사",
+     "base": "wd_cyberpunk_stair_market",
+     "place": "a skewer stall on a landing of a vertical street market in a neon megacity — a steel counter with a trough of glowing charcoal, smoke curling into hanging light strips and crowds on the stairways behind, no readable signs",
+     "activity": "she grills skewers over glowing charcoal at her stall, working at the counter to turn the row with one hand while the other fans the coals with a folded paper fan",
+     "preset": "counter_work",
+     "use": "sig_work",
+     "ofam": "workwear",
+     "prop": "a row of skewers over a trough of glowing charcoal and a folded paper fan",
+     "outfit": {
+      "bold": "a grill-cook look fitted to her body — a cropped black work jacket knotted open over an orange bandeau, short grey cargo shorts, a short apron and platform boots",
+      "moderate": "a grill-cook look — a fitted black work jacket with rolled sleeves over an orange top, knee-length grey cargo trousers, a short apron and platform boots",
+      "low": "a grill-cook look — a long-sleeved black work jacket buttoned to the collar, full grey cargo trousers, a long apron and boots"
+     }
+    },
+    "mecha": {
+     "job_ko": "냉각 셀 정비사",
+     "base": "wd_mecha_parts_shop",
+     "place": "the coolant bench of a parts workshop beside a carrier hangar — racks of frosted coolant cells behind glass, heat-scarred armour plates waiting on stands and a bright work light on a jointed arm",
+     "activity": "she checks a coolant cell before fitting it, holding the frosted cylinder up to the work light to see the blue glow inside",
+     "preset": "light_check",
+     "use": "sig_hold",
+     "ofam": "workwear",
+     "prop": "a frosted coolant cell",
+     "outfit": {
+      "bold": "a coolant-tech look fitted to her body — a cropped grey work vest over a fitted sleeveless black top, short black work shorts, insulated gloves, a tool harness and armoured boots",
+      "moderate": "a coolant-tech look — a fitted grey work vest over a short-sleeved black top, knee-length black work trousers, insulated gloves, a tool harness and armoured boots",
+      "low": "a coolant-tech look — a full-length grey work coverall with orange trim zipped to the collar, insulated gloves, a tool harness and armoured boots"
+     }
+    },
+    "solarpunk": {
+     "job_ko": "옥상 태양 오븐 제빵사",
+     "base": "wd_solarpunk_roof_farm",
+     "place": "a rooftop bakery terrace among green-draped towers in a bright solarpunk city — a row of glass-fronted solar ovens under tilted mirrors, raised beds of wheat and herbs, a timber table of cooling loaves and a clear sky",
+     "activity": "she bakes the morning bread in a solar oven, half-kneeling at its open glass door to draw out a round loaf on a wooden peel with one hand",
+     "preset": "half_kneel_use",
+     "use": "sig_hold",
+     "ofam": "workwear",
+     "prop": "a wooden peel carrying a round golden loaf",
+     "outfit": {
+      "bold": "a baker look fitted to her body — a cropped grey technical-knit top, short black canvas shorts, a cream half apron tied at the hip and light boots",
+      "moderate": "a baker look — a grey short-sleeved technical-knit shirt, knee-length black culottes, a cream apron and light boots",
+      "low": "a baker look — a long-sleeved grey technical-knit shirt buttoned at the neck, full black trousers, a long cream apron and light boots"
+     }
+    }
+   }
+  },
+  "ureong": {
+   "root": {
+    "ko": "우렁각시 — 가난한 농부가 논에서 주워 와 물독에 넣어 둔 우렁이에서 몰래 나와 밥상을 차려 놓던 각시의 민담에서",
+    "from": "story"
+   },
+   "mode": "per_world",
+   "worlds": {
+    "lore": {
+     "job_ko": "잔칫집 반찬 담는 찬모",
+     "base": "ll_ureong_cottage_kitchen",
+     "place": "the busy kitchen of a Joseon farmhouse on a feast day — a big dark earthenware water jar in the corner, an iron cauldron steaming on the clay stove and a long low board crowded with small brass bowls",
+     "activity": "she fills the small brass side-dish bowls at the low board, holding a bowl steady with one hand while the other lays in seasoned greens with a pair of long chopsticks",
+     "preset": "counter_work",
+     "use": "sig_work",
+     "ofam": "workwear",
+     "prop": "a small brass side-dish bowl and a pair of long chopsticks",
+     "outfit": {
+      "bold": "a kitchen-woman look fitted to her body — a short white cotton jeogori tied loosely off one shoulder over a wrapped chest band, a pale jade ramie wrap skirt slit to the thigh, a chestnut-brown apron tied at the hip and straw sandals",
+      "moderate": "a kitchen-woman look — a fitted white cotton jeogori with the sleeves tied back by a cord, a mid-calf pale jade ramie wrap skirt, a chestnut-brown apron and straw sandals",
+      "low": "a kitchen-woman look — a long-sleeved white cotton jeogori closed at the collar, a full ankle-length pale jade ramie skirt, a long chestnut-brown apron and white cotton socks with straw sandals"
+     }
+    },
+    "fantasy": {
+     "job_ko": "여관 아침상 나르는 시중",
+     "base": "wd_fantasy_inn_room",
+     "place": "a guest room of a wayside inn in a high-fantasy realm in the early morning — a timber-beamed room, a small round table by the leaded window and the first light falling across the floorboards",
+     "activity": "she brings up the breakfast, balancing a small round wooden tray of bread, honey and a steaming bowl on one palm, her other hand resting on her hip as she waits by the door",
+     "preset": "stand_hold_full",
+     "use": "sig_hold",
+     "ofam": "workwear",
+     "prop": "a small round wooden breakfast tray",
+     "outfit": {
+      "bold": "an inn-maid look fitted to her body — a cropped jade-green linen bodice laced over a white bandeau, a short chestnut-brown split skirt, a white half-apron tied at the hip and soft boots",
+      "moderate": "an inn-maid look — a fitted jade-green linen vest over a white blouse with rolled sleeves, a knee-length chestnut-brown skirt, a white apron and soft boots",
+      "low": "an inn-maid look — a long-sleeved white blouse buttoned to the collar under a jade-green linen waistcoat, a full ankle-length chestnut-brown skirt, a long white apron and soft boots"
+     }
+    },
+    "steampunk": {
+     "job_ko": "호텔 지하 제과 주방 파티시에",
+     "base": "wd_steampunk_chocolate_kitchen",
+     "place": "the pastry kitchen under a grand steam-age hotel — copper pans on racks, a marble slab dusted with sugar, rows of little cakes on brass trays and a dumbwaiter hatch in the tiled wall",
+     "activity": "she pipes pearly cream spirals onto a row of little cakes, squeezing the piping bag with one hand while the other guides its tip in a slow coil",
+     "preset": "stand_use",
+     "use": "sig_work",
+     "ofam": "workwear",
+     "prop": "a cloth piping bag of pale cream",
+     "outfit": {
+      "bold": "a pastry-cook look fitted to her body — a cropped chestnut-brown waistcoat laced over a cream bandeau, short high-waisted jade-green shorts, a white half-apron tied at the hip and laced boots",
+      "moderate": "a pastry-cook look — a fitted chestnut-brown waistcoat over a cream shirt with rolled sleeves, knee-length jade-green breeches, a white apron and laced boots",
+      "low": "a pastry-cook look — a long-sleeved cream shirt buttoned to the collar, a buttoned chestnut-brown waistcoat, full jade-green trousers, a long white apron and laced boots"
+     }
+    },
+    "cyberpunk": {
+     "job_ko": "고스트 키친 국물 검수원",
+     "base": "wd_cyberpunk_noodle_bar",
+     "place": "the back kitchen of a ghost-kitchen noodle bar in a neon megacity — steel stock pots, sealed delivery jars stacked on a conveyor and pink and teal light through the steam, no readable signs",
+     "activity": "she checks the night's broth before it goes out, holding a sealed glass jar up to the light to see that it runs clear",
+     "preset": "light_check",
+     "use": "sig_raise",
+     "ofam": "workwear",
+     "prop": "a sealed glass jar of clear broth",
+     "outfit": {
+      "bold": "a kitchen-runner look fitted to her body — a cropped white mesh jacket over a jade-teal bandeau, short chestnut-brown cargo shorts, a translucent half-apron clipped at the hip and platform boots",
+      "moderate": "a kitchen-runner look — a fitted white mesh jacket over a jade-teal top, knee-length chestnut-brown cargo trousers, a translucent apron and platform boots",
+      "low": "a kitchen-runner look — a long-sleeved white technical jacket zipped to the collar, full chestnut-brown cargo trousers, a long translucent apron and boots"
+     }
+    },
+    "mecha": {
+     "job_ko": "항모 식당 갤리장",
+     "base": "wd_mecha_mess_deck",
+     "place": "the mess deck of a deep-space carrier at supper time — long steel tables, steaming food trays on a serving line and a wide viewport of stars behind",
+     "activity": "she calls the pilots to supper, raising a small brass hand bell high and ringing it across the mess deck",
+     "preset": "stand_raise_3q",
+     "use": "sig_raise",
+     "ofam": "workwear",
+     "prop": "a small brass hand bell",
+     "outfit": {
+      "bold": "a galley-chief look fitted to her body — a cropped pearl-white padded work vest over a fitted sleeveless jade-green top, short chestnut-brown work shorts, a short armoured apron plate at the hip and armoured boots",
+      "moderate": "a galley-chief look — a fitted pearl-white padded work vest over a short-sleeved jade-green top, knee-length chestnut-brown work trousers, an apron and armoured boots",
+      "low": "a galley-chief look — a full-length pearl-white work coverall with jade-green trim zipped to the collar, a long apron and armoured boots"
+     }
+    },
+    "solarpunk": {
+     "job_ko": "옥상 논 우렁이 농법 일꾼",
+     "base": "wd_solarpunk_roof_farm",
+     "place": "a flooded rice bed on a sunny tower rooftop in a bright solarpunk city — young green rice in clear shallow water, solar canopies on timber posts and green towers all around",
+     "activity": "she releases pond snails to weed the young rice, half-kneeling at the edge of the flooded bed and lowering a small mesh basket of snails into the water with one hand",
+     "preset": "half_kneel_use",
+     "use": "sig_hold",
+     "ofam": "workwear",
+     "prop": "a small mesh basket of pond snails",
+     "outfit": {
+      "bold": "a paddy-gardener look fitted to her body — a cropped jade-green technical-knit wrap top, short white solar-cloth shorts, a chestnut-brown mycelium-leather tool belt and light waterproof sandals",
+      "moderate": "a paddy-gardener look — a jade-green short-sleeved technical-knit shirt, knee-length white solar-cloth culottes, a chestnut-brown tool belt and light waterproof sandals",
+      "low": "a paddy-gardener look — a long-sleeved jade-green technical-knit shirt buttoned at the neck, full white solar-cloth trousers, a chestnut-brown tool belt and waterproof boots"
+     }
+    }
+   }
+  },
+  "liyu": {
+   "root": {
+    "ko": "용문 잉어 — 황하 용문의 급류를 거슬러 뛰어오른 잉어는 용이 된다는 등용문(登龍門) 이야기에서",
+    "from": "story"
+   },
+   "mode": "per_world",
+   "worlds": {
+    "lore": {
+     "job_ko": "황하 나루 뱃사공",
+     "base": "ll_liyu_river_ferry",
+     "place": "a ferry landing on the broad Yellow River — a flat wooden ferry boat with a patched sail drawn up at the bank, a reed waiting shed and loess cliffs across the brown water",
+     "activity": "she makes the ferry ready to cross, coiling a wet hemp mooring rope in big loops between her two hands",
+     "preset": "stand_use",
+     "use": "sig_work",
+     "ofam": "workwear",
+     "prop": "a wet hemp mooring rope",
+     "outfit": {
+      "bold": "a ferrywoman look fitted to her body — a short sleeveless vermilion cotton jacket wrapped open over a white chest band, wide river-ochre trousers rolled high on the thigh, a black sash at the waist and straw sandals",
+      "moderate": "a ferrywoman look — a fitted vermilion cotton jacket with the sleeves tied back, wide river-ochre trousers tied at the calf, a black sash and straw sandals",
+      "low": "a ferrywoman look — a long-sleeved vermilion cotton jacket closed at the collar, full river-ochre trousers tied at the ankle, a black sash, a headcloth and straw sandals"
+     }
+    },
+    "fantasy": {
+     "job_ko": "기사단 창술 교관",
+     "base": "wd_fantasy_training_yard",
+     "place": "the training yard of a mountain knightly order in a high-fantasy realm — sanded ground, straw practice dummies, racks of ash-wood staves and a waterfall falling down the cliff behind the walls",
+     "activity": "she teaches the morning spear drill, raising a long ash-wood practice staff high over her head to show the recruits the guard",
+     "preset": "stand_raise_3q",
+     "use": "sig_raise",
+     "ofam": "workwear",
+     "prop": "a long ash-wood practice staff",
+     "outfit": {
+      "bold": "an instructor look fitted to her body — a cropped vermilion leather bodice laced over a white bandeau, short split white shorts, a gold-buckled belt and soft boots",
+      "moderate": "an instructor look — a fitted vermilion leather vest over a white blouse with rolled sleeves, knee-length white breeches, a gold-buckled belt and soft boots",
+      "low": "an instructor look — a long-sleeved white blouse buttoned to the collar under a vermilion leather jerkin, full white trousers, gloves and soft boots"
+     }
+    },
+    "steampunk": {
+     "job_ko": "운하 갑문 수위 검사원",
+     "base": "wd_steampunk_canal_quay",
+     "place": "the lock-keeper's quay on a great staircase of canal locks in a steam-age river city — brass sluice wheels, iron gates holding back the rushing water and a steamboat waiting in the chamber",
+     "activity": "she checks the water level before opening the gate, holding a brass gauge glass up to the light to read the line of river water inside",
+     "preset": "light_check",
+     "use": "sig_hold",
+     "ofam": "workwear",
+     "prop": "a brass-framed water gauge glass",
+     "outfit": {
+      "bold": "a lock-keeper look fitted to her body — a cropped vermilion oilskin waistcoat laced over a white bandeau, short high-waisted ochre canvas shorts, a brass-buckled belt and laced boots",
+      "moderate": "a lock-keeper look — a fitted vermilion oilskin waistcoat over a white shirt with rolled sleeves, knee-length ochre canvas breeches, a brass-buckled belt and laced boots",
+      "low": "a lock-keeper look — a long-sleeved white shirt buttoned to the collar, a buttoned vermilion oilskin waistcoat, full ochre canvas trousers and laced boots"
+     }
+    },
+    "cyberpunk": {
+     "job_ko": "계단 마을 퀵배달원",
+     "base": "wd_cyberpunk_stair_market",
+     "place": "a landing halfway up a vertical stair market in a neon megacity — stalls stacked on every level, hanging light strips, crowds streaming down the stairways and the next flight climbing up into the glow, no readable signs",
+     "activity": "she pauses on the landing between climbs, a small sealed parcel held in one hand and her other hand on her hip, catching her breath before the next flight",
+     "preset": "stand_hold_full",
+     "use": "sig_hold",
+     "ofam": "workwear",
+     "prop": "a small sealed parcel",
+     "outfit": {
+      "bold": "a courier look fitted to her body — a cropped glossy vermilion jacket over a white sports bandeau, short black running shorts, a gold reflective sash across her body and grip-soled trainers",
+      "moderate": "a courier look — a fitted glossy vermilion jacket over a white top, knee-length black running shorts, a gold reflective sash and grip-soled trainers",
+      "low": "a courier look — a long-sleeved glossy vermilion jacket zipped to the collar, full black running trousers, a gold reflective sash and trainers"
+     }
+    },
+    "mecha": {
+     "job_ko": "상승 프레임 날개깃 정비사",
+     "base": "wd_mecha_frame_hangar",
+     "place": "the frame hangar of a fleet carrier — a vermilion-and-white ascent frame in its gantry, one of its fin-shaped wing vanes lowered onto a work stand, tool carts and amber work lights",
+     "activity": "she tunes the lowered wing vane, sitting sideways on a tool crate beside it and working its hinge with a slim torque driver in one hand while the other steadies the vane's edge",
+     "preset": "bench_fix",
+     "use": "sig_work",
+     "ofam": "workwear",
+     "prop": "a slim torque driver",
+     "outfit": {
+      "bold": "a frame-mechanic look fitted to her body — a cropped white padded work vest over a fitted sleeveless vermilion top, short charcoal work shorts, a tool harness and armoured boots",
+      "moderate": "a frame-mechanic look — a fitted white padded work vest over a short-sleeved vermilion top, knee-length charcoal work trousers, a tool harness and armoured boots",
+      "low": "a frame-mechanic look — a full-length white work coverall with vermilion trim zipped to the collar, work gloves, a tool harness and armoured boots"
+     }
+    },
+    "solarpunk": {
+     "job_ko": "보 옆 물고기 길 관리인",
+     "base": "wd_solarpunk_wetland_boardwalk",
+     "place": "the fish ladder beside a city weir in a bright solarpunk city — a staircase of clear stepped pools of pale stone, a timber boardwalk along it, reeds and green towers beyond the river",
+     "activity": "she checks the water of the fish ladder, sitting on the edge of a stepped pool and holding a small glass sample vial up to look at it",
+     "preset": "edge_prop",
+     "use": "sig_hold",
+     "ofam": "workwear",
+     "prop": "a small glass water-sample vial",
+     "outfit": {
+      "bold": "a river-keeper look fitted to her body — a cropped vermilion technical-knit wrap top, short white solar-cloth shorts, a gold-buckled tool belt and light waterproof sandals",
+      "moderate": "a river-keeper look — a vermilion short-sleeved technical-knit shirt, knee-length white solar-cloth culottes, a gold-buckled tool belt and light waterproof sandals",
+      "low": "a river-keeper look — a long-sleeved vermilion technical-knit shirt buttoned at the neck, full white solar-cloth trousers, a tool belt and waterproof boots"
+     }
+    }
+   }
+  },
+  "baize": {
+   "root": {
+    "ko": "백택 — 황제에게 천하 귀신 · 요괴 만여 가지와 그 화를 피하는 법을 일러 주고, 그 그림이 집집마다 액막이로 걸렸다는 중국의 말하는 흰 신수 이야기에서",
+    "from": "story"
+   },
+   "mode": "per_world",
+   "worlds": {
+    "lore": {
+     "job_ko": "액막이 그림 화공",
+     "base": "ll_baize_painting_studio",
+     "place": "a court painter's studio of Six Dynasties China — a long low table with white silk unrolled across it, small painted beasts drying on bamboo racks, dishes of mineral pigment and a lattice window onto a quiet courtyard",
+     "activity": "she paints a small white guardian beast onto a square of silk for a family's gate, holding the silk flat with one hand while her fine brush lays down the last careful strokes of its mane",
+     "preset": "counter_work",
+     "use": "sig_work",
+     "ofam": "workwear",
+     "prop": "a fine brush and a square of white silk",
+     "outfit": {
+      "bold": "a court-painter look fitted to her body — a short ivory silk wrap top crossed low and tied at the side, a high-waisted slate-blue pleated skirt slit to the thigh, a pigment-stained white half-apron and sleeves bound back with a silver cord",
+      "moderate": "a court-painter look — a fitted ivory silk wrap jacket with narrow sleeves bound back by a silver cord, a knee-length slate-blue pleated skirt over loose white trousers and a white half-apron",
+      "low": "a court-painter look — a long-sleeved ivory silk robe crossed high at the neck, a full ankle-length slate-blue pleated skirt, a long white apron and soft cloth shoes"
+     }
+    },
+    "fantasy": {
+     "job_ko": "모험가 길드 괴물 감정사",
+     "base": "wd_fantasy_guild_hall",
+     "place": "the monster-appraisal desk of an adventurers' guild hall in a high-fantasy city — a heavy oak counter heaped with claws, horns and scales, iron chandeliers and a line of adventurers waiting with their finds",
+     "activity": "she identifies the beast behind a single scale an adventurer has brought in, turning it slowly in the lamplight to read its shifting sheen",
+     "preset": "light_check",
+     "use": "sig_hold",
+     "ofam": "workwear",
+     "prop": "a large iridescent monster scale",
+     "outfit": {
+      "bold": "an appraiser look fitted to her body — a cropped white leather corset laced over a silver-grey bandeau, a short pleated pale grey skirt, a belt of small scroll cases and soft white boots",
+      "moderate": "an appraiser look — a fitted white leather vest over a silver-grey blouse with rolled sleeves, a knee-length pale grey pleated skirt, a belt of small scroll cases and soft white boots",
+      "low": "an appraiser look — a long-sleeved silver-grey blouse buttoned to the collar under a buttoned white leather waistcoat, full pale grey trousers, gloves and soft white boots"
+     }
+    },
+    "steampunk": {
+     "job_ko": "박물 표본 제작자",
+     "base": "wd_steampunk_workshop",
+     "place": "a natural-history specimen workshop in a steam-age city — a brass workbench under a green-shaded lamp, glass-topped cases of pinned butterflies and beetles, labelled drawers without readable text and a magnifier on a jointed arm",
+     "activity": "she mounts a delicate butterfly in a glass-topped case at the workbench, steadying the pin with fine tweezers in one hand while she eases the wing into place with the other",
+     "preset": "bench_fix",
+     "use": "sig_work",
+     "ofam": "workwear",
+     "prop": "fine brass tweezers and a glass-topped specimen case",
+     "outfit": {
+      "bold": "a specimen-maker look fitted to her body — a cropped dove-grey brocade waistcoat laced over a white bandeau, short high-waisted charcoal shorts, a leather apron tied at the hip and laced boots",
+      "moderate": "a specimen-maker look — a fitted dove-grey brocade waistcoat over a white shirt with rolled sleeves, knee-length charcoal breeches, a leather apron and laced boots",
+      "low": "a specimen-maker look — a long-sleeved white shirt buttoned to the collar, a buttoned dove-grey brocade waistcoat, full charcoal trousers, a long leather apron and laced boots"
+     }
+    },
+    "cyberpunk": {
+     "job_ko": "계단 시장 수상한 물건 감정 노점",
+     "base": "wd_cyberpunk_stair_market",
+     "place": "a curio stall on a crowded stair market of a neon megacity — racks of old charm drives and glitching trinkets under a striped awning, signs glowing all around without readable text and steam from the food stalls below",
+     "activity": "she holds a glitching old charm drive up high under the stall light to show her customer the tiny ghost of a program flickering inside its glass casing",
+     "preset": "stand_raise_3q",
+     "use": "sig_raise",
+     "ofam": "workwear",
+     "prop": "a small glass-cased charm drive",
+     "outfit": {
+      "bold": "a curio-dealer look fitted to her body — a cropped white tech jacket over a pale blue bandeau, a short silver-grey wrap skirt, a utility belt of small cases and platform boots",
+      "moderate": "a curio-dealer look — a fitted white tech jacket over a short-sleeved pale blue top, a knee-length silver-grey wrap skirt, a utility belt and platform boots",
+      "low": "a curio-dealer look — a long white tech coat zipped to the collar, full silver-grey cargo trousers, a utility belt and platform boots"
+     }
+    },
+    "mecha": {
+     "job_ko": "함선 수경 농장 검역관",
+     "base": "wd_mecha_hydro_farm",
+     "place": "the hydroponic farm deck of a deep-space carrier — tiers of green growing racks under white grow-lights, misting pipes, a sealed supply hatch and crates of seedling trays just off a shuttle",
+     "activity": "she checks a tray of seedlings fresh off the supply shuttle for stowaway pests, holding the tray level with one hand while she sweeps a slim scanner over the leaves with the other",
+     "preset": "stand_use",
+     "use": "sig_work",
+     "ofam": "workwear",
+     "prop": "a slim handheld bio-scanner and a tray of seedlings",
+     "outfit": {
+      "bold": "an inspector look fitted to her body — a cropped white work vest over a fitted sleeveless top, short pale blue work shorts, a sample-tube harness and white boots",
+      "moderate": "an inspector look — a fitted white work vest over a short-sleeved top, knee-length pale blue work trousers, a sample-tube harness and white boots",
+      "low": "an inspector look — a full-length white work coverall zipped to the collar, pale blue gloves, a sample-tube harness and white boots"
+     }
+    },
+    "solarpunk": {
+     "job_ko": "습지 산책로 야생동물 조사원",
+     "base": "wd_solarpunk_wetland_boardwalk",
+     "place": "a wetland boardwalk at the edge of a bright solarpunk city — reed beds and open water, herons in the shallows, timber walkways on white composite piles and vertical-forest towers on the skyline",
+     "activity": "she kneels at the edge of the boardwalk fitting a small wildlife camera to a reed post, tightening its strap with both hands",
+     "preset": "kneel_work",
+     "use": "sig_work",
+     "ofam": "workwear",
+     "prop": "a small wildlife camera on a strap",
+     "outfit": {
+      "bold": "a surveyor look fitted to her body — a cropped white technical-knit wrap top, short sage-green mycelium-leather shorts, a belt of sample tubes and light trail boots",
+      "moderate": "a surveyor look — a fitted white technical-knit tee, knee-length sage-green shorts, a belt of sample tubes and light trail boots",
+      "low": "a surveyor look — a long-sleeved white technical-knit shirt, full sage-green field trousers, a sun hat and light trail boots"
+     }
+    }
+   }
+  },
+  "nian": {
+   "root": {
+    "ko": "년수 — 섣달그믐 밤 산에서 내려와 마을을 덮치다 붉은색 · 큰 소리 · 불빛에 쫓겨 갔고, 그래서 사람들이 붉은 등을 걸고 폭죽을 터뜨리게 됐다는 중국 설 전설 이야기에서",
+    "from": "story"
+   },
+   "mode": "per_world",
+   "worlds": {
+    "lore": {
+     "job_ko": "설맞이 폭죽 공방 장인",
+     "base": "ll_nian_firecracker_workshop",
+     "place": "a village firecracker workshop of Ming China — long wooden tables of rolled red paper tubes, bowls of fuse cord and bundles of finished firecrackers hanging from the rafters",
+     "activity": "she rolls red paper tightly around a slim tube at the long table, holding the roll steady with one hand while the other smooths and pastes down its seam",
+     "preset": "counter_work",
+     "use": "sig_work",
+     "ofam": "workwear",
+     "prop": "a slim roll of red paper and a small paste brush",
+     "outfit": {
+      "bold": "a workshop-woman look fitted to her body — a short padded crimson cotton jacket worn open off one shoulder over a gold-yellow wrapped chest band, a short black wrap skirt slit to the thigh, a gold sash and cloth shoes",
+      "moderate": "a workshop-woman look — a fitted padded crimson cotton jacket with sleeves tied back by a cord, a knee-length black wrap skirt over loose trousers, a gold sash and cloth shoes",
+      "low": "a workshop-woman look — a long-sleeved padded crimson cotton jacket closed at the collar, a full ankle-length black skirt, a long gold-yellow apron and cloth shoes"
+     }
+    },
+    "fantasy": {
+     "job_ko": "겨울 축제 등불 장수",
+     "base": "wd_fantasy_market_square",
+     "place": "a lantern stall on the market square of a high-fantasy city — strings of round red paper lanterns under a striped awning, cobbles underfoot and the castle towers rising behind",
+     "activity": "she lifts a round red paper lantern high on its short pole to show the crowd its warm glow, more lanterns swaying from the stall frame behind her",
+     "preset": "stand_raise_3q",
+     "use": "sig_raise",
+     "ofam": "workwear",
+     "prop": "a round red paper lantern on a short pole",
+     "outfit": {
+      "bold": "a lantern-seller look fitted to her body — a cropped crimson velvet bodice laced over a gold bandeau, a short black skirt slit at one side, a fur-trimmed shoulder cape and soft boots",
+      "moderate": "a lantern-seller look — a fitted crimson velvet vest over a cream blouse, a knee-length black skirt, a fur-trimmed shoulder cape and soft boots",
+      "low": "a lantern-seller look — a long-sleeved cream blouse under a buttoned crimson velvet coat-dress to the ankle, gloves, a fur-trimmed hood and soft boots"
+     }
+    },
+    "steampunk": {
+     "job_ko": "설맞이 사탕 공방 장인",
+     "base": "wd_steampunk_chocolate_kitchen",
+     "place": "a confectioner's kitchen in a steam-age city — a cold marble slab, copper pans of boiling sugar, rows of red-and-gold sweets cooling on brass trays and tall arched windows",
+     "activity": "she pulls and twists a warm rope of red-and-gold boiled sugar into little firecracker-shaped sweets at the marble slab, working the sugar with both hands",
+     "preset": "stand_use",
+     "use": "sig_both",
+     "ofam": "workwear",
+     "prop": "a rope of red-and-gold pulled sugar",
+     "outfit": {
+      "bold": "a confectioner look fitted to her body — a cropped crimson satin waistcoat laced over a cream bandeau, short high-waisted black shorts, a white apron tied at the hip and laced boots",
+      "moderate": "a confectioner look — a fitted crimson satin waistcoat over a cream shirt with rolled sleeves, knee-length black breeches, a white apron and laced boots",
+      "low": "a confectioner look — a long-sleeved cream shirt buttoned to the collar, a buttoned crimson waistcoat, full black trousers, a long white apron and laced boots"
+     }
+    },
+    "cyberpunk": {
+     "job_ko": "뒷골목 네온 등 수리공",
+     "base": "wd_cyberpunk_mod_shop",
+     "place": "a cramped light-repair shop in a neon megacity back street — racks of coiled red and gold light tubes, a soldering bench, spare lantern shells hanging from the ceiling and rain on the shutter outside",
+     "activity": "she holds a small red lantern-shaped light tube in the glow of the shop lamp, turning it to check the glass for hairline cracks before she fits it",
+     "preset": "light_check",
+     "use": "sig_hold",
+     "ofam": "workwear",
+     "prop": "a small red lantern-shaped light tube",
+     "outfit": {
+      "bold": "a repair-tech look fitted to her body — a cropped red tech jacket over a gold bandeau, short black cargo shorts, a tool belt and platform boots",
+      "moderate": "a repair-tech look — a fitted red tech jacket over a short-sleeved black top, knee-length black cargo shorts, a tool belt and platform boots",
+      "low": "a repair-tech look — a long red tech coat zipped to the collar, full black cargo trousers, a tool belt and platform boots"
+     }
+    },
+    "mecha": {
+     "job_ko": "격납고 신호탄 관리병",
+     "base": "wd_mecha_frame_hangar",
+     "place": "the flare locker beside a carrier's frame hangar — racks of red signal flares behind a mesh door, warning stripes on the deck and a tall red-and-gold frame standing in its gantry behind",
+     "activity": "she stands by the open flare locker with a freshly checked red signal flare in her hand, ready to hand it to the next pilot out",
+     "preset": "stand_hold_full",
+     "use": "sig_hold",
+     "ofam": "workwear",
+     "prop": "a red signal flare canister",
+     "outfit": {
+      "bold": "a deck-crew look fitted to her body — a cropped red padded crew vest over a fitted sleeveless bodysuit top, short black bodysuit shorts, a gold-striped utility belt and armoured boots",
+      "moderate": "a deck-crew look — a fitted red padded crew vest over a short-sleeved bodysuit top, knee-length black work trousers, a gold-striped utility belt and armoured boots",
+      "low": "a deck-crew look — a full-length black crew coverall zipped to the collar under a red padded vest, gloves, a gold-striped utility belt and armoured boots"
+     }
+    },
+    "solarpunk": {
+     "job_ko": "공동 부엌 설 만두 요리사",
+     "base": "wd_solarpunk_community_kitchen",
+     "place": "the community kitchen of a bright solarpunk tower — a long timber counter dusted with flour, bamboo steamers stacked high, herb planters on the sills and red lantern drones bobbing outside the glass",
+     "activity": "she sits sideways on the counter bench folding dumplings, pleating each edge closed with both hands and setting them in neat rows on a bamboo tray",
+     "preset": "bench_fix",
+     "use": "sig_work",
+     "ofam": "workwear",
+     "prop": "a bamboo tray of folded dumplings",
+     "outfit": {
+      "bold": "a cook look fitted to her body — a cropped red technical-knit wrap top, short gold-ochre work shorts, a white bio-cotton apron tied at the hip and lightweight boots",
+      "moderate": "a cook look — a fitted red technical-knit tee, knee-length gold-ochre shorts, a white bio-cotton apron and lightweight boots",
+      "low": "a cook look — a long-sleeved red technical-knit shirt, full gold-ochre trousers, a long white bio-cotton apron and lightweight boots"
+     }
+    }
+   }
+  },
+  "kappa": {
+   "root": {
+    "ko": "갓파 — 정수리 접시의 물이 힘의 근원이고 오이와 스모를 좋아하며, 용서받은 값으로 일을 돕고 비전의 약을 알려 주었다는 일본 강 요괴 이야기에서",
+    "from": "story"
+   },
+   "mode": "per_world",
+   "worlds": {
+    "lore": {
+     "job_ko": "강 나루 뱃사공",
+     "base": "ll_kappa_ferry_landing",
+     "place": "the ferry landing of an Edo river village — a flat wooden ferry boat nosing off a plank jetty, green reeds along the bank, a thatched waiting hut and the wide river shining beyond",
+     "activity": "she poles the flat ferry off the landing, standing at the stern with the long bamboo pole in both hands and leaning her weight steadily into it",
+     "preset": "stand_use",
+     "use": "sig_work",
+     "ofam": "workwear",
+     "prop": "a long green bamboo ferry pole",
+     "outfit": {
+      "bold": "a ferrywoman look fitted to her body — a short river-teal cotton hanten jacket open over a wrapped white chest band, brief white work shorts, a cucumber-green sash and straw sandals",
+      "moderate": "a ferrywoman look — a fitted river-teal cotton hanten jacket closed with a cucumber-green sash, knee-length white work trousers, indigo hand-guards and straw sandals",
+      "low": "a ferrywoman look — a long-sleeved river-teal cotton kimono jacket closed to the collar, full indigo work trousers gathered at the ankle, a cucumber-green sash, leg wraps and straw sandals"
+     }
+    },
+    "fantasy": {
+     "job_ko": "물 마법 견습생",
+     "base": "wd_fantasy_academy_lounge",
+     "place": "the practice gallery of a water-mages' academy in a high-fantasy river city — arched windows over a green canal, stone basins of still water, shelves of glass flasks and bamboo in glazed pots",
+     "activity": "she practises her water charm, holding a round glass flask up beside her face while the orb of water inside it spins slowly under her gaze",
+     "preset": "stand_raise_3q",
+     "use": "sig_raise",
+     "ofam": "workwear",
+     "prop": "a round glass flask with an orb of water turning inside it",
+     "outfit": {
+      "bold": "an apprentice look fitted to her body — a cropped river-teal wool bodice laced over a cream linen bandeau, a short cucumber-green pleated skirt, a bamboo-yellow cord belt and buckle shoes",
+      "moderate": "an apprentice look — a fitted river-teal wool bodice over a cream linen blouse, a knee-length cucumber-green pleated skirt, a bamboo-yellow cord belt and buckle shoes",
+      "low": "an apprentice look — a long-sleeved cream linen blouse buttoned to the neck under a river-teal wool vest, an ankle-length cucumber-green skirt, a short shoulder capelet and buckle shoes"
+     }
+    },
+    "steampunk": {
+     "job_ko": "강 수영장 수영 선생",
+     "base": "wd_steampunk_bathing_beach",
+     "place": "the floating deck of a river bathing station in a steam-age spa town — striped changing cabins, brass handrails, a diving board over green water and a small steam launch moored alongside",
+     "activity": "she times a swimmer's lap, holding a brass stopwatch up to the light and following its hand as it sweeps round the dial",
+     "preset": "light_check",
+     "use": "sig_hold",
+     "ofam": "workwear",
+     "prop": "a brass stopwatch on a cord",
+     "outfit": {
+      "bold": "a swimming-mistress look fitted to her body — a short river-teal and cream striped wool bathing dress with a deep square neckline and brief matching shorts, a brass whistle on a cord and laced bathing shoes",
+      "moderate": "a swimming-mistress look — a knee-length river-teal and cream striped wool bathing dress with short puffed sleeves, a cucumber-green ribbon sash, a brass whistle on a cord and laced bathing shoes",
+      "low": "a swimming-mistress look — a long-sleeved river-teal and cream striped wool bathing tunic buttoned to the collar over full knee breeches, dark stockings, a brass whistle on a cord and laced bathing shoes"
+     }
+    },
+    "cyberpunk": {
+     "job_ko": "지하 수로 배달원",
+     "base": "wd_cyberpunk_hover_ferry",
+     "place": "the open deck of a hover ferry crossing a canal of a neon megacity at night — wet railings, green and aqua light sliding over the water and towers glowing beyond with no readable signs",
+     "activity": "she waits for her drop-off at the ferry rail, leaning on it and checking the seal light of the green delivery canister in her hand",
+     "preset": "counter_cup",
+     "use": "sig_hold",
+     "ofam": "workwear",
+     "prop": "a sealed green delivery canister",
+     "outfit": {
+      "bold": "a courier look fitted to her body — a cropped river-teal technical tee cut wide at the neck over a black bandeau, low-slung wide black trousers with a chain at the belt, a cucumber-green hard-shell pack and chunky skate shoes",
+      "moderate": "a courier look — a fitted river-teal technical tee, wide black trousers with a chain at the belt, a cucumber-green hard-shell pack and chunky skate shoes",
+      "low": "a courier look — a long-sleeved river-teal technical jacket zipped to the collar, full black cargo trousers, gloves, a cucumber-green hard-shell pack and chunky skate shoes"
+     }
+    },
+    "mecha": {
+     "job_ko": "수륙 기체 조종사",
+     "base": "wd_mecha_frame_hangar",
+     "place": "the wet hangar of an ocean colony city — a squat green amphibious frame in its gantry with water still dripping from its domed back shell, racks of hydro-jet parts and aqua guide lights",
+     "activity": "she services a hydro-jet nozzle from her frame, standing at the open maintenance rack and turning the nozzle in both hands as she wipes its ring clean with a cloth",
+     "preset": "camera_shot",
+     "use": "sig_work",
+     "ofam": "workwear",
+     "prop": "a dish-shaped hydro-jet nozzle and a cleaning cloth",
+     "outfit": {
+      "bold": "a pilot look fitted to her body — a cropped river-teal padded pilot vest over a fitted sleeveless bodysuit top, short bodysuit shorts and armoured boots",
+      "moderate": "a pilot look — a fitted river-teal padded pilot vest over a short-sleeved bodysuit top, knee-length bodysuit leggings and armoured boots",
+      "low": "a pilot look — a full-length river-teal pilot bodysuit zipped to the collar, gloves and armoured boots"
+     }
+    },
+    "solarpunk": {
+     "job_ko": "갈대 정화 못 지킴이",
+     "base": "wd_solarpunk_wetland_boardwalk",
+     "place": "a timber boardwalk over the reed-bed filter pools of a bright solarpunk city — tall green reeds, lotus leaves on clear water, a small solar pump house and white towers wrapped in vertical forests beyond",
+     "activity": "she pauses on the boardwalk between rounds, a clear sample flask of pond water held at her chest and her other hand on her hip",
+     "preset": "stand_hold_full",
+     "use": "sig_hold",
+     "ofam": "workwear",
+     "prop": "a clear sample flask of pond water",
+     "outfit": {
+      "bold": "a pool-keeper look fitted to her body — a sculpted river-teal bio-neoprene one-piece cut high at the hips under an open sheer cucumber-green wrap skirt, a slim sample belt and flat sandals",
+      "moderate": "a pool-keeper look — a river-teal bio-neoprene short-sleeved top, knee-length cucumber-green wading shorts, a slim sample belt and flat sandals",
+      "low": "a pool-keeper look — a long-sleeved river-teal technical knit top closed at the neck, full cucumber-green wading trousers, gloves and light waterproof boots"
+     }
+    }
+   }
+  },
+  "tsuru": {
+   "root": {
+    "ko": "학 아내 — 덫에서 구해 준 은혜를 갚으려 여인이 되어 찾아와, 엿보지 말라 이르고 제 깃털로 눈부신 베를 짰다는 일본 민담 「학의 은혜 갚기」 에서",
+    "from": "story"
+   },
+   "mode": "per_world",
+   "worlds": {
+    "lore": {
+     "job_ko": "눈 고장 농가의 베 짜는 이",
+     "base": "ll_tsuru_weaving_room",
+     "place": "the weaving room of a snow-country farmhouse — a tall wooden floor loom strung with white thread, paper screens glowing with snow-light, a sunken hearth and hanks of thread under the beams",
+     "activity": "she checks a finished length of white cloth, lifting one corner up to the snow-light from the paper screen and following the weave with her eyes for any flaw",
+     "preset": "light_check",
+     "use": "sig_hold",
+     "ofam": "workwear",
+     "prop": "a length of white feather-woven cloth",
+     "outfit": {
+      "bold": "a weaver look fitted to her body — a short wrapped white cotton jacket crossed low and slipping off one shoulder, its sleeves tied back with a red cord, a short dove-grey kasuri wrap skirt slit to the thigh, a white half apron and straw sandals",
+      "moderate": "a weaver look — a fitted wrapped white cotton jacket with its sleeves tied back by a red cord, a knee-length dove-grey kasuri skirt, a long white apron, leg wraps and straw sandals",
+      "low": "a weaver look — a long-sleeved white padded cotton kimono jacket closed at the collar, full dove-grey kasuri work trousers gathered at the ankle, a long white apron and straw snow sandals"
+     }
+    },
+    "fantasy": {
+     "job_ko": "겨울 궁정 직조사",
+     "base": "wd_fantasy_tailor_atelier",
+     "place": "the weaving tower of a high-fantasy winter palace — a tall loom of pale wood strung with threads of light, arched windows onto snowy peaks and bolts of white cloth on carved racks",
+     "activity": "she winds enchanted thread for the loom, standing beside it and drawing a strand of pale light off the spindle with both hands",
+     "preset": "stand_use",
+     "use": "sig_work",
+     "ofam": "workwear",
+     "prop": "a spindle of softly glowing white thread",
+     "outfit": {
+      "bold": "a court-weaver look fitted to her body — a cropped white brocade bodice laced over a pale ice-blue silk bandeau, a short black velvet skirt slit at one side, a silver thread belt and soft white boots",
+      "moderate": "a court-weaver look — a fitted white brocade bodice over a pale ice-blue silk blouse, a knee-length black velvet skirt, a silver thread belt and soft white boots",
+      "low": "a court-weaver look — a long-sleeved white brocade gown closed to the collar with black velvet bands at the cuffs, a silver thread belt, a dove-grey fur stole and soft white boots"
+     }
+    },
+    "steampunk": {
+     "job_ko": "자카드 직조 공장 문양 책임자",
+     "base": "wd_steampunk_workshop",
+     "place": "the repair bench of a steam-age jacquard mill — a brass-topped workbench of shuttles, bobbins and fine tools, chains of punched pattern cards without writing hung on the wall and gas lamps overhead",
+     "activity": "she frees a jammed shuttle at the bench, perched sideways on a stool with the shuttle in her lap, easing the bobbin loose with a fine hook while her other hand steadies it",
+     "preset": "bench_fix",
+     "use": "sig_work",
+     "ofam": "workwear",
+     "prop": "a brass-capped loom shuttle and a fine steel hook",
+     "outfit": {
+      "bold": "a pattern-mistress look fitted to her body — a cropped white cotton blouse unbuttoned low over a white lace bandeau, a short black pleated skirt slit at the side, a brass chatelaine and low lace-up boots",
+      "moderate": "a pattern-mistress look — a fitted white cotton blouse with rolled sleeves, a knee-length black pleated skirt, a dove-grey work apron, a brass chatelaine and low lace-up boots",
+      "low": "a pattern-mistress look — a high-collared long-sleeved white cotton blouse buttoned to the throat, a full ankle-length black pleated skirt, a long dove-grey work apron and low lace-up boots"
+     }
+    },
+    "cyberpunk": {
+     "job_ko": "스마트 직물 디자이너",
+     "base": "wd_cyberpunk_late_office",
+     "place": "a smart-textile atelier on a high floor of a neon megacity tower at night — a long white cutting counter, a robotic loom of white arms weaving softly glowing fabric and a wall of glass onto rain and neon with no readable signs",
+     "activity": "she cuts a sample of glowing white fabric at the long counter, leaning over it and guiding a slim light-cutter with one hand while the other holds the cloth flat",
+     "preset": "counter_work",
+     "use": "sig_work",
+     "ofam": "workwear",
+     "prop": "a slim light-cutter and a sheet of softly glowing white fabric",
+     "outfit": {
+      "bold": "a designer look fitted to her body — a white satin blazer worn open over a black sleeveless bodysuit cut into a deep neckline, a white high-waisted micro skirt and black heels",
+      "moderate": "a designer look — a fitted white satin blazer over a black sleeveless top, a knee-length white pencil skirt and black heels",
+      "low": "a designer look — a long white satin coat buttoned to the collar over a black high-necked top, full white tailored trousers and black ankle boots"
+     }
+    },
+    "mecha": {
+     "job_ko": "궤도 케이블 직조 기체 조종사",
+     "base": "wd_mecha_launch_deck",
+     "place": "the launch deck of an orbital construction station — a slender white frame waiting in its cradle, drums of white tether cable and a vast half-woven cable lattice stretching into space beyond the open bay",
+     "activity": "she checks a spool of tether filament before launch, holding it up beside her face and sighting along the fine white line for any flaw",
+     "preset": "stand_raise_3q",
+     "use": "sig_raise",
+     "ofam": "workwear",
+     "prop": "a small spool of white tether filament",
+     "outfit": {
+      "bold": "a pilot look fitted to her body — a cropped white padded pilot vest with black edging over a fitted sleeveless bodysuit top, short bodysuit shorts and white armoured boots",
+      "moderate": "a pilot look — a fitted white padded pilot vest with black edging over a short-sleeved bodysuit top, knee-length bodysuit leggings and white armoured boots",
+      "low": "a pilot look — a full-length white pilot bodysuit with black edging zipped to the collar, gloves and white armoured boots"
+     }
+    },
+    "solarpunk": {
+     "job_ko": "공동 직조 공방 직조사",
+     "base": "wd_solarpunk_repair_shop",
+     "place": "an open weaving studio on a terrace of a bright solarpunk city — tall wooden looms strung with white bio-silk under a canopy of clear solar film, skeins of thread on racks and green-roofed towers beyond",
+     "activity": "she stands at the studio's lending shelf with a finished blanket folded over one arm at her chest, her other hand on her hip",
+     "preset": "stand_hold_full",
+     "use": "sig_hold",
+     "ofam": "workwear",
+     "prop": "a folded white blanket woven with a feather pattern",
+     "outfit": {
+      "bold": "a weaver look fitted to her body — a cropped white knit cardigan buttoned low over a dove-grey bandeau, a white knit midi skirt slit to the thigh, a slim tool belt and flat sandals",
+      "moderate": "a weaver look — a white knit short-sleeved cardigan, a knee-length white knit skirt, a dove-grey studio apron and flat sandals",
+      "low": "a weaver look — a long-sleeved white knit cardigan closed at the neck, full dove-grey linen trousers, a long studio apron and soft flat shoes"
+     }
+    }
+   }
+  },
+  "kamaitachi": {
+   "root": {
+    "ko": "가마이타치 — 회오리바람을 타고 와 낫으로 베고 가되 셋째가 곧 약을 발라 주어 아프지도 않다는 설국 족제비 요괴 이야기에서",
+    "from": "story"
+   },
+   "mode": "per_world",
+   "worlds": {
+    "lore": {
+     "job_ko": "역참 마을 고약 장수",
+     "base": "ll_kamaitachi_medicine_shop",
+     "place": "the counter of a small medicine shop in a snow-country post town — tall wooden cabinets of small drawers without labels, rows of clamshells on the counter, dried herbs hanging from the beams",
+     "activity": "she fills clamshells with fresh pale green salve at the counter, scooping the salve with a small wooden spatula and holding each open shell steady in her other hand",
+     "preset": "counter_work",
+     "use": "sig_work",
+     "ofam": "workwear",
+     "prop": "a small wooden spatula and an open clamshell of salve",
+     "outfit": {
+      "bold": "a salve-seller look fitted to her body — a short indigo cotton kimono jacket worn open off one shoulder over a wrapped white chest band, a short blue-grey wrap skirt slit to the thigh, a narrow hemp sash and straw sandals",
+      "moderate": "a salve-seller look — a fitted indigo cotton kimono jacket, a knee-length blue-grey wrap skirt, a narrow hemp sash, white leg wraps and straw sandals",
+      "low": "a salve-seller look — a long-sleeved indigo travelling kimono closed to the collar, full blue-grey work trousers gathered at the ankle, a hemp sash, leg wraps and straw sandals"
+     }
+    },
+    "fantasy": {
+     "job_ko": "약초밭 수확꾼",
+     "base": "wd_fantasy_herb_garden",
+     "place": "the walled herb garden of a high-fantasy hill town — raised beds of silvery herbs, a stone sundial without numbers, bees in the lavender and a wicker basket on the path",
+     "activity": "she harvests feathery yarrow in the herb garden, cutting the stems with a small hand sickle and gathering each bunch into her other hand",
+     "preset": "stand_use",
+     "use": "sig_work",
+     "ofam": "workwear",
+     "prop": "a small hand sickle and a bunch of yarrow",
+     "outfit": {
+      "bold": "a herb-gatherer look fitted to her body — a cropped white linen bodice laced over a pale blue bandeau, a short slate-grey skirt slit at one side, a canvas gathering apron and soft boots",
+      "moderate": "a herb-gatherer look — a fitted white linen bodice over a pale blue blouse, a knee-length slate-grey skirt, a canvas gathering apron and soft boots",
+      "low": "a herb-gatherer look — a long-sleeved pale blue linen blouse buttoned to the neck, an ankle-length slate-grey skirt, a long canvas apron, gloves and soft boots"
+     }
+    },
+    "steampunk": {
+     "job_ko": "가위 · 칼 연마공",
+     "base": "wd_steampunk_workshop",
+     "place": "a grinding shop in a steam-age cutlery works — a great belt-driven grindstone, racks of polished shears and blades, sparks of light from the gas lamps on brass fittings",
+     "activity": "she checks a freshly ground pair of tailor's shears, holding them up to the gas lamp and sighting along the edge of the blades",
+     "preset": "light_check",
+     "use": "sig_hold",
+     "ofam": "workwear",
+     "prop": "a freshly ground pair of tailor's shears",
+     "outfit": {
+      "bold": "a grinder look fitted to her body — a cropped tan leather vest laced over a white bandeau, short high-waisted charcoal canvas shorts, a heavy leather apron tied at the hip and laced boots",
+      "moderate": "a grinder look — a fitted tan leather vest over a white work shirt with rolled sleeves, knee-length charcoal canvas breeches, a leather apron and laced boots",
+      "low": "a grinder look — a long-sleeved white work shirt buttoned to the collar, full charcoal canvas trousers, a long leather apron, leather gloves and laced boots"
+     }
+    },
+    "cyberpunk": {
+     "job_ko": "고층 빌딩 배달 라이더",
+     "base": "wd_cyberpunk_sky_balcony",
+     "place": "a narrow balcony high on a megacity tower between deliveries — neon light washing up from far below, sky-bridges and hover lanes crossing the gap, no readable signs",
+     "activity": "she poses between delivery runs with a sealed courier capsule in one hand, her other hand on her hip, the wind tugging at her hair",
+     "preset": "stand_hold_full",
+     "use": "sig_hold",
+     "ofam": "workwear",
+     "prop": "a sealed white courier capsule with a cyan status light",
+     "outfit": {
+      "bold": "a courier look fitted to her body — a cropped white windbreaker over a cyan sports bandeau, short black bike shorts, fingerless gloves and high-top sneakers",
+      "moderate": "a courier look — a fitted white windbreaker over a cyan top, knee-length black bike shorts, fingerless gloves and high-top sneakers",
+      "low": "a courier look — a long white windbreaker zipped to the collar, full black cargo trousers, gloves and high-top sneakers"
+     }
+    },
+    "mecha": {
+     "job_ko": "요격기 출격 전 바람 측정",
+     "base": "wd_mecha_launch_deck",
+     "place": "the open launch deck of a carrier at the edge of a gas giant's atmosphere — white interceptor frames in a row, guide lights along the deck and banded clouds below",
+     "activity": "she holds a small wind-sensor wand up beside her face before launch, reading the gust numbers on its glowing tip",
+     "preset": "raise_chest",
+     "use": "sig_raise",
+     "ofam": "workwear",
+     "prop": "a small wind-sensor wand with a glowing tip",
+     "outfit": {
+      "bold": "a pilot look fitted to her body — a cropped white padded flight vest over a fitted sleeveless bodysuit top, short bodysuit shorts and armoured boots",
+      "moderate": "a pilot look — a fitted white padded flight vest over a short-sleeved bodysuit top, knee-length bodysuit leggings and armoured boots",
+      "low": "a pilot look — a full-length white flight bodysuit zipped to the collar, gloves and armoured boots"
+     }
+    },
+    "solarpunk": {
+     "job_ko": "풍력 날개 정비사",
+     "base": "wd_solarpunk_turbine_meadow",
+     "place": "a wildflower meadow under slim white wind turbines on a solarpunk ridge — tall grass bending in the wind, a maintenance cart and the vertical-forest city in the distance",
+     "activity": "she holds a short white turbine-blade sample up high against the sky, checking its trimmed edge in the bright wind",
+     "preset": "stand_raise_3q",
+     "use": "sig_raise",
+     "ofam": "workwear",
+     "prop": "a short white turbine-blade sample",
+     "outfit": {
+      "bold": "a turbine-tech look fitted to her body — a cropped sky-blue technical knit top, short white composite-weave shorts, a climbing harness at the hips and light trail boots",
+      "moderate": "a turbine-tech look — a sky-blue technical knit short-sleeved top, knee-length white composite-weave culottes, a climbing harness and light trail boots",
+      "low": "a turbine-tech look — a long-sleeved sky-blue technical knit top closed at the neck, full white field trousers, gloves, a climbing harness and light trail boots"
+     }
+    }
+   }
+  },
+  "snow_lion": {
+   "root": {
+    "ko": "설사자 — 청록 갈기를 휘날리며 설산 봉우리를 뛰어다니고 공을 가지고 노는, 두려움 없는 기쁨의 흰 사자 이야기에서",
+    "from": "story"
+   },
+   "mode": "per_world",
+   "worlds": {
+    "lore": {
+     "job_ko": "유목 천막 버터차 끓이는 사람",
+     "base": "ll_snow_lion_yak_tent",
+     "place": "inside a black yak-hair nomad tent on the summer pasture — a clay stove with a kettle steaming, felt cushions and rugs, wooden bowls on a low shelf and daylight through the tent door",
+     "activity": "she churns butter tea in a tall wooden churn, pumping the long plunger up and down with both hands",
+     "preset": "stand_use",
+     "use": "sig_work",
+     "ofam": "workwear",
+     "prop": "a tall wooden tea churn",
+     "outfit": {
+      "bold": "a herder's look fitted to her body — a short white wool wrap jacket slipped off one shoulder over a turquoise silk bandeau, a short coral-red woven wrap skirt, a wide sash and felt boots",
+      "moderate": "a herder's look — a fitted white wool wrap jacket over a cream silk blouse, a knee-length coral-red woven skirt, a wide sash and felt boots",
+      "low": "a herder's look — a long white wool robe wrapped closed to the collar, a cream silk blouse, a coral-red sash, full wool trousers and felt boots"
+     }
+    },
+    "fantasy": {
+     "job_ko": "무용 소매 재봉사",
+     "base": "wd_fantasy_tailor_atelier",
+     "place": "a tailor's atelier in a high-fantasy mountain town — bolts of brocade on the walls, a long cutting table, dress forms in long-sleeved dance robes and tall windows onto the snow peaks",
+     "activity": "she pins a long turquoise silk dance sleeve on the cutting table, smoothing the silk flat with both hands as she sets each pin",
+     "preset": "counter_work",
+     "use": "sig_work",
+     "ofam": "workwear",
+     "prop": "a long turquoise silk dance sleeve and a pincushion",
+     "outfit": {
+      "bold": "a tailor look fitted to her body — a cropped white brocade bodice over a turquoise bandeau, a short coral-red skirt slit at one side, a pincushion wristband and soft boots",
+      "moderate": "a tailor look — a fitted white brocade bodice over a turquoise blouse, a knee-length coral-red skirt, a pincushion wristband and soft boots",
+      "low": "a tailor look — a long-sleeved turquoise blouse buttoned to the neck under a white brocade vest, an ankle-length coral-red skirt and soft boots"
+     }
+    },
+    "steampunk": {
+     "job_ko": "산정 호텔 차 감별사",
+     "base": "wd_steampunk_tea_room",
+     "place": "the glass-roofed tea room of a summit hotel on a steam-age mountain railway — brass tea urns, white tablecloths, tall windows onto the snow peaks",
+     "activity": "she holds a glass of freshly brewed tea up to the window light, checking its clear amber colour before it goes out to the guests",
+     "preset": "light_check",
+     "use": "sig_raise",
+     "ofam": "workwear",
+     "prop": "a glass of freshly brewed tea",
+     "outfit": {
+      "bold": "a tea-room look fitted to her body — a cropped white lace-trimmed bodice over a turquoise bandeau, a short coral-red bustled skirt, a tiny white apron and button boots",
+      "moderate": "a tea-room look — a fitted white lace-trimmed bodice over a turquoise blouse, a knee-length coral-red skirt, a white apron and button boots",
+      "low": "a tea-room look — a high-collared long-sleeved turquoise blouse, an ankle-length coral-red skirt, a long white apron and button boots"
+     }
+    },
+    "cyberpunk": {
+     "job_ko": "옥상 그라브볼 코치",
+     "base": "wd_cyberpunk_roof_dojo",
+     "place": "a rooftop training court high in a neon megacity — a padded floor ringed with light strips, practice balls in a rack and the glowing towers beyond, no readable signs",
+     "activity": "she spins a glowing practice ball on her raised fingertips to show the trick, eyes on the turning ball",
+     "preset": "stand_raise_3q",
+     "use": "sig_raise",
+     "ofam": "sportswear",
+     "prop": "a glowing turquoise practice ball",
+     "outfit": {
+      "bold": "a coach look fitted to her body — a cropped white zip jacket over a turquoise sports bra, short coral-red running shorts, wrist tape and white trainers",
+      "moderate": "a coach look — a fitted white zip jacket over a turquoise sports top, knee-length coral-red track shorts and white trainers",
+      "low": "a coach look — a long-sleeved white track jacket zipped to the collar, full coral-red track trousers and white trainers"
+     }
+    },
+    "mecha": {
+     "job_ko": "구조 점프 프레임 정비",
+     "base": "wd_mecha_frame_hangar",
+     "place": "the frame hangar of an ice-moon rescue wing — a white jump frame with turquoise stripes in its gantry, coils of rescue tether on high racks and bright work lights",
+     "activity": "she holds a palm-sized rescue beacon up beside her face, checking that its turquoise light blinks before she packs it into her frame",
+     "preset": "raise_chest",
+     "use": "sig_raise",
+     "ofam": "workwear",
+     "prop": "a palm-sized rescue beacon",
+     "outfit": {
+      "bold": "a rescue-pilot look fitted to her body — a cropped white padded vest over a fitted sleeveless bodysuit top, short bodysuit shorts and armoured boots",
+      "moderate": "a rescue-pilot look — a fitted white padded vest over a short-sleeved bodysuit top, knee-length bodysuit leggings and armoured boots",
+      "low": "a rescue-pilot look — a full-length white rescue bodysuit zipped to the collar, gloves and armoured boots"
+     }
+    },
+    "solarpunk": {
+     "job_ko": "패러글라이딩 안내인",
+     "base": "wd_solarpunk_sky_bridge",
+     "place": "a planted sky-bridge between vertical-forest towers in a solarpunk mountain city — the launch terrace beside it, paraglider wings laid out on the grass and the valley far below",
+     "activity": "she waits for the right breeze at the launch terrace, holding a small flight altimeter in one hand with her other hand on her hip",
+     "preset": "stand_hold_full",
+     "use": "sig_hold",
+     "ofam": "workwear",
+     "prop": "a small flight altimeter",
+     "outfit": {
+      "bold": "a flight-guide look fitted to her body — a cropped turquoise technical knit top, short white composite-weave shorts, a light flight harness and trail boots",
+      "moderate": "a flight-guide look — a turquoise technical knit short-sleeved top, knee-length white composite-weave culottes, a light flight harness and trail boots",
+      "low": "a flight-guide look — a long-sleeved turquoise technical knit top closed at the neck, full white field trousers, gloves, a light flight harness and trail boots"
+     }
+    }
+   }
   }
  }
 }
