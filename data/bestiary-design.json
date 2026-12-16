@@ -23306,15 +23306,15 @@
      "avoid": "a bird face or beak, bird eyes, feathers on her face, wings, a feather tail, a third leg, bird legs or talons, feathers covering her body, animal ears, horns, flames on her body",
      "anatomy": "the feather-tipped hair, the small three-feather crest and the feather tufts behind her ears are the only extra parts",
      "look": {
-      "sil": "kaftan",
+      "sil": "belted_po",
       "chest": "cleavage",
       "hair": "hime",
       "bangs": "side"
      },
      "alt": {
-      "costume": "a Goguryeo hunting dress after the Muyongchong hunting mural — a hip-length vermilion silk wrap jacket with short wide sleeves over a short pleated ivory hemp divided skirt, small ochre-yellow dots and crow-black bands at collar, cuffs and hem, belted low with black leather and a round gold sun-disc buckle, ivory hemp leg wrappings bound with black cord from knee to ankle, soft leather shoes, a leather quiver at her hip; silk, hemp, leather, horn and gold",
-      "exposure": "the jacket crossed low into a deep neckline with natural cleavage, slipping off both shoulders, the short divided skirt high over bare thighs above the leg wrappings and slit at both sides to the hip.",
-      "sil": "pleated_divided",
+      "costume": "a Goguryeo hunting dress after the Muyongchong hunting mural — a hip-length vermilion silk wrap jacket with short wide sleeves, small ochre-yellow dots and crow-black bands at collar, cuffs and hem, belted low with black leather and a round gold sun-disc buckle, over wide ivory hemp trousers bound at the ankles with black cord, soft leather shoes, a leather quiver at her hip; silk, hemp, leather, horn and gold",
+      "exposure": "the jacket crossed low into a deep neckline with natural cleavage, slipping off both shoulders, the trousers slit along the outer seam from hip to knee over bare thighs.",
+      "sil": "jacket_trousers",
       "person": {
        "eye_color": "glossy jet-black",
        "hair": {
@@ -23773,7 +23773,7 @@
      "avoid": "a dog face, muzzle or snout, a dog nose, fangs, whiskers, paws or claws, fur on her face or body, floppy ears, human ears too, more than one tail, flames on her body, burns or frostbite",
      "anatomy": "the two dog ears and the single curled tail are the only extra parts; she has no human ears",
      "look": {
-      "sil": "vest_trousers",
+      "sil": "jacket_trousers",
       "chest": "cleavage",
       "hair": "side_braid",
       "bangs": "centre"
@@ -23781,7 +23781,7 @@
      "alt": {
       "costume": "Joseon northern river-village winter work dress — a short padded deep moon-blue cotton coat edged with ash-grey rabbit fur, its hood pushed back, tied at the waist with a charcoal-black sash and falling to mid-thigh, over fitted charcoal-black quilted leggings and tall fur-lined boots bound with ember-orange cords; padded cotton, fur, hemp and dark iron",
       "exposure": "the coat's crossed collar pulled wide into a deep neckline with natural cleavage, slipping off one bare shoulder, slit at both sides to the hip over the fitted leggings.",
-      "sil": "fur_parka",
+      "sil": "padded_coat",
       "chest": "cleavage",
       "person": {
        "eye_color": "pale ice-grey",
@@ -24215,7 +24215,7 @@
      },
      "role": "the secret cook of a poor farmer's cottage, who slips out of the water jar to set his table",
      "held": "a small round wooden meal table carried level before her, her right hand and her left hand each gripping its rim, rice and side dishes steaming on it",
-     "costume": "Joseon farm-wife dress — a short white cotton jeogori with a jade-green breast ribbon above a very long wrapped chima of pale paddy-jade ramie with deep front pleats, its loose outer end gathered up across her body and knotted over her left shoulder, a chestnut-brown waist cord, straw sandals; cotton, ramie and straw",
+     "costume": "Joseon farm-wife dress — a short white cotton jeogori with a jade-green breast ribbon above a full chima of pale paddy-jade ramie tied high at the waist with deep pleats, its outer hem gathered up and tucked into a chestnut-brown waist cord for work, straw sandals; cotton, ramie and straw",
      "colours": "soft white cotton and pale paddy-water jade, chestnut-brown, with small accents of pearly pink.",
      "colours_alt": {
       "main": "deep jade-green silk",
@@ -24223,7 +24223,7 @@
       "accent": "chestnut-brown ribbon",
       "why": "1안 흰 무명 주색을 짙은 옥빛 비단(녹원삼)으로, 흰 · 자개 분홍은 둘째로 · 자개 분홍 덧색 대신 밤갈색 띠(금속 없음 그대로)"
      },
-     "exposure": "the jeogori cut very short and tied loosely, open into a deep neckline with natural cleavage, a bare band of midriff above the skirt wrapped at her waist, the gathered-up skirt end baring one leg to the thigh.",
+     "exposure": "the jeogori cut very short and tied loosely, open into a deep neckline with natural cleavage, a bare band of midriff above the skirt, the tucked-up hem baring one leg to the thigh.",
      "scene": "the kitchen yard of a thatched Joseon farm cottage: a big dark earthenware water jar by the kitchen door, one empty spiral shell on its wet rim, an iron cauldron steaming on a clay stove, green rice paddies shining beyond a brushwood fence.",
      "light": "warm late-afternoon sun slanting across the yard, steam glowing gold above the cauldron.",
      "materials": "the soft matte weave of cotton and ramie, the dark wet glaze of an earthenware jar, the warm gleam of brass, and a faint mother-of-pearl shimmer on her skin",
@@ -24237,7 +24237,7 @@
      "avoid": "a snail body, eye stalks or feelers, slimy skin, a shell on her back, grey or green skin, animal ears, a tail, horns, wings",
      "anatomy": "the two pearly whorls and the faint shimmer are the only unhuman details",
      "look": {
-      "sil": "sari_drape",
+      "sil": "jacket_full_skirt",
       "hair": "back_braid",
       "bangs": "centre",
       "chest": "underboob"
@@ -24245,7 +24245,7 @@
      "alt": {
       "costume": "a Joseon village bride's dress — a wide wonsam wedding robe of deep jade-green silk falling straight from her shoulders to her ankles, its side seams open from the underarm to the hip, wide sleeves banded in white and pearly pink, a chestnut-brown ribbon belt tied loosely behind, over a white wrapped chest band and a long white underskirt, embroidered flower shoes; silk, ramie and cotton",
       "exposure": "the robe's collar worn wide and low into a deep neckline with natural cleavage over the chest band, slipping off one shoulder, its open sides showing bare skin from underarm to hip, the underskirt parted over one bare leg.",
-      "sil": "boubou",
+      "sil": "great_sleeve_robe",
       "person": {
        "eye_color": "deep jet-black",
        "hair": {
@@ -24703,15 +24703,15 @@
      "avoid": "a fish face, fish lips, bulging eyes, barbels or whiskers, gills, a fish tail, webbed hands, scales covering her face or body, dragon horns, claws, wings",
      "anatomy": "the cheek scales, the two small ear fins and the forearm scales are the only unhuman details",
      "look": {
-      "sil": "spiral_shawl",
+      "sil": "wound_robe",
       "hair": "low_pony",
       "bangs": "centre",
       "chest": "cleavage"
      },
      "alt": {
-      "costume": "a Tang lantern-dancer's dress — a very long length of pearl-white silk gauze wrapped at her waist into a long skirt with deep front pleats, its free end drawn up across her body and over her left shoulder, hemmed in carp-vermilion, above a short fitted blouse of carp-vermilion silk, a pale gold belt of linked scale plaques, river-ochre yellow wrist ribbons and cloud-toed slippers; silk, gauze and gilt",
-      "exposure": "the short blouse cut low into a deep neckline with natural cleavage, a bare band of midriff above the wrapped skirt, the gauze end crossing one bare shoulder, the front pleats parting over a bare leg to the thigh.",
-      "sil": "sari_drape",
+      "costume": "a Tang lantern-dancer's dress — a short fitted blouse of carp-vermilion silk above a long, full skirt of pearl-white silk gauze tied high at the waist, with deep front pleats and a carp-vermilion hem, a long sheer scarf looped over both arms, a pale gold belt of linked scale plaques, river-ochre yellow wrist ribbons and cloud-toed slippers; silk, gauze and gilt",
+      "exposure": "the short blouse cut low into a deep neckline with natural cleavage, a bare band of midriff above the skirt, the sheer scarf slipping off one bare shoulder, the front pleats parting over a bare leg to the thigh.",
+      "sil": "jacket_full_skirt",
       "person": {
        "eye_color": "soft coral-orange",
        "hair": {
@@ -25146,7 +25146,7 @@
      },
      "role": "the court chronicler of strange things in Six Dynasties China, unrolling her picture-scroll of every spirit before the ruler's hall",
      "held": "her right hand holding the wooden roller of a long silk picture-scroll, her left hand drawing its painted length out across her body — small brush paintings of beasts and spirits, without writing",
-     "costume": "a Six Dynasties court scholar's dress — a very wide, unlined outer gown of snow-white silk gauze with broad trailing sleeves, worn open down the front, over a breast-wrap and long underskirt of deep ink-indigo silk, a pale grey sash tied low, silver-thread open-eye roundels on the sleeve bands and hem, a jade-green ring pendant, cloud-toed shoes",
+     "costume": "a Six Dynasties court scholar's dress — a very wide, unlined outer gown of snow-white silk gauze with broad trailing sleeves, closed only at the waist by a pale grey sash, over a breast-wrap and long underskirt of deep ink-indigo silk, silver-thread open-eye roundels on the sleeve bands and hem, a jade-green ring pendant, cloud-toed shoes",
      "colours": "snow-white silk gauze and deep ink-indigo, pale grey, silver thread, with small accents of jade-green.",
      "colours_alt": {
       "main": "deep ink-indigo silk",
@@ -25155,7 +25155,7 @@
       "accent": "pale grey cord",
       "why": "1안 눈빛 흰 주색을 짙은 먹남색 비단으로, 은 대신 옅은 은, 흰 비단 망사는 둘째로 · 옥빛 초록 덧색 대신 옅은 회색 끈"
      },
-     "exposure": "the wide outer gown open down the front and slipping off one shoulder, the breast-wrap tied low into a deep neckline with natural cleavage, a bare band of waist above the sash, the underskirt slit high to the thigh.",
+     "exposure": "the wide gown parted above and below the sash and slipping off one shoulder, the breast-wrap tied low into a deep neckline with natural cleavage, the underskirt slit high to the thigh.",
      "scene": "the stone terrace before a ruler's audience hall in Six Dynasties China on a cold, clear morning: red pillars under a dark tiled roof, bronze lamp-trees along the steps, old pines and far blue mountains under thin frost.",
      "light": "cold, clear morning light through thin mist, silver glints on the embroidered eyes of her gown.",
      "materials": "the sheer glow of white silk gauze, matte indigo silk, fine silver thread and polished jade",
@@ -25169,7 +25169,7 @@
      "avoid": "a lion or ox face, a muzzle, a beard, extra eyes on her face or body, more than one horn, long or curved horns, paws or hooves, fur on her body, wings, extra tails",
      "anatomy": "the single small horn and the slender tufted tail are the only extra parts",
      "look": {
-      "sil": "layered_robe",
+      "sil": "belted_po",
       "hair": "half_up",
       "bangs": "centre",
       "chest": "cleavage"
@@ -25177,7 +25177,7 @@
      "alt": {
       "costume": "an older wound court robe of the Han cut — one long length of deep ink-indigo silk wound spirally from the ankles up to the left shoulder, its pale silver border embroidered with small open-eye roundels, over a sheer snow-white gauze underdress showing at the neckline, sleeves and hem, a pale grey cord at the hip hung with a white jade ring, cloud-toed shoes",
       "exposure": "the wound silk leaving her right shoulder and arm bare, the gauze underdress cut into a deep neckline with natural cleavage, the spiral parting below the hip to show one leg to the thigh.",
-      "sil": "spiral_shawl",
+      "sil": "wound_robe",
       "person": {
        "eye_color": "clear moonstone-grey",
        "hair": {
@@ -25612,7 +25612,7 @@
      },
      "role": "a lantern-and-firecracker peddler walking the lanes of a Ming-era mountain village on the last night of the year",
      "held": "her right hand lifting a round red paper lantern on a short bamboo pole, her left hand holding up a long string of small red firecrackers by its cord",
-     "costume": "Ming village festival dress — a short fitted jacket of vermilion cotton with a narrow white collar strip, knotted cloth buttons and gold-thread braid, a long pleated wrap skirt of firecracker-smoke blue-grey cotton, and a very long vermilion silk sash tied at the waist and drawn up over her left shoulder; saffron-yellow tassels at the waist, quilted cloth shoes",
+     "costume": "Ming village festival dress — a short fitted jacket of vermilion cotton with a narrow white collar strip, knotted cloth buttons and gold-thread braid, a long, full pleated skirt of firecracker-smoke blue-grey cotton tied high at the waist with a long vermilion silk sash, its ends hanging to the knee; saffron-yellow tassels at the waist, quilted cloth shoes",
      "colours": "vermilion cotton and firecracker-smoke blue-grey, white trim, gold thread, with small accents of saffron-yellow.",
      "colours_alt": {
       "main": "smoke blue-grey silk",
@@ -25621,7 +25621,7 @@
       "accent": "white trim",
       "why": "1안 주홍 주색을 폭죽 연기 회청 비단으로, 금실 대신 놋쇠, 주홍은 둘째로 · 사프란 노랑 덧색 대신 흰 테두리"
      },
-     "exposure": "the short jacket left unbuttoned into a deep neckline with natural cleavage, a bare band of waist between the jacket and the low-wrapped skirt, the pleated skirt parted at one side to the thigh.",
+     "exposure": "the short jacket left unbuttoned into a deep neckline with natural cleavage, a bare band of waist between the jacket and the skirt, the pleated skirt parted at one side to the thigh.",
      "scene": "a lane of a Ming-era mountain village on the last night of the year: grey-tiled houses with plain red paper on every doorpost, round red lanterns under the eaves, snow on the roofs and firecracker smoke drifting low.",
      "light": "deep blue winter night, warm red-gold lantern light on the snow, quick white sparks of firecrackers flashing in the smoke.",
      "materials": "matte padded cotton, glossy red silk, glowing lantern paper and fine gold thread",
@@ -25635,7 +25635,7 @@
      "avoid": "a lion-dance mask, a beast face, a muzzle, tusks, whiskers, paws or claws, fur on her body, more than one horn, long or curved horns, wings, extra tails",
      "anatomy": "the single small horn and the tufted tail are the only extra parts",
      "look": {
-      "sil": "sari_drape",
+      "sil": "jacket_full_skirt",
       "hair": "back_braid",
       "bangs": "side",
       "chest": "sideboob"
@@ -25643,7 +25643,7 @@
      "alt": {
       "costume": "a Ming Lantern Festival over-robe — a very wide, straight-falling robe of firecracker-smoke blue-grey silk with broad sleeves, open down both sides and banded in vermilion at collar, cuffs and hem, over a vermilion breast-cloth and short underskirt, a narrow white collar strip, small brass bells and a brass throat clasp, quilted cloth shoes",
       "exposure": "the wide robe hanging open at both sides from shoulder to hip, the breast-cloth beneath cut low into a deep neckline with natural cleavage, her bare waist and one bare leg showing at the open side.",
-      "sil": "boubou",
+      "sil": "great_sleeve_robe",
       "person": {
        "eye_color": "soft jet-black",
        "hair": {
@@ -26108,7 +26108,7 @@
      "alt": {
       "costume": "an Edo festival wrestler's outfit — a cucumber-green cotton yukata robe with a river-teal wave border, hitched up to the calf and tucked into a broad wrestling sash of pale straw-yellow cotton knotted at one hip, over a wrapped breast-band of white cotton, bare feet; cotton and hemp",
       "exposure": "the robe pulled open and sliding off both shoulders over the wrapped breast-band, tied low into a deep neckline with natural cleavage, the hitched hem parted in a long slit from hip to knee over bare legs",
-      "sil": "hitched_robe",
+      "sil": "kosode_obi",
       "person": {
        "eye_color": "warm chestnut-brown",
        "hair": {
@@ -26540,7 +26540,7 @@
      },
      "role": "an Edo snow-country farmhouse weaver whose white cloth is the finest in the province",
      "held": "her right hand holding a wooden boat-shaped shuttle wound with white thread, her left arm cradling a folded bolt of shining white feather-woven cloth",
-     "costume": "an Edo snow-country weaver's dress — a short wrapped jacket of white padded cotton with black sleeve bands, its sleeves tied back by a red cord, over a full knee-length skirt of dove-grey and ice-blue kasuri hemp, a long white work apron, white leg wraps and straw snow sandals; cotton, hemp and straw",
+     "costume": "an Edo snow-country weaver's dress — a knee-length wrapped kosode of white padded cotton with black sleeve bands, its sleeves tied back by a red cord, held by a wide obi of dove-grey and ice-blue kasuri hemp tied at the back, a short white work apron at the front, white leg wraps and straw snow sandals; cotton, hemp and straw",
      "colours": "crane-white cotton and wingtip-black bands, dove-grey and pale ice-blue kasuri, straw, with small accents of crown-red cord.",
      "colours_alt": {
       "main": "wingtip-black",
@@ -26548,7 +26548,7 @@
       "accent": "pale ice-blue",
       "why": "1안 두루미 흰 주색을 깃끝 검정으로, 흰색 · 비둘기 회색은 둘째로, 정수리 붉은 끈 덧색 대신 옅은 얼음 파랑(금속 없음 그대로)"
      },
-     "exposure": "the wrapped jacket crossed low into a deep neckline with natural cleavage and slipping off one shoulder, the tied-back sleeves baring her arms, the skirt and apron parted at one side over a bare thigh.",
+     "exposure": "the kosode crossed low into a deep neckline with natural cleavage and slipping off one shoulder, the tied-back sleeves baring her arms, the wrapped front parted at one side over a bare thigh.",
      "scene": "the weaving room of a thatched Edo snow-country farmhouse: a tall wooden floor loom strung with white warp, paper screens half open onto a snowy garden, a sunken hearth of glowing charcoal and hanks of white thread hanging from the beams.",
      "light": "soft, cold snow-light through the paper screens, a warm orange glow from the hearth, pale blue shadows.",
      "materials": "soft matte padded cotton and kasuri hemp, the pearly sheen of feather-woven silk, worn loom wood and the downy edges of small white feathers",
@@ -26562,7 +26562,7 @@
      "avoid": "a beak, a bird face, a long bird neck, wings, bird legs or clawed feet, a feathered body, feathers on her face, a bald red patch of skin, plucked or wounded skin",
      "anatomy": "the small feathers at her hair and wrists and the red spot on her crown are the only bird parts; no wings",
      "look": {
-      "sil": "work_apron",
+      "sil": "kosode_obi",
       "hair": "high_pony",
       "bangs": "side",
       "chest": "cleavage"
@@ -26570,7 +26570,7 @@
      "alt": {
       "costume": "the last robe she wove — a very wide, unbelted over-robe of glossy black silk crepe falling straight from her shoulders to her ankles, its sides open from underarm to hip, lined in white and edged with feather-woven silk, over a wrapped breast-band and a knee-length dove-grey under-wrap tied low with an ice-blue cord, white tabi and straw sandals; silk and straw",
       "exposure": "the wide robe hanging open down the front over the wrapped breast-band, a deep neckline with natural cleavage, the open sides showing the curve of her waist and hips, a bare midriff above the low-tied under-wrap, bare legs through the parted front",
-      "sil": "boubou",
+      "sil": "great_sleeve_robe",
       "person": {
        "eye_color": "cool dove-grey",
        "hair": {
@@ -27003,7 +27003,7 @@
      },
      "role": "a thatch-grass cutter of a Hida mountain village, who mows the pampas slopes for the farmhouse roofs before the first snow",
      "held": "her right hand holding a short hand sickle lowered at her side with its curved blade turned down, her left hand resting the back of its twin sickle lightly on her left shoulder",
-     "costume": "Edo snow-country field dress — a short hanten work jacket of deep indigo cotton quilted with white sashiko stitching, belted with a narrow blue-grey hemp sash, the collar of a winter-white cotton under-layer showing at the neck, blue-grey leg wraps tied with tan straw cord over bare lower legs, straw sandals, a persimmon-dyed cord on each sickle handle; cotton, hemp and straw",
+     "costume": "Edo snow-country field dress — a short hanten work jacket of deep indigo cotton quilted with white sashiko stitching, belted with a narrow blue-grey hemp sash, over a winter-white cotton breast-band and brief indigo work shorts, blue-grey leg wraps tied with tan straw cord over bare lower legs, straw sandals, a persimmon-dyed cord on each sickle handle; cotton, hemp and straw",
      "colours": "deep indigo and winter-white cotton, blue-grey hemp, tan straw, steel, with small accents of persimmon-orange.",
      "colours_alt": {
       "main": "winter-white cotton",
@@ -27026,15 +27026,15 @@
      "avoid": "a weasel face or muzzle, whiskers, an animal nose, fangs, claws or blades growing from her hands, fur on her face or body, more than one tail, human ears as well as the weasel ears, blood, cuts or wounds",
      "anatomy": "the two small ears and the single slender tail are the only animal parts; she has no human ears; the sickles are tools in her hands",
      "look": {
-      "sil": "short_tunic",
+      "sil": "open_coat_shorts",
       "hair": "half_up",
       "bangs": "side",
       "chest": "sideboob"
      },
      "alt": {
-      "costume": "Edo snow-country travelling dress — a winter-white quilted okoso-zukin hood-cape, its hood pushed back, over a knee-length kosode of deep indigo cotton lined in blue-grey with a narrow sash, tan straw snow boots, a small wicker medicine chest on her back by straw cords; cotton, straw and wicker",
+      "costume": "Edo snow-country travelling dress — a winter-white quilted okoso-zukin hood-cape, its hood pushed back, over a knee-length kosode of deep indigo cotton lined in blue-grey with a wide blue-grey sash tied at the back, tan straw snow boots, a small wicker medicine chest on her back by straw cords; cotton, straw and wicker",
       "exposure": "the cape parted at the front over the kosode, its collar worn wide and low into a deep neckline with natural cleavage, one shoulder bare beneath the cape, the wrapped front split high over a bare thigh",
-      "sil": "hooded_cape",
+      "sil": "kosode_obi",
       "person": {
        "eye_color": "soft wisteria-violet",
        "hair": {
@@ -27467,7 +27467,7 @@
      },
      "role": "a yak-herder of the high summer pastures below the snow peaks, who can cross a boulder slope faster than her herd",
      "held": "her right hand holding a braided wool herding sling that hangs loose at her side, her left hand resting on the wide sash at her waist",
-     "costume": "everyday dress of the Tibetan high pastures — a long chuba robe of snow-white wool edged with a narrow band of turquoise brocade, wrapped across the body and cinched by a wide coral-red woven sash, its right sleeve slipped off and hanging at her back, over a cream silk blouse, turquoise and coral beads with silver clasps at her throat, felt boots with upturned toes stitched in deep blue; wool, silk, felt and silver",
+     "costume": "everyday dress of the Tibetan high pastures — a chuba robe of snow-white wool edged with turquoise brocade, cinched by a coral-red woven sash, its right sleeve slipped off, over a cream silk blouse, turquoise and coral beads with silver clasps, felt boots with upturned toes stitched in deep blue; wool, silk, felt and silver",
      "colours": "snow-white wool and turquoise brocade, cream silk, coral-red, silver, with small accents of deep blue.",
      "colours_alt": {
       "main": "turquoise wool",
@@ -27490,7 +27490,7 @@
      "avoid": "a lion face or muzzle, whiskers, an animal nose, fangs, paws or claws, fur on her face or body, a four-legged lion body, more than one tail, human ears as well as the lion ears, wings",
      "anatomy": "the two small ears and the single tufted tail are the only animal parts; she has no human ears",
      "look": {
-      "sil": "sash_robe",
+      "sil": "off_sleeve_robe",
       "hair": "double_buns",
       "bangs": "centre",
       "chest": "cleavage"
@@ -27498,7 +27498,7 @@
      "alt": {
       "costume": "festival-day dress of the Tibetan grasslands — a long sleeveless chuba of turquoise wool worn open at the front and closed only at the waist by a long snow-white sash, over a cream silk blouse with long sleeves and an ankle-length snow-white underskirt, a striped woven apron of coral-red, white and turquoise bands at the front, antique silver clasps and coral beads, felt boots; wool, silk, felt and silver",
       "exposure": "the open front of the robe parted over the blouse, which is wrapped low into a deep neckline with natural cleavage and slipping off one shoulder, the underskirt slit high at one side over a bare leg",
-      "sil": "long_vest",
+      "sil": "belted_po",
       "person": {
        "eye_color": "clear turquoise",
        "hair": {
