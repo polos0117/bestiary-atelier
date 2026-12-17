@@ -17,6 +17,15 @@ Total output lines: 1735
 
 
 
+## 2026-12-17 · claude · 일상컷 반복 줄이기 4단계 — 방향형 컷(손 · 다리 · 기대는 곳은 모델에, 몸 방향 · 머리 · 카메라 · 시선은 계획기가 다시 뽑기) · 기록 읽기 구멍 막기
+- tools/casual-plan.cjs — 사용자 「캐릭터 외형과 화풍은 엄격하게 고정하고, 장면 연출은 생성 모델에 좀 더 자유를 주는 방향」 → 같은 장면 두 판을 그려 본 뒤 「응 4단계도 진행해줘」(「4단계에 시키지 않은 소품 방지는 빼줘봐」). 판 2(variety.version) 새 컷 가운데 고정형(사건 · 90번 · 무기 손질 · 자유 설계 · 두 손 소품 동작 · 표 갈래)이 아닌 컷에 staging 'free'(stagize — 따로 된 난수): 몸 방향 · 머리 · 카메라 · 시선을 엔진 검사가 받고 손 · 다리가 그대로 남는 조합 가운데 묶음 규칙(몸 방향 한도 · 어깨 너머 하나 · 같은 자세 꼴)과 쏠림 상한(눈높이 · 카메라 보기 · 머리 = 몸 방향 — 찬 값은 후보에서 뺀다)을 지키고 묶음 · 공방에서 덜 쓴 짝(usage pose)부터 한 번에 뽑는다. 자세 꼴 열쇠 · 짝 집계는 다시 뽑은 값으로. 묶음 검사가 고정형 컷의 staging 을 잡는다
+- tools/casual-plan.cjs — 기록 읽기 구멍(1단계 검증): 다른 세계 = 등록된 세계 ∪ 그림 저장소에 이 화풍 일상컷 기록이 있는 세계(otherWorldList — 등록이 없으면 알림, --check 는 판 2 묶음만 넓힌다) · --usage · --cosplay-usage 에 일상컷 기록이 없는 폴더(사본 · 요약 · 색인)를 주면 멈춘다(readGaps — 비우는 길은 none 하나) · 일상컷 기록에 계획 때 읽은 것(read — 센 기록 수 · 다른 세계별 컷 수, stage-casual 이 그대로 옮긴다)
+- lib/prompt-casual-bestiary.js · lib/casual-text.js — 방향형 컷은 SUPPORT · 두 손 · LEGS 줄 대신 MOMENT(손동작이 뜻인 추천 — 어느 손인지 말하지 않는 글, stagingMoment) · STAGING 한 줄, PROP 은 「무엇을 든다」 만(어느 손 · 「it is all she holds」 없음). staging 없는 옛 계획 · 옛 기록은 글자까지 그대로(기록 400 장 HEAD · 작업 트리 견줘 같음)
+- data/bestiary-casual.json — variety.version 2 · variety.staging(고정형 갈래 fixed_acts 운동 · fixed_view · fixed_situ 트임 · 역광, 앞에서만 보이는 상황엔 뒤쪽 몸 없음 · 카메라용 몸짓은 시선 그대로 · 상한 칸 · 구도별 안 쓰는 몸 · 묶음에 완전 뒷모습 하나(most) · 바닥 · 벌레 눈 · 정수리 카메라는 가끔(weights — 첫 재기에서 고르게만 뽑으니 등 2.3 → 8.8% · 바닥 카메라 8.8 → 18.1% 로 몰렸다) · 순간 글이 없는 손 · 좌우가 박힌 두 손 값의 순간 글)
+- tests/casual-plan.cjs · tests/pose-scan.cjs(화풍공방 shared 원본) — 방향형 컷의 STAGING 하나 · 손 · 다리 · 받침 줄과 그 줄을 가리키는 글 · 「그것만 든다」 없음, 고정형엔 STAGING 없음 · 고정형 한 손 소품은 「그것만 든다」 그대로 · 순간 글 · 상한 거르기 · 기록 읽기 구멍
+- AGENTS.md · IMAGE_RULES.md · docs/GPT_WORLD.md — 방향형 규칙 · 세계 사이 git pull · 색인 폴더를 --usage 로 주지 않는다
+- data/bestiary-casual.json · tools/casual-plan.cjs — 뒷모습 · 돌아보기 추천(몸이 뒤 3/4 · 등이거나 머리가 어깨 너머)은 그 방향이 추천의 뜻이라 방향형이어도 몸 · 머리는 그대로 두고 카메라 · 시선만 다시 뽑는다(`variety.staging.keep_rear` — 「걸어가는 뒷모습」 이 정면으로 다시 뽑히지 않게)
+
 ## 2026-12-17 · claude · 일상컷 반복 줄이기 2 · 3단계 — 비슷한 장소 · 자세 꼴 묶기, 보조 축 늘 고르기, 쏠림 상한
 - data/bestiary-casual.json — 사용자 「같은 옵션이 배정되더라도 장면이 다르게 구성되도록 생성룰을 개선」. similar_places(그려 놓으면 같은 곳 묶음 — 갓파 스팀펑크 tube_post · wd_steampunk_tube_post_hall 같은 것, 일반 · 세계 목록 · 도시괴담 · 꿈 · 전승의 땅을 en · base 로 읽고 묶음, worlds 가 있으면 그 세계만) · variety(판 version 1 · 자세 꼴 열쇠 similar_presets · 쏠림 상한 caps(상한에 차면 무게를 깎는다) · 보조 축 aux(축 · 「없음」 도는 축 · 부딪히는 조합 avoid))
 - tools/casual-plan.cjs — 새로 짜는 컷에 판(vary): 한 묶음에 비슷한 장소 · 같은 자세 꼴 두 번 없음(후보에서 먼저 거름 · 검사도), 쓴 횟수 무게에 묶음 · 꼴의 다른 식구 횟수, 쏠림 상한은 무게, 보조 축(빛 · 깊이 · 시점 · 화면 자리 · 날씨 · 순간)을 되는 컷엔 늘 덜 쓴 값(묶음 → 장소 → 자세 꼴 → 공방)부터(auxize — 따로 된 난수), 셋째 판까지 막히면 넷째 판이 묶음 규칙만 풀고(varyLoose). 판 없는 옛 계획 · 옛 기록은 --check 그대로(구미호 판타지 · 갓파 스팀펑크 기록으로 앞뒤 같은 결과 확인)

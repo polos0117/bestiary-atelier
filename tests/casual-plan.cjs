@@ -277,6 +277,7 @@ const pr = cp.spawnSync(process.execPath, [tool, 'gumiho', '--world', 'fantasy',
 assert.equal(pr.status, 0, '낮추기 시험 계획: ' + pr.stderr);
 const rd = n => JSON.parse(fs.readFileSync(path.join(lowDir, `fantasy-casual${n}.bestiary_cine_gloss_r2-ui.json`), 'utf8'));
 const b2 = rd(2), b90 = rd(90);
+assert(b2.read && b2.read.usage === 'none' && b2.read.otherWorlds && typeof b2.read.otherWorlds === 'object', '일상컷 기록에 계획 때 읽은 것(read) — ' + JSON.stringify(b2.read));
 /* 계획 파일 · 기록에 세계컷 색 · 디테일 깃발이 남는다(2026-12-11) */
 {
   const pj = JSON.parse(fs.readFileSync(path.join(lowDir, 'plan.json'), 'utf8')).cuts.find(c => c.n === 2);
@@ -471,7 +472,7 @@ function trimS(s) { return String(s).replace(/\s+/g, ' ').trim(); }
     const twin = cuts.map(c => c === b ? { ...c, place: 'tube_post' } : c === a ? { ...c, place: 'wd_steampunk_tube_post_hall' } : c);
     if (world === 'steampunk') {
       assert(M.check(twin, card, []).some(e => /similar_places/.test(e)), at + ': 비슷한 장소를 넣으면 잡는다');
-      assert(!M.check(twin.map(c => { const { vary, ...x } = c; return x; }), card, []).some(e => /similar_places|similar_presets|variety/.test(e)), at + ': 판 없는 옛 컷엔 안 걸린다');
+      assert(!M.check(twin.map(c => { const { vary, staging, ...x } = c; return x; }), card, []).some(e => /similar_places|similar_presets|variety/.test(e)), at + ': 판 없는 옛 컷엔 안 걸린다');
     }
   }
   assert(filled === can && can > 50, '되는 빛 · 깊이 · 화면 자리는 늘 고른다 ' + filled + '/' + can);
@@ -482,6 +483,60 @@ function trimS(s) { return String(s).replace(/\s+/g, ' ').trim(); }
     const card = { ...M.cardOf('gumiho'), world: 'lore' }, p = { key: 'x', posture: 'stand', support: 'none', camera: 'eye', gaze: 'camera', head: 'with_body' };
     assert(M.varyRoom(card, fake, false).weight(p) < 0.01 && M.varyRoom(card, fake, true).weight(p) > M.varyRoom(card, fake, false).weight(p), '쏠림 상한 무게'); }
   assert(M.auxClash({ spot: 'low_small', event: 'x' }) && !M.auxClash({ spot: 'low_small' }), "'*' 는 비지 않은 아무 값");
+}
+
+/* 방향형 컷(staging 'free', 2026-12-17 4단계 — 사용자 「캐릭터 외형과 화풍은 엄격하게 고정하고, 장면 연출은 생성 모델에 좀 더 자유를 주는 방향」 → 「응 4단계도 진행해줘」):
+   위 여섯 세계 새 묶음 — 고정형 갈래(사건 · 무기 손질 · 두 손 소품 동작 · 표 variety.staging)엔 없고, 방향형 컷의 지시문은 STAGING 하나 · 손 · 다리 · 받침 줄 없음 · 「그것만 든다」 없음,
+   같은 장면에서 staging 만 지우면 옛 글(손 줄) 그대로 · 고정형 한 손 소품 컷엔 「그것만 든다」 가 남는다 · 순간 글은 어느 손인지 말하지 않는다 · 쏠림 상한이 찬 값은 다시 뽑지 않는다 */
+{
+  assert(M.STG && M.VARY >= 2, '표 variety.staging · 판 2');
+  let stg = 0, all = 0, oneProp = 0, moment = 0;
+  for (const { card, world, cuts } of VARY_SEEN) {
+    for (const c of cuts.filter(x => !x.sfree)) {
+      all++; const at = 'gumiho ' + world + ' ' + c.n, u = globalThis.AtelierCasualTreeV2.use(M.T2, c.use);
+      if (c.staging) assert(M.stageable(c), at + ': 방향형은 고정형 갈래가 아닌 컷');
+      if (c.event || M.isGear(c) || (u && u.hands === 'both')) assert(!c.staging, at + ': 사건 · 무기 손질 · 두 손 소품 동작은 고정형');
+      const p = M.record(card, world, c).prompt;
+      if (c.staging) {
+        stg++;
+        assert.equal((p.match(/^STAGING:/gm) || []).length, 1, at + ': STAGING 줄 하나');
+        assert(!/^(?:RIGHT HAND|LEFT HAND|BOTH HANDS|LEGS|SUPPORT):/m.test(p), at + ': 손 · 다리 · 받침 줄 없음');
+        assert(!/\bin PROP\b|\bnear arm\b|\bfar arm\b|it is all she holds|her own (?:right|left) hand/.test(p), at + ': 빠진 줄을 가리키는 글 · 「그것만 든다」 · 손 좌우 없음');
+        if (/^MOMENT:/m.test(p)) { moment++; assert(!/^MOMENT:.*\b(?:right|left)\b/m.test(p), at + ': 순간 글에 좌우 없음'); }
+        const { staging, ...fixed } = c, q = M.record(card, world, fixed).prompt;   /* 같은 장면 고정형 — 옛 글 그대로(손 줄) */
+        assert(!/^STAGING:/m.test(q) && (/^(?:RIGHT HAND|BOTH HANDS):/m.test(q) || /^PROP:/m.test(q)), at + ': staging 을 지우면 고정형 글');
+      } else {
+        assert(!/^STAGING:|^MOMENT:/m.test(p), at + ': 고정형엔 STAGING · MOMENT 없음');
+        if (u && u.hands === 'one' && !c.event) { oneProp++; assert(/^PROP: with her own (?:right|left) hand .*it is all she holds/m.test(p), at + ': 고정형 한 손 소품은 「그것만 든다」 그대로'); }
+      }
+    }
+  }
+  assert(stg >= 6 && stg < all, '방향형 컷이 있다 ' + stg + '/' + all);
+  /* 순간 글 — 한 손 값은 「one …」 · 둘째는 「her other …」 · 두 손 값은 글 그대로 · 좌우가 박힌 두 손 값은 표 · 뜻 없는 손 · 소품 손은 없다 */
+  { const mo = (right, left) => P.stagingMoment(M.T2, { right, left }, BC);
+    assert.deepEqual(mo('hair_tuck', 'natural'), ['one hand tucks hair behind her ear']);
+    assert.deepEqual(mo('cheek', 'chin_table'), ['the fingertips of one hand rest lightly on her cheek', 'her other hand cups her chin, that elbow resting on the table']);
+    assert.deepEqual(mo('arms_crossed', 'arms_crossed'), ['her arms are folded loosely across her chest']);
+    assert(/^she lifts a slim conductor's baton/.test(mo('baton_beat', 'baton_beat')[0]), '좌우가 박힌 두 손 값은 표 moment_en');
+    assert.deepEqual(mo('natural', 'down'), []); assert.deepEqual(mo('prop', 'rail'), []);
+    for (const h of require('../data/casual-tree-v2.json').hands) for (const x of mo(h.key, 'natural').concat(mo('natural', h.key))) assert(!/\{side\}|\b(?:right|left)\b|^one fingertips\b/.test(x), '순간 글 ' + h.key + ': ' + x); }
+  /* 쏠림 상한 — 눈높이 · 카메라 보기 · 머리 = 몸 방향이 이미 찬 묶음에서 다시 뽑는 컷은 그 값을 안 고른다(후보가 있으면) */
+  { const { card, cuts } = VARY_SEEN.find(x => x.cuts.some(c => c.staging && M.stageCombos(c, x.card.g).some(y => y.camera !== 'eye' && y.gaze !== 'camera' && y.head !== 'with_body')));
+    const c = cuts.find(x => x.staging && M.stageCombos(x, card.g).some(y => y.camera !== 'eye' && y.gaze !== 'camera' && y.head !== 'with_body'));
+    const full = Array.from({ length: 4 }, (_, i) => ({ n: 20 + i, posture: 'sit_floor', support: 'none', body: ['front', 'front_3q', 'side', 'rear_3q'][i], head: 'with_body', camera: 'eye', gaze: 'camera', place: 'x' + i, preset: '' }));
+    for (let s = 1; s <= 8; s++) { const one = { ...c, staging: undefined }; M.stagize([one], full, (() => { let a = s * 7919; return () => ((a = (a * 1103515245 + 12345) % 2147483648) / 2147483648); })(), null, card.g);
+      assert(one.staging === 'free' && one.camera !== 'eye' && one.gaze !== 'camera' && one.head !== 'with_body', '상한이 찬 값은 다시 뽑지 않는다 ' + [one.camera, one.gaze, one.head]); } }
+  /* 옛 컷(판 · staging 없음)에 staging 을 붙이면 묶음 검사가 잡는다 */
+  { const { card, cuts } = VARY_SEEN[0], ev = cuts.find(c => c.event);
+    assert(M.check(cuts.map(c => c === ev ? { ...c, staging: 'free' } : c), card, [], [], { size: 11 }).some(e => /방향형/.test(e)), '사건 컷에 staging — 잡는다'); }
+  /* 기록 읽기 구멍(2026-12-17 1단계 검증) — 색인 폴더 · 없는 폴더는 멈춘다 · 기록이 있는 세계는 등록이 없어도 다른 세계 */
+  { const recs = path.join(tmp, 'rr'), idx = path.join(tmp, 'idx'); fs.mkdirSync(path.join(recs, 'gumiho'), { recursive: true }); fs.mkdirSync(idx, { recursive: true });
+    fs.writeFileSync(path.join(idx, 'casual-index.json'), '{}'); fs.writeFileSync(path.join(recs, 'gumiho', 'mecha-casual3.' + M.STYLE + '-ui.json'), '{}');
+    assert.deepEqual(M.readGaps(recs, M.sceneFiles, 'x', '--usage'), [], '기록 폴더는 통과');
+    assert(M.readGaps(idx, M.sceneFiles, 'x', '--usage').some(e => /일상컷 기록.*없다/.test(e)) && M.readGaps(path.join(tmp, 'nope'), M.sceneFiles, 'x', '--usage').some(e => /없는 폴더/.test(e)), '색인 · 없는 폴더는 멈춘다');
+    assert.throws(() => M.cosplayReposOk({ 'cosplay-usage': idx }), /일상컷 기록.*없다/, '--cosplay-usage 를 줘도 본다'); assert(M.cosplayReposOk({ 'cosplay-usage': 'none' }));
+    const c2 = { ...M.cardOf('gumiho'), worlds: ['lore', 'fantasy'] };
+    assert.deepEqual(M.otherWorldList(c2, [path.join(recs, 'gumiho')]), ['lore', 'fantasy', 'mecha'], '기록이 있는 세계도 다른 세계로'); }
 }
 
 fs.rmSync(tmp, { recursive: true, force: true });
