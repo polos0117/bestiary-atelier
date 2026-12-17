@@ -32,7 +32,7 @@
 | 그림 | GPT 세션 차례 `docs/GPT_WORLD.md` · `tools/prompt-pack.cjs`(지시문 묶음 · GPT 설계 검사 · 올리기) · `tools/api-draw.cjs`(시트, API 로 그릴 때만) · `tools/register-images.py` → `data/img.json`(워크플로 `register-images.yml`) · 그림 저장소 `../bestiary-atelier-img`(기록 · 옛 그림) · `../bestiary-atelier-img-2`(2026-12-09 ~ 12-14 그림, 닫힘) · `../bestiary-atelier-img-3`(새 그림, 2026-12-14) |
 | 일상컷 계획 | `tools/casual-plan.cjs` — 신수 × 세계 열한 장 + 90번(`--check` 검사), 규칙은 `IMAGE_RULES.md` 4 |
 | 일상컷 지시문 | `lib/prompt-casual-bestiary.js`(조립 · 표지 줄 · 신수 장소를 트리에 붙임) · `lib/casual-text.js`(일상컷 글 · SIGN) · 공용 트리 `lib/casual-tree.js` · `lib/casual-tree-v2.js`(화풍공방 shared 사본) |
-| 일상컷 표 | `data/bestiary-casual.json`(장소 묶음 — 세계 목록은 세계마다 24~25 · 전승 31(지역 `regions`) · 일반 장소 세계 글 `general_worlds`(트리 일반 장소 212곳의 판 · 스 · 사 · 메카 · 솔라펑크 글, 트리에 없는 세계만 — 도시와 같이 쓰는 트리 표는 손대지 않는다) · 숨기 · 금지 낱말 · 비슷한 장소 묶음 `similar_places` · 반복 줄이기 `variety`(자세 꼴 · 쏠림 상한 · 보조 축) · 신수 칸: 땅 · 표지 · 숨기 · 전승의 땅 · 인물 사건) · `data/casual-own.json`(90번) · `data/casual-tree.json` · `data/casual-tree-v2.json` · `data/world-props.json` · `data/game-cosplay.json` · `data/anime-cosplay.json`(game-atelier 사본) |
+| 일상컷 표 | `data/bestiary-casual.json`(장소 묶음 — 세계 목록은 세계마다 24~25 · 전승 31(지역 `regions`) · 일반 장소 세계 글 `general_worlds`(트리 일반 장소 212곳의 판 · 스 · 사 · 메카 · 솔라펑크 글, 트리에 없는 세계만 — 도시와 같이 쓰는 트리 표는 손대지 않는다) · 숨기 · 금지 낱말 · 비슷한 장소 묶음 `similar_places` · 반복 줄이기 `variety`(자세 꼴 · 쏠림 상한 · 보조 축 · 장소 세부 조각 `place_parts` — 장소 줄 `parts` · `tree_parts`, 2026-12-17 5단계) · 신수 칸: 땅 · 표지 · 숨기 · 전승의 땅 · 인물 사건) · `data/casual-own.json`(90번) · `data/casual-tree.json` · `data/casual-tree-v2.json` · `data/world-props.json` · `data/game-cosplay.json` · `data/anime-cosplay.json`(game-atelier 사본) |
 | 일상컷 올리기 | `tools/prompt-pack.cjs stage-casual` → 둘째 그림 저장소 `img/…_f_casualN.webp` · 첫째 `records/<신수>/<세계>-casualN.<화풍>-ui.json` → `data/img.json` `byForm.<세계>.casual` |
 | 패치 기록 | `docs/PATCH.md` · `lib/patch.js` |
 | 검사 | `tests/patch.cjs` · `tests/prompt-bestiary.cjs` · `tests/design.cjs` · `tests/screen.cjs` · `tests/prompt-pack.cjs` · `tests/casual-plan.cjs`(일상컷 계획 · 지시문) · `tests/casual-tables.cjs`(일상컷 표) |
@@ -93,6 +93,8 @@
 - 직업컷 활동 글은 그 추천의 손 · 자세 · 시선 줄을 옆에 풀어 놓고 쓴다. 두 손으로 일하는 직업은 `sig_work`(쥐는 자리를 장면 메모가 정한다 — 직업컷만), 한 손에 든 물건은 `sig_hold` · `sig_raise` · `sig_low`, 도구를 말하면 `use` 를 꼭 단다.
 - 기질 행 · 상황 노출 · 소품 동작을 더하면 같이 나가는 줄(구도 · 손 · PROP)과 한 지시문으로 지어 읽어 본다 — `node tests/pose-scan.cjs`(뒤 3/4 반응 손 · 반응 방향 · 직업컷 반응 손 · 뒷모습 상황 · 옆모습 카메라 쪽 동작 · 「이것만 든다」 — 공용 원본).
 - **방향형 컷**(2026-12-17 사용자 「캐릭터 외형과 화풍은 엄격하게 고정하고, 장면 연출은 생성 모델에 좀 더 자유를 주는 방향」 → 「응 4단계도 진행해줘」): 판 2 새 컷 가운데 고정형(사건 · 90번 · 무기 손질 · 자유 설계 · 두 손 소품 동작 · 표 `variety.staging` 의 운동 · 구도 못박기 · 트임 · 역광)이 아닌 컷은 `scene.staging: 'free'` — 지시문엔 두 손 · 다리 · 받침 줄 대신 MOMENT(손동작이 뜻인 추천을 어느 손인지 말하지 않고) · STAGING 한 줄, PROP 은 「무엇을 든다」 만(「그것만 든다」 없음 — 시키지 않은 작은 물건은 막지 않는다). 묶음 안의 다양성은 계획기가 쥔다 — 그 컷의 몸 방향 · 머리 · 카메라 · 시선은 추천 값이 아니라 `stagize` 가 엔진 검사 · 묶음 규칙 · 쏠림 상한 안에서 다시 뽑는다. 그러니 방향형 컷의 손 값을 고쳐도 손 줄 모순은 없지만, 손 표에 새 값을 더하면 순간 글(`no_moment_hands` · `moment_en`)이 읽히는지 본다(`tests/casual-plan.cjs` · `tests/pose-scan.cjs` G).
+
+- **장소 세부 조각**(2026-12-17 5단계): 장소 글을 조각(`parts` — 필수 · 공간 구조 · 선택 요소)으로 나누면 자세 · 사건이 기대는 물건이 선택 요소로 빠질 수 있다 — 계획기가 그 컷이 쓰는 장소 특징(표 `variety.place_parts.feature_words`)과 사건 · 순간 · 숨기 글에 이름이 나온 선택 요소를 늘 싣지만, 특징 낱말에 없는 이름(새 받침 · 새 특징)을 쓰면 `feature_words` 에도 더한다.
 
 ## 검사
 

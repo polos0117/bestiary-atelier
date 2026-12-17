@@ -103,7 +103,54 @@ const G = BC.creatures.gumiho;
   for (const r of rows) if (TIMED.test(r.en)) assert(Array.isArray(r.times) && r.times.length, '때를 말하는 장소에 times 가 없다: ' + r.key);
 }
 
+/* 장소 세부 조각(2026-12-17 5단계 — 사용자 「같은 옵션이 배정되더라도 장면이 다르게 구성되도록 생성룰을 개선」) — 표 variety.place_parts · 장소 줄 parts · general_worlds parts · tree_parts.
+   꼴(core · layouts 둘~셋 · details 여섯~여덟), 조립기가 그 조각을 그 장소 · 세계에 쓴다, 그 세계 금지 낱말 없음(본 글이 되는 세계에서), 본 글에 없는 때 · 날씨 낱말 없음(꿈은 날씨 없음),
+   읽히는 글자가 될 물건은 「no readable · without writing · blank · plain」 과 함께, 조립한 줄(공간 구조 평균 + 선택 요소 둘 평균)이 본 글 낱말 수의 0.7~1.3 */
+{
+  const PP = BC.variety.place_parts, wc = x => (String(x || '').match(/[A-Za-z0-9'’-]+/g) || []).length;
+  assert(PP && PP.from >= 3 && BC.variety.version >= PP.from && PP.feature_words && PP.len && PP.details, 'variety.place_parts — from · len · details · feature_words, 판이 from 이상');
+  for (const re of Object.values(PP.feature_words)) new RegExp('\\b(?:' + re + ')\\b', 'i');
+  const TIME_ROWS = BC.place_times.rows.map(r => new RegExp(r.re, 'i'));
+  const WEATHER = /\b(?:rain|rainy|snow|snowy|mist|misty|fog|foggy|frost|frosty|storm|stormy|drizzle|sunny|cloudy|overcast|puddles?)\b/gi;
+  const TEXTY = /\b(?:signs?|signage|posters?|menus?|chalkboards?|newspapers?|labels?|maps?|charts?|banners?|scrolls?|parchments?)\b/i, NOTEXT = /no readable|without writing|blank|plain/i;
+  const sets = [], errs = [], ok = (c, m) => { if (!c) errs.push(m); };
+  for (const [name, rows] of Object.entries(lists)) for (const r of rows) if (r.parts) {
+    const key = name === 'urban_legend' ? 'ul_' + r.key : name === 'dream' ? 'dr_' + r.key : 'wd_' + name.slice(6) + '_' + r.key;
+    sets.push({ at: name + '.' + r.key, key, en: r.en, parts: r.parts, worlds: name.startsWith('world.') ? [name.slice(6)] : WORLDS, dream: name === 'dream' });
+  }
+  for (const [k, ws] of Object.entries(GW)) if (k !== 'note') for (const [w, x] of Object.entries(ws)) if (x.parts) sets.push({ at: 'general_worlds.' + k + '.' + w, key: k, en: x.en, parts: x.parts, worlds: [w] });
+  for (const [k, ws] of Object.entries(BC.tree_parts || {})) if (k !== 'note') for (const [w, x] of Object.entries(ws)) {
+    const p = C2.place(T2, k); assert(p, 'tree_parts.' + k + ': 트리 장소가 아니다');
+    const okW = WORLDS.filter(v => (!p.worlds_only || p.worlds_only.includes(v)) && (w === '*' ? !((p.worlds || {})[v]) && !((GW[k] || {})[v]) : v === w));
+    assert(okW.length, 'tree_parts.' + k + '.' + w + ': 이 글을 쓰는 세계가 없다');
+    for (const v of okW) assert.equal(P.placeEn(p, v, BC), x.from, 'tree_parts.' + k + '.' + w + ': from 이 지금 트리 글과 다르다(' + v + ')');
+    sets.push({ at: 'tree_parts.' + k + '.' + w, key: k, en: x.from, parts: x, worlds: okW });
+  }
+  assert(sets.length >= 150, '장소 세부 조각이 150 곳 이상 — ' + sets.length);
+  for (const s of sets) {
+    const { core, layouts = [], details = [] } = s.parts, all = [core, ...layouts, ...details];
+    ok(core && core.trim() && !/—/.test(core), s.at + ': core(대시 없이)');
+    ok(layouts.length >= 2 && layouts.length <= 3, s.at + ': layouts 둘~셋 — ' + layouts.length);
+    ok(details.length >= 6 && details.length <= 8, s.at + ': details 여섯~여덟 — ' + details.length);
+    ok(new Set(all).size === all.length, s.at + ': 같은 조각이 둘');
+    ok(all.every(x => typeof x === 'string' && x.trim() && !/[.;—]/.test(x) && !/\band$/.test(x)) && ![...layouts, ...details].some(x => /,/.test(x)), s.at + ': 조각은 마침표 · 대시 없는 구절(공간 구조 · 선택 요소는 쉼표도 없이 — 목록 안의 목록이 된다)');
+    ok(!layouts.some(x => new RegExp('\\b' + x.replace(/^\w+ /, '').replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b').test(core)), s.at + ': 공간 구조가 core 와 겹친다');
+    for (const v of s.worlds) ok(P.placeParts(C2.place(T2, s.key), v, BC) === s.parts, s.at + ': 조립기가 ' + v + ' 에서 이 조각을 안 쓴다');
+    for (const v of s.worlds) { const re = P.bannedRe(BC, P.banKey(BC, v, s.key)); if (re && !re.test(s.en)) for (const x of all) ok(!re.test(x), `${s.at}: ${v} 금지 낱말 「${(x.match(re) || [''])[0]}」 — ${x}`); }
+    for (const x of all) {
+      TIME_ROWS.forEach(re => ok(!re.test(x) || re.test(s.en), `${s.at}: 본 글에 없는 때 낱말 — ${x}`));
+      if (!s.dream) for (const m of x.match(WEATHER) || []) ok(new RegExp('\\b' + m.toLowerCase().replace(/(?:y|s)$/, '')).test(s.en.toLowerCase()), `${s.at}: 본 글에 없는 날씨 낱말 「${m}」 — ${x}`);
+      ok(!TEXTY.test(x) || NOTEXT.test(x), `${s.at}: 읽히는 글자가 될 물건엔 no readable writing — ${x}`);
+    }
+    const avg = list => list.reduce((a, x) => a + wc(x), 0) / list.length, two = wc(core) + avg(layouts) + 2 * avg(details) + 1, o = wc(s.en);
+    ok(two >= o * 0.7 && two <= o * 1.3, `${s.at}: 조립한 줄 평균 ${two.toFixed(1)} 낱말 — 본 글 ${o} 의 0.7~1.3 밖`);
+  }
+  assert(!errs.length, '장소 세부 조각 ' + errs.length + ' 곳 — \n' + errs.slice(0, 40).join('\n'));
+  const ex = { core: 'a hall', layout: 'under a dome', details: ['a clock', 'benches', 'a stair'] };
+  assert.equal(P.partsText(ex), 'a hall, under a dome — a clock, benches and a stair', '조립 꼴');
+}
+
 /* 트리 손질 소품 */
 assert(tree2.props.some(p => p.key === 'own_weapon' && p.places.includes('#b_gear')), '무기 손질 소품은 #b_gear 장소만');
 assert.deepEqual(tree2.once_groups.gear_care.uses, ['weapon_polish', 'weapon_tune'], '무기 손질은 묶음에 한 장(once_groups)');
-console.log(`일상컷 표 검사 통과 — 장소 묶음 ${Object.keys(lists).length} · 채운 신수 ${FILLED.length} · 인물 사건 ${evKeys.size} · 90번 ${FILLED.length}×${WORLDS.length}`);
+console.log(`일상컷 표 검사 통과 — 장소 세부 조각 ${Object.values(lists).flat().filter(r => r.parts).length + Object.keys(BC.tree_parts || {}).length - 1 + Object.values(GW).filter(w => w && typeof w === 'object').reduce((a, w) => a + Object.values(w).filter(x => x && x.parts).length, 0)} 곳 · 장소 묶음 ${Object.keys(lists).length} · 채운 신수 ${FILLED.length} · 인물 사건 ${evKeys.size} · 90번 ${FILLED.length}×${WORLDS.length}`);

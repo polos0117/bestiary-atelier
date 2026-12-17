@@ -539,5 +539,47 @@ function trimS(s) { return String(s).replace(/\s+/g, ' ').trim(); }
     assert.deepEqual(M.otherWorldList(c2, [path.join(recs, 'gumiho')]), ['lore', 'fantasy', 'mecha'], '기록이 있는 세계도 다른 세계로'); }
 }
 
+/* 장소 세부 조각(2026-12-17 5단계 — 사용자 「같은 옵션이 배정되더라도 장면이 다르게 구성되도록 생성룰을 개선」 → 「5단계 진행해줘」):
+   위 여섯 세계 새 묶음 — 조각이 있는 장소의 판 3 컷엔 placeParts(표의 core · 공간 구조 · 선택 요소 그대로), Place 줄은 조립한 글(조각을 지우면 본 문장 그대로) · 낱말 수가 본 문장의 len 몫 안(꼭 싣는 것이 늘린 것 말고),
+   자세가 기대는 특징(난간 · 카운터)은 core 에 없으면 그 특징 낱말이 든 조각을, 숨기 컷 글의 「crowd」 는 군중 조각을 늘 싣는다, 덜 쓴 조각부터, 판 2 컷 · 자유 설계 · 직업컷엔 없다 */
+{
+  const C2v = globalThis.AtelierCasualTreeV2, PPc = M.PARTS, band = PPc.len;
+  assert(M.VARY >= M.PARTS_FROM && M.PARTS_FROM === 3, '판 3 · place_parts.from');
+  let parted = 0, can = 0;
+  for (const { card, world, cuts } of VARY_SEEN) for (const c of cuts) {
+    const at = 'gumiho ' + world + ' ' + c.n, pp = c.sfree || c.own ? null : P.placeParts(C2v.place(M.T2, c.place), world, BC);
+    if (!pp) { assert(!c.placeParts, at + ': 조각 없는 장소 · 자유 설계 · 직업컷엔 placeParts 없음'); continue; }
+    can++; assert(c.placeParts, at + ': 조각이 있는 장소 ' + c.place + ' 인데 placeParts 가 없다'); parted++;
+    const x = c.placeParts, p = M.record(card, world, c).prompt, orig = P.placeEn(C2v.place(M.T2, c.place), world, BC);
+    assert.equal(x.core, pp.core, at + ': core 는 표 그대로');
+    assert(!x.layout || pp.layouts.includes(x.layout), at + ': 공간 구조는 표에서');
+    assert(x.details.length >= 1 && x.details.every(d => pp.details.includes(d)) && new Set(x.details).size === x.details.length, at + ': 선택 요소는 표에서 · 겹치지 않게');
+    assert.deepEqual(x.details, pp.details.filter(d => x.details.includes(d)), at + ': 선택 요소는 표 차례');
+    const line = (/^Place: (.+)$/m.exec(p) || [])[1] || '';
+    assert.equal(line, P.partsText(x) + '.', at + ': Place 줄은 조립한 글');
+    if (x.details.length <= 3) assert(M.wordCount(line) <= Math.ceil(M.wordCount(orig) * band[1]) + 1, at + ': 낱말 수 ' + M.wordCount(line) + ' — 본 문장 ' + M.wordCount(orig));
+    const { placeParts, ...bare } = c; assert.equal(((/^Place: (.+)$/m.exec(M.record(card, world, bare).prompt) || [])[1]), orig.replace(/\.?$/, '.'), at + ': 조각을 지우면 본 문장 그대로');
+  }
+  assert(parted === can && parted >= 15, '조각이 있는 장소의 새 컷은 다 조각 ' + parted + '/' + can);
+  /* 꼭 싣는 것 — 난간에 기대는 자세(rail_waist)는 카운터가, 숨기 컷은 군중이 */
+  const card = { ...M.cardOf('kappa'), world: 'steampunk' }, R = s => { let a = s * 7919 + 1; return () => ((a = (a * 1103515245 + 12345) % 2147483648) / 2147483648); };
+  for (let s = 1; s <= 12; s++) {
+    const lean = { n: 1, vary: 3, place: 'wd_steampunk_tube_post_hall', posture: 'lean_rail', support: 'none' };
+    M.partize([lean], [], R(s), null, card);
+    assert(lean.placeParts && [lean.placeParts.layout || '', ...lean.placeParts.details].some(d => M.FEAT_RE.rail_waist.test(d)), '난간 · 카운터에 기대면 카운터 조각 ' + JSON.stringify(lean.placeParts));
+    const hid = { n: 2, vary: 3, place: 'wd_steampunk_opera_foyer', posture: 'stand', support: 'none', hide: true };
+    M.partize([hid], [], R(s), null, card);
+    assert(hid.placeParts.details.some(d => /crowd/.test(d)), '숨기 컷은 군중 조각 ' + JSON.stringify(hid.placeParts));
+  }
+  /* 덜 쓴 것부터 — 기록에서 둘만 안 쓴 선택 요소면 그 둘 */
+  { const pp = P.placeParts(C2v.place(M.T2, 'wd_steampunk_tube_post_hall'), 'steampunk', BC), keep = pp.details.slice(2, 4);
+    const usage = { place: {}, parts: Object.fromEntries(pp.details.filter(d => !keep.includes(d)).map(d => ['wd_steampunk_tube_post_hall|' + d, 9])) };
+    for (let s = 1; s <= 6; s++) { const c = { n: 1, vary: 3, place: 'wd_steampunk_tube_post_hall', posture: 'stand', support: 'none' }; M.partize([c], [], R(s), usage, card);
+      assert(keep.every(d => c.placeParts.details.includes(d)), '덜 쓴 선택 요소부터 ' + c.placeParts.details); } }
+  /* 판 2 컷(4단계에 짠 계획) · 직접 쓴 장소 글엔 안 붙는다 */
+  { const a = { n: 1, vary: 2, place: 'wd_steampunk_tube_post_hall', posture: 'stand' }, b = { n: 2, vary: 3, place: 'wd_steampunk_tube_post_hall', posture: 'stand', placeText: 'x' };
+    M.partize([a, b], [], R(1), null, card); assert(!a.placeParts && !b.placeParts, '판 2 · placeText 컷엔 조각 없음'); }
+}
+
 fs.rmSync(tmp, { recursive: true, force: true });
 console.log(`일상컷 계획 검사 통과 — 여섯 세계 × 열한 장 + 90번(지시문 ${cutsSeen} 장)`);

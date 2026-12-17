@@ -480,7 +480,7 @@ function lean(r, list, count, key = x => x, factor = () => 1) {
   return list[list.length - 1];
 }
 /* 쓴 횟수 꼴 바로잡기 — 옛 꼴(소품 → 횟수)도 받는다 */
-const EMPTY_USAGE = () => ({ prop: {}, place: {}, item: {}, preset: {}, posture: {}, expr: {}, ofam: {}, path: {}, time: {}, light: {}, cityWeather: {}, combo: {}, moment: {}, event: {}, evkind: {}, spot: {}, depth: {}, view: {}, shape: {}, aux: {}, pose: {} });   /* pose — 자세 · 몸 · 머리 · 카메라 · 시선 짝(방향형 컷이 덜 쓴 짝부터, 2026-12-17 4단계) */   /* 화면 자리 · 깊이 · 시점 · 자세 꼴 · 보조 축(장소@ · 꼴# — 2026-12-17) */   /* 사건 · 사건 종류(2026-11-29 — 틀 사건은 틀 하나로) */
+const EMPTY_USAGE = () => ({ prop: {}, place: {}, item: {}, preset: {}, posture: {}, expr: {}, ofam: {}, path: {}, time: {}, light: {}, cityWeather: {}, combo: {}, moment: {}, event: {}, evkind: {}, spot: {}, depth: {}, view: {}, shape: {}, aux: {}, pose: {}, parts: {} });   /* pose — 자세 · 몸 · 머리 · 카메라 · 시선 짝(방향형 컷이 덜 쓴 짝부터, 2026-12-17 4단계) */   /* 화면 자리 · 깊이 · 시점 · 자세 꼴 · 보조 축(장소@ · 꼴# — 2026-12-17) */   /* 사건 · 사건 종류(2026-11-29 — 틀 사건은 틀 하나로) */
 const usageOf0 = u => (u && (u.place || u.prop || u.preset)) ? { ...EMPTY_USAGE(), ...u } : { ...EMPTY_USAGE(), prop: u || {} };
 /* 새로 더한 옷 계열(쓴 횟수 0)은 다른 계열의 가운데 값에서 시작한다 — 안 그러면 「안 쓴 쪽 먼저」 무게로 모든 묶음에 들어갔다(2026-11-03 동탄룩 72묶음 중 72) */
 const FAMS = (tree.outfits || []).map(o => o.key);
@@ -743,6 +743,8 @@ function check(cuts, card, base = [], others = [], { size = CASUAL_N, noChar = f
     if (ls ? (ls.city && ls.city !== card.key) : !GEN.has(c.place)) { errs.push(`칸 ${c.n || '?'}: 장소 ${c.place} 는 ${card.key} 의 장소(이 공방 장소 · 일반 장소)가 아니다`); continue; }
     { const only = (C2.place(T2, c.place) || {}).worlds_only; if (only && !only.includes(world)) { errs.push(`칸 ${c.n || '?'}: 장소 ${c.place} 는 ${only.join(' · ')} 세계에만 있다(${world})`); continue; } }   /* 궤도 정거장은 사이버펑크만(2026-11-26) */
     if (!worldOk(bw, placeText(c.place, world))) errs.push(`칸 ${c.n || '?'}: 장소 ${c.place} 의 글에 ${bw} 금지 낱말`);
+    if (c.placeParts && (!(c.placeParts.core || '').trim() || !(c.placeParts.details || []).length)) errs.push(`칸 ${c.n || '?'}: 장소 조각(placeParts)에 core · details 가 없다`);
+    else if (c.placeParts && !worldOk(bw, P.partsText(c.placeParts))) errs.push(`칸 ${c.n || '?'}: 장소 조각 글에 ${bw} 금지 낱말`);   /* 2026-12-17 5단계 */
     if (ls && ls.outfits && !ls.outfits.includes(c.ofam)) errs.push(`칸 ${c.n || '?'}: 장면 ${ls.key} 에서 의상 계열 ${c.ofam} 은 안 고른다(장면표 outfits)`);
     if (!worldOk(bw, outfitEn(c))) errs.push(`칸 ${c.n || '?'}: 옷 「${outfitEn(c)}」 에 ${world} 금지 낱말`);
     if (c.shade && !((COLOR_ROW(c.color) || {}).shades || []).some(x => x.key === c.shade)) errs.push(`칸 ${c.n || '?'}: shade ${c.shade} 는 옷 색 묶음 ${c.color || '없음'} 의 것이 아니다`);   /* 여러 색 조합(2026-12-07) */
@@ -1157,6 +1159,82 @@ function stagize(cuts, old = [], ra = Math.random, usage = null, g = null) {
   if (C2.spreadTurns) C2.spreadTurns(T2, stage, ra, [...old, ...cuts.filter(c => !c.sfree && !stage.includes(c))]);
   /* 시선이 화면 왼쪽 · 오른쪽이면 고개 좌우도 그쪽(코는 왼쪽, 눈은 오른쪽으로 엇갈리지 않게 — 다시 뽑은 시선이 추천 글과 달라져 생겼다) */
   for (const c of stage) { const side = c.gaze === 'screen_left' ? 'left' : c.gaze === 'screen_right' ? 'right' : ''; if (side && c.turn && c.turn !== side && C2.turns(T2, c).includes(side)) c.turn = side; }
+  return cuts;
+}
+/* ══ 장소 세부 조각(2026-12-17 5단계 — 사용자 「같은 옵션이 배정되더라도 장면이 다르게 구성되도록 생성룰을 개선」 → 「5단계 진행해줘」).
+   같은 장소가 뽑히면 Place 줄이 늘 같은 한 문장이라 기송관 · 카운터 · 편지함 · 큰 시계가 매번 한 화면에 다 나왔다. 조각이 있는 장소(조립기 P.placeParts — 표 variety.place_parts)는
+   필수(core) + 공간 구조 하나(layouts) + 선택 요소 둘이나 셋(details)으로 Place 줄을 짓는다. 판 PARTS_FROM 이상이 적힌 새 장면 컷만, 따로 된 난수(옛 씨앗의 장면은 그대로).
+   - 꼭 싣는 것: 그 컷의 자세 · 받침 · 손 · 다리 · 소품 동작 · 추천 · 순간 · 깊이 · 시점 · 빛이 기대는 장소 특징(needs — 난간 · 카운터 · 탁자 · 창 · 문간 …)이 core 에 없으면
+     그 특징 낱말(표 feature_words)이 든 공간 구조 · 선택 요소를, 사건 · 순간 · 소품 동작 · 숨기 · 상황 · 자세 · 손 · 시선 글이 가리키는 물건(선택 요소의 이름 낱말이 그 글에 있으면)도.
+   - 나머지는 덜 쓴 것부터 — 이 묶음(같은 장소 · 그려 놓으면 같은 곳 similar_places 은 같은 이름 낱말도 피함) × 4 + 공방 기록(usage parts — 장소|조각 글).
+   - 글 길이 — 조립한 줄이 지금 문장 낱말 수의 표 len 몫 안에 들게 선택 요소 수를 맞춘다. 고른 조각은 장면 칸 placeParts { core, layout, details } 에 글 그대로 */
+const PARTS = VAR.place_parts || null, PARTS_FROM = Number((PARTS || {}).from) || Infinity;
+const PART_STOP = new Set(((PARTS || {}).stop_words) || []);
+const partStem = w => { w = w.toLowerCase(); return w.length > 4 ? w.replace(/(?:es|s)$/, '') : w; };
+const partWords = text => [...new Set((String(text || '').toLowerCase().match(/[a-z][a-z-]{3,}/g) || []).filter(w => !PART_STOP.has(w)).map(partStem))];
+const FEAT_RE = Object.fromEntries(Object.entries(((PARTS || {}).feature_words) || {}).map(([k, re]) => [k, new RegExp('\\b(?:' + re + ')\\b', 'i')]));
+const wordCount = s => (String(s || '').match(/[A-Za-z0-9'’-]+/g) || []).length;
+/* 그 컷이 기대는 장소 특징 — [모두 있어야 하는 것 …, [하나면 되는 것 …] …] */
+function partNeeds(c) {
+  const all = [], any = [];
+  const take = r => { if (!r) return; (r.needs || []).forEach(x => all.push(x)); if ((r.needs_any || []).length) any.push(r.needs_any); };
+  take(by(tree2.postures, c.posture)); take(by(tree2.supports, c.support)); take(by(tree2.legs, c.legs)); take(by(tree2.presets, c.preset));
+  for (const sd of ['right', 'left']) if (c[sd] && c[sd] !== 'prop') take(by(tree2.hands, c[sd]));
+  take(C2.use(T2, c.use)); take(by(tree2.moments, c.moment)); take(by(tree2.depth, c.depth)); take(by(tree2.view, c.view)); take(by(tree2.light, c.light));
+  return { all: [...new Set(all)].filter(k => FEAT_RE[k]), any: any.map(a => a.filter(k => FEAT_RE[k])).filter(a => a.length) };
+}
+/* 그 컷의 글(사건 · 순간 · 소품 동작 · 숨기 · 상황 · 자세 · 받침 · 손 · 다리 · 시선) — 여기 이름이 나오는 선택 요소는 싣는다 */
+function partBag(c) {
+  const ev = evRow(c.event), u = C2.use(T2, c.use), pr = u && C2.prop(T2, u.prop), si = c.situ ? by(T.CASUAL.situations, c.situ) : null;
+  const x = [ev && ev.en, ev && ev.world, (by(tree2.moments, c.moment) || {}).en, u && u.en, pr && pr.en, si && si.en, (by(tree2.postures, c.posture) || {}).en, (by(tree2.supports, c.support) || {}).en,
+    (by(tree2.legs, c.legs) || {}).en, (by(tree2.gaze, c.gaze) || {}).en, ...['right', 'left'].map(sd => (by(tree2.hands, c[sd]) || {}).en), c.hide ? [(BC.hide || {}).world, (BC.hide || {}).lore].join(' ') : ''];
+  return new Set(partWords(x.filter(Boolean).join(' ')));
+}
+function partize(cuts, old = [], ra = Math.random, usage = null, card = { world: '' }) {
+  if (!PARTS) return cuts;
+  const world = card.world || '', U = (usage ? usageMemo(usage) : {}).parts || {}, band = PARTS.len || [0.75, 1.25], nd = PARTS.details || [2, 3];
+  const done = [...old, ...cuts].filter(c => c.placeParts && !c.sfree);
+  for (const c of cuts) {
+    if (!(Number(c.vary) >= PARTS_FROM) || c.sfree || c.own || (c.placeText || '').trim()) { continue; }
+    delete c.placeParts;
+    const pp = P.placeParts(C2.place(T2, c.place), world, BC);
+    if (!pp || !pp.core || !(pp.details || []).length) continue;
+    const bw = wk(world, c.place), ok = t => worldOk(bw, t);
+    const layouts = (pp.layouts || []).filter(ok), details = pp.details.filter(ok);
+    if (!details.length) continue;
+    /* 이 묶음에서 같은 곳 · 그려 놓으면 같은 곳이 쓴 조각(글 · 이름 낱말) */
+    const near = done.filter(o => o !== c && (o.place === c.place || looksSame(c.place, o.place, world)));
+    const nearText = new Set(near.flatMap(o => [o.placeParts.layout, ...(o.placeParts.details || [])])), nearWords = new Set(near.flatMap(o => (o.placeParts.details || []).flatMap(partWords)));
+    const score = t => 4 * (nearText.has(t) ? 1 : 0) + 2 * (partWords(t).some(w => nearWords.has(w)) ? 1 : 0) + (U[c.place + '|' + t] || 0);
+    const lowest = list => { if (!list.length) return null; const lo = Math.min(...list.map(score)), pool = list.filter(t => score(t) - lo < 0.5); return pool[Math.floor(ra() * pool.length)]; };
+    /* 꼭 싣는 것 — 특징 낱말 · 컷 글 낱말 */
+    const need = partNeeds(c), bag = partBag(c), has = (t, k) => FEAT_RE[k].test(t);
+    const coreHas = k => has(pp.core, k);
+    const wantFeat = [...need.all.filter(k => !coreHas(k)).map(k => [k]), ...need.any.filter(a => !a.some(coreHas))];
+    let layout = '';
+    if (layouts.length) {
+      const fit = layouts.filter(t => wantFeat.some(a => a.some(k => has(t, k))) || partWords(t).some(w => bag.has(w)));
+      layout = lowest(fit.length ? fit : layouts);
+    }
+    const covered = a => a.some(k => has(pp.core, k) || has(layout, k));   /* 공간 구조를 뺄 땐(아래 길이) 그 구조가 덮던 특징이 없을 때만 */
+    const forced = [];
+    for (const a of wantFeat) { if (covered(a) || forced.some(t => a.some(k => has(t, k)))) continue; const d = lowest(details.filter(t => a.some(k => has(t, k)) && !forced.includes(t))); if (d) forced.push(d); }
+    for (const t of details) if (!forced.includes(t) && partWords(t).some(w => bag.has(w))) forced.push(t);
+    /* 선택 요소 수 — nd 가운데 하나(따로 된 난수), 지금 문장 낱말 수의 band 몫 안으로 */
+    const orig = wordCount(P.placeEn(C2.place(T2, c.place), world, BC)), lenOf = ds => wordCount(P.partsText({ core: pp.core, layout, details: ds }));
+    let want = nd[Math.floor(ra() * nd.length)];
+    const chosen = forced.slice(0, Math.max(want, forced.length));
+    const echo = t => { const lw = new Set(partWords(layout)); return partWords(t).some(w => lw.has(w)); };   /* 공간 구조와 같은 이름(「by the jukebox — … a jukebox」)은 골라 넣지 않는다 */
+    while (chosen.length < want) { const d = lowest(details.filter(t => !chosen.includes(t) && !echo(t))); if (!d) break; chosen.push(d); }
+    /* 길면 — 선택 요소를 nd 의 가장 작은 수까지 → 공간 구조 빼기(꼭 싣는 것이 없을 때) → 선택 요소 하나까지, 짧으면 더한다 */
+    const drop = floor => { while (chosen.length > Math.max(floor, forced.length) && lenOf(chosen) > orig * band[1]) { const free = chosen.filter(t => !forced.includes(t)), worst = free.reduce((a, t) => score(t) >= score(a) ? t : a); chosen.splice(chosen.lastIndexOf(worst), 1); } };   /* 가장 많이 쓴 것부터(같으면 나중에 더한 것) */
+    drop(Math.min(...nd));
+    if (layout && lenOf(chosen) > orig * band[1] && !wantFeat.some(a => !a.some(k => has(pp.core, k)) && a.some(k => has(layout, k)))) layout = '';
+    drop(1);
+    while (lenOf(chosen) < orig * band[0]) { const d = lowest(details.filter(t => !chosen.includes(t) && !echo(t))); if (!d) break; chosen.push(d); }
+    c.placeParts = { core: pp.core, ...(layout ? { layout } : {}), details: details.filter(t => chosen.includes(t)) };   /* 표 차례로 */
+    done.push(c);
+  }
   return cuts;
 }
 /* ══ 사건(2026-11-29 포켓몬공방 4e → 사용자 「다른 공방에도 적용해줘」) — 장소 · 옷 · 자세는 잘게 나뉘었는데 「무슨 일이 일어나고 있나」 가 비어 있었다(늘 「그 장소 앞에서 포즈 잡은 한 사람」).
@@ -1720,6 +1798,7 @@ function plan(card, slots, old, { seed = Date.now(), usage = {}, others = [], re
     if (VARY) stagize(cuts, old, rng((seed ^ mix ^ 0x0d1b2c3f) >>> 0), usage, card.g);   /* 방향형 컷 — 몸 · 머리 · 카메라 · 시선을 다시 뽑는다(2026-12-17 4단계, 따로 된 난수 · 판이 적힌 컷만) */
     momentize(cuts, old, rng((seed ^ mix ^ 0x61c88647) >>> 0), usage, card.world || '');
     if (VARY) auxize(cuts, old, rng((seed ^ mix ^ 0x2c1b3c6d) >>> 0), usage, card);   /* 보조 축 늘 고르기(2026-12-17 — 따로 된 난수, 판이 적힌 컷만) */
+    if (VARY >= PARTS_FROM) partize(cuts, old, rng((seed ^ mix ^ 0x6a09e667) >>> 0), usage, card);   /* 장소 세부 조각(2026-12-17 5단계 — 따로 된 난수, 판 PARTS_FROM 이상이 적힌 컷만) */
     const free = makeFree(card.key, freeNums, freeKinds, cuts, old, others, recent, rng((seed ^ mix ^ 0x1b873593) >>> 0), card.world || '');
     if (often.length) for (const c of free) c.often = [...often];   /* 공방 안 자주 쓴 것(2026-12-03) */
     ambient(free, [...old, ...cuts], rng((seed ^ mix ^ 0x68e31da4) >>> 0), card.city, usage, '');   /* 자유 설계 칸의 시간대(원소 B) — 자유 칸은 ambient 뒤에 생겨 원소 계획기에선 시간대가 안 붙었다. 장면 컷과 덜 겹치는 시간대 */
@@ -1804,6 +1883,7 @@ function sceneUsage(dir, skip, extra = []) {
     add(out.time, sc.time); add(out.light, sc.light); add(out.cityWeather, sc.cityWeather); if (sc.posture) { add(out.combo, comboKey(sc)); add(out.pose, poseKey(sc)); } add(out.moment, sc.moment); add(out.event, sc.event && evFamily(sc.event)); add(out.evkind, eventKind(sc));   /* 시간대 · 빛 · 날씨(원소 2026-11-18 A — 전체 기록 비율) · 자세 짝(C) · 순간(D) */
     if (sc.preset && sc.place) add(out.path, pathKey(sc.preset, sc.place));
     /* 보조 축(2026-12-17) — 축마다 값 · 그 장소에서 · 그 자세 꼴에서. 판이 적힌 컷의 none 축 「없음」 도 센다 */
+    if (sc.placeParts && sc.place) { if (sc.placeParts.layout) add(out.parts, sc.place + '|' + sc.placeParts.layout); (sc.placeParts.details || []).forEach(d => add(out.parts, sc.place + '|' + d)); }   /* 장소 세부 조각(2026-12-17 5단계) — 장소|조각 글 */
     add(out.spot, sc.spot); add(out.depth, sc.depth); add(out.view, sc.view); const shape = shapeOfCut(sc); add(out.shape, shape);
     if (!sc.sfree) for (const [ax, rule] of Object.entries(AUX_AXES)) { const v = sc[ax] || (sc.vary && rule.none ? AUX_NONE : ''); if (!v) continue; add(out.aux, ax + '@' + sc.place + '=' + v); if (shape) add(out.aux, ax + '#' + shape + '=' + v); }
   };
@@ -2024,7 +2104,7 @@ function main(argv) {
   }
   return 0;
 }
-module.exports = { STG, STAGING, stageable, stageCombos, stagize, poseKey, readGaps, recordFiles, sceneFiles, otherWorldList, VARY_READ, auxKept, auxClashFree, VARY, VAR, SIMILAR, placeSibs, looksSame, shapeKey, shapeOfCut, SHAPE_OF, SHAPE_MEMBERS, BIAS, CAPS, varyRoom, capExempt, auxize, auxClash, auxCands, AUX_AXES, AUX_AVOID, sibPlaceW, sibShapeW, eventWordOk, EV_BANNED, stylize, worldize, wcolOk, wdetOk, WCOL_N, WDET_N, isCosplay, refSha, IMG_REPO, tree2raw, signize, charmSpots, wornKind, missingFor, EVENT_NEED, isGear, EV_GEAR, BC, T2, IMG_FILE, temperText, freeScenes, oftenMotifs, freeOften, OFTEN_N, OFTEN_MIN, OFTEN_MAX, OUTFIT_EVENT_RATE, FAM_EVENT_RATE, OUTFIT_CUT_LEAN, OF_TAGS, isItemEvent, isFamEvent, isTagEvent, tagEventsFit, CLOSE_EVENT_FRAMES, CLOSE_EVENT_MAX, isCloseEvent, eventCosOk, COS_EVENT_PROP_SKIP, momentSituOk, SITU_MOMENT_RATE, MOMENT_RATE, MOMENT_MAX, momentize, isReq, CASUAL_N_OLD, OLD_SIZE_STYLES, casualSize, KINDS_OLD, kindsOf, kindsLeft, isCharEvent, charEventCands, EVENT_N, EVENT_MIN, REQ_EVENT_MAX, TYPE_EVENT_MAX, EVENT_FRAMES, EVENT_KINDS, EV_WEATHER_HEAVY, evRow, evFamily, eventKind, eventSubject, eventFits, eventsAt, eventize, eventAmbience, eventKinds, aspectOf, BPLACES, PROPS, lifeOf, lifePlaces, lifeAmbience, placeRules, BANNED, worldOk, NOT_USES, famsAt, plainFams, placeCands, openPlaces, GEN, KINDS, kindOf, LIFE_FIRST, ownCut, ownRow, OWN_N, OWN_LEVELS, ambient, POSE_WEIGHT, cardOf, plan, colorize, denierize, situate, makeFree, sceneText, freeText, recentScenes, SITUS, DENIERS, outfitEn, COLORS, isMulti, shadeize, check, record, recordRel, oldCuts, freeSlots, registered, requiredType, propUsage, sceneUsage, CASUAL_N, STYLE, WEIGHT_UNUSED, EXPOSE_TYPES,
+module.exports = { PARTS, PARTS_FROM, partize, partNeeds, partBag, partWords, FEAT_RE, wordCount, STG, STAGING, stageable, stageCombos, stagize, poseKey, readGaps, recordFiles, sceneFiles, otherWorldList, VARY_READ, auxKept, auxClashFree, VARY, VAR, SIMILAR, placeSibs, looksSame, shapeKey, shapeOfCut, SHAPE_OF, SHAPE_MEMBERS, BIAS, CAPS, varyRoom, capExempt, auxize, auxClash, auxCands, AUX_AXES, AUX_AVOID, sibPlaceW, sibShapeW, eventWordOk, EV_BANNED, stylize, worldize, wcolOk, wdetOk, WCOL_N, WDET_N, isCosplay, refSha, IMG_REPO, tree2raw, signize, charmSpots, wornKind, missingFor, EVENT_NEED, isGear, EV_GEAR, BC, T2, IMG_FILE, temperText, freeScenes, oftenMotifs, freeOften, OFTEN_N, OFTEN_MIN, OFTEN_MAX, OUTFIT_EVENT_RATE, FAM_EVENT_RATE, OUTFIT_CUT_LEAN, OF_TAGS, isItemEvent, isFamEvent, isTagEvent, tagEventsFit, CLOSE_EVENT_FRAMES, CLOSE_EVENT_MAX, isCloseEvent, eventCosOk, COS_EVENT_PROP_SKIP, momentSituOk, SITU_MOMENT_RATE, MOMENT_RATE, MOMENT_MAX, momentize, isReq, CASUAL_N_OLD, OLD_SIZE_STYLES, casualSize, KINDS_OLD, kindsOf, kindsLeft, isCharEvent, charEventCands, EVENT_N, EVENT_MIN, REQ_EVENT_MAX, TYPE_EVENT_MAX, EVENT_FRAMES, EVENT_KINDS, EV_WEATHER_HEAVY, evRow, evFamily, eventKind, eventSubject, eventFits, eventsAt, eventize, eventAmbience, eventKinds, aspectOf, BPLACES, PROPS, lifeOf, lifePlaces, lifeAmbience, placeRules, BANNED, worldOk, NOT_USES, famsAt, plainFams, placeCands, openPlaces, GEN, KINDS, kindOf, LIFE_FIRST, ownCut, ownRow, OWN_N, OWN_LEVELS, ambient, POSE_WEIGHT, cardOf, plan, colorize, denierize, situate, makeFree, sceneText, freeText, recentScenes, SITUS, DENIERS, outfitEn, COLORS, isMulti, shadeize, check, record, recordRel, oldCuts, freeSlots, registered, requiredType, propUsage, sceneUsage, CASUAL_N, STYLE, WEIGHT_UNUSED, EXPOSE_TYPES,
   COSPLAY, ANIME, COS_LISTS, COS_SOURCES, COS_FAM, COS_SWIM, COS_COVERED, COS_WATER_ONLY, COS_ADULT_ITEMS, cosCutW, cosSrc, cosList, cosGame, cosChar, cosModest, cutsFor, isAdultItem, isWater, cosPlace, situKind,
   COSPLAY_ROOTS, cosplayReposOk, isCosplay, cosItem, cutOfItem, cosCutOk, cosplayRow, cosplayUsage, cosplayTally, cosplayOpen, cosplayFull, cosplayAgain, cosplayPool, pickCosplay, cosplaySource, planCosplay, cosplayKo, normName };
 if (require.main === module) process.exit(main(process.argv.slice(2)));

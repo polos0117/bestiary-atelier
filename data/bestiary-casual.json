@@ -1806,8 +1806,8 @@
   }
  },
  "variety": {
-  "note": "일상컷 반복 줄이기(2026-12-17 — 다섯 단계 가운데 2 · 3단계, 사용자 「같은 옵션이 배정되더라도 장면이 다르게 구성되도록 생성룰을 개선」). version — 새로 짜는 컷의 판(장면 칸 vary). 판이 적힌 컷에만 아래 규칙이 걸리고 옛 계획 · 옛 기록(vary 없음)은 그대로 통과한다. 0 이나 없으면 꺼진다. 판 2(같은 날 4단계) — 방향형 컷(staging) · --check 가 기록이 있는 세계도 다른 세계로 본다(판 2 묶음만)",
-  "version": 2,
+  "note": "일상컷 반복 줄이기(2026-12-17 — 다섯 단계 가운데 2 · 3단계, 사용자 「같은 옵션이 배정되더라도 장면이 다르게 구성되도록 생성룰을 개선」). version — 새로 짜는 컷의 판(장면 칸 vary). 판이 적힌 컷에만 아래 규칙이 걸리고 옛 계획 · 옛 기록(vary 없음)은 그대로 통과한다. 0 이나 없으면 꺼진다. 판 2(같은 날 4단계) — 방향형 컷(staging) · --check 가 기록이 있는 세계도 다른 세계로 본다(판 2 묶음만) 판 3(같은 날 5단계) — 장소 세부 조각(place_parts · 장면 칸 placeParts)",
+  "version": 3,
   "staging": {
    "note": "방향형 컷(2026-12-17 4단계 — 사용자 「캐릭터 외형과 화풍은 엄격하게 고정하고, 장면 연출은 생성 모델에 좀 더 자유를 주는 방향」 → 갓파 스팀펑크 다섯 장면을 두 판으로 그려 본 뒤 「응 4단계도 진행해줘」). 판 2 부터 새로 짜는 컷 가운데 고정형이 아닌 컷에 scene.staging 'free' — 지시문은 두 손 · 다리 · 받침 세부 줄 대신 MOMENT(손동작이 뜻인 추천 — 어느 손인지 말하지 않는다) · STAGING 한 줄, 계획기는 몸 방향 · 머리 · 카메라 높이 · 시선을 다시 뽑는다. 고정형: 사건 · 90번 · 무기 손질 · 자유 설계 · 두 손 소품 동작(코드) + 아래 갈래(표 312 추천 · 248 소품 동작 · 상황 16 을 세어 정했다)",
    "fixed_acts": [
@@ -2005,6 +2005,166 @@
      "why": "수영복 컷에 눈 · 맑고 찬 날 · 장대비"
     }
    ]
+  },
+  "place_parts": {
+   "note": "장소 세부 조각(2026-12-17 5단계 — 사용자 「같은 옵션이 배정되더라도 장면이 다르게 구성되도록 생성룰을 개선」 → 「5단계 진행해줘」). 같은 장소가 뽑히면 Place 줄이 늘 같은 한 문장이던 것(재기: 같은 장소 컷끼리 Place 줄 1.00 가지)을 필수(core — 그 공간이 무엇인지, 늘) + 공간 구조(layouts — 하나) + 선택 요소(details — 둘이나 셋)로. 조각은 장소 줄 parts(세계 목록 · 도시괴담 · 꿈) · general_worlds.<장소>.<세계>.parts · tree_parts.<장소>.<세계|*>(트리 글 — from 이 지금 글과 같을 때만). 판 from 이상이 적힌 새 장면 컷만(계획기 partize — 따로 된 난수, 덜 쓴 조각부터, 묶음 안 같은 곳 · 그려 놓으면 같은 곳은 같은 조각 · 같은 이름 낱말을 피함). 꼭 싣는 것: 그 컷의 자세 · 받침 · 손 · 다리 · 소품 동작 · 추천 · 순간 · 깊이 · 시점 · 빛이 기대는 장소 특징(needs)이 core 에 없으면 그 특징 낱말(feature_words)이 든 조각, 사건 · 순간 · 소품 · 숨기 · 상황 · 자세 · 손 · 시선 글에 이름이 나오는 선택 요소(stop_words 는 이름으로 안 센다). 길이 — 조립한 줄이 지금 문장 낱말 수의 len 몫 안에 들게(선택 요소 수 → 공간 구조 빼기 차례로 맞춘다). 조립 「core, layout — d1, d2 and d3」. 범위(2026-12-17) — 그림 저장소 기록 일상컷 6,173 장의 장소 글 쓰임 절반을 덮는 곳: 세계 목록 154 전부 + 도시괴담 16 · 꿈 12 · 트리 세계 장소 21 · 일반 장소 세계 글 2(전승의 땅 · 나머지 일반 장소는 지금 문장 그대로)",
+   "from": 3,
+   "details": [
+    2,
+    3
+   ],
+   "len": [
+    0.75,
+    1.25
+   ],
+   "feature_words": {
+    "wall": "walls?|pillars?|columns?|panelling|bulkheads?|lockers",
+    "chair": "chairs?|armchairs?|sofas?|settees?|couch|benches|bench|seats?|stools?|chaise|loungers?|banquettes?|booths?",
+    "lie": "beds?|berths?|bunks?|loungers?|hammocks?|sofas?|couch|daybeds?|chaise|futons?|cushions|mattress",
+    "edge": "ledges?|edge|steps?|rim|kerb|curb|parapet|sills?|stairs|benches|bench",
+    "rail_waist": "rails?|railings?|balustrades?|counters?|sills?|bar|parapet|ledges?|handrails?",
+    "table": "tables?|desks?",
+    "worktable": "worktables?|workbench(?:es)?|bench|counters?|tables?|desks?",
+    "water": "water|pools?|ponds?|lakes?|sea|river|canal|surf|lagoon|bay|spring|tubs?|bath",
+    "deep_water": "water|pools?|ponds?|lakes?|sea|river|canal|surf|lagoon|bay",
+    "shallow_water": "water|pools?|ponds?|shallows|tubs?|basins?|channel|stream|spring|fountains?|runnels?",
+    "window": "windows?|glass|portholes?|viewports?|panes?",
+    "glass_wall": "glass|windows?",
+    "stairs": "stairs?|staircases?|steps|stairways?",
+    "doorway": "doors?|doorways?|arch(?:es)?|archways?|gates?|gangway|half-door|hatch(?:way)?",
+    "shelf_high": "shel(?:f|ves)|racks?|hooks?|line|beams|loft",
+    "stool": "stools?|bench(?:es)?",
+    "bench": "bench(?:es)?",
+    "fire": "fire|hearth|brazier|stove|oven|fireplace",
+    "hammock": "hammocks?",
+    "strap_rail": "straps?|handrails?|handholds?|grab rails?|grab poles?",
+    "mat": "mats?|padded floor|cushions",
+    "heavy_bag": "heavy bag|sand-filled bag|bag on a chain",
+    "weights": "weights|dumbbells|barbells?",
+    "stones": "stones",
+    "wheel": "wheel|helm",
+    "boat": "boats?|canoes?|skiffs?|launch(?:es)?",
+    "bike": "bikes?|bicycles?"
+   },
+   "stop_words": [
+    "with",
+    "from",
+    "into",
+    "onto",
+    "over",
+    "under",
+    "above",
+    "below",
+    "along",
+    "behind",
+    "beside",
+    "around",
+    "between",
+    "across",
+    "through",
+    "their",
+    "there",
+    "where",
+    "which",
+    "while",
+    "small",
+    "little",
+    "great",
+    "large",
+    "tall",
+    "long",
+    "wide",
+    "huge",
+    "tiny",
+    "soft",
+    "softly",
+    "warm",
+    "cold",
+    "cool",
+    "white",
+    "black",
+    "green",
+    "blue",
+    "red",
+    "pink",
+    "gold",
+    "golden",
+    "amber",
+    "pale",
+    "dark",
+    "bright",
+    "brass",
+    "wooden",
+    "wood",
+    "timber",
+    "glass",
+    "stone",
+    "iron",
+    "steel",
+    "copper",
+    "silver",
+    "glowing",
+    "light",
+    "lights",
+    "half",
+    "full",
+    "other",
+    "each",
+    "every",
+    "some",
+    "near",
+    "beyond",
+    "inside",
+    "outside",
+    "overhead",
+    "slowly",
+    "gently",
+    "faintly",
+    "them",
+    "they",
+    "that",
+    "this",
+    "more",
+    "just",
+    "like",
+    "only",
+    "still",
+    "open",
+    "back",
+    "side",
+    "front",
+    "down",
+    "away",
+    "toward",
+    "towards",
+    "against",
+    "hand",
+    "hands",
+    "head",
+    "hair",
+    "face",
+    "eyes",
+    "body",
+    "arm",
+    "arms",
+    "foot",
+    "feet",
+    "camera",
+    "frame",
+    "image",
+    "scene",
+    "place",
+    "world",
+    "herself",
+    "around",
+    "almost",
+    "already",
+    "beside",
+    "something",
+    "someone",
+    "nothing",
+    "another"
+   ]
   }
  },
  "places": {
@@ -2019,7 +2179,23 @@
      "night_out",
      "past_midnight"
     ],
-    "hide": true
+    "hide": true,
+    "parts": {
+     "core": "a 24-hour convenience store past midnight",
+     "layouts": [
+      "down an aisle",
+      "by the counter",
+      "at the window bar"
+     ],
+     "details": [
+      "white fridge light",
+      "rows of snacks and instant noodles",
+      "rain-streaked glass",
+      "the empty street outside",
+      "a magazine rack with blank covers",
+      "a coffee machine"
+     ]
+    }
    },
    {
     "key": "last_train",
@@ -2031,7 +2207,23 @@
      "night_out",
      "past_midnight"
     ],
-    "hide": true
+    "hide": true,
+    "parts": {
+     "core": "the last subway train of the night, an almost empty carriage",
+     "layouts": [
+      "by a bench seat",
+      "near the doors",
+      "at the carriage end"
+     ],
+     "details": [
+      "swaying hand straps",
+      "the black window flashing with tunnel lights",
+      "a left-behind newspaper with no readable writing",
+      "a sleeping commuter",
+      "a grab pole",
+      "a route strip"
+     ]
+    }
    },
    {
     "key": "alley_lamp",
@@ -2041,7 +2233,23 @@
     "times": [
      "night_out",
      "past_midnight"
-    ]
+    ],
+    "parts": {
+     "core": "a narrow back alley at night under one flickering streetlamp",
+     "layouts": [
+      "halfway down",
+      "by a doorway",
+      "at the dead end"
+     ],
+     "details": [
+      "wet paving",
+      "a tangle of overhead wires",
+      "a cat's eyes shining from a doorway",
+      "stacked crates",
+      "a drainpipe",
+      "a bicycle"
+     ]
+    }
    },
    {
     "key": "underpass",
@@ -2054,7 +2262,23 @@
      "night_out",
      "past_midnight"
     ],
-    "hide": true
+    "hide": true,
+    "parts": {
+     "core": "an underground pedestrian passage at night",
+     "layouts": [
+      "in a long tiled tunnel",
+      "at the foot of the stairs",
+      "in a corner where two passages meet"
+     ],
+     "details": [
+      "tiled walls",
+      "humming fluorescent tubes",
+      "a busker's song echoing",
+      "late commuters hurrying past",
+      "a lit vending machine",
+      "a steel handrail"
+     ]
+    }
    },
    {
     "key": "rooftop_tank",
@@ -2064,7 +2288,23 @@
     "times": [
      "night_out",
      "past_midnight"
-    ]
+    ],
+    "parts": {
+     "core": "a city rooftop at midnight beside a water tank",
+     "layouts": [
+      "at the roof edge",
+      "by the tank ladder",
+      "in a corner"
+     ],
+     "details": [
+      "lit tower windows",
+      "a washing line",
+      "a cool wind",
+      "an antenna",
+      "a chair",
+      "a vent"
+     ]
+    }
    },
    {
     "key": "night_market",
@@ -2076,7 +2316,23 @@
      "night_out",
      "past_midnight"
     ],
-    "hide": true
+    "hide": true,
+    "parts": {
+     "core": "a crowded night market",
+     "layouts": [
+      "in a narrow lane of stalls",
+      "in a square of folding tables",
+      "in a corner by the parked carts"
+     ],
+     "details": [
+      "steaming food stalls",
+      "strings of bare bulbs",
+      "people shoulder to shoulder",
+      "food carts",
+      "folding stools at low tables",
+      "a sizzling grill"
+     ]
+    }
    },
    {
     "key": "laundromat",
@@ -2087,7 +2343,23 @@
     "times": [
      "night_out",
      "past_midnight"
-    ]
+    ],
+    "parts": {
+     "core": "a coin laundromat past midnight",
+     "layouts": [
+      "along the long row of machines",
+      "on the bench by the window",
+      "at the folding table at the back"
+     ],
+     "details": [
+      "rows of humming machines",
+      "one dryer tumbling",
+      "plastic chairs",
+      "the dark street beyond the glass",
+      "a soap vending machine",
+      "wire laundry baskets"
+     ]
+    }
    },
    {
     "key": "karaoke_hall",
@@ -2099,7 +2371,23 @@
      "night_out",
      "past_midnight"
     ],
-    "hide": true
+    "hide": true,
+    "parts": {
+     "core": "the corridor of a karaoke building late at night",
+     "layouts": [
+      "in a long corridor",
+      "at a turn by the drinks bar",
+      "in the lift lobby"
+     ],
+     "details": [
+      "rows of doors with muffled songs",
+      "mirrored walls",
+      "coloured ceiling lights",
+      "a drink tray left on the floor",
+      "a booth window glowing",
+      "a carpet with a starburst pattern"
+     ]
+    }
    },
    {
     "key": "bus_stop_rain",
@@ -2116,7 +2404,23 @@
      "shower",
      "downpour",
      "drizzle"
-    ]
+    ],
+    "parts": {
+     "core": "a bus stop on a rainy night",
+     "layouts": [
+      "under the shelter",
+      "at the curb",
+      "at the shelter's end"
+     ],
+     "details": [
+      "a glass shelter",
+      "a glowing light box",
+      "headlights on the wet road",
+      "a bench",
+      "an umbrella",
+      "a dripping shelter roof"
+     ]
+    }
    },
    {
     "key": "overpass",
@@ -2126,7 +2430,23 @@
     "times": [
      "night_out",
      "past_midnight"
-    ]
+    ],
+    "parts": {
+     "core": "a pedestrian bridge above a highway at night",
+     "layouts": [
+      "midway across",
+      "at the stairs",
+      "at the railing"
+     ],
+     "details": [
+      "red and white lights flowing beneath",
+      "city glow on low clouds",
+      "a railing",
+      "a lamp",
+      "a bench",
+      "a planter"
+     ]
+    }
    },
    {
     "key": "night_diner",
@@ -2138,7 +2458,23 @@
      "night_out",
      "past_midnight"
     ],
-    "hide": true
+    "hide": true,
+    "parts": {
+     "core": "an all-night diner booth by the window",
+     "layouts": [
+      "in a corner booth",
+      "near the counter",
+      "at the far end"
+     ],
+     "details": [
+      "coloured reflections on the table",
+      "a half-finished bowl of noodles",
+      "a sleepy cook behind the counter",
+      "a napkin dispenser",
+      "a jukebox",
+      "a ketchup bottle"
+     ]
+    }
    },
    {
     "key": "tiny_shrine",
@@ -2148,7 +2484,23 @@
     "times": [
      "night_out",
      "past_midnight"
-    ]
+    ],
+    "parts": {
+     "core": "a tiny old shrine between two office towers at night",
+     "layouts": [
+      "on the shrine step",
+      "by the gate",
+      "in the alley"
+     ],
+     "details": [
+      "a stone lantern",
+      "paper offerings",
+      "a single red lamp",
+      "a bell rope",
+      "a coin box",
+      "a cat"
+     ]
+    }
    },
    {
     "key": "stairwell",
@@ -2159,7 +2511,23 @@
     "times": [
      "night_out",
      "past_midnight"
-    ]
+    ],
+    "parts": {
+     "core": "a dim office stairwell at night",
+     "layouts": [
+      "on a landing",
+      "on the stairs",
+      "by the window"
+     ],
+     "details": [
+      "a green exit glow",
+      "echoing steps",
+      "a window onto the lit city",
+      "a handrail",
+      "a fire door",
+      "a vending machine"
+     ]
+    }
    },
    {
     "key": "taxi_seat",
@@ -2170,7 +2538,23 @@
     "times": [
      "night_out",
      "past_midnight"
-    ]
+    ],
+    "parts": {
+     "core": "the back seat of a night taxi",
+     "layouts": [
+      "by the window",
+      "in the middle",
+      "by the door"
+     ],
+     "details": [
+      "city lights on the window",
+      "the driver's radio",
+      "a seatbelt",
+      "a headrest",
+      "a folded umbrella",
+      "a tissue box"
+     ]
+    }
    },
    {
     "key": "crosswalk_crowd",
@@ -2182,7 +2566,23 @@
      "night_out",
      "past_midnight"
     ],
-    "hide": true
+    "hide": true,
+    "parts": {
+     "core": "a busy crosswalk at night",
+     "layouts": [
+      "at the curb on the corner",
+      "in the middle of the zebra stripes",
+      "on the island between the lanes"
+     ],
+     "details": [
+      "a crowd waiting for the light",
+      "open umbrellas",
+      "glowing shop fronts",
+      "steam rising from a street vent",
+      "the walk signal glowing",
+      "taxis idling at the line"
+     ]
+    }
    },
    {
     "key": "rooftop_bar",
@@ -2193,7 +2593,23 @@
      "night_out",
      "past_midnight"
     ],
-    "hide": true
+    "hide": true,
+    "parts": {
+     "core": "a rooftop bar at midnight",
+     "layouts": [
+      "in a lounge corner",
+      "at the bar edge",
+      "by the glass parapet"
+     ],
+     "details": [
+      "low lounge seats",
+      "candle jars",
+      "the lit city towers",
+      "a cocktail bar",
+      "string lights",
+      "potted olives"
+     ]
+    }
    }
   ],
   "dream": [
@@ -2206,7 +2622,23 @@
     "weathers": [],
     "times": [
      "commute_pm"
-    ]
+    ],
+    "parts": {
+     "core": "a pale stone staircase drifting through a sea of clouds at dusk",
+     "layouts": [
+      "on a landing",
+      "near the top",
+      "on a broken flight"
+     ],
+     "details": [
+      "steps floating apart",
+      "nothing beneath",
+      "a stone arch",
+      "a lantern",
+      "birds",
+      "a balustrade"
+     ]
+    }
    },
    {
     "key": "moon_lake",
@@ -2214,7 +2646,23 @@
     "base": "spirit_spring",
     "en": "a still, shallow lake that reflects two moons, its water glowing softly, lotus lanterns floating on it",
     "seasons": [],
-    "weathers": []
+    "weathers": [],
+    "parts": {
+     "core": "a still shallow lake reflecting two moons, its water glowing softly",
+     "layouts": [
+      "at the water's edge",
+      "on a stepping path",
+      "on a tiny island"
+     ],
+     "details": [
+      "lotus lanterns",
+      "reeds",
+      "a white bridge",
+      "stepping stones",
+      "a drifting boat",
+      "a lily pad"
+     ]
+    }
    },
    {
     "key": "sky_library",
@@ -2223,7 +2671,23 @@
     "en": "a library whose shelves rise into the sky and curve overhead, books drifting slowly between them like birds",
     "indoor": true,
     "seasons": [],
-    "weathers": []
+    "weathers": [],
+    "parts": {
+     "core": "a library whose shelves rise into the sky and curve overhead",
+     "layouts": [
+      "on the open floor",
+      "on a floating ledge",
+      "on a spiral stair"
+     ],
+     "details": [
+      "books drifting like birds",
+      "a reading chair",
+      "ladders into clouds",
+      "a lamp",
+      "a globe",
+      "a cloud rug"
+     ]
+    }
    },
    {
     "key": "season_corridor",
@@ -2232,7 +2696,23 @@
     "en": "an endless corridor of identical doors and windows, each window showing a different season",
     "indoor": true,
     "seasons": [],
-    "weathers": []
+    "weathers": [],
+    "parts": {
+     "core": "an endless corridor of doors",
+     "layouts": [
+      "by a door",
+      "at a window",
+      "far down the hall"
+     ],
+     "details": [
+      "windows of other seasons",
+      "a long rug",
+      "a lamp",
+      "a window of autumn leaves",
+      "a brass doorknob",
+      "a window of blossom"
+     ]
+    }
    },
    {
     "key": "flower_sea",
@@ -2240,7 +2720,23 @@
     "base": "moon_glade",
     "en": "a sea of luminous flowers under a violet night sky, petals drifting upward instead of falling",
     "seasons": [],
-    "weathers": []
+    "weathers": [],
+    "parts": {
+     "core": "a sea of luminous flowers under a violet night sky",
+     "layouts": [
+      "on a hill",
+      "along a path",
+      "in a hollow"
+     ],
+     "details": [
+      "petals drifting upward",
+      "a lone tree",
+      "a stone arch",
+      "floating seeds",
+      "a still pool",
+      "a footbridge"
+     ]
+    }
    },
    {
     "key": "fishbowl_room",
@@ -2249,7 +2745,23 @@
     "en": "her own bedroom filled with clear, glowing air like water, small silver fish swimming slowly past the bed",
     "indoor": true,
     "seasons": [],
-    "weathers": []
+    "weathers": [],
+    "parts": {
+     "core": "her bedroom filled with clear glowing air like water",
+     "layouts": [
+      "by the bed",
+      "near the window",
+      "on the rug"
+     ],
+     "details": [
+      "small silver fish",
+      "a bed",
+      "a lamp",
+      "a curtain",
+      "bubbles",
+      "a rug"
+     ]
+    }
    },
    {
     "key": "star_train",
@@ -2258,7 +2770,23 @@
     "en": "a night train running across a starry sky, the carriage windows full of constellations",
     "indoor": true,
     "seasons": [],
-    "weathers": []
+    "weathers": [],
+    "parts": {
+     "core": "a night train running across a starry sky",
+     "layouts": [
+      "by a window",
+      "along the aisle",
+      "near the doors"
+     ],
+     "details": [
+      "constellation windows",
+      "a table lamp",
+      "velvet seats",
+      "a luggage rack",
+      "a velvet curtain",
+      "a dozing conductor"
+     ]
+    }
    },
    {
     "key": "star_mirrors",
@@ -2267,7 +2795,23 @@
     "en": "a hall of tall mirrors that reflect only drifting stars, never the room or the people in it",
     "indoor": true,
     "seasons": [],
-    "weathers": []
+    "weathers": [],
+    "parts": {
+     "core": "a hall of tall mirrors that reflect only drifting stars",
+     "layouts": [
+      "down a mirror aisle",
+      "in the hall's centre",
+      "in an alcove"
+     ],
+     "details": [
+      "drifting stars",
+      "a velvet stool",
+      "a candle",
+      "a curtain",
+      "a gilded frame",
+      "a chandelier"
+     ]
+    }
    },
    {
     "key": "sky_tea",
@@ -2275,7 +2819,23 @@
     "base": "lodge_terrace",
     "en": "a tea table set on a small island of grass floating in the sky, the cups steaming, small birds perched on their rims",
     "seasons": [],
-    "weathers": []
+    "weathers": [],
+    "parts": {
+     "core": "a tea table on a small floating island of grass in the sky",
+     "layouts": [
+      "at the table",
+      "at the island's edge",
+      "on the grass"
+     ],
+     "details": [
+      "steaming cups",
+      "small birds on the rims",
+      "a teapot",
+      "cushions",
+      "a cake stand",
+      "a flower vase"
+     ]
+    }
    },
    {
     "key": "indoor_snow",
@@ -2284,7 +2844,23 @@
     "en": "a warm living room where snow is falling softly from the ceiling while the fire still burns",
     "indoor": true,
     "seasons": [],
-    "weathers": []
+    "weathers": [],
+    "parts": {
+     "core": "a warm living room with snow falling from the ceiling",
+     "layouts": [
+      "by the sofa",
+      "near the fireplace",
+      "by a window"
+     ],
+     "details": [
+      "the fire still burning",
+      "a sofa",
+      "a rug",
+      "a tea mug",
+      "a cat",
+      "a lamp"
+     ]
+    }
    },
    {
     "key": "lantern_river",
@@ -2292,7 +2868,23 @@
     "base": "water_river",
     "en": "a river of drifting paper lanterns that flows through the air above banks of moss and fog",
     "seasons": [],
-    "weathers": []
+    "weathers": [],
+    "parts": {
+     "core": "a river of paper lanterns flowing through the air",
+     "layouts": [
+      "on a mossy bank",
+      "on a stone bridge",
+      "in a shallow ford"
+     ],
+     "details": [
+      "banks of moss",
+      "fog",
+      "reeds",
+      "a little boat",
+      "stepping stones",
+      "willow fronds"
+     ]
+    }
    },
    {
     "key": "clock_plain",
@@ -2300,7 +2892,23 @@
     "base": "gallery_white",
     "en": "a vast white plain scattered with giant stopped clocks half sunk into pale sand, the sky a soft gradient",
     "seasons": [],
-    "weathers": []
+    "weathers": [],
+    "parts": {
+     "core": "a white plain of giant stopped clocks sunk in pale sand",
+     "layouts": [
+      "on a dune",
+      "beside a clock face",
+      "on the open sand"
+     ],
+     "details": [
+      "a soft gradient sky",
+      "fallen clock hands",
+      "scattered gears",
+      "a pocket watch",
+      "a sand ripple",
+      "a sundial"
+     ]
+    }
    }
   ],
   "world": {
@@ -2338,7 +2946,24 @@
       "tsuru",
       "kamaitachi",
       "snow_lion"
-     ]
+     ],
+     "parts": {
+      "core": "a small mountain shrine in the mist among cedars",
+      "layouts": [
+       "on a mossy gate stair",
+       "in a gravel forecourt",
+       "in a clearing at the path's end"
+      ],
+      "details": [
+       "a stone lantern",
+       "a straw rope with paper streamers",
+       "an offering box",
+       "a stone water basin",
+       "guardian statues",
+       "prayer plaques",
+       "a bronze bell rope"
+      ]
+     }
     },
     {
      "key": "village_well",
@@ -2376,7 +3001,24 @@
      ],
      "times": [
       "commute_pm"
-     ]
+     ],
+     "parts": {
+      "core": "a village well at dusk among thatched roofs",
+      "layouts": [
+       "in an earthen lane",
+       "in a little square",
+       "in a farmyard corner"
+      ],
+      "details": [
+       "a bucket on a rope",
+       "persimmons drying under the eaves",
+       "a stone trough",
+       "a gourd ladle",
+       "strings of red peppers",
+       "beans on a straw mat",
+       "a low stone wall"
+      ]
+     }
     },
     {
      "key": "bamboo_grove",
@@ -2415,7 +3057,24 @@
      "times": [
       "night_out",
       "past_midnight"
-     ]
+     ],
+     "parts": {
+      "core": "a moonlit bamboo grove, fireflies between the stalks",
+      "layouts": [
+       "on a slope",
+       "in a clearing",
+       "by a stream"
+      ],
+      "details": [
+       "an earthen path",
+       "a mossy stone",
+       "fallen leaves",
+       "a footbridge",
+       "a stone lantern",
+       "a pebbly stream",
+       "a thatched shelter"
+      ]
+     }
     },
     {
      "key": "oak_stones",
@@ -2444,7 +3103,24 @@
      "times": [
       "dawn",
       "commute_am"
-     ]
+     ],
+     "parts": {
+      "core": "an ancient oak forest glade in the morning mist",
+      "layouts": [
+       "inside a stone ring",
+       "in an oak hollow",
+       "on a gentle slope"
+      ],
+      "details": [
+       "standing stones",
+       "gnarled roots",
+       "ferns and bluebells",
+       "a mossy fallen trunk",
+       "a flat altar stone",
+       "white mushrooms",
+       "mistletoe overhead"
+      ]
+     }
     },
     {
      "key": "village_square",
@@ -2470,7 +3146,24 @@
       "salamander",
       "kelpie",
       "pegasus"
-     ]
+     ],
+     "parts": {
+      "core": "a medieval village square of timber-framed houses",
+      "layouts": [
+       "in a cobbled square",
+       "in a market corner",
+       "on the church steps"
+      ],
+      "details": [
+       "a stone well",
+       "baskets of apples and bread",
+       "a cart of firewood",
+       "geese by the trough",
+       "an open forge door",
+       "flower boxes",
+       "a wooden bench"
+      ]
+     }
     },
     {
      "key": "marble_cliff",
@@ -2485,7 +3178,24 @@
       "succubus",
       "griffin",
       "pegasus"
-     ]
+     ],
+     "parts": {
+      "core": "a sea cliff above breaking waves, a ruined marble temple",
+      "layouts": [
+       "on the temple terrace",
+       "on a cliff-edge path",
+       "in the fallen portico"
+      ],
+      "details": [
+       "white marble columns",
+       "wild thyme",
+       "a toppled capital",
+       "a marble step",
+       "wind-bent olive trees",
+       "wheeling gulls",
+       "a lichened altar"
+      ]
+     }
     },
     {
      "key": "nile_bank",
@@ -2494,7 +3204,24 @@
      "en": "the reed-lined bank of the Nile at sunrise — papyrus skiffs, palm trees and ibises wading in the shallows",
      "creatures": [
       "sphinx"
-     ]
+     ],
+     "parts": {
+      "core": "the reed-lined bank of the Nile at sunrise",
+      "layouts": [
+       "on a mud landing",
+       "on a dyke path above the fields",
+       "in a still shallow bay"
+      ],
+      "details": [
+       "papyrus skiffs",
+       "palm trees",
+       "ibises wading in the shallows",
+       "a clay water jar",
+       "a wooden shaduf",
+       "lotus flowers",
+       "nets drying on poles"
+      ]
+     }
     },
     {
      "key": "temple_court",
@@ -2503,7 +3230,24 @@
      "en": "a sandstone temple court with painted columns, a shallow pool and lotus flowers",
      "creatures": [
       "sphinx"
-     ]
+     ],
+     "parts": {
+      "core": "a sandstone temple court",
+      "layouts": [
+       "in an open court",
+       "in a shaded colonnade",
+       "on the inner gate steps"
+      ],
+      "details": [
+       "painted columns",
+       "a shallow pool",
+       "lotus flowers",
+       "an offering table",
+       "bronze incense stands",
+       "carved sphinxes",
+       "palm-leaf fans"
+      ]
+     }
     },
     {
      "key": "winter_lake",
@@ -2518,7 +3262,23 @@
      ],
      "times": [
       "commute_pm"
-     ]
+     ],
+     "parts": {
+      "core": "a snowy pine forest at dusk by a frozen lake",
+      "layouts": [
+       "on the open shore",
+       "by a frozen inlet",
+       "out on a rocky point"
+      ],
+      "details": [
+       "a birchbark canoe",
+       "snow-laden boughs",
+       "animal tracks",
+       "a ring of fire stones",
+       "snowshoes against a tree",
+       "a snowy fallen log"
+      ]
+     }
     },
     {
      "key": "lakeside_camp",
@@ -2527,19 +3287,70 @@
      "en": "a lakeside camp of birchbark lodges, smoke curling from the fire and drying racks by the water",
      "creatures": [
       "wendigo"
-     ]
+     ],
+     "parts": {
+      "core": "a lakeside camp of birchbark lodges",
+      "layouts": [
+       "on the gravel shore",
+       "in the space between lodges",
+       "on a grassy bank"
+      ],
+      "details": [
+       "smoke curling from the fire",
+       "drying racks by the water",
+       "a canoe on the shore",
+       "baskets of berries",
+       "furs airing on a pole",
+       "a cooking pot over the fire",
+       "paddles against a log"
+      ]
+     }
     },
     {
      "key": "crossroads",
      "ko": "해 질 녘 외딴 갈림길",
      "base": "street_alley",
-     "en": "a lonely crossroads at twilight — an old milestone, a single crooked tree and the road running off into the hills"
+     "en": "a lonely crossroads at twilight — an old milestone, a single crooked tree and the road running off into the hills",
+     "parts": {
+      "core": "a lonely crossroads at twilight in the hills",
+      "layouts": [
+       "at the dusty fork of the roads",
+       "on a grassy verge",
+       "on a low rise above the roads"
+      ],
+      "details": [
+       "an old milestone",
+       "a single crooked tree",
+       "a cairn of piled stones",
+       "a broken cart wheel",
+       "a blank wooden signpost",
+       "a dry-stone wall",
+       "the road running off into the hills"
+      ]
+     }
     },
     {
      "key": "wild_spring",
      "ko": "산속 노천 온천",
      "base": "spa_onsen",
-     "en": "a wild hot spring among mossy rocks in the mountains, steam rising into the cold air"
+     "en": "a wild hot spring among mossy rocks in the mountains, steam rising into the cold air",
+     "parts": {
+      "core": "a wild hot spring in the mountains, steam rising",
+      "layouts": [
+       "in a rock basin",
+       "among stepped pools",
+       "beside a stream"
+      ],
+      "details": [
+       "mossy boulders",
+       "dwarf pines",
+       "a bamboo spout",
+       "flat stones at the edge",
+       "a rushing stream",
+       "dripping ferns",
+       "a wooden bucket"
+      ]
+     }
     },
     {
      "key": "moon_road",
@@ -2549,7 +3360,23 @@
      "times": [
       "night_out",
       "past_midnight"
-     ]
+     ],
+     "parts": {
+      "core": "a mountain road at night under the full moon",
+      "layouts": [
+       "on a ridge path",
+       "at a switchback bend",
+       "in a high pass"
+      ],
+      "details": [
+       "the dark valley below",
+       "a wayside marker",
+       "wind-bent pines",
+       "a low stone wall",
+       "a gorge bridge",
+       "silvered grass"
+      ]
+     }
     },
     {
      "key": "tea_house",
@@ -2559,7 +3386,24 @@
      "indoor": true,
      "regions": [
       "east"
-     ]
+     ],
+     "parts": {
+      "core": "a tea house room above terraced tea fields",
+      "layouts": [
+       "in an open room with sliding screens",
+       "in a raised alcove by the veranda",
+       "in a narrow room along the balcony"
+      ],
+      "details": [
+       "reed mats",
+       "a low table with a clay teapot and cups",
+       "screens open onto misty green slopes",
+       "an iron kettle on a brazier",
+       "a hanging ink painting of bamboo",
+       "a single branch in a vase",
+       "baskets of fresh tea leaves"
+      ]
+     }
     },
     {
      "key": "lotus_pavilion",
@@ -2568,7 +3412,24 @@
      "en": "a painted wooden pavilion over a lotus pond — curved eaves, a low railing to lean on, pink blossoms and broad leaves crowding the still water",
      "regions": [
       "east"
-     ]
+     ],
+     "parts": {
+      "core": "a painted wooden pavilion over a lotus pond",
+      "layouts": [
+       "on the open floor under curved eaves",
+       "on a zigzag bridge out to the pavilion",
+       "in the pavilion corner above the water"
+      ],
+      "details": [
+       "a low railing to lean on",
+       "pink lotus blossoms",
+       "broad leaves crowding the still water",
+       "carp gliding below",
+       "a stone table with stools",
+       "red lacquered pillars",
+       "willows trailing on the pond"
+      ]
+     }
     },
     {
      "key": "inn_cypress_bath",
@@ -2578,7 +3439,24 @@
      "indoor": true,
      "regions": [
       "east"
-     ]
+     ],
+     "parts": {
+      "core": "the cypress-wood bath of an old hot-spring inn",
+      "layouts": [
+       "in a bath room of pale planks",
+       "in a half-open bath under a deep roof",
+       "in a corner bath by the garden screen"
+      ],
+      "details": [
+       "a square tub of steaming water",
+       "wooden buckets",
+       "a paper screen open onto a moss garden",
+       "folded cotton towels",
+       "a little wooden stool",
+       "a bamboo water spout",
+       "a garden stone lantern"
+      ]
+     }
     },
     {
      "key": "herb_cloister",
@@ -2587,7 +3465,24 @@
      "en": "a monastery cloister garden — a stone arcade around raised beds of sage, rue and lavender, a well at the centre and a wooden bench in the shade",
      "regions": [
       "west"
-     ]
+     ],
+     "parts": {
+      "core": "a monastery cloister garden ringed by a stone arcade",
+      "layouts": [
+       "on the gravel walk between the beds",
+       "in a shaded corner of the arcade",
+       "in the open garden square"
+      ],
+      "details": [
+       "raised beds of sage and lavender",
+       "a well at the centre",
+       "a wooden bench in the shade",
+       "a stone basin with a dipper",
+       "clay pots of seedlings",
+       "herbs drying on a rack",
+       "a pear tree trained on the wall"
+      ]
+     }
     },
     {
      "key": "castle_kitchen",
@@ -2597,7 +3492,24 @@
      "indoor": true,
      "regions": [
       "west"
-     ]
+     ],
+     "parts": {
+      "core": "a great castle kitchen with a hearth wide enough to walk into",
+      "layouts": [
+       "on the long flagstoned floor",
+       "in the corner by the bread oven",
+       "under a scullery arch off the main hall"
+      ],
+      "details": [
+       "copper pots on hooks",
+       "a scrubbed oak table of bread and onions",
+       "herbs drying from the beams",
+       "a spit before the fire",
+       "sacks of flour",
+       "a barrel of apples",
+       "stacks of earthenware bowls"
+      ]
+     }
     },
     {
      "key": "mead_hall",
@@ -2608,7 +3520,24 @@
      "hide": true,
      "regions": [
       "west"
-     ]
+     ],
+     "parts": {
+      "core": "a timber mead hall with a long fire pit down the middle",
+      "layouts": [
+       "in the long hall between carved pillars",
+       "on the raised dais at the far end",
+       "by the benches along the side walls"
+      ],
+      "details": [
+       "carved pillars",
+       "shields along the walls",
+       "benches at long tables",
+       "horns of mead",
+       "furs over the benches",
+       "a loom in the corner",
+       "hounds dozing by the fire"
+      ]
+     }
     },
     {
      "key": "caravanserai",
@@ -2618,7 +3547,23 @@
      "hide": true,
      "regions": [
       "mideast"
-     ]
+     ],
+     "parts": {
+      "core": "a caravanserai courtyard with arched stone galleries on every side",
+      "layouts": [
+       "in the open yard around the trough",
+       "in the shade of a gallery arch",
+       "on the upper gallery"
+      ],
+      "details": [
+       "camels kneeling by a stone trough",
+       "bales of rugs and spices",
+       "brass lanterns in the arches",
+       "a well with a pulley",
+       "saddlebags on the flagstones",
+       "a copper coffee pot on embers"
+      ]
+     }
     },
     {
      "key": "bath_rest_room",
@@ -2628,7 +3573,24 @@
      "indoor": true,
      "regions": [
       "mideast"
-     ]
+     ],
+     "parts": {
+      "core": "the domed resting room of an old bathhouse",
+      "layouts": [
+       "in a round room under the dome",
+       "in an alcove of cushioned benches",
+       "on a step down to the warm room"
+      ],
+      "details": [
+       "cushioned stone benches",
+       "mint tea on a brass tray",
+       "light falling in shafts from star-shaped openings",
+       "a marble fountain basin",
+       "striped cotton towels",
+       "carved wooden screens",
+       "wooden bath clogs"
+      ]
+     }
     },
     {
      "key": "palm_oasis",
@@ -2637,7 +3599,23 @@
      "en": "a date-palm oasis in the desert — a spring-fed pool ringed with palms and reeds, a clay jar at the water's edge and dunes glowing beyond the trees",
      "regions": [
       "mideast"
-     ]
+     ],
+     "parts": {
+      "core": "a date-palm oasis in the desert, dunes glowing beyond the trees",
+      "layouts": [
+       "on the shady bank of the pool",
+       "in a sandy clearing among the palms",
+       "at the oasis edge"
+      ],
+      "details": [
+       "a spring-fed pool ringed with reeds",
+       "a clay jar at the water's edge",
+       "clusters of ripe dates",
+       "a resting camel",
+       "a woven palm mat",
+       "a mud-brick garden wall"
+      ]
+     }
     },
     {
      "key": "river_market",
@@ -2647,7 +3625,24 @@
      "hide": true,
      "regions": [
       "africa"
-     ]
+     ],
+     "parts": {
+      "core": "a riverside market under shade awnings of palm thatch",
+      "layouts": [
+       "on the muddy landing",
+       "in the lane of stalls along the bank",
+       "in a busy corner under a big tree"
+      ],
+      "details": [
+       "dugout canoes on the bank",
+       "stalls of woven baskets",
+       "dried fish",
+       "piles of yams",
+       "bright cloth on poles",
+       "stacked clay pots",
+       "calabashes of palm wine"
+      ]
+     }
     },
     {
      "key": "baobab_shade",
@@ -2656,7 +3651,24 @@
      "en": "a village gathering place in the shade of a great baobab — carved stools, a cooking fire under a clay pot and goats dozing around the trunk",
      "regions": [
       "africa"
-     ]
+     ],
+     "parts": {
+      "core": "a village gathering place in the shade of a great baobab",
+      "layouts": [
+       "on the bare earth around the trunk",
+       "at the edge of the shade by the huts",
+       "on a path under the branches"
+      ],
+      "details": [
+       "carved stools",
+       "a cooking fire under a clay pot",
+       "goats dozing around the trunk",
+       "a woven mat",
+       "thatched huts",
+       "a wooden drum",
+       "gourds hanging from a branch"
+      ]
+     }
     },
     {
      "key": "mudbrick_court",
@@ -2665,7 +3677,24 @@
      "en": "the courtyard of a mud-brick house — walls painted with bold patterns, clay water pots by a carved doorway, a low stool and grain drying on a mat",
      "regions": [
       "africa"
-     ]
+     ],
+     "parts": {
+      "core": "the courtyard of a mud-brick house, walls painted in bold patterns",
+      "layouts": [
+       "in the swept yard",
+       "in a corner under a reed awning",
+       "at the house threshold"
+      ],
+      "details": [
+       "clay water pots",
+       "a carved doorway",
+       "a low stool",
+       "grain drying on a mat",
+       "a wooden mortar and pestle",
+       "a calabash bowl",
+       "a goat tethered by the wall"
+      ]
+     }
     },
     {
      "key": "cenote",
@@ -2674,7 +3703,23 @@
      "en": "a cenote deep in the jungle — a round pool of clear blue water inside a limestone sinkhole, hanging roots and vines and a beam of light from above",
      "regions": [
       "americas"
-     ]
+     ],
+     "parts": {
+      "core": "a jungle cenote, a round pool of clear blue water in a limestone sinkhole",
+      "layouts": [
+       "on a rock ledge above the water",
+       "on stone steps down the wall",
+       "at the far edge under the overhang"
+      ],
+      "details": [
+       "hanging roots and vines",
+       "a beam of light from above",
+       "swallows across the opening",
+       "dripping rock",
+       "a wooden ladder",
+       "small fish in the clear water"
+      ]
+     }
     },
     {
      "key": "canoe_landing",
@@ -2683,7 +3728,23 @@
      "en": "a canoe landing on a forest river — dugout and bark canoes pulled up on the shingle, paddles leaning on a log and tall trees mirrored in the slow water",
      "regions": [
       "americas"
-     ]
+     ],
+     "parts": {
+      "core": "a canoe landing on a forest river, tall trees mirrored in the slow water",
+      "layouts": [
+       "on the shingle bank at the bend",
+       "on a sandy spit",
+       "at the forest edge above the landing"
+      ],
+      "details": [
+       "dugout and bark canoes on the shingle",
+       "paddles leaning on a log",
+       "a woven fish trap",
+       "a smouldering fire ring",
+       "a heron on a snag",
+       "a basket of river fish"
+      ]
+     }
     },
     {
      "key": "maize_field",
@@ -2696,7 +3757,23 @@
      "seasons": [
       "summer",
       "autumn"
-     ]
+     ],
+     "parts": {
+      "core": "a maize field at harvest, tall green stalks",
+      "layouts": [
+       "on a path between the rows",
+       "at the field edge by the forest",
+       "in an open patch mid-field"
+      ],
+      "details": [
+       "beans and squash between the rows",
+       "a raised wooden watch platform",
+       "baskets of fresh cobs",
+       "a clay water jar",
+       "a digging stick",
+       "a straw scarecrow"
+      ]
+     }
     },
     {
      "key": "stepwell",
@@ -2705,7 +3782,23 @@
      "en": "a carved stone stepwell — tier upon tier of steps descending to still green water, pillared galleries in the shade and a brass pot on the lowest step",
      "regions": [
       "south"
-     ]
+     ],
+     "parts": {
+      "core": "a carved stone stepwell, tiers of steps descending to still green water",
+      "layouts": [
+       "on a landing halfway down",
+       "on the top terrace",
+       "on the lowest step by the water"
+      ],
+      "details": [
+       "pillared galleries in the shade",
+       "a brass pot on a step",
+       "carved niches",
+       "pigeons on the ledges",
+       "a rope and bucket",
+       "marigold petals on the water"
+      ]
+     }
     },
     {
      "key": "river_ghat",
@@ -2715,7 +3808,23 @@
      "hide": true,
      "regions": [
       "south"
-     ]
+     ],
+     "parts": {
+      "core": "stone ghat steps down to a wide holy river",
+      "layouts": [
+       "on the broad steps at the water",
+       "on a stone platform above the river",
+       "on a landing by a small shrine"
+      ],
+      "details": [
+       "floating marigold garlands",
+       "small moored boats",
+       "temple spires along the bank",
+       "brass oil lamps on a step",
+       "a big cloth umbrella",
+       "saris drying on the steps"
+      ]
+     }
     },
     {
      "key": "water_garden",
@@ -2724,7 +3833,23 @@
      "en": "a palace water garden — a long marble channel of still water, small fountains, a carved stone screen and a canopied pavilion with cushions at the far end",
      "regions": [
       "south"
-     ]
+     ],
+     "parts": {
+      "core": "a palace water garden, a long marble channel of still water",
+      "layouts": [
+       "on the walk beside the channel",
+       "on the terrace at the head",
+       "at the far end by the pavilion"
+      ],
+      "details": [
+       "small fountains",
+       "a carved stone screen",
+       "a canopied pavilion with cushions",
+       "rose beds",
+       "rows of cypress",
+       "a marble seat by the water"
+      ]
+     }
     }
    ],
    "fantasy": [
@@ -2734,14 +3859,49 @@
      "base": "street_cafe",
      "en": "an adventurers' guild hall at midday — long oak tables, a wall of pinned parchments with no readable writing, a fire in a stone hearth, travellers comparing maps",
      "indoor": true,
-     "hide": true
+     "hide": true,
+     "parts": {
+      "core": "an adventurers' guild hall at midday",
+      "layouts": [
+       "in a long hall under smoke-dark beams",
+       "on a mezzanine above the main floor",
+       "in the corner by the notice wall"
+      ],
+      "details": [
+       "long oak tables",
+       "a wall of pinned parchments with no readable writing",
+       "a fire in a stone hearth",
+       "travellers comparing blank maps",
+       "a bar counter of scarred oak",
+       "shields and trophies on the pillars",
+       "a staircase to the upper rooms",
+       "packs and bedrolls heaped by the door"
+      ]
+     }
     },
     {
      "key": "market_square",
      "ko": "하이 판타지 도시 장터",
      "base": "street_market",
      "en": "a market square of a high-fantasy city — striped awnings, baskets of softly glowing fruit, a fountain carved with dragons",
-     "hide": true
+     "hide": true,
+     "parts": {
+      "core": "a market square of a high-fantasy city",
+      "layouts": [
+       "on the open cobbles",
+       "along the row of stalls",
+       "on the fountain steps"
+      ],
+      "details": [
+       "striped awnings",
+       "baskets of softly glowing fruit",
+       "a dragon fountain",
+       "bolts of silk",
+       "caged songbirds",
+       "a spice stall",
+       "carved archways"
+      ]
+     }
     },
     {
      "key": "tavern",
@@ -2754,7 +3914,24 @@
       "night_out",
       "past_midnight"
      ],
-     "hide": true
+     "hide": true,
+     "parts": {
+      "core": "a timber tavern at night",
+      "layouts": [
+       "in a low-beamed room",
+       "along the long bar",
+       "in a snug by the hearth"
+      ],
+      "details": [
+       "candles on the tables",
+       "a bard by the hearth",
+       "tankards",
+       "hanging lanterns",
+       "a cask counter",
+       "a stair to the gallery",
+       "a dozing hound"
+      ]
+     }
     },
     {
      "key": "armoury",
@@ -2762,19 +3939,69 @@
      "base": "maintenance_shed",
      "en": "an armoury alcove in a mage-tower — racks of staves and blades, oil cloths, a whetstone wheel and light through a lancet window",
      "indoor": true,
-     "gear": true
+     "gear": true,
+     "parts": {
+      "core": "an armoury alcove in a mage-tower",
+      "layouts": [
+       "in a narrow stone alcove",
+       "in a round tower room",
+       "in a vaulted passage"
+      ],
+      "details": [
+       "racks of staves and blades",
+       "oil cloths",
+       "a whetstone wheel",
+       "light through a lancet window",
+       "a worktable of scabbards",
+       "a mail shirt on a stand",
+       "a rack of round shields"
+      ]
+     }
     },
     {
      "key": "herb_garden",
      "ko": "마법 학원의 약초 정원",
      "base": "greenhouse",
-     "en": "a walled herb garden of a wizards' academy — raised beds of shimmering herbs, glass bell jars and a sundial"
+     "en": "a walled herb garden of a wizards' academy — raised beds of shimmering herbs, glass bell jars and a sundial",
+     "parts": {
+      "core": "a walled herb garden of a wizards' academy",
+      "layouts": [
+       "on a gravel path",
+       "in a sunken square",
+       "in a vine-covered corner"
+      ],
+      "details": [
+       "raised beds of shimmering herbs",
+       "glass bell jars",
+       "a sundial",
+       "a wooden bench",
+       "a stone birdbath",
+       "trellised vines",
+       "a potting table"
+      ]
+     }
     },
     {
      "key": "elf_bath",
      "ko": "엘프의 산 목욕탕",
      "base": "spa_onsen",
-     "en": "a mountain bathhouse of the elves — a steaming rock pool under carved wooden eaves, glowing moss on the stones"
+     "en": "a mountain bathhouse of the elves — a steaming rock pool under carved wooden eaves, glowing moss on the stones",
+     "parts": {
+      "core": "an elven mountain bathhouse, a steaming rock pool",
+      "layouts": [
+       "under carved eaves",
+       "on a terrace of pools",
+       "in a cave-like nook"
+      ],
+      "details": [
+       "glowing moss",
+       "a bamboo spout",
+       "smooth stepping stones",
+       "folded linen towels",
+       "a cedar bench",
+       "ferns over the water"
+      ]
+     }
     },
     {
      "key": "castle_wall",
@@ -2783,21 +4010,70 @@
      "en": "the castle wall walk at sunset — crenellations, plain banners stirring, the kingdom's valley below",
      "times": [
       "commute_pm"
-     ]
+     ],
+     "parts": {
+      "core": "the castle wall walk at sunset",
+      "layouts": [
+       "at a corner tower",
+       "on the long rampart",
+       "atop the gatehouse"
+      ],
+      "details": [
+       "crenellations",
+       "plain banners",
+       "the valley below",
+       "a brazier",
+       "a stone stair",
+       "a sentry bench"
+      ]
+     }
     },
     {
      "key": "royal_library",
      "ko": "왕립 학원 도서관",
      "base": "library_reading",
      "en": "a vaulted library of the royal academy — tall ladders, chained tomes and candle-lit reading desks",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "a vaulted royal academy library",
+      "layouts": [
+       "down the main aisle",
+       "up on the gallery",
+       "in a quiet bay"
+      ],
+      "details": [
+       "tall ladders",
+       "chained tomes",
+       "candle-lit desks",
+       "a great globe",
+       "stained glass",
+       "a reading couch"
+      ]
+     }
     },
     {
      "key": "inn_room",
      "ko": "처마 밑 여관 방",
      "base": "travel_lodge",
      "en": "an inn room under the eaves — a quilted bed, a washbasin, her boots by the door and a window onto the night town",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "an inn room under the eaves",
+      "layouts": [
+       "beneath the sloping ceiling",
+       "by a dormer window",
+       "in a corner by the stair"
+      ],
+      "details": [
+       "a quilted bed",
+       "a washbasin",
+       "her boots by the door",
+       "a window onto the night town",
+       "a candle on a stool",
+       "a clothes chest",
+       "a rag rug on the planks"
+      ]
+     }
     },
     {
      "key": "harbour",
@@ -2808,14 +4084,47 @@
      "times": [
       "dawn",
       "commute_am"
-     ]
+     ],
+     "parts": {
+      "core": "a fantasy harbour in the morning",
+      "layouts": [
+       "on the stone quay",
+       "on a wooden jetty",
+       "on the harbour steps"
+      ],
+      "details": [
+       "tall ships with painted sails",
+       "gulls",
+       "crates of spices",
+       "coiled ropes",
+       "a lighthouse",
+       "fishing nets",
+       "mooring posts"
+      ]
+     }
     },
     {
      "key": "training_yard",
      "ko": "기사단 훈련장",
      "base": "sports_court",
      "en": "a training yard of the knights' order — sand ground, straw targets, weapon racks and a water trough",
-     "gear": true
+     "gear": true,
+     "parts": {
+      "core": "a knights' training yard of sand ground",
+      "layouts": [
+       "in an open yard",
+       "in a fenced ring",
+       "in a shaded arcade"
+      ],
+      "details": [
+       "straw targets",
+       "weapon racks",
+       "a water trough",
+       "wooden dummies",
+       "a weapon bench",
+       "a pennant pole"
+      ]
+     }
     },
     {
      "key": "bakery",
@@ -2827,7 +4136,24 @@
       "dawn",
       "commute_am"
      ],
-     "hide": true
+     "hide": true,
+     "parts": {
+      "core": "a bakery of the high town at dawn",
+      "layouts": [
+       "in a warm room behind the shop",
+       "at the shop counter",
+       "in a flour-dusted corner"
+      ],
+      "details": [
+       "loaves on the stone oven ledge",
+       "flour in the air",
+       "a cat on the sill",
+       "a long kneading table",
+       "wicker baskets of rolls",
+       "copper scales",
+       "sacks of flour"
+      ]
+     }
     },
     {
      "key": "midsummer_green",
@@ -2837,34 +4163,119 @@
      "hide": true,
      "seasons": [
       "summer"
-     ]
+     ],
+     "parts": {
+      "core": "a midsummer festival on the town green",
+      "layouts": [
+       "in the dancing ring",
+       "in a stall row",
+       "at the green's edge"
+      ],
+      "details": [
+       "ribbon poles",
+       "lantern strings",
+       "dancers",
+       "food stalls",
+       "flower crowns",
+       "a fiddler on a barrel",
+       "trestle tables"
+      ]
+     }
     },
     {
      "key": "sky_ferry",
      "ko": "떠 있는 섬의 하늘 나룻배",
      "base": "airship_deck",
-     "en": "the deck of a sky ferry moored at a floating island — a carved wooden railing, coiled ropes, a painted sail furled overhead and clouds drifting below the hull"
+     "en": "the deck of a sky ferry moored at a floating island — a carved wooden railing, coiled ropes, a painted sail furled overhead and clouds drifting below the hull",
+     "parts": {
+      "core": "the deck of a sky ferry moored at a floating island, clouds drifting below the hull",
+      "layouts": [
+       "on the open main deck",
+       "on the raised stern deck",
+       "on the gangway to the island"
+      ],
+      "details": [
+       "a carved wooden railing",
+       "coiled ropes",
+       "a painted sail furled overhead",
+       "a ship's wheel",
+       "cargo barrels",
+       "a brass spyglass on a stand",
+       "a bench along the rail"
+      ]
+     }
     },
     {
      "key": "tree_bedroom",
      "ko": "엘프 나무 위 침실",
      "base": "window_seat",
      "en": "an elven tree-house bedroom — a curved window seat of pale living wood, a quilt of leaf-green silk and branches pressing against the round window",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "an elven tree-house bedroom of pale living wood",
+      "layouts": [
+       "in a round room inside the trunk",
+       "in a nook among the branches",
+       "in a loft under a leafy roof"
+      ],
+      "details": [
+       "a curved window seat",
+       "a quilt of leaf-green silk",
+       "branches against the round window",
+       "a lantern of glowing seeds",
+       "a low carved bed",
+       "a shelf of polished shells",
+       "a woven rug"
+      ]
+     }
     },
     {
      "key": "academy_lounge",
      "ko": "마법 학원 기숙사 휴게실",
      "base": "boardgame_cafe",
      "en": "a common room of the wizards' academy dormitory — worn armchairs by a stone hearth, a carved game board mid-play on the table and shelves of spellbooks",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "a common room of the wizards' academy dormitory",
+      "layouts": [
+       "in a long room with a hearth",
+       "in a nook under a stair",
+       "in a bay window corner"
+      ],
+      "details": [
+       "worn armchairs by a stone hearth",
+       "a carved game board mid-play",
+       "shelves of spellbooks",
+       "a teapot on a low table",
+       "a sleeping cat",
+       "floor cushions",
+       "a window seat"
+      ]
+     }
     },
     {
      "key": "apothecary",
      "ko": "연금술사의 약방",
      "base": "flower_shop",
      "en": "an alchemist's apothecary — shelves of stoppered bottles in coloured glass, dried herbs hanging from the beams and a brass scale on the worktable",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "an alchemist's apothecary in an old timbered house",
+      "layouts": [
+       "in a narrow shop behind a bow window",
+       "in a back room lined with drawers",
+       "in a low-beamed corner by the stove"
+      ],
+      "details": [
+       "shelves of stoppered bottles in coloured glass",
+       "dried herbs hanging from the beams",
+       "a brass scale on the worktable",
+       "a stone mortar and pestle",
+       "a worn oak shop counter",
+       "jars of dried roots and seeds",
+       "a glass alembic bubbling softly"
+      ]
+     }
     },
     {
      "key": "ball_balcony",
@@ -2874,33 +4285,117 @@
      "times": [
       "night_out",
       "past_midnight"
-     ]
+     ],
+     "parts": {
+      "core": "a palace balcony during a ball at night, the moonlit gardens dark below",
+      "layouts": [
+       "on a wide terrace",
+       "in a corner bay",
+       "at the top of a stair"
+      ],
+      "details": [
+       "a carved stone balustrade",
+       "music and candlelight from tall open doors",
+       "potted orange trees",
+       "a marble bench",
+       "a statue niche",
+       "climbing roses"
+      ]
+     }
     },
     {
      "key": "griffin_stable",
      "ko": "그리핀 마구간",
      "base": "pet_horse",
-     "en": "griffin stables — high timber stalls, fresh straw, a feathered griffin dozing with its head over a half-door, grooming brushes and a feed pail on a hook"
+     "en": "griffin stables — high timber stalls, fresh straw, a feathered griffin dozing with its head over a half-door, grooming brushes and a feed pail on a hook",
+     "parts": {
+      "core": "griffin stables with high timber stalls",
+      "layouts": [
+       "in the long aisle between the stalls",
+       "in a roomy loose box",
+       "at the edge of the hayloft above"
+      ],
+      "details": [
+       "fresh straw on the floor",
+       "a feathered griffin dozing with its head over a half-door",
+       "grooming brushes on a shelf",
+       "a feed pail on a hook",
+       "winged saddles on wall racks",
+       "a stone water trough",
+       "a hay rack heaped full"
+      ]
+     }
     },
     {
      "key": "steam_hut",
      "ko": "엘프 숲 증기 오두막",
      "base": "spa_sauna",
      "en": "a steam hut in the elven woods — cedar benches, hot stones hissing under a ladle of water, birch whisks and green light through a small round window",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "a steam hut in the elven woods",
+      "layouts": [
+       "in a small room of cedar planks",
+       "in a hut with two tiers of benches",
+       "in a hut beside a cold forest pool"
+      ],
+      "details": [
+       "wide cedar benches",
+       "hot stones hissing under a ladle of water",
+       "bundles of birch whisks",
+       "green light through a small round window",
+       "a wooden bucket and ladle",
+       "folded linen towels on a peg",
+       "a carved leaf-pattern door"
+      ]
+     }
     },
     {
      "key": "glow_orchard",
      "ko": "빛나는 과수원",
      "base": "pet_rabbit",
-     "en": "an enchanted orchard — rows of apple trees with fruit glowing faintly gold, a wicker basket in the grass, a ladder against a trunk and rabbits under the boughs"
+     "en": "an enchanted orchard — rows of apple trees with fruit glowing faintly gold, a wicker basket in the grass, a ladder against a trunk and rabbits under the boughs",
+     "parts": {
+      "core": "an enchanted orchard of apple trees, fruit glowing faintly gold",
+      "layouts": [
+       "in a grassy row between trees",
+       "in an open clearing",
+       "by the old orchard wall"
+      ],
+      "details": [
+       "a wicker basket in the grass",
+       "a ladder against a trunk",
+       "rabbits under the boughs",
+       "a stone wall",
+       "fallen glowing apples",
+       "a wooden cart",
+       "a small well"
+      ]
+     }
     },
     {
      "key": "tailor_atelier",
      "ko": "윗마을 재단사 공방",
      "base": "tailor_room",
      "en": "a tailor's atelier in the high town — bolts of silk and velvet on the shelves, a dress form in half-pinned brocade, chalk and shears on the long table",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "a tailor's atelier in the high town",
+      "layouts": [
+       "in a long workroom under tall windows",
+       "in a fitting corner with a little dais",
+       "in a bay of shelves at the back"
+      ],
+      "details": [
+       "bolts of silk and velvet on the shelves",
+       "a dress form in half-pinned brocade",
+       "chalk and shears on the long table",
+       "a tall gilt fitting mirror",
+       "baskets of coloured thread spools",
+       "a rail of finished gowns",
+       "a velvet pincushion and lace trimmings"
+      ]
+     }
     },
     {
      "key": "frozen_lake_fair",
@@ -2910,14 +4405,47 @@
      "hide": true,
      "seasons": [
       "winter"
-     ]
+     ],
+     "parts": {
+      "core": "a winter fair on a frozen lake, snowy pines along the shore",
+      "layouts": [
+       "out on the ice",
+       "in a stall row",
+       "on the shore jetty"
+      ],
+      "details": [
+       "skaters on the ice",
+       "stalls of roast chestnuts",
+       "spiced wine",
+       "lantern strings",
+       "a bench of skates",
+       "a sleigh",
+       "a brazier"
+      ]
+     }
     },
     {
      "key": "minstrel_room",
      "ko": "극장 뒤 악사 대기실",
      "base": "backstage_dressing",
      "en": "the minstrels' room behind the theatre — lutes and drums on the shelves, a mirror ringed with candles and a rail of embroidered costumes",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "the minstrels' room behind the theatre",
+      "layouts": [
+       "in a cramped backroom",
+       "in a long dressing room",
+       "just off the wings"
+      ],
+      "details": [
+       "lutes and drums on shelves",
+       "a mirror ringed with candles",
+       "a rail of embroidered costumes",
+       "a stool",
+       "a trunk of masks",
+       "a painted screen"
+      ]
+     }
     },
     {
      "key": "spirit_market",
@@ -2928,7 +4456,23 @@
      "times": [
       "night_out",
       "past_midnight"
-     ]
+     ],
+     "parts": {
+      "core": "a night market of the spirits",
+      "layouts": [
+       "in a winding lane of stalls",
+       "in a square under a canopy of lanterns",
+       "in a market along an arched bridge"
+      ],
+      "details": [
+       "paper lanterns floating unaided",
+       "stalls of glowing sweets",
+       "carved masks on strings",
+       "small wisps drifting between the awnings",
+       "trays of glass charms",
+       "a steaming tea stall with low stools"
+      ]
+     }
     }
    ],
    "steampunk": [
@@ -2938,7 +4482,24 @@
      "base": "maintenance_shed",
      "en": "her own brass-fitted workshop — a long bench of gauges, springs and oil cans, a gaslight lamp and tools hung in neat rows",
      "indoor": true,
-     "gear": true
+     "gear": true,
+     "parts": {
+      "core": "her own brass-fitted workshop",
+      "layouts": [
+       "in a long room under a skylight",
+       "in a cramped attic workshop",
+       "in a corner bay of shelves"
+      ],
+      "details": [
+       "a long bench of gauges and oil cans",
+       "a gaslight lamp",
+       "tools hung in neat rows",
+       "a brass vice",
+       "a half-built clockwork bird",
+       "drawers of tiny cogs",
+       "a stool by the lathe"
+      ]
+     }
     },
     {
      "key": "tea_room",
@@ -2946,7 +4507,24 @@
      "base": "street_cafe",
      "en": "a glass-roofed tea room — wrought-iron chairs, a brass samovar, cakes under glass domes and ladies and gentlemen chatting",
      "indoor": true,
-     "hide": true
+     "hide": true,
+     "parts": {
+      "core": "a glass-roofed tea room",
+      "layouts": [
+       "in a bright conservatory hall",
+       "in a palm-shaded corner",
+       "in the window bay"
+      ],
+      "details": [
+       "wrought-iron chairs",
+       "a brass samovar",
+       "cakes under glass domes",
+       "chatting ladies and gentlemen",
+       "potted palms",
+       "a tiered cake stand",
+       "lace tablecloths"
+      ]
+     }
     },
     {
      "key": "grand_station",
@@ -2954,7 +4532,23 @@
      "base": "street_station",
      "en": "a grand railway station — a cast-iron and glass roof, a gleaming locomotive breathing white steam, porters with trolleys",
      "indoor": true,
-     "hide": true
+     "hide": true,
+     "parts": {
+      "core": "a grand railway station under a cast-iron and glass roof",
+      "layouts": [
+       "along a long platform",
+       "out on the concourse",
+       "at the platform's end"
+      ],
+      "details": [
+       "a locomotive breathing white steam",
+       "porters with trolleys",
+       "a great clock",
+       "trunks on a cart",
+       "iron benches",
+       "a newspaper kiosk with blank boards"
+      ]
+     }
     },
     {
      "key": "mooring_tower",
@@ -2963,7 +4557,23 @@
      "en": "a mooring tower for airships at dusk — a brass gangway, mooring ropes and the city's clock towers below",
      "times": [
       "commute_pm"
-     ]
+     ],
+     "parts": {
+      "core": "an airship mooring tower at dusk",
+      "layouts": [
+       "on the top platform",
+       "on the gangway",
+       "on a railed balcony"
+      ],
+      "details": [
+       "a brass gangway",
+       "mooring ropes",
+       "the city's clock towers below",
+       "a moored airship",
+       "a signal lamp",
+       "a capstan"
+      ]
+     }
     },
     {
      "key": "shop_arcade",
@@ -2971,20 +4581,68 @@
      "base": "street_mall",
      "en": "a covered shopping arcade — polished wood shop fronts, clockwork toys in the windows, gaslight reflected in the tiles",
      "indoor": true,
-     "hide": true
+     "hide": true,
+     "parts": {
+      "core": "a covered shopping arcade",
+      "layouts": [
+       "in the long aisle",
+       "at a shop doorway",
+       "in a glass-roofed crossing"
+      ],
+      "details": [
+       "polished wood shop fronts",
+       "clockwork toys in windows",
+       "gaslight on the tiles",
+       "a hat shop window",
+       "iron benches",
+       "a flower stall"
+      ]
+     }
     },
     {
      "key": "bandstand_park",
      "ko": "놋쇠 연주대 공원",
      "base": "street_park",
-     "en": "a city park with a brass bandstand — clipped hedges, a fountain and a clockwork carousel turning slowly"
+     "en": "a city park with a brass bandstand — clipped hedges, a fountain and a clockwork carousel turning slowly",
+     "parts": {
+      "core": "a city park with a brass bandstand",
+      "layouts": [
+       "on a gravel walk",
+       "on the lawn",
+       "under the bandstand roof"
+      ],
+      "details": [
+       "clipped hedges",
+       "a fountain",
+       "a clockwork carousel",
+       "iron benches",
+       "gas lamps",
+       "a duck pond"
+      ]
+     }
     },
     {
      "key": "steam_bath",
      "ko": "타일 증기탕",
      "base": "spa_hammam",
      "en": "a tiled steam bath — copper pipes, marble benches, soft white steam and stained-glass skylights",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "a tiled steam bath",
+      "layouts": [
+       "in a vaulted bath hall",
+       "in a small private room",
+       "at the plunge pool edge"
+      ],
+      "details": [
+       "copper pipes",
+       "marble benches",
+       "soft white steam",
+       "stained-glass skylights",
+       "brass taps",
+       "folded towels"
+      ]
+     }
     },
     {
      "key": "observatory",
@@ -2995,13 +4653,45 @@
      "times": [
       "night_out",
       "past_midnight"
-     ]
+     ],
+     "parts": {
+      "core": "a brass observatory dome at night, the dome slit open to the sky",
+      "layouts": [
+       "on the dome floor",
+       "on a raised platform",
+       "on a gallery ring"
+      ],
+      "details": [
+       "a great telescope",
+       "star charts without writing",
+       "a brass orrery",
+       "a padded observing chair",
+       "a spiral stair",
+       "a red-shaded lamp"
+      ]
+     }
     },
     {
      "key": "canal_quay",
      "ko": "운하 부두",
      "base": "water_river",
-     "en": "a canal quay — narrow steam launches, iron bridges and flower boxes on the warehouse windows"
+     "en": "a canal quay — narrow steam launches, iron bridges and flower boxes on the warehouse windows",
+     "parts": {
+      "core": "a city canal quay",
+      "layouts": [
+       "at the quay edge",
+       "on an iron bridge",
+       "along the towpath"
+      ],
+      "details": [
+       "steam launches",
+       "iron bridges",
+       "flower boxes on warehouse windows",
+       "moored barges",
+       "a capstan",
+       "gas lamps"
+      ]
+     }
     },
     {
      "key": "engine_hangar",
@@ -3009,7 +4699,23 @@
      "base": "repair_kiosk",
      "en": "an engine hangar — a half-built ornithopter, chains and pulleys, a workbench of brass parts",
      "indoor": true,
-     "gear": true
+     "gear": true,
+     "parts": {
+      "core": "an engine hangar",
+      "layouts": [
+       "in a cavernous bay",
+       "up on a gantry",
+       "by the open doors"
+      ],
+      "details": [
+       "a half-built ornithopter",
+       "chains and pulleys",
+       "brass parts",
+       "a workbench",
+       "a boiler",
+       "a crane hook"
+      ]
+     }
     },
     {
      "key": "opera_foyer",
@@ -3022,7 +4728,23 @@
       "night_out",
       "past_midnight"
      ],
-     "hide": true
+     "hide": true,
+     "parts": {
+      "core": "the gilded opera house foyer",
+      "layouts": [
+       "on a grand staircase",
+       "in the mirrored hall",
+       "on a balcony landing"
+      ],
+      "details": [
+       "red velvet",
+       "chandeliers",
+       "a crowd in evening dress",
+       "marble columns",
+       "a velvet bench",
+       "potted palms"
+      ]
+     }
     },
     {
      "key": "clock_rooftops",
@@ -3032,21 +4754,70 @@
      "times": [
       "dawn",
       "commute_am"
-     ]
+     ],
+     "parts": {
+      "core": "the slate rooftops of the clockwork city at dawn",
+      "layouts": [
+       "on a flat roof between gables",
+       "on a narrow ridge walk",
+       "on a rooftop terrace"
+      ],
+      "details": [
+       "chimneys breathing white steam",
+       "a pigeon loft",
+       "the great clock tower close by",
+       "a water tank on iron legs",
+       "a skylight of brass-framed panes",
+       "a little iron ladder"
+      ]
+     }
     },
     {
      "key": "market_hall",
      "ko": "철골 시장 홀",
      "base": "street_market",
      "en": "a covered iron market hall — stalls of fruit, cheese and brass gadgets, shoppers and porters",
-     "hide": true
+     "hide": true,
+     "parts": {
+      "core": "a covered iron market hall",
+      "layouts": [
+       "in a busy aisle",
+       "at a corner stall",
+       "up on the gallery"
+      ],
+      "details": [
+       "fruit stalls",
+       "cheese stalls",
+       "brass gadgets",
+       "shoppers",
+       "porters",
+       "a clock"
+      ]
+     }
     },
     {
      "key": "steam_carousel",
      "ko": "증기 회전목마 장터",
      "base": "amuse_carousel",
      "en": "a fairground steam carousel — brass poles, painted wooden horses, a little steam organ puffing white clouds and strings of glowing gas globes around the canopy",
-     "hide": true
+     "hide": true,
+     "parts": {
+      "core": "a fairground steam carousel under a striped canopy",
+      "layouts": [
+       "on the turning platform",
+       "on the fairground ring",
+       "beside the organ"
+      ],
+      "details": [
+       "brass poles",
+       "painted wooden horses",
+       "a steam organ puffing white clouds",
+       "glowing gas globes",
+       "a ticket booth with blank boards",
+       "a candy-floss cart",
+       "strings of bunting"
+      ]
+     }
     },
     {
      "key": "tube_post_hall",
@@ -3054,40 +4825,139 @@
      "base": "travel_airport",
      "en": "a pneumatic-tube post office hall — brass tubes climbing the walls, polished mahogany counters, pigeonholes of sealed letters and a great clock above the doors",
      "indoor": true,
-     "hide": true
+     "hide": true,
+     "parts": {
+      "core": "a pneumatic-tube post office hall, brass tubes climbing the walls",
+      "layouts": [
+       "on the high-vaulted main floor",
+       "along a long gallery of service windows",
+       "in a round sorting room under a glass dome"
+      ],
+      "details": [
+       "polished mahogany counters",
+       "pigeonholes of sealed letters",
+       "a great clock above the doors",
+       "pressure gauges on the pipes",
+       "a brass letter scale",
+       "racks of capsule canisters",
+       "carved oak writing desks"
+      ]
+     }
     },
     {
      "key": "palm_house",
      "ko": "유리 온실 식물원",
      "base": "greenhouse",
      "en": "the palm house of the botanical garden — a wrought-iron and glass dome, giant lily pads on a round pond, tropical ferns and warm white mist from brass vents",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "the palm house of the botanical garden, a wrought-iron and glass dome",
+      "layouts": [
+       "on the central path",
+       "on a raised walkway",
+       "at the pond's edge"
+      ],
+      "details": [
+       "giant lily pads on a round pond",
+       "tropical ferns",
+       "warm white mist from brass vents",
+       "a spiral iron stair",
+       "towering palms",
+       "orchids in hanging baskets",
+       "an iron bench"
+      ]
+     }
     },
     {
      "key": "bathing_beach",
      "ko": "해수욕 기계 해변",
      "base": "water_beach",
-     "en": "a seaside bathing beach — striped bathing machines on brass wheels at the water's edge, a long iron pier with a domed pavilion and gulls over the surf"
+     "en": "a seaside bathing beach — striped bathing machines on brass wheels at the water's edge, a long iron pier with a domed pavilion and gulls over the surf",
+     "parts": {
+      "core": "a seaside bathing beach, gulls over the surf",
+      "layouts": [
+       "on the wet sand at the water's edge",
+       "on the long iron pier over the waves",
+       "on the promenade steps down to the beach"
+      ],
+      "details": [
+       "striped bathing machines on brass wheels",
+       "a domed pavilion at the end of the pier",
+       "rows of striped deckchairs",
+       "a lifebuoy on a white post",
+       "painted beach huts along the shingle",
+       "lace parasols open against the breeze"
+      ]
+     }
     },
     {
      "key": "photo_studio",
      "ko": "초상 사진관",
      "base": "photo_studio",
      "en": "a portrait photographer's studio — a brass bellows camera on a tall tripod, a painted garden backdrop, a velvet chaise and potted palms",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "a portrait photographer's studio",
+      "layouts": [
+       "in a long room under a slanted skylight",
+       "in a corner draped in heavy curtains",
+       "on the low posing platform"
+      ],
+      "details": [
+       "a brass bellows camera on a tall tripod",
+       "a painted garden backdrop",
+       "a velvet chaise longue",
+       "potted palms in brass urns",
+       "a carved posing chair",
+       "a silvered reflector screen on a stand"
+      ]
+     }
     },
     {
      "key": "sleeper_car",
      "ko": "증기 특급 침대칸",
      "base": "train_sleeper",
      "en": "a sleeping compartment on the steam express — a made-up berth, a brass reading lamp, mahogany panelling, lace curtains and countryside sliding past the window",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "a sleeping compartment on the steam express",
+      "layouts": [
+       "in a narrow panelled compartment",
+       "in the berth beside the window",
+       "at the doorway onto the corridor"
+      ],
+      "details": [
+       "a made-up berth with crisp white sheets",
+       "a brass reading lamp",
+       "glossy mahogany panelling",
+       "lace curtains at the window",
+       "countryside sliding past the glass",
+       "a folding washstand with a jug",
+       "a brass luggage rack overhead"
+      ]
+     }
     },
     {
      "key": "clockwork_aviary",
      "ko": "태엽 새 정원",
      "base": "zoo_walk",
-     "en": "a great domed aviary of clockwork birds — a wrought-iron cage like a ballroom, brass songbirds on painted branches, a few real finches among them and a fountain"
+     "en": "a great domed aviary of clockwork birds — a wrought-iron cage like a ballroom, brass songbirds on painted branches, a few real finches among them and a fountain",
+     "parts": {
+      "core": "a great domed aviary of clockwork birds, a wrought-iron cage like a ballroom",
+      "layouts": [
+       "along the central walk",
+       "up on a raised platform",
+       "in a corner bower"
+      ],
+      "details": [
+       "brass songbirds on painted branches",
+       "a few real finches",
+       "a fountain",
+       "hanging brass feeders",
+       "ferns in urns",
+       "an iron bench"
+      ]
+     }
     },
     {
      "key": "gaslight_rink",
@@ -3095,34 +4965,114 @@
      "base": "ice_rink",
      "en": "a glass-roofed skating rink under gaslight — gas globes along the polished rail, a brass band on a little stand and skates lined up on benches",
      "indoor": true,
-     "hide": true
+     "hide": true,
+     "parts": {
+      "core": "a glass-roofed skating rink under gaslight",
+      "layouts": [
+       "on the open ice in the middle of the hall",
+       "at the edge of the rink by the rail",
+       "by the benches along the side wall"
+      ],
+      "details": [
+       "gas globes along the polished rail",
+       "a brass band on a little stand",
+       "skates lined up on benches",
+       "a hot tea counter with brass urns",
+       "couples gliding arm in arm",
+       "slender iron pillars holding the glass roof"
+      ]
+     }
     },
     {
      "key": "piano_parlour",
      "ko": "피아노 응접실",
      "base": "evening_hotel",
      "en": "a piano parlour — a grand piano with its lid propped open, a velvet settee, fringed lamps and lace curtains over tall windows",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "a piano parlour of fringed lamps",
+      "layouts": [
+       "in the window bay",
+       "in a fireside corner",
+       "in the middle of the room"
+      ],
+      "details": [
+       "a grand piano with its lid propped open",
+       "a velvet settee",
+       "lace curtains over tall windows",
+       "a marble mantel",
+       "a potted fern",
+       "sheet music without writing"
+      ]
+     }
     },
     {
      "key": "pigeon_loft",
      "ko": "옥상 전서구 비둘기장",
      "base": "pet_dove_square",
-     "en": "a rooftop message-pigeon loft — a white-painted timber loft, pigeons on the landing board, little brass leg canisters in a tray and chimney pots all around"
+     "en": "a rooftop message-pigeon loft — a white-painted timber loft, pigeons on the landing board, little brass leg canisters in a tray and chimney pots all around",
+     "parts": {
+      "core": "a rooftop message-pigeon loft, chimney pots all around",
+      "layouts": [
+       "on the loft's landing board",
+       "on a narrow roof walk",
+       "inside the loft"
+      ],
+      "details": [
+       "a white-painted timber loft",
+       "pigeons on the landing board",
+       "brass leg canisters in a tray",
+       "a seed bin",
+       "nesting boxes",
+       "a perch ladder"
+      ]
+     }
     },
     {
      "key": "chocolate_kitchen",
      "ko": "초콜릿 가게 주방",
      "base": "bakery_kitchen",
      "en": "the kitchen behind a chocolatier's shop — copper pans, a marble slab of cooling chocolate, a brass steam kettle and trays of bonbons in paper cups",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "the kitchen behind a chocolatier's shop",
+      "layouts": [
+       "in a long kitchen of white tiles",
+       "at the marble work counter",
+       "in a cool back room with shelves"
+      ],
+      "details": [
+       "copper pans on hooks",
+       "a marble slab of cooling chocolate",
+       "a brass steam kettle",
+       "trays of bonbons in paper cups",
+       "rows of tin moulds on the shelves",
+       "sacks of cocoa beans by the door"
+      ]
+     }
     },
     {
      "key": "lending_library",
      "ko": "대출 도서관 열람실",
      "base": "bookstore_aisle",
      "en": "a lending library reading room — tall shelves with a rolling brass ladder, green-shaded gas lamps on long tables and a spiral iron stair to the gallery",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "a lending library reading room",
+      "layouts": [
+       "on the long main floor between the shelves",
+       "on the gallery above the reading room",
+       "in a quiet alcove by a tall window"
+      ],
+      "details": [
+       "tall shelves with a rolling brass ladder",
+       "green-shaded gas lamps on long tables",
+       "a spiral iron stair to the gallery",
+       "a card catalogue of brass drawers",
+       "worn leather armchairs",
+       "a globe on a mahogany stand"
+      ]
+     }
     }
    ],
    "cyberpunk": [
@@ -3137,7 +5087,23 @@
       "night_out",
       "past_midnight"
      ],
-     "hide": true
+     "hide": true,
+     "parts": {
+      "core": "a standing noodle bar under an overpass",
+      "layouts": [
+       "at the narrow counter",
+       "at a corner stall",
+       "by the curtain doorway"
+      ],
+      "details": [
+       "steam",
+       "glowing menu glyphs with no readable text",
+       "a cook in a white cap",
+       "a steel counter",
+       "stacked bowls",
+       "a fan whirring"
+      ]
+     }
     },
     {
      "key": "maglev_car",
@@ -3150,7 +5116,23 @@
       "night_out",
       "past_midnight"
      ],
-     "hide": true
+     "hide": true,
+     "parts": {
+      "core": "a crowded maglev carriage at night",
+      "layouts": [
+       "along the swaying aisle",
+       "near the sliding doors",
+       "at the carriage end"
+      ],
+      "details": [
+       "commuters with glowing implants",
+       "advert light over the windows",
+       "hand straps",
+       "a fold-down seat",
+       "a route strip",
+       "sleepy riders"
+      ]
+     }
     },
     {
      "key": "mod_shop",
@@ -3158,13 +5140,45 @@
      "base": "repair_kiosk",
      "en": "a cramped mod shop — racks of cybernetic parts, soldering arms and cables hanging like vines",
      "indoor": true,
-     "gear": true
+     "gear": true,
+     "parts": {
+      "core": "a cramped cybernetic mod shop",
+      "layouts": [
+       "down a narrow aisle",
+       "in the back work bay",
+       "by the front counter"
+      ],
+      "details": [
+       "racks of parts",
+       "soldering arms",
+       "hanging cables",
+       "a glowing scanner",
+       "a parts bin",
+       "a stool"
+      ]
+     }
     },
     {
      "key": "sky_balcony",
      "ko": "아콜로지 발코니 정원",
      "base": "home_balcony",
-     "en": "a balcony garden high on an arcology — potted plants under grow lights, the glowing city falling away below"
+     "en": "a balcony garden high on an arcology — potted plants under grow lights, the glowing city falling away below",
+     "parts": {
+      "core": "a balcony garden high on an arcology",
+      "layouts": [
+       "in a ledge garden",
+       "in a terrace corner",
+       "at the railing"
+      ],
+      "details": [
+       "potted plants under grow lights",
+       "the glowing city below",
+       "a glass rail",
+       "a folding chair",
+       "a watering drone",
+       "herb planters"
+      ]
+     }
     },
     {
      "key": "holo_arcade",
@@ -3172,27 +5186,91 @@
      "base": "arcade_hall",
      "en": "a retro-future arcade — holographic cabinets, glowing floor tiles and players clustered around a machine",
      "indoor": true,
-     "hide": true
+     "hide": true,
+     "parts": {
+      "core": "a retro-future arcade",
+      "layouts": [
+       "along a cabinet row",
+       "by the dance stage",
+       "in a back corner"
+      ],
+      "details": [
+       "holo cabinets",
+       "glowing floor tiles",
+       "players around a machine",
+       "prize claws",
+       "a stool",
+       "a prize counter"
+      ]
+     }
     },
     {
      "key": "capsule_flat",
      "ko": "캡슐 아파트",
      "base": "home_bedroom",
      "en": "her capsule apartment — a built-in bed, a wall screen glowing softly, rain on the small round window",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "her capsule apartment",
+      "layouts": [
+       "in the bed nook",
+       "at the fold-out desk",
+       "by the round window"
+      ],
+      "details": [
+       "a built-in bed",
+       "a soft wall screen",
+       "rain on the window",
+       "a drawer step",
+       "hanging clothes",
+       "a mini fridge"
+      ]
+     }
     },
     {
      "key": "roof_pool",
      "ko": "빌딩 사이 옥상 수영장",
      "base": "water_pool",
-     "en": "a rooftop pool between towers — glowing water, drones drifting past, the skyline in mist"
+     "en": "a rooftop pool between towers — glowing water, drones drifting past, the skyline in mist",
+     "parts": {
+      "core": "a rooftop pool between towers",
+      "layouts": [
+       "at the pool edge",
+       "on the deck",
+       "at the glass end"
+      ],
+      "details": [
+       "glowing water",
+       "drifting drones",
+       "misty skyline",
+       "loungers",
+       "a towel rack",
+       "a glass rail"
+      ]
+     }
     },
     {
      "key": "stair_market",
      "ko": "층층이 쌓인 계단 시장",
      "base": "street_market",
      "en": "a vertical street market — stacked stalls, hanging light strips, steam and crowds on the stairways",
-     "hide": true
+     "hide": true,
+     "parts": {
+      "core": "a vertical street market on stairways",
+      "layouts": [
+       "on a stair landing",
+       "at a stall tier",
+       "on a bridge walk"
+      ],
+      "details": [
+       "stacked stalls",
+       "light strips",
+       "steam",
+       "crowds",
+       "hanging fruit",
+       "rail of jackets"
+      ]
+     }
     },
     {
      "key": "roof_dojo",
@@ -3200,7 +5278,23 @@
      "base": "sports_studio",
      "en": "a rooftop training dojo — a padded floor, sparring drones and a rack of practice light-blades",
      "indoor": true,
-     "gear": true
+     "gear": true,
+     "parts": {
+      "core": "a rooftop training dojo",
+      "layouts": [
+       "on the padded floor",
+       "at the mat edge",
+       "in a sheltered corner"
+      ],
+      "details": [
+       "sparring drones",
+       "a rack of practice light-blades",
+       "a water bench",
+       "a glass wind wall",
+       "a towel hook",
+       "a bow shelf"
+      ]
+     }
     },
     {
      "key": "glow_laundromat",
@@ -3211,7 +5305,23 @@
      "times": [
       "night_out",
       "past_midnight"
-     ]
+     ],
+     "parts": {
+      "core": "a night laundromat",
+      "layouts": [
+       "along the machines",
+       "by the window",
+       "at the folding table"
+      ],
+      "details": [
+       "glowing dials",
+       "a vending robot",
+       "rain outside",
+       "plastic chairs",
+       "a folding table",
+       "laundry carts"
+      ]
+     }
     },
     {
      "key": "lower_club",
@@ -3223,13 +5333,45 @@
       "night_out",
       "past_midnight"
      ],
-     "hide": true
+     "hide": true,
+     "parts": {
+      "core": "a club of the lower city",
+      "layouts": [
+       "on the packed dance floor",
+       "at the edge of the bar",
+       "on a balcony over the floor"
+      ],
+      "details": [
+       "grids of light overhead",
+       "drifting haze",
+       "a crowd moving to the beat",
+       "a glowing bar counter",
+       "towering speaker stacks",
+       "a padded booth"
+      ]
+     }
     },
     {
      "key": "hover_ferry",
      "ko": "검은 만의 호버 페리",
      "base": "travel_ferry",
-     "en": "a hover-ferry crossing the black bay, the arcologies lit up along the shore"
+     "en": "a hover-ferry crossing the black bay, the arcologies lit up along the shore",
+     "parts": {
+      "core": "a hover-ferry crossing the black bay",
+      "layouts": [
+       "on the open upper deck",
+       "inside the lit cabin",
+       "at the stern"
+      ],
+      "details": [
+       "arcologies lit along the shore",
+       "a deck rail",
+       "bench seats",
+       "spray",
+       "a cabin window",
+       "a lifebuoy"
+      ]
+     }
     },
     {
      "key": "late_office",
@@ -3241,27 +5383,94 @@
      "times": [
       "night_out",
       "past_midnight"
-     ]
+     ],
+     "parts": {
+      "core": "an open-plan office at night",
+      "layouts": [
+       "between the desk rows",
+       "in a glass-walled corner",
+       "by the kitchenette"
+      ],
+      "details": [
+       "glass desks",
+       "floating screens",
+       "late colleagues",
+       "a city window",
+       "office chairs",
+       "a coffee machine"
+      ]
+     }
     },
     {
      "key": "roof_shrine",
      "ko": "안테나 숲 옥상 사당",
      "base": "night_rooftop",
-     "en": "a tiny rooftop shrine among antenna masts — a red gate of carbon fibre, offering lamps under a clear canopy, wet tiles and the city glowing far below"
+     "en": "a tiny rooftop shrine among antenna masts — a red gate of carbon fibre, offering lamps under a clear canopy, wet tiles and the city glowing far below",
+     "parts": {
+      "core": "a tiny rooftop shrine among antenna masts, the city glowing far below",
+      "layouts": [
+       "on a narrow roof ledge",
+       "on a stair landing",
+       "in the shrine's little forecourt"
+      ],
+      "details": [
+       "a red gate of carbon fibre",
+       "offering lamps under a clear canopy",
+       "wet roof tiles",
+       "paper charms on a wire",
+       "a stone fox statue",
+       "a coin box with glowing slots",
+       "potted moss bonsai"
+      ]
+     }
     },
     {
      "key": "vr_booth",
      "ko": "VR 카페 부스",
      "base": "pc_bang",
      "en": "a VR café booth — a reclining gel seat, a visor on its hook, a glowing drink on the side ledge and soft blue light from the padded walls",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "a VR café booth with padded walls in soft blue light",
+      "layouts": [
+       "in a curtained private booth",
+       "in a booth along a dim corridor",
+       "in a corner booth by the bar"
+      ],
+      "details": [
+       "a reclining gel seat",
+       "a visor on its hook",
+       "a glowing drink on the side ledge",
+       "a coiled interface cable",
+       "a small snack tray",
+       "a cushioned footrest",
+       "a dim ceiling strip"
+      ]
+     }
     },
     {
      "key": "hydro_market",
      "ko": "수경 재배 시장",
      "base": "amuse_snack",
      "en": "a hydroponic market under a parking deck — racks of lettuce and herbs growing in lit tubes, misting nozzles, stools at a soup counter and shoppers with mesh bags",
-     "hide": true
+     "hide": true,
+     "parts": {
+      "core": "a hydroponic market under a parking deck",
+      "layouts": [
+       "in an aisle between the growing racks",
+       "by the soup counter",
+       "at the market entrance under the ramp"
+      ],
+      "details": [
+       "racks of lettuce and herbs growing in lit tubes",
+       "misting nozzles",
+       "stools at a soup counter",
+       "shoppers with mesh bags",
+       "crates of glowing mushrooms",
+       "a scale on a steel table",
+       "a hanging price strip with no readable text"
+      ]
+     }
     },
     {
      "key": "race_garage",
@@ -3269,42 +5478,139 @@
      "base": "car_kerb",
      "en": "an underground racing garage — a low hover car up on a lift, tool chests with glowing drawers, spare thruster housings stacked by the wall and a painted concrete floor",
      "indoor": true,
-     "gear": true
+     "gear": true,
+     "parts": {
+      "core": "an underground racing garage with a painted concrete floor",
+      "layouts": [
+       "in the bay beside the lift",
+       "in a workbench alcove",
+       "on the ramp up to the street"
+      ],
+      "details": [
+       "a low hover car up on a lift",
+       "tool chests with glowing drawers",
+       "spare thruster housings by the wall",
+       "a tyre-less wheel hub",
+       "a coffee mug on a stool",
+       "coiled air hoses",
+       "a battered couch"
+      ]
+     }
     },
     {
      "key": "glow_bathhouse",
      "ko": "빛나는 타일 대중탕",
      "base": "spa_jjimjil",
      "en": "a public bathhouse of glowing tiles — heated floors, rows of round rest pods, a steaming pool behind frosted glass and cold drinks in a lit cabinet",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "a public bathhouse of glowing tiles with heated floors",
+      "layouts": [
+       "in the steaming pool hall",
+       "in the rest-pod lounge",
+       "in a tiled corridor between rooms"
+      ],
+      "details": [
+       "rows of round rest pods",
+       "a steaming pool behind frosted glass",
+       "cold drinks in a lit cabinet",
+       "towels in neat stacks",
+       "a low wooden bench",
+       "plastic bath stools"
+      ]
+     }
     },
     {
      "key": "cat_tower",
      "ko": "고양이 카페 타워",
      "base": "cafe_cat",
      "en": "a cat café stacked inside a tower — glass catwalks under the ceiling, cats lounging on warm-lit shelves, floor cushions and the city glittering through the window",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "a cat café stacked inside a tower, the city glittering through the window",
+      "layouts": [
+       "on a floor of cushions",
+       "on a mezzanine catwalk",
+       "at the window counter"
+      ],
+      "details": [
+       "glass catwalks under the ceiling",
+       "cats lounging on warm-lit shelves",
+       "floor cushions",
+       "a counter of cat-shaped pastries",
+       "a sleeping cat in a basket",
+       "a feather toy on a stick"
+      ]
+     }
     },
     {
      "key": "sky_tram",
      "ko": "스카이 트램 정류장",
      "base": "tram_stop",
      "en": "a sky-tram stop clinging to a tower's side — a curved glass shelter, a glowing route line on the floor and the next car gliding in along its cable",
-     "hide": true
+     "hide": true,
+     "parts": {
+      "core": "a sky-tram stop clinging to a tower's side",
+      "layouts": [
+       "on the waiting platform",
+       "in the glass shelter",
+       "at the boarding gate"
+      ],
+      "details": [
+       "a curved glass shelter",
+       "a glowing route line on the floor",
+       "the next car gliding in along its cable",
+       "a narrow bench",
+       "a safety rail",
+       "a ticket gate of light"
+      ]
+     }
     },
     {
      "key": "farm_lift",
      "ko": "수직 농장 화물 승강기",
      "base": "travel_cablecar",
      "en": "a glass freight lift rising through a vertical farm — tier after tier of glowing grow beds passing outside, crates of greens stacked by the rail",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "a glass freight lift rising through a vertical farm",
+      "layouts": [
+       "on the open lift platform",
+       "in the lift's glass corner",
+       "at the lift door"
+      ],
+      "details": [
+       "tiers of glowing grow beds passing outside",
+       "crates of greens stacked by the rail",
+       "a pallet trolley",
+       "misting pipes",
+       "a farm drone",
+       "a control panel of soft lights"
+      ]
+     }
     },
     {
      "key": "ink_parlour",
      "ko": "빛 문신 가게",
      "base": "nail_salon",
      "en": "a light-tattoo parlour — a reclining chair under a jointed lamp, vials of glowing ink on the shelf and sheets of luminous patterns pinned on the wall",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "a light-tattoo parlour",
+      "layouts": [
+       "in a narrow studio behind a frosted door",
+       "in the corner around the work chair",
+       "in a front room with a waiting couch"
+      ],
+      "details": [
+       "a reclining chair under a jointed lamp",
+       "vials of glowing ink on the shelf",
+       "sheets of luminous patterns pinned on the wall",
+       "a steel tray of fine needles",
+       "a rolling stool",
+       "a potted fern under a grow light"
+      ]
+     }
     },
     {
      "key": "blossom_canal",
@@ -3313,7 +5619,23 @@
      "en": "a canal promenade under bioluminescent cherry trees — glowing petals on the dark water, a railing of smooth white alloy and towers rising behind",
      "seasons": [
       "spring"
-     ]
+     ],
+     "parts": {
+      "core": "a canal promenade under glowing cherry trees, towers rising behind",
+      "layouts": [
+       "on the canal walk",
+       "on a little bridge",
+       "on the water steps"
+      ],
+      "details": [
+       "glowing petals on the dark water",
+       "a white alloy railing",
+       "a canal boat",
+       "a bench",
+       "lamp posts",
+       "a petal drift"
+      ]
+     }
     },
     {
      "key": "aquarium_bar",
@@ -3326,7 +5648,23 @@
       "commute_pm",
       "night_out",
       "past_midnight"
-     ]
+     ],
+     "parts": {
+      "core": "a bar built around a giant aquarium",
+      "layouts": [
+       "at the curved counter facing the tank",
+       "in a low lounge of padded seats",
+       "in the corner where the glass wraps around"
+      ],
+      "details": [
+       "rays and jellyfish drifting behind the glass wall",
+       "low stools",
+       "a curved counter of pale stone",
+       "cocktails glowing faintly blue",
+       "a bartender polishing glasses",
+       "a lit shelf of bottles"
+      ]
+     }
     },
     {
      "key": "winter_bridge_fair",
@@ -3336,7 +5674,23 @@
      "hide": true,
      "seasons": [
       "winter"
-     ]
+     ],
+     "parts": {
+      "core": "a winter street fair on a sky bridge",
+      "layouts": [
+       "in the middle of the bridge",
+       "in a stall row",
+       "at the bridge railing"
+      ],
+      "details": [
+       "heated stalls of skewers and hot drinks",
+       "snow melting on warm glass canopies",
+       "strings of soft light overhead",
+       "a heat lamp",
+       "a bench",
+       "a gift stall"
+      ]
+     }
     }
    ],
    "mecha": [
@@ -3346,7 +5700,24 @@
      "base": "maintenance_shed",
      "en": "a frame hangar aboard a carrier ship — a towering armoured frame in its gantry, tool carts and amber warning lights",
      "indoor": true,
-     "gear": true
+     "gear": true,
+     "parts": {
+      "core": "a frame hangar aboard a carrier ship",
+      "layouts": [
+       "on the hangar floor",
+       "up on a gantry catwalk",
+       "by the open bay doors"
+      ],
+      "details": [
+       "a towering armoured frame in its gantry",
+       "tool carts",
+       "amber warning lights",
+       "a cable reel",
+       "a crew ladder",
+       "stacked ammo crates",
+       "a wall of tool lockers"
+      ]
+     }
     },
     {
      "key": "mess_deck",
@@ -3354,27 +5725,91 @@
      "base": "street_diner",
      "en": "the crew mess deck — long steel tables, food trays and crew members laughing on their break",
      "indoor": true,
-     "hide": true
+     "hide": true,
+     "parts": {
+      "core": "the crew mess deck",
+      "layouts": [
+       "between the table rows",
+       "by the serving line",
+       "in a window booth"
+      ],
+      "details": [
+       "long steel tables",
+       "food trays",
+       "crew laughing on break",
+       "a drink dispenser",
+       "bolted stools",
+       "a hull window"
+      ]
+     }
     },
     {
      "key": "locker_room",
      "ko": "조종사 탈의실",
      "base": "fitting_room",
      "en": "a pilots' locker room — steel lockers, a long bench and a towel over the door",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "a pilots' locker room",
+      "layouts": [
+       "by the bench",
+       "down the locker aisle",
+       "by the mirror wall"
+      ],
+      "details": [
+       "steel lockers",
+       "a long bench",
+       "a towel over the door",
+       "flight suits on hooks",
+       "a helmet shelf",
+       "a water bottle"
+      ]
+     }
     },
     {
      "key": "star_window",
      "ko": "콜로니 전망 갑판",
      "base": "travel_lookout",
      "en": "an observation deck on a space colony — a huge curved window onto the stars and a blue planet",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "an observation deck on a space colony",
+      "layouts": [
+       "at the window rail",
+       "on the tiered seats",
+       "in a deck corner"
+      ],
+      "details": [
+       "a huge curved window onto the stars",
+       "a blue planet",
+       "a handrail",
+       "padded benches",
+       "a potted palm",
+       "a star map with no readable text"
+      ]
+     }
     },
     {
      "key": "colony_park",
      "ko": "인공 하늘 아래 콜로니 공원",
      "base": "street_park",
-     "en": "a colony park under an artificial sky — grass, trees and a river curving up the inside of the great cylinder"
+     "en": "a colony park under an artificial sky — grass, trees and a river curving up the inside of the great cylinder",
+     "parts": {
+      "core": "a colony park under an artificial sky inside the great cylinder",
+      "layouts": [
+       "on a riverside path",
+       "on a grassy slope",
+       "on a little footbridge"
+      ],
+      "details": [
+       "grass and trees",
+       "a curving river",
+       "a park bench",
+       "a sun-strip overhead",
+       "a playground",
+       "a kiosk"
+      ]
+     }
     },
     {
      "key": "sim_room",
@@ -3382,7 +5817,23 @@
      "base": "studio_sound",
      "en": "a training simulator room — a cockpit pod open on its arms in dim blue light",
      "indoor": true,
-     "gear": true
+     "gear": true,
+     "parts": {
+      "core": "a training simulator room in dim blue light",
+      "layouts": [
+       "in the pod bay",
+       "by the console desk",
+       "near the hatch"
+      ],
+      "details": [
+       "an open cockpit pod",
+       "a control console",
+       "cable bundles",
+       "a helmet rack",
+       "a padded step",
+       "a cooling fan"
+      ]
+     }
     },
     {
      "key": "spaceport",
@@ -3390,21 +5841,69 @@
      "base": "street_station",
      "en": "a busy spaceport concourse — travellers, cargo bots and departure light boards with no readable text",
      "indoor": true,
-     "hide": true
+     "hide": true,
+     "parts": {
+      "core": "a busy spaceport concourse",
+      "layouts": [
+       "in the main hall",
+       "in a gate lounge",
+       "on a moving walkway"
+      ],
+      "details": [
+       "travellers",
+       "cargo bots",
+       "light boards with no readable text",
+       "a big window",
+       "luggage carts",
+       "bench rows"
+      ]
+     }
     },
     {
      "key": "crew_cabin",
      "ko": "작은 승무원 선실",
      "base": "home_bedroom",
      "en": "her small crew cabin — a fold-down bed, a round porthole full of stars and a few personal things",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "her small crew cabin",
+      "layouts": [
+       "by the bunk",
+       "at the fold-out desk",
+       "by the porthole"
+      ],
+      "details": [
+       "a fold-down bed",
+       "a round porthole of stars",
+       "a few personal things",
+       "a fold-out desk",
+       "a hanging jacket",
+       "a mag-lock locker"
+      ]
+     }
     },
     {
      "key": "crew_gym",
      "ko": "승무원 체력 단련실",
      "base": "sports_gym",
      "en": "the crew gym — treadmills, a climbing wall and a hull window with a passing moon",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "the crew gym",
+      "layouts": [
+       "in the weights corner",
+       "by the treadmills",
+       "on the mats"
+      ],
+      "details": [
+       "treadmills",
+       "a climbing wall",
+       "a hull window with a moon",
+       "weight racks",
+       "a towel bin",
+       "a bench"
+      ]
+     }
     },
     {
      "key": "parts_shop",
@@ -3412,7 +5911,23 @@
      "base": "repair_kiosk",
      "en": "a parts workshop beside the hangar — armour plates on racks, welding sparks and a diagnostics tablet",
      "indoor": true,
-     "gear": true
+     "gear": true,
+     "parts": {
+      "core": "a parts workshop beside the hangar",
+      "layouts": [
+       "in the work bay",
+       "along a bench row",
+       "down the rack aisle"
+      ],
+      "details": [
+       "armour plates on racks",
+       "welding sparks",
+       "a diagnostics tablet",
+       "a hoist",
+       "a parts bin",
+       "a workbench"
+      ]
+     }
     },
     {
      "key": "ring_cafe",
@@ -3420,7 +5935,23 @@
      "base": "street_cafe",
      "en": "a cafe in the colony's shopping ring — glass tables, pastries and residents in civilian clothes",
      "indoor": true,
-     "hide": true
+     "hide": true,
+     "parts": {
+      "core": "a cafe in the colony's shopping ring",
+      "layouts": [
+       "by the window wall",
+       "near the counter",
+       "out on the terrace"
+      ],
+      "details": [
+       "glass tables",
+       "pastries",
+       "residents in civilian clothes",
+       "a coffee bar",
+       "potted plants",
+       "a bench"
+      ]
+     }
     },
     {
      "key": "launch_deck",
@@ -3430,40 +5961,137 @@
      "times": [
       "dawn",
       "commute_am"
-     ]
+     ],
+     "parts": {
+      "core": "the open launch deck of a carrier at dawn",
+      "layouts": [
+       "by the launch rail",
+       "at the deck edge",
+       "below the island tower"
+      ],
+      "details": [
+       "launch rails",
+       "deck crew",
+       "the sea far below",
+       "signal batons",
+       "tie-down chains",
+       "a parked frame"
+      ]
+     }
     },
     {
      "key": "hydro_farm",
      "ko": "콜로니 수경 농장",
      "base": "travel_ranch",
-     "en": "a colony hydroponic farm — long trays of wheat and lettuce under soft grow lamps, irrigation pipes along white hull panels and a harvest cart parked between the rows"
+     "en": "a colony hydroponic farm — long trays of wheat and lettuce under soft grow lamps, irrigation pipes along white hull panels and a harvest cart parked between the rows",
+     "parts": {
+      "core": "a colony hydroponic farm under soft grow lamps",
+      "layouts": [
+       "in a long aisle between the trays",
+       "on a raised walkway over the rows",
+       "in a work bay at the end of the farm"
+      ],
+      "details": [
+       "long trays of wheat and lettuce",
+       "irrigation pipes along white hull panels",
+       "a harvest cart parked between the rows",
+       "stacked seed trays",
+       "a pollinator drone",
+       "a sink with a hose reel",
+       "a tablet on a workbench"
+      ]
+     }
     },
     {
      "key": "zero_g_pool",
      "ko": "무중력 수영 구체",
      "base": "water_dive_pool",
      "en": "a zero-g swimming sphere — a great floating globe of water inside a padded white chamber, viewing ports in the curved wall and towels clipped to handholds",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "a zero-g swimming sphere, a great floating globe of water in a padded white chamber",
+      "layouts": [
+       "at the chamber's edge by a hatch",
+       "on a handrail ring around the globe",
+       "in a viewing alcove"
+      ],
+      "details": [
+       "viewing ports in the curved wall",
+       "towels clipped to handholds",
+       "floating droplets drifting free",
+       "a padded hatch",
+       "water bottles in a net",
+       "a coach's tablet on the wall"
+      ]
+     }
     },
     {
      "key": "briefing_room",
      "ko": "조종사 브리핑실",
      "base": "lecture_hall",
      "en": "a pilots' briefing room — tiered seats facing a tactical display of glowing outlines with no readable text, coffee cups left on the armrests",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "a pilots' briefing room of tiered seats",
+      "layouts": [
+       "down at the front",
+       "up at the back",
+       "along the side aisle"
+      ],
+      "details": [
+       "a tactical display with no readable text",
+       "coffee cups on the armrests",
+       "a lectern",
+       "helmets on seats",
+       "a dimmed light strip",
+       "a door hatch"
+      ]
+     }
     },
     {
      "key": "dome_beach",
      "ko": "돔 안 인공 해변",
      "base": "water_resort",
-     "en": "an artificial beach inside a colony dome — white sand, gentle machine-made waves, shaded cabanas and a painted sky curving overhead"
+     "en": "an artificial beach inside a colony dome — white sand, gentle machine-made waves, shaded cabanas and a painted sky curving overhead",
+     "parts": {
+      "core": "an artificial beach inside a colony dome",
+      "layouts": [
+       "at the waterline",
+       "up on a low dune",
+       "along the boardwalk"
+      ],
+      "details": [
+       "white sand",
+       "machine-made waves",
+       "shaded cabanas",
+       "a painted sky overhead",
+       "loungers",
+       "a snack kiosk"
+      ]
+     }
     },
     {
      "key": "ring_shuttle",
      "ko": "링 사이 셔틀 열차",
      "base": "plane_window",
      "en": "a shuttle train between the colony's rings — padded seats, a fold-down tray and the neighbouring ring turning slowly past the window",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "a shuttle train between the colony's rings",
+      "layouts": [
+       "by the wide window",
+       "along the aisle",
+       "near the doors"
+      ],
+      "details": [
+       "padded seats",
+       "a fold-down tray",
+       "the other ring turning past the window",
+       "a handrail",
+       "a luggage shelf",
+       "a drink cup"
+      ]
+     }
     },
     {
      "key": "earth_bar",
@@ -3471,47 +6099,159 @@
      "base": "night_jazz",
      "en": "an observation bar on the station's rim — low stools at a curved counter, soft amber lamps and the blue Earth filling the window",
      "indoor": true,
-     "hide": true
+     "hide": true,
+     "parts": {
+      "core": "an observation bar on the station's rim",
+      "layouts": [
+       "at the curved counter",
+       "in a low lounge",
+       "in the window corner"
+      ],
+      "details": [
+       "low stools",
+       "soft amber lamps",
+       "the blue Earth filling the window",
+       "a bartender",
+       "a cocktail shaker",
+       "a padded booth"
+      ]
+     }
     },
     {
      "key": "hangar_shower",
      "ko": "격납고 샤워실",
      "base": "home_bath",
      "en": "the hangar shower stalls — white composite cubicles, steam on the frosted doors, a towel on a hook and a pilot suit hung on the rail outside",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "the hangar shower stalls of white composite cubicles",
+      "layouts": [
+       "along the row of stalls",
+       "in the drying area",
+       "at the stall door"
+      ],
+      "details": [
+       "steam on the frosted doors",
+       "a towel on a hook",
+       "a pilot suit on the rail outside",
+       "a soap shelf",
+       "a bench",
+       "a floor drain grille"
+      ]
+     }
     },
     {
      "key": "crew_laundry",
      "ko": "승무원 세탁실",
      "base": "street_laundromat",
      "en": "the crew laundry deck — stacked white drum machines with soft status lights, folding tables, a rail of jumpsuits and a small hull window",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "the crew laundry deck of a carrier ship",
+      "layouts": [
+       "along a long row of stacked machines",
+       "in the folding area by the shelves",
+       "at the far end by the hull window"
+      ],
+      "details": [
+       "stacked white drum machines with soft status lights",
+       "wide folding tables",
+       "a rail of clean jumpsuits",
+       "a small hull window",
+       "wire laundry baskets on the deck",
+       "a bench bolted to the wall"
+      ]
+     }
     },
     {
      "key": "academy_roof",
      "ko": "콜로니 학원 옥상",
      "base": "sports_track",
-     "en": "the rooftop of the colony academy — a small running track, a mesh fence, a water tank and the cylinder's far side curving up into the artificial sky"
+     "en": "the rooftop of the colony academy — a small running track, a mesh fence, a water tank and the cylinder's far side curving up into the artificial sky",
+     "parts": {
+      "core": "the rooftop of the colony academy, the cylinder curving up into the artificial sky",
+      "layouts": [
+       "on a small running track",
+       "along the fence line",
+       "in a corner by the water tank"
+      ],
+      "details": [
+       "a mesh fence",
+       "a water tank",
+       "a bench",
+       "a vending machine",
+       "a ball",
+       "a planter"
+      ]
+     }
     },
     {
      "key": "med_lounge",
      "ko": "의무실 대기실",
      "base": "cinema_lobby",
      "en": "the medical bay's waiting lounge — soft white seats, a potted fern, a water dispenser and a quiet green light over the treatment door",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "the medical bay's waiting lounge, calm and white",
+      "layouts": [
+       "by a row of seats along the wall",
+       "in the corner by the water dispenser",
+       "in the space before the treatment door"
+      ],
+      "details": [
+       "soft white seats",
+       "a tall potted fern",
+       "a water dispenser with paper cups",
+       "a quiet green light over the treatment door",
+       "a rack of blank-covered magazines",
+       "a low round table"
+      ]
+     }
     },
     {
      "key": "cargo_court",
      "ko": "화물칸 농구 코트",
      "base": "indoor_court",
      "en": "a cargo bay turned basketball court — painted lines on the deck plates, a hoop bolted to a bulkhead and stacked containers along the sides",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "a cargo bay turned basketball court",
+      "layouts": [
+       "in the middle of the painted court",
+       "on the sideline by the containers",
+       "at the bulkhead end under the hoop"
+      ],
+      "details": [
+       "painted lines on the deck plates",
+       "a hoop bolted to a bulkhead",
+       "stacked containers along the sides",
+       "a wire rack of balls",
+       "a bench made of crates",
+       "water bottles by the wall"
+      ]
+     }
     },
     {
      "key": "ring_lake",
      "ko": "링 공원 호수의 보트",
      "base": "swan_boat",
-     "en": "a little rowing boat on a ring-park lake — still water reflecting the land curving up overhead, white boats at a jetty and willows on the shore"
+     "en": "a little rowing boat on a ring-park lake — still water reflecting the land curving up overhead, white boats at a jetty and willows on the shore",
+     "parts": {
+      "core": "a little rowing boat on a ring-park lake, the land curving up overhead",
+      "layouts": [
+       "out in the middle",
+       "near the jetty",
+       "under the willows"
+      ],
+      "details": [
+       "still reflecting water",
+       "white boats at a jetty",
+       "willows on the shore",
+       "oars",
+       "a duck",
+       "a lily patch"
+      ]
+     }
     }
    ],
    "solarpunk": [
@@ -3519,7 +6259,24 @@
      "key": "roof_farm",
      "ko": "탑 사이 옥상 농장",
      "base": "drying_terrace",
-     "en": "a rooftop farm among towers draped in green — raised beds, solar panels, bees and a clear glass water tank"
+     "en": "a rooftop farm among towers draped in green — raised beds, solar panels, bees and a clear glass water tank",
+     "parts": {
+      "core": "a rooftop farm among towers draped in green",
+      "layouts": [
+       "on a path between beds",
+       "at the roof edge",
+       "in a pergola corner"
+      ],
+      "details": [
+       "raised beds",
+       "solar panels",
+       "bees",
+       "a clear glass water tank",
+       "a wheelbarrow",
+       "a seedling rack",
+       "a bench"
+      ]
+     }
     },
     {
      "key": "solar_tram",
@@ -3527,14 +6284,46 @@
      "base": "tram_inside",
      "en": "a glass-walled solar tram gliding between vertical forests, commuters with bicycles and potted plants",
      "indoor": true,
-     "hide": true
+     "hide": true,
+     "parts": {
+      "core": "a glass-walled solar tram among vertical forests",
+      "layouts": [
+       "along the aisle",
+       "by the wide windows",
+       "near the doors"
+      ],
+      "details": [
+       "commuters with bicycles",
+       "potted plants",
+       "a handrail",
+       "a bike hook",
+       "timber seats",
+       "a bamboo luggage rack"
+      ]
+     }
     },
     {
      "key": "timber_market",
      "ko": "목재 · 유리 시장 홀",
      "base": "street_market",
      "en": "a bright market hall of mass timber and glass — stalls of fruit, seedlings and repaired gadgets",
-     "hide": true
+     "hide": true,
+     "parts": {
+      "core": "a bright market hall of mass timber and glass",
+      "layouts": [
+       "down a stall aisle",
+       "up on the mezzanine",
+       "by the entrance"
+      ],
+      "details": [
+       "fruit stalls",
+       "seedlings",
+       "repaired gadgets",
+       "hanging plants",
+       "crates",
+       "a bench"
+      ]
+     }
     },
     {
      "key": "repair_shop",
@@ -3542,7 +6331,23 @@
      "base": "maintenance_shed",
      "en": "a community repair workshop — bamboo shelves of tools, a printing bench and plants in the windows",
      "indoor": true,
-     "gear": true
+     "gear": true,
+     "parts": {
+      "core": "a community repair workshop",
+      "layouts": [
+       "at a long bench",
+       "by the tool wall",
+       "on the window side"
+      ],
+      "details": [
+       "bamboo tool shelves",
+       "a printing bench",
+       "window plants",
+       "a soldering station",
+       "a stool",
+       "parts jars"
+      ]
+     }
     },
     {
      "key": "bio_lab",
@@ -3550,13 +6355,45 @@
      "base": "museum_workshop",
      "en": "a bio-lab greenhouse — algae columns glowing green, seed trays and white composite benches",
      "indoor": true,
-     "gear": true
+     "gear": true,
+     "parts": {
+      "core": "a bio-lab greenhouse",
+      "layouts": [
+       "between the benches",
+       "by the algae wall",
+       "near the door"
+      ],
+      "details": [
+       "glowing algae columns",
+       "seed trays",
+       "white benches",
+       "a microscope",
+       "a sink",
+       "tool racks"
+      ]
+     }
     },
     {
      "key": "garden_canal",
      "ko": "떠 있는 정원의 맑은 운하",
      "base": "water_river",
-     "en": "a clean canal lined with reeds and floating gardens, wooden boardwalks and people cycling along the bank"
+     "en": "a clean canal lined with reeds and floating gardens, wooden boardwalks and people cycling along the bank",
+     "parts": {
+      "core": "a clean canal of reeds and floating gardens",
+      "layouts": [
+       "on a boardwalk",
+       "on the bank",
+       "on a footbridge"
+      ],
+      "details": [
+       "wooden boardwalks",
+       "people cycling along the bank",
+       "a canoe",
+       "a bench",
+       "water lilies",
+       "planters"
+      ]
+     }
     },
     {
      "key": "forest_cafe",
@@ -3564,26 +6401,90 @@
      "base": "street_cafe",
      "en": "a cafe inside a vertical-forest tower — living walls, wooden tables and sunlight through the leaves",
      "indoor": true,
-     "hide": true
+     "hide": true,
+     "parts": {
+      "core": "a cafe inside a vertical-forest tower",
+      "layouts": [
+       "by the window",
+       "near the counter",
+       "on a balcony"
+      ],
+      "details": [
+       "living walls",
+       "wooden tables",
+       "sunlight through leaves",
+       "a coffee bar",
+       "hanging ferns",
+       "a moss stool"
+      ]
+     }
     },
     {
      "key": "wildflower_terrace",
      "ko": "탑 사이 들꽃 계단 공원",
      "base": "campus_lawn",
-     "en": "a terraced park of wildflowers between towers, slim wind turbines turning slowly"
+     "en": "a terraced park of wildflowers between towers, slim wind turbines turning slowly",
+     "parts": {
+      "core": "a wildflower terrace park between towers",
+      "layouts": [
+       "on a path",
+       "on a step",
+       "on a lawn"
+      ],
+      "details": [
+       "slim wind turbines turning",
+       "a bench",
+       "bees",
+       "a pergola",
+       "poppies",
+       "a path"
+      ]
+     }
     },
     {
      "key": "swim_pond",
      "ko": "옥상 자연 수영 연못",
      "base": "water_pool",
-     "en": "a natural swimming pond on a rooftop — reeds, stepping stones and the green city around it"
+     "en": "a natural swimming pond on a rooftop — reeds, stepping stones and the green city around it",
+     "parts": {
+      "core": "a natural rooftop swimming pond",
+      "layouts": [
+       "at the edge",
+       "on the deck",
+       "in the shallows"
+      ],
+      "details": [
+       "reeds",
+       "stepping stones",
+       "the green city",
+       "a timber deck",
+       "a ladder",
+       "loungers"
+      ]
+     }
     },
     {
      "key": "green_flat",
      "ko": "살아 있는 벽의 아파트",
      "base": "home_living",
      "en": "her apartment — a living wall, pale wood and a big window onto the greened towers",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "her apartment of pale wood",
+      "layouts": [
+       "by the big window",
+       "in the living room",
+       "near the kitchen nook"
+      ],
+      "details": [
+       "a living wall",
+       "a big window onto green towers",
+       "a sofa",
+       "a rug",
+       "a lamp",
+       "a plant shelf"
+      ]
+     }
     },
     {
      "key": "harvest_plaza",
@@ -3593,7 +6494,23 @@
      "hide": true,
      "seasons": [
       "autumn"
-     ]
+     ],
+     "parts": {
+      "core": "a harvest festival in the plaza",
+      "layouts": [
+       "among the tables",
+       "near the stage",
+       "by the fountain"
+      ],
+      "details": [
+       "garlands",
+       "long shared tables",
+       "solar lanterns",
+       "music",
+       "produce crates",
+       "bunting"
+      ]
+     }
     },
     {
      "key": "sky_bridge",
@@ -3602,19 +6519,68 @@
      "en": "a sky bridge between two forest towers at dusk — wind in the planted railings and the city glowing below",
      "times": [
       "commute_pm"
-     ]
+     ],
+     "parts": {
+      "core": "a sky bridge between forest towers at dusk",
+      "layouts": [
+       "midway across",
+       "at the railing",
+       "in a planted nook"
+      ],
+      "details": [
+       "wind in the planted railings",
+       "the city glowing below",
+       "a bench",
+       "hanging vines",
+       "a bike rack",
+       "lamps"
+      ]
+     }
     },
     {
      "key": "bee_garden",
      "ko": "옥상 양봉 정원",
      "base": "zoo_feeding",
-     "en": "a rooftop beekeeping garden — white hive boxes among lavender and borage, a solar-panel pergola and a clear jar of fresh honey on the bench"
+     "en": "a rooftop beekeeping garden — white hive boxes among lavender and borage, a solar-panel pergola and a clear jar of fresh honey on the bench",
+     "parts": {
+      "core": "a rooftop beekeeping garden",
+      "layouts": [
+       "on a gravel path between the hives",
+       "in the shade of the pergola",
+       "at the roof's edge"
+      ],
+      "details": [
+       "white hive boxes among lavender and borage",
+       "a solar-panel pergola",
+       "a clear jar of fresh honey on the bench",
+       "a bee veil on a peg",
+       "a water dish with pebbles",
+       "potted rosemary",
+       "a timber workbench"
+      ]
+     }
     },
     {
      "key": "tidal_pier",
      "ko": "조력 발전 부두",
      "base": "water_yacht",
-     "en": "a tidal-power pier — slim turbines turning under clear green water, a timber deck lined with planters and white sails across the harbour"
+     "en": "a tidal-power pier — slim turbines turning under clear green water, a timber deck lined with planters and white sails across the harbour",
+     "parts": {
+      "core": "a tidal-power pier, white sails across the harbour",
+      "layouts": [
+       "at the end of the pier",
+       "on a timber deck",
+       "at the pier's railing"
+      ],
+      "details": [
+       "slim turbines turning under clear green water",
+       "planters along the deck",
+       "a bench",
+       "gulls on posts",
+       "a coiled rope",
+       "a buoy"
+      ]
+     }
     },
     {
      "key": "community_kitchen",
@@ -3622,39 +6588,136 @@
      "base": "home_kitchen",
      "en": "a community kitchen — long timber worktables, baskets of garden vegetables, induction hobs under a skylight and jars of preserves on open shelves",
      "indoor": true,
-     "hide": true
+     "hide": true,
+     "parts": {
+      "core": "a community kitchen under a skylight",
+      "layouts": [
+       "at the long worktable",
+       "by the hob row",
+       "by the pantry shelves"
+      ],
+      "details": [
+       "long timber worktables",
+       "baskets of garden vegetables",
+       "induction hobs",
+       "jars of preserves on open shelves",
+       "a big soup pot",
+       "hanging herbs",
+       "a dish rack"
+      ]
+     }
     },
     {
      "key": "seed_library",
      "ko": "씨앗 도서관",
      "base": "gallery_white",
      "en": "a seed library — walls of small timber drawers, glass jars of seeds, a long reading table and light through a living-roof skylight",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "a seed library under a living-roof skylight",
+      "layouts": [
+       "by the drawer wall",
+       "at a long table",
+       "in a reading nook"
+      ],
+      "details": [
+       "walls of small timber drawers",
+       "glass jars of seeds",
+       "a long reading table",
+       "seed packets",
+       "a ladder",
+       "potted seedlings"
+      ]
+     }
     },
     {
      "key": "turbine_meadow",
      "ko": "풍력 터빈 초원",
      "base": "campus_lawn",
-     "en": "a meadow of slim white wind turbines — tall grass and clover, a gravel cycle path and the green towers of the city on the horizon"
+     "en": "a meadow of slim white wind turbines — tall grass and clover, a gravel cycle path and the green towers of the city on the horizon",
+     "parts": {
+      "core": "a meadow of slim white wind turbines, the green towers of the city on the horizon",
+      "layouts": [
+       "on a gravel cycle path",
+       "on a gentle rise",
+       "at the turbine bases"
+      ],
+      "details": [
+       "tall grass and clover",
+       "a cycle rack",
+       "a bench",
+       "wild poppies",
+       "a bike",
+       "a picnic blanket"
+      ]
+     }
     },
     {
      "key": "wetland_boardwalk",
      "ko": "습지 데크 길",
      "base": "street_bike_path",
-     "en": "a wetland boardwalk of pale timber — reeds and water lilies, herons in the shallows and a bird hide with a living roof"
+     "en": "a wetland boardwalk of pale timber — reeds and water lilies, herons in the shallows and a bird hide with a living roof",
+     "parts": {
+      "core": "a wetland boardwalk of pale timber",
+      "layouts": [
+       "on the boardwalk winding through the reeds",
+       "on a little platform by open water",
+       "at the lookout beside the bird hide"
+      ],
+      "details": [
+       "tall reeds and sedges",
+       "water lilies on the still pools",
+       "herons wading in the shallows",
+       "a bird hide with a living roof",
+       "a timber bench with a backrest",
+       "dragonflies over the water"
+      ]
+     }
     },
     {
      "key": "lake_sauna",
      "ko": "호숫가 사우나 데크",
      "base": "hotspring_pool",
-     "en": "a lakeside sauna deck — a timber sauna with a planted roof, a warm soaking pool on the deck and a ladder down into the clear cold lake"
+     "en": "a lakeside sauna deck — a timber sauna with a planted roof, a warm soaking pool on the deck and a ladder down into the clear cold lake",
+     "parts": {
+      "core": "a lakeside sauna deck with a timber sauna under a planted roof",
+      "layouts": [
+       "out on the deck",
+       "by the sauna door",
+       "at the top of the ladder"
+      ],
+      "details": [
+       "a warm soaking pool on the deck",
+       "a ladder into the clear cold lake",
+       "a bench",
+       "towels on hooks",
+       "a water bucket",
+       "a jetty"
+      ]
+     }
     },
     {
      "key": "amphitheatre",
      "ko": "야외 원형 극장",
      "base": "stage_open_air",
      "en": "an open-air amphitheatre of grassy terraces — timber seating steps, a stage under a curved solar canopy and flowering vines on the back wall",
-     "hide": true
+     "hide": true,
+     "parts": {
+      "core": "an open-air amphitheatre of grassy terraces",
+      "layouts": [
+       "on the timber seating steps",
+       "at the stage front",
+       "on the top terrace"
+      ],
+      "details": [
+       "a stage under a curved solar canopy",
+       "flowering vines on the back wall",
+       "cushions on the steps",
+       "a lighting mast",
+       "a picnic basket",
+       "potted trees"
+      ]
+     }
     },
     {
      "key": "bike_coop",
@@ -3662,20 +6725,68 @@
      "base": "repair_kiosk",
      "en": "a bicycle repair co-op — bikes on work stands, pegboards of tools, inner tubes on hooks and a bench of bamboo frames in progress",
      "indoor": true,
-     "gear": true
+     "gear": true,
+     "parts": {
+      "core": "a bicycle repair co-op in a bright workshop",
+      "layouts": [
+       "in the work bay under the skylight",
+       "by the long wall of tools",
+       "at the wide doorway onto the street"
+      ],
+      "details": [
+       "bikes clamped on work stands",
+       "pegboards of hand tools",
+       "inner tubes hanging on hooks",
+       "a bench of bamboo frames in progress",
+       "a floor pump and a parts tray",
+       "a stool by the truing stand"
+      ]
+     }
     },
     {
      "key": "mushroom_cellar",
      "ko": "버섯 농장 지하실",
      "base": "escape_room",
      "en": "a mushroom farm beneath a tower — shelves of oyster mushrooms on clean substrate blocks, fine misting nozzles and warm amber lamps along the vaulted ceiling",
-     "indoor": true
+     "indoor": true,
+     "parts": {
+      "core": "a mushroom farm beneath a tower under a vaulted ceiling",
+      "layouts": [
+       "in a narrow aisle",
+       "in a shelf row",
+       "at the vault end"
+      ],
+      "details": [
+       "shelves of oyster mushrooms",
+       "clean substrate blocks",
+       "fine misting nozzles",
+       "warm amber lamps",
+       "a harvest crate",
+       "a sink"
+      ]
+     }
     },
     {
      "key": "rain_garden",
      "ko": "레인가든 광장",
      "base": "pet_dog_walk",
-     "en": "a rain-garden plaza — sunken beds of irises and sedges, stone runnels feeding a clear pool and timber benches under solar-cloth shades"
+     "en": "a rain-garden plaza — sunken beds of irises and sedges, stone runnels feeding a clear pool and timber benches under solar-cloth shades",
+     "parts": {
+      "core": "a rain-garden plaza between green towers",
+      "layouts": [
+       "on the path between the sunken beds",
+       "at the edge of the clear pool",
+       "by a row of shaded benches"
+      ],
+      "details": [
+       "sunken beds of irises and sedges",
+       "stone runnels feeding the pool",
+       "a clear shallow pool",
+       "timber benches",
+       "solar-cloth shades on slim poles",
+       "flat stepping stones"
+      ]
+     }
     },
     {
      "key": "stargazing_deck",
@@ -3685,7 +6796,23 @@
      "times": [
       "night_out",
       "past_midnight"
-     ]
+     ],
+     "parts": {
+      "core": "a rooftop stargazing deck at night",
+      "layouts": [
+       "by the row of low loungers",
+       "on the little platform by the telescope",
+       "at the deck's planted railing"
+      ],
+      "details": [
+       "softly glowing planters",
+       "low timber loungers",
+       "a small telescope on a tripod",
+       "the lit windows of the green towers around",
+       "a folded wool blanket",
+       "a flask of tea and two cups"
+      ]
+     }
     }
    ]
   }
@@ -6211,11 +9338,45 @@
   "sports_gym": {
    "fantasy": {
     "ko": "기사 훈련장",
-    "en": "a knights training hall — a heavy sand-filled bag on a chain, a roped sparring ring, a plank fencing strip and racks of iron weights"
+    "en": "a knights training hall — a heavy sand-filled bag on a chain, a roped sparring ring, a plank fencing strip and racks of iron weights",
+    "parts": {
+     "core": "a knights training hall of grey stone",
+     "layouts": [
+      "in a long hall under timber beams",
+      "in a vaulted room lit by high windows",
+      "on a sanded floor ringed by benches"
+     ],
+     "details": [
+      "a heavy sand-filled bag on a chain",
+      "a roped sparring ring",
+      "a plank fencing strip",
+      "racks of iron weights",
+      "wooden practice swords in a stand",
+      "a water barrel with a ladle",
+      "a long oak bench by the wall"
+     ]
+    }
    },
    "steampunk": {
     "ko": "신사 체육 클럽",
-    "en": "an athletic club — a leather heavy bag, a roped boxing ring, a fencing strip and racks of iron dumbbells under skylights"
+    "en": "an athletic club — a leather heavy bag, a roped boxing ring, a fencing strip and racks of iron dumbbells under skylights",
+    "parts": {
+     "core": "an athletic club under skylights",
+     "layouts": [
+      "in a long panelled hall",
+      "on a gallery above the floor",
+      "in the corner by the boxing ring"
+     ],
+     "details": [
+      "a leather heavy bag",
+      "a roped boxing ring",
+      "a fencing strip",
+      "racks of iron dumbbells",
+      "climbing ropes",
+      "a medicine ball",
+      "a towel rail"
+     ]
+    }
    },
    "cyberpunk": {
     "ko": "빛 로프 체육관",
@@ -32437,6 +35598,412 @@
      ]
     }
    ]
+  }
+ },
+ "tree_parts": {
+  "note": "트리 장소 글(트리 places · extra_places 의 en, 또는 트리 worlds.<세계>.en)의 장소 세부 조각 — 열쇠 * 는 en, 세계 열쇠는 그 세계 글. from 은 조각을 나눈 그 글 — 트리 글이 바뀌면(도시와 같이 쓰는 표) 조각은 안 쓰이고 지금 글 그대로(조립기 placeParts). 꼴은 variety.place_parts",
+  "dive_den": {
+   "*": {
+    "from": "a dim neural-dive den — a reclining interface chair trailing cables, glowing monitors and a humming cooling fan",
+    "core": "a dim neural-dive den",
+    "layouts": [
+     "in a back room",
+     "along the booths",
+     "in the chair corner"
+    ],
+    "details": [
+     "a reclining interface chair",
+     "trailing cables",
+     "glowing monitors",
+     "a cooling fan",
+     "a stool",
+     "a drink can"
+    ]
+   }
+  },
+  "vending_alley": {
+   "*": {
+    "from": "a narrow back alley lined with glowing vending machines, steam rising from a grate",
+    "core": "a narrow alley of glowing vending machines",
+    "layouts": [
+     "in its tightest stretch",
+     "at a bend",
+     "at the dead end"
+    ],
+    "details": [
+     "steam from a grate",
+     "stacked crates",
+     "a cat",
+     "a pipe",
+     "a recycling bin",
+     "a drainpipe"
+    ]
+   }
+  },
+  "neon_roof": {
+   "*": {
+    "from": "a rain-slick rooftop under towering holographic billboards, neon light reflecting in the puddles",
+    "core": "a rain-slick rooftop under holographic billboards",
+    "layouts": [
+     "at the roof edge",
+     "by a vent",
+     "by a stair hut"
+    ],
+    "details": [
+     "neon in the puddles",
+     "humming cooling units",
+     "a low rail",
+     "a water tank",
+     "coiled cables",
+     "a satellite dish"
+    ]
+   }
+  },
+  "repair_kiosk": {
+   "*": {
+    "from": "a small repair kiosk with a cluttered workbench, a low stool, tools hanging on the wall and an open shutter onto the street",
+    "core": "a small repair kiosk with an open shutter onto the street",
+    "layouts": [
+     "at the kiosk counter",
+     "in the cramped back",
+     "under the raised shutter"
+    ],
+    "details": [
+     "a cluttered workbench",
+     "a low stool",
+     "tools on the wall",
+     "a magnifier lamp",
+     "spare parts in jars",
+     "a radio",
+     "a cooling fan"
+    ]
+   }
+  },
+  "moon_glade": {
+   "*": {
+    "from": "a moonlit forest glade carpeted with softly glowing mushrooms and flowers, two moons above the trees",
+    "core": "a moonlit forest glade, two moons above the trees",
+    "layouts": [
+     "in a mossy clearing",
+     "in a fern-ringed hollow",
+     "in a stream bend"
+    ],
+    "details": [
+     "glowing mushrooms",
+     "glowing flowers",
+     "a fallen log",
+     "a spring pool",
+     "ancient trees",
+     "fireflies"
+    ]
+   }
+  },
+  "magic_library": {
+   "*": {
+    "from": "a towering magic library where books drift slowly through the air between tall shelves, lit by floating candles",
+    "core": "a towering magic library, books drifting through the air",
+    "layouts": [
+     "in the central well",
+     "on an upper gallery",
+     "in a quiet alcove"
+    ],
+    "details": [
+     "tall shelves",
+     "floating candles",
+     "spiral stairs",
+     "a reading desk",
+     "a great globe",
+     "rolling ladders"
+    ]
+   }
+  },
+  "potion_lab": {
+   "*": {
+    "from": "an alchemist's potion workshop — a bubbling cauldron, shelves of glowing bottles and bundles of dried herbs hanging from the beams",
+    "core": "an alchemist's potion workshop",
+    "layouts": [
+     "in a cellar room",
+     "in a tower room",
+     "in a cluttered corner"
+    ],
+    "details": [
+     "a bubbling cauldron",
+     "shelves of glowing bottles",
+     "herbs hanging from the beams",
+     "a long worktable",
+     "a mortar and pestle",
+     "crystal flasks"
+    ]
+   }
+  },
+  "isle_edge": {
+   "*": {
+    "from": "the grassy edge of a floating island high in the sky — a sheer drop to a sea of clouds below, other islands drifting in the distance",
+    "core": "the grassy edge of a floating island high in the sky, a sea of clouds below",
+    "layouts": [
+     "at the cliff edge",
+     "on a gentle slope",
+     "in a rock outcrop"
+    ],
+    "details": [
+     "a sheer drop",
+     "other drifting islands",
+     "wildflowers",
+     "a lone tree",
+     "trailing vines",
+     "a stone marker",
+     "birds below"
+    ]
+   }
+  },
+  "spirit_spring": {
+   "*": {
+    "from": "a clear spring glowing with soft blue light in a mossy grotto, tiny spirit creatures of light hovering over the water",
+    "core": "a clear spring glowing soft blue in a mossy grotto",
+    "layouts": [
+     "at a pool's edge",
+     "on a rock shelf",
+     "at the grotto mouth"
+    ],
+    "details": [
+     "tiny light spirits",
+     "mossy rocks",
+     "dripping ferns",
+     "still water",
+     "smooth stones",
+     "glowing roots"
+    ]
+   }
+  },
+  "orbit_cupola": {
+   "*": {
+    "from": "a domed observation cupola at the top of the city's orbital elevator — a ring of large windows onto the curve of the planet, the city's lights a glowing web far below",
+    "core": "a domed observation cupola atop the city's orbital elevator",
+    "layouts": [
+     "by the ring of windows around the dome",
+     "by a padded bench in the centre",
+     "on a raised step under the glass"
+    ],
+    "details": [
+     "large windows onto the curve of the planet",
+     "the city's lights a glowing web far below",
+     "a curved padded bench",
+     "brushed-steel handrails",
+     "a softly lit star chart with no readable text",
+     "a little drinks counter"
+    ]
+   }
+  },
+  "orbit_elevator_top": {
+   "*": {
+    "from": "the glass-walled passenger car of a space elevator near the top of its tether, weightless at the edge of orbit — curved panoramic windows, padded handrails, the planet's curve and the thin tether line falling away below",
+    "core": "the glass-walled passenger car of a space elevator near the top of its tether, weightless at the edge of orbit",
+    "layouts": [
+     "at the panoramic window",
+     "in the car's centre",
+     "by a seat bank"
+    ],
+    "details": [
+     "curved windows",
+     "padded handrails",
+     "the planet's curve",
+     "the tether line falling away below",
+     "a floating drink pouch",
+     "strapped seats"
+    ]
+   }
+  },
+  "orbit_berth": {
+   "*": {
+    "from": "a narrow capsule berth at the orbital elevator's top station — a sleeping bag strapped to the padded wall and a small reading light",
+    "core": "a capsule berth at the orbital elevator's top station",
+    "layouts": [
+     "inside the narrow capsule",
+     "by the open hatch",
+     "against the padded wall"
+    ],
+    "details": [
+     "a strapped sleeping bag",
+     "a reading light",
+     "padded walls",
+     "a small locker",
+     "a porthole",
+     "a cable net"
+    ]
+   }
+  },
+  "orbit_lounge": {
+   "*": {
+    "from": "a weightless lounge at the top station of the city's orbital elevator — padded walls, handrails, soft neon signage and a round window onto the planet far below",
+    "core": "a weightless lounge at the top station of the city's orbital elevator",
+    "layouts": [
+     "by the round window",
+     "in a padded nook",
+     "near the hatchway"
+    ],
+    "details": [
+     "padded walls",
+     "handrails",
+     "soft neon signage with no readable text",
+     "a round window onto the planet",
+     "drink pouches",
+     "a floating cushion"
+    ]
+   }
+  },
+  "orbit_elevator_car": {
+   "*": {
+    "from": "a passenger car climbing the city's orbital elevator — rows of seats, handrails and a tall window where the city and the clouds fall away below",
+    "core": "a passenger car climbing the city's orbital elevator",
+    "layouts": [
+     "by a window seat facing out",
+     "in the aisle between the seat rows",
+     "at the doors at the car's end"
+    ],
+    "details": [
+     "rows of padded seats",
+     "brushed handrails",
+     "a tall window where the city and the clouds fall away",
+     "an overhead luggage rack",
+     "a fold-down drink tray",
+     "a floor-level light strip"
+    ]
+   }
+  },
+  "sky_dome": {
+   "*": {
+    "from": "a park under a giant dome whose ceiling shows a projected blue sky, neat trees and benches",
+    "core": "a park under a giant dome with a projected blue sky",
+    "layouts": [
+     "along a path",
+     "on a lawn",
+     "by a pond"
+    ],
+    "details": [
+     "neat trees",
+     "benches",
+     "a fountain",
+     "flower beds",
+     "a kiosk",
+     "a pond"
+    ]
+   }
+  },
+  "skylight_attic": {
+   "*": {
+    "from": "a cosy attic bedroom under a sloped ceiling — a large skylight window above a low bed piled with quilts, wooden beams, a floor cushion and a small bookshelf under the eaves",
+    "core": "a cosy attic bedroom under a sloped ceiling",
+    "layouts": [
+     "by the bed under the skylight",
+     "in a corner under the eaves",
+     "in the middle of the attic floor"
+    ],
+    "details": [
+     "a large skylight window above a low bed",
+     "quilts piled on the bed",
+     "exposed wooden beams",
+     "a floor cushion",
+     "a small bookshelf under the eaves",
+     "a string of paper lanterns",
+     "a woven basket of yarn"
+    ]
+   }
+  },
+  "tube_post": {
+   "*": {
+    "from": "a pneumatic-tube post room — walls of brass tubes and pressure dials, capsules arriving with a puff of steam",
+    "core": "a pneumatic-tube post room",
+    "layouts": [
+     "in a narrow room",
+     "in a sorting bay",
+     "by the tube wall"
+    ],
+    "details": [
+     "brass tubes",
+     "pressure dials",
+     "capsules arriving with a puff of steam",
+     "a sorting table",
+     "a capsule rack",
+     "a brass bell"
+    ]
+   }
+  },
+  "steam_balloon": {
+   "*": {
+    "from": "the wicker basket of a hot-air balloon drifting high above the clouds — a brass burner roaring overhead, ropes and sandbags on the rim",
+    "core": "the wicker basket of a hot-air balloon high above the clouds",
+    "layouts": [
+     "at the basket's edge",
+     "in a corner of the basket",
+     "under the burner"
+    ],
+    "details": [
+     "a brass burner roaring overhead",
+     "ropes and sandbags on the rim",
+     "a brass compass",
+     "a spyglass",
+     "a coiled anchor line",
+     "other balloons far off"
+    ]
+   }
+  },
+  "clock_gears": {
+   "*": {
+    "from": "inside a great clock tower — giant turning brass gears, a narrow iron walkway and the back of the glowing clock face",
+    "core": "inside a great clock tower",
+    "layouts": [
+     "on a narrow iron walkway",
+     "on a landing",
+     "at the top of a ladder"
+    ],
+    "details": [
+     "giant turning brass gears",
+     "the back of the glowing clock face",
+     "a swinging pendulum",
+     "chains and weights",
+     "a brass bell",
+     "an oil can"
+    ]
+   }
+  },
+  "inventor_lab": {
+   "*": {
+    "from": "an inventor's workshop — blueprints pinned to the walls, half-built clockwork machines, brass tools and a steaming kettle",
+    "core": "an inventor's workshop",
+    "layouts": [
+     "in a cluttered room",
+     "at a long bench",
+     "in a tower room"
+    ],
+    "details": [
+     "blueprints pinned to the walls with no readable writing",
+     "half-built clockwork machines",
+     "brass tools",
+     "a steaming kettle",
+     "a crackling spark coil",
+     "a drafting table"
+    ]
+   }
+  },
+  "diving_bell": {
+   "*": {
+    "from": "inside a brass diving bell resting on the sea floor — riveted walls, a small bench and a round porthole onto fish and swaying kelp",
+    "core": "inside a brass diving bell resting on the sea floor",
+    "layouts": [
+     "in the cramped chamber",
+     "at the bench",
+     "by the porthole"
+    ],
+    "details": [
+     "riveted walls",
+     "a small bench",
+     "a round porthole onto fish",
+     "swaying kelp",
+     "a pressure gauge",
+     "a brass speaking tube",
+     "an oil lamp"
+    ]
+   }
   }
  }
 }
