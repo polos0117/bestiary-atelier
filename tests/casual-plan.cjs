@@ -45,6 +45,7 @@ assert.deepEqual(M.missingFor(card0, WORLDS), [], '구미호 표에 빈 곳이 �
 }
 
 let cutsSeen = 0, colorCut = null;
+const VARY_SEEN = [];
 for (const [i, world] of WORLDS.entries()) {
   const card = { ...M.cardOf('gumiho'), world };
   const slots = Array.from({ length: 11 }, (_, k) => k + 1);
@@ -53,6 +54,7 @@ for (const [i, world] of WORLDS.entries()) {
   if (!colorCut) { const c = cuts.find(c => c.color && !c.sfree && !M.isCosplay(c)); if (c) colorCut = { card, world, cut: c }; }   /* 여러 색 묶음 검사에 쓴다 */
   assert.equal(cuts.length, 11, at + ': 열한 장');
   assert.deepEqual(M.check(cuts, card, [], [], { size: 11 }), [], at + ': 묶음 규칙');
+  VARY_SEEN.push({ card, world, cuts });   /* 새 묶음 판(2026-12-17) — 아래에서 본다 */
   /* 필수 갈래 — 신수 장소 · 노출 셋 · 코스프레 · 상황 · 자유 둘 */
   assert.equal(cuts.filter(c => c.lifeMust).length, 1, at + ': 신수 장소 필수 컷 하나');
   const must = cuts.find(c => c.lifeMust);
@@ -433,6 +435,53 @@ function trimS(s) { return String(s).replace(/\s+/g, ' ').trim(); }
   const solar = { ...M.cardOf('gumiho'), world: 'solarpunk' }, sres = M.plan(solar, slots, [], { seed: 3, size: 11, cosplayUsed: [] }), sp = sres.cuts.find(c => !c.sfree && !c.ofree && !M.isCosplay(c));
   assert.equal(M.check(sres.cuts.map(c => c === sp ? { ...c, outfit: 'a wool cape coat over a fine knit dress' } : c), solar, []).filter(e => /back_cover/.test(e)).length, 0, '다른 세계는 그대로');
   assert(seen > 20, '본 컷 ' + seen);
+}
+
+/* 보이는 꼴 · 보조 축 · 쏠림 상한(2026-12-17 사용자 「같은 옵션이 배정되더라도 장면이 다르게 구성되도록 생성룰을 개선」 — 2 · 3단계):
+   표 similar_places 열쇠가 다 있는 장소 · 묶음은 둘 이상 · 갓파 기송관 우체국 둘은 한 묶음, 자세 꼴 열쇠(rail_rear · rail_rear_3q 같은 꼴),
+   위 여섯 세계 새 묶음 — 판(vary)이 적히고 비슷한 장소 · 같은 꼴 둘 없음 · 보조 축 부딪힘 없음 · 되는 축은 늘 고름,
+   판 없는 옛 컷엔 새 규칙이 안 걸린다(같은 묶음에서 판만 지우면 걸림이 사라진다) */
+{
+  const gen = new Set([...require('../data/casual-tree.json').places, ...(require('../data/casual-tree-v2.json').extra_places || [])].map(p => p.key).concat(Object.keys(P.placeIndex(BC))));
+  assert(M.VARY >= 1, '표 variety.version');
+  for (const [k, g] of Object.entries(M.SIMILAR)) {
+    assert(Array.isArray(g.places) && g.places.length >= 2 && String(g.why || '').trim(), 'similar_places ' + k + ' — 둘 이상 · why');
+    for (const p of g.places) assert(gen.has(p), 'similar_places ' + k + ' — 없는 장소 ' + p);
+    for (const w of g.worlds || []) assert(WORLDS.includes(w), 'similar_places ' + k + ' — 세계 ' + w);
+  }
+  assert(M.looksSame('tube_post', 'wd_steampunk_tube_post_hall', 'steampunk'), '갓파 스팀펑크 2 · 5번 기송관 우체국은 한 묶음');
+  assert(!M.looksSame('street_laundromat', 'ul_laundromat', 'fantasy') && M.looksSame('street_laundromat', 'ul_laundromat', 'lore'), '세계가 정해진 묶음은 그 세계에서만');
+  assert.equal(M.SHAPE_OF.get('rail_rear'), M.SHAPE_OF.get('rail_rear_3q'), '난간 뒷모습 둘은 같은 꼴');
+  assert.notEqual(M.SHAPE_OF.get('rail_rear'), M.SHAPE_OF.get('stand_rear_env'), '난간 기대기와 그냥 서기는 다른 꼴');
+  let filled = 0, can = 0;
+  for (const { card, world, cuts } of VARY_SEEN) {
+    const sc = cuts.filter(c => !c.sfree), at = 'gumiho ' + world + ' 새 묶음';
+    assert(sc.every(c => c.vary === M.VARY), at + ': 판(vary)');
+    if (sc.some(c => c.varyLoose)) continue;   /* 넷째 판(풀어 짠 묶음)은 아래 규칙을 안 본다 */
+    for (let i = 0; i < sc.length; i++) for (let j = i + 1; j < sc.length; j++) {
+      assert(!M.looksSame(sc[i].place, sc[j].place, world), at + ': 비슷한 장소 ' + sc[i].place + ' · ' + sc[j].place);
+      assert(sc[i].preset === sc[j].preset || M.shapeOfCut(sc[i]) !== M.shapeOfCut(sc[j]), at + ': 같은 자세 꼴 ' + sc[i].preset + ' · ' + sc[j].preset);
+    }
+    for (const c of sc) {
+      assert.equal(M.auxClashFree(c), '', at + ' ' + c.n + ': 보조 축 부딪힘');
+      for (const ax of ['light', 'depth', 'spot']) { const l = M.auxCands(c, ax, card).filter(v => !M.auxClash({ ...c, [ax]: v }, ax)); if (!l.length || (ax === 'light' && c.situ === 'sheer_light')) continue; can++; if (c[ax]) filled++; else assert.fail(at + ' ' + c.n + ': 되는 보조 축 ' + ax + ' 이 비었다'); }
+    }
+    /* 판을 지우면(옛 기록) 새 규칙이 안 걸린다 — 두 컷을 같은 꼴 · 비슷한 장소로 만들어 본다 */
+    const a = sc.find(c => !M.capExempt(c)) || sc[0], b = sc.find(c => c !== a && c.preset);
+    const twin = cuts.map(c => c === b ? { ...c, place: 'tube_post' } : c === a ? { ...c, place: 'wd_steampunk_tube_post_hall' } : c);
+    if (world === 'steampunk') {
+      assert(M.check(twin, card, []).some(e => /similar_places/.test(e)), at + ': 비슷한 장소를 넣으면 잡는다');
+      assert(!M.check(twin.map(c => { const { vary, ...x } = c; return x; }), card, []).some(e => /similar_places|similar_presets|variety/.test(e)), at + ': 판 없는 옛 컷엔 안 걸린다');
+    }
+  }
+  assert(filled === can && can > 50, '되는 빛 · 깊이 · 화면 자리는 늘 고른다 ' + filled + '/' + can);
+  /* 부딪힘 — 뒤 3/4 에 역광, 유리 너머에 얕은 벽 */
+  assert(M.auxClash({ light: 'back', body: 'rear_3q' }) && M.auxClash({ view: 'glass', depth: 'flat' }) && !M.auxClash({ light: 'side', body: 'rear_3q' }), '보조 축 부딪힘 표');
+  /* 쏠림 상한은 무게 — 상한이 찬 꼴을 보통 칸이 고를 무게가 깎인다(필수 칸은 그대로) */
+  { const fake = Array.from({ length: 6 }, (_, i) => ({ n: i + 1, posture: 'stand', support: 'none', camera: 'eye', gaze: 'camera', head: 'with_body', place: 'p' + i }));
+    const card = { ...M.cardOf('gumiho'), world: 'lore' }, p = { key: 'x', posture: 'stand', support: 'none', camera: 'eye', gaze: 'camera', head: 'with_body' };
+    assert(M.varyRoom(card, fake, false).weight(p) < 0.01 && M.varyRoom(card, fake, true).weight(p) > M.varyRoom(card, fake, false).weight(p), '쏠림 상한 무게'); }
+  assert(M.auxClash({ spot: 'low_small', event: 'x' }) && !M.auxClash({ spot: 'low_small' }), "'*' 는 비지 않은 아무 값");
 }
 
 fs.rmSync(tmp, { recursive: true, force: true });

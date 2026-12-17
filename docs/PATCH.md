@@ -17,6 +17,13 @@ Total output lines: 1735
 
 
 
+## 2026-12-17 · claude · 일상컷 반복 줄이기 2 · 3단계 — 비슷한 장소 · 자세 꼴 묶기, 보조 축 늘 고르기, 쏠림 상한
+- data/bestiary-casual.json — 사용자 「같은 옵션이 배정되더라도 장면이 다르게 구성되도록 생성룰을 개선」. similar_places(그려 놓으면 같은 곳 묶음 — 갓파 스팀펑크 tube_post · wd_steampunk_tube_post_hall 같은 것, 일반 · 세계 목록 · 도시괴담 · 꿈 · 전승의 땅을 en · base 로 읽고 묶음, worlds 가 있으면 그 세계만) · variety(판 version 1 · 자세 꼴 열쇠 similar_presets · 쏠림 상한 caps(상한에 차면 무게를 깎는다) · 보조 축 aux(축 · 「없음」 도는 축 · 부딪히는 조합 avoid))
+- tools/casual-plan.cjs — 새로 짜는 컷에 판(vary): 한 묶음에 비슷한 장소 · 같은 자세 꼴 두 번 없음(후보에서 먼저 거름 · 검사도), 쓴 횟수 무게에 묶음 · 꼴의 다른 식구 횟수, 쏠림 상한은 무게, 보조 축(빛 · 깊이 · 시점 · 화면 자리 · 날씨 · 순간)을 되는 컷엔 늘 덜 쓴 값(묶음 → 장소 → 자세 꼴 → 공방)부터(auxize — 따로 된 난수), 셋째 판까지 막히면 넷째 판이 묶음 규칙만 풀고(varyLoose). 판 없는 옛 계획 · 옛 기록은 --check 그대로(구미호 판타지 · 갓파 스팀펑크 기록으로 앞뒤 같은 결과 확인)
+- lib/prompt-casual-bestiary.js — 장면 칸에 vary · varyLoose 를 남긴다(보조 축 줄은 이미 싣고 있었다)
+- tests/casual-plan.cjs — 표 열쇠 · 갓파 기송관 묶음 · 꼴 열쇠 · 새 묶음 규칙 · 되는 보조 축은 늘 · 판 없는 컷엔 안 걸림 · 쏠림 무게
+- IMAGE_RULES.md · AGENTS.md — 4절 한 줄 · 일상컷 표 칸 이름
+
 ## 2026-12-17 · gpt · 년수 스팀펑크 4번과 일상컷 열두 장 등록
 - .github/workflows/register-images.yml — 선택한 우리 2안 세계컷과 일상컷 1~11·90의 이미지·기록 main 반영 후 자동 등록을 요청한다. data/img.json은 직접 편집하지 않는다.
 - 그림 저장소 — WebP 13장·참고 해시 12개 확인. 6·8·9번 등록용 사본만 자르지 않고 축소. 묶음 검사의 2번 jump_up_env 타 세계 구도 중복 1건과 실제 자세·의상 차이를 공개하며 생성 원본은 재생성 없이 보존했다.

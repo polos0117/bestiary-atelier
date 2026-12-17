@@ -690,6 +690,1246 @@
    }
   ]
  },
+ "similar_places": {
+  "note": "그려 놓으면 같은 곳으로 보이는 장소 묶음(2026-12-17 사용자 「같은 옵션이 배정되더라도 장면이 다르게 구성되도록 생성룰을 개선」 — 갓파 스팀펑크 2번 tube_post 와 5번 wd_steampunk_tube_post_hall 이 둘 다 기송관 우체국이었다). 일반 장소(트리 places · extra_places — 그 세계 글로) · 세계 목록 wd_<세계>_* · 도시괴담 ul_* · 꿈 dr_* · 전승의 땅 ll_<신수>_* 의 en 과 base 를 읽고 「같은 종류」 가 아니라 「같은 곳으로 보이는」 것만 묶었다. worlds 가 있으면 그 세계에서만 같은 곳(일반 장소는 세계마다 글이 달라 판타지 빨래방 · 지금 빨래방이 다르다), 없으면 모든 세계. 한 장소가 여러 묶음에 들 수 있다. 계획기(tools/casual-plan.cjs)가 새 묶음(판 variety.version)에서 같은 묶음 두 곳을 한 묶음(열한 장)에 안 두고, 쓴 횟수 무게도 묶음의 다른 곳이 쓴 횟수를 본다",
+  "groups": {
+   "bike_river_path": {
+    "places": [
+     "bike_riverside",
+     "street_bike_path"
+    ],
+    "why": "강변 자전거 길 둘 — 한글 이름까지 같고, 세계마다 갈대 · 낮은 돌담 · 물가 자전거 글이 거의 같다"
+   },
+   "carousel": {
+    "places": [
+     "amuse_carousel",
+     "ride_carousel",
+     "wd_steampunk_steam_carousel"
+    ],
+    "why": "회전목마 — 놀이공원 회전목마 · 회전목마 타기 · 스팀펑크 증기 회전목마 장터, 기둥 · 목마 · 불빛 지붕이 같은 그림"
+   },
+   "ski_run": {
+    "places": [
+     "ski_slope",
+     "snowboard_slope"
+    ],
+    "why": "눈 덮인 슬로프와 소나무 — 스키 · 스노보드 차이는 장비뿐"
+   },
+   "wave_pool": {
+    "places": [
+     "waterpark_wave",
+     "wave_pool_surf"
+    ],
+    "why": "워터파크 파도풀 · 서핑 풀 — 타일 물가에 밀려오는 기계 파도"
+   },
+   "yacht": {
+    "places": [
+     "water_yacht",
+     "yacht_helm"
+    ],
+    "why": "같은 요트(배) 갑판 — 뱃머리 난간 · 조타석, 물과 돛"
+   },
+   "balloon": {
+    "places": [
+     "balloon_basket",
+     "steam_balloon"
+    ],
+    "why": "열기구 바구니 — 한글 이름까지 같다(스팀펑크엔 둘 다 있다)"
+   },
+   "rooftop_pool": {
+    "places": [
+     "water_infinity",
+     "pool_party",
+     "wd_cyberpunk_roof_pool"
+    ],
+    "why": "옥상 수영장 — 인피니티 풀 · 풀 파티 · 빌딩 사이 옥상 수영장, 도시 하늘을 뒤로 한 옥상 물"
+   },
+   "rail_car": {
+    "places": [
+     "tram_inside",
+     "subway_car",
+     "wd_cyberpunk_maglev_car",
+     "wd_mecha_ring_shuttle",
+     "wd_solarpunk_solar_tram"
+    ],
+    "why": "열차 · 트램 객차 안 — 긴 의자 · 손잡이 기둥 · 창, 세계마다 같은 칸으로 그려진다"
+   },
+   "orbit_elevator": {
+    "places": [
+     "orbit_elevator_car",
+     "orbit_elevator_top"
+    ],
+    "why": "궤도 엘리베이터 객차 — 둥근 창 너머로 떨어지는 행성"
+   },
+   "laundromat": {
+    "places": [
+     "street_laundromat",
+     "wd_cyberpunk_glow_laundromat",
+     "wd_mecha_crew_laundry"
+    ],
+    "why": "빨래방 — 둥근 문 세탁기 줄 · 의자 · 작은 창"
+   },
+   "laundromat_night": {
+    "worlds": [
+     "lore",
+     "cyberpunk",
+     "mecha"
+    ],
+    "places": [
+     "street_laundromat",
+     "ul_laundromat"
+    ],
+    "why": "도시괴담 새벽 코인 빨래방이 지금 · 미래 세계의 빨래방과 같은 그림(판타지 · 스팀펑크 빨래방은 구리 통이라 다르다)"
+   },
+   "night_rail_car": {
+    "worlds": [
+     "lore",
+     "cyberpunk"
+    ],
+    "places": [
+     "subway_car",
+     "tram_inside",
+     "ul_last_train"
+    ],
+    "why": "도시괴담 막차 지하철 칸 — 지금 · 사이버펑크 세계의 객차와 같은 그림"
+   },
+   "rooftop_tank": {
+    "worlds": [
+     "lore",
+     "cyberpunk"
+    ],
+    "places": [
+     "street_rooftop",
+     "ul_rooftop_tank"
+    ],
+    "why": "물탱크 옆 도시 옥상"
+   },
+   "rooftop_night": {
+    "worlds": [
+     "lore",
+     "cyberpunk"
+    ],
+    "places": [
+     "night_rooftop",
+     "ul_rooftop_bar"
+    ],
+    "why": "밤 옥상 파티 · 옥상 바 — 줄 조명 · 라운지 의자 · 불 켜진 빌딩"
+   },
+   "night_market": {
+    "worlds": [
+     "lore",
+     "cyberpunk"
+    ],
+    "places": [
+     "street_market",
+     "ul_night_market"
+    ],
+    "why": "음식 노점 · 줄 전구 시장"
+   },
+   "night_diner": {
+    "worlds": [
+     "lore",
+     "cyberpunk"
+    ],
+    "places": [
+     "street_diner",
+     "ul_night_diner"
+    ],
+    "why": "식당 창가 부스 · 카운터"
+   },
+   "back_alley": {
+    "worlds": [
+     "lore",
+     "cyberpunk"
+    ],
+    "places": [
+     "street_alley",
+     "ul_alley_lamp",
+     "vending_alley"
+    ],
+    "why": "젖은 바닥의 좁은 뒷골목"
+   },
+   "stairwell": {
+    "worlds": [
+     "lore",
+     "cyberpunk"
+    ],
+    "places": [
+     "stair_landing",
+     "ul_stairwell"
+    ],
+    "why": "창 있는 계단참"
+   },
+   "taxi_seat": {
+    "worlds": [
+     "lore",
+     "cyberpunk"
+    ],
+    "places": [
+     "night_taxi",
+     "ul_taxi_seat"
+    ],
+    "why": "밤 택시 뒷자리 — 창밖으로 흐르는 도시 불빛"
+   },
+   "bus_shelter": {
+    "worlds": [
+     "lore",
+     "cyberpunk"
+    ],
+    "places": [
+     "street_bus_stop",
+     "ul_bus_stop_rain"
+    ],
+    "why": "유리 버스 정류장"
+   },
+   "convenience_store": {
+    "worlds": [
+     "lore",
+     "cyberpunk"
+    ],
+    "places": [
+     "street_grocery",
+     "ul_convenience_store"
+    ],
+    "why": "밝은 진열대의 편의점"
+   },
+   "sp_tube_post": {
+    "places": [
+     "tube_post",
+     "wd_steampunk_tube_post_hall"
+    ],
+    "why": "기송관 우체국 — 놋쇠 관이 벽을 타는 우편실 · 홀(갓파 스팀펑크 2 · 5번)"
+   },
+   "sp_steam_bath": {
+    "places": [
+     "spa_hammam",
+     "wd_steampunk_steam_bath"
+    ],
+    "worlds": [
+     "steampunk"
+    ],
+    "why": "구리 관 · 대리석 · 흰 김 · 스테인드글라스 천창의 증기탕"
+   },
+   "sp_beach": {
+    "places": [
+     "water_beach",
+     "wd_steampunk_bathing_beach"
+    ],
+    "worlds": [
+     "steampunk"
+    ],
+    "why": "바퀴 달린 해수욕 기계가 선 해변"
+   },
+   "sp_sleeper": {
+    "places": [
+     "train_sleeper",
+     "wd_steampunk_sleeper_car"
+    ],
+    "worlds": [
+     "steampunk"
+    ],
+    "why": "증기 특급 침대칸 — 좁은 침상 · 마호가니 · 작은 창"
+   },
+   "sp_station": {
+    "places": [
+     "street_station",
+     "wd_steampunk_grand_station"
+    ],
+    "worlds": [
+     "steampunk"
+    ],
+    "why": "철골 유리 지붕 아래 증기 기관차 승강장"
+   },
+   "sp_library": {
+    "places": [
+     "library_reading",
+     "wd_steampunk_lending_library"
+    ],
+    "worlds": [
+     "steampunk"
+    ],
+    "why": "높은 서가 · 놋쇠 사다리 · 녹색 갓 등의 열람실"
+   },
+   "sp_rink": {
+    "places": [
+     "ice_rink",
+     "wd_steampunk_gaslight_rink"
+    ],
+    "worlds": [
+     "steampunk"
+    ],
+    "why": "유리 지붕 가스등 스케이트장"
+   },
+   "sp_photo": {
+    "places": [
+     "photo_studio",
+     "wd_steampunk_photo_studio"
+    ],
+    "worlds": [
+     "steampunk"
+    ],
+    "why": "그린 배경막의 초상 사진관"
+   },
+   "sp_glasshouse": {
+    "places": [
+     "greenhouse",
+     "wd_steampunk_palm_house"
+    ],
+    "worlds": [
+     "steampunk"
+    ],
+    "why": "야자 · 고사리가 찬 철골 유리 온실"
+   },
+   "sp_arcade": {
+    "places": [
+     "street_mall",
+     "wd_steampunk_shop_arcade"
+    ],
+    "worlds": [
+     "steampunk"
+    ],
+    "why": "유리 지붕 상점 아케이드"
+   },
+   "sp_opera": {
+    "places": [
+     "evening_opera",
+     "wd_steampunk_opera_foyer"
+    ],
+    "worlds": [
+     "steampunk"
+    ],
+    "why": "오페라 극장 로비 — 벨벳 · 샹들리에"
+   },
+   "sp_rooftops": {
+    "places": [
+     "street_rooftop",
+     "wd_steampunk_clock_rooftops"
+    ],
+    "worlds": [
+     "steampunk"
+    ],
+    "why": "굴뚝 · 시계탑이 보이는 도시 지붕"
+   },
+   "sp_park": {
+    "places": [
+     "street_park",
+     "wd_steampunk_bandstand_park"
+    ],
+    "worlds": [
+     "steampunk"
+    ],
+    "why": "분수가 있는 철제 벤치 도시 공원"
+   },
+   "sp_tea_room": {
+    "places": [
+     "street_cafe",
+     "wd_steampunk_tea_room"
+    ],
+    "worlds": [
+     "steampunk"
+    ],
+    "why": "놋쇠 카운터 · 유리창의 커피하우스 · 찻집"
+   },
+   "sp_workshop": {
+    "places": [
+     "maintenance_shed",
+     "inventor_lab",
+     "wd_steampunk_workshop"
+    ],
+    "worlds": [
+     "steampunk"
+    ],
+    "why": "놋쇠 공구가 걸린 긴 작업대의 공방"
+   },
+   "sp_piano": {
+    "places": [
+     "piano_room",
+     "wd_steampunk_piano_parlour"
+    ],
+    "worlds": [
+     "steampunk"
+    ],
+    "why": "피아노가 놓인 응접실 · 연습실"
+   },
+   "fa_tavern": {
+    "places": [
+     "night_bar",
+     "wd_fantasy_tavern"
+    ],
+    "worlds": [
+     "fantasy"
+    ],
+    "why": "밤의 목조 선술집 · 등불 바"
+   },
+   "fa_market": {
+    "places": [
+     "street_market",
+     "wd_fantasy_market_square"
+    ],
+    "worlds": [
+     "fantasy"
+    ],
+    "why": "줄무늬 차양 · 음식 노점 장터"
+   },
+   "fa_hot_spring": {
+    "places": [
+     "spa_onsen",
+     "wd_fantasy_elf_bath"
+    ],
+    "worlds": [
+     "fantasy"
+    ],
+    "why": "이끼 바위 사이 김 오르는 바위 탕"
+   },
+   "fa_library": {
+    "places": [
+     "library_reading",
+     "wd_fantasy_royal_library"
+    ],
+    "worlds": [
+     "fantasy"
+    ],
+    "why": "높은 서가 · 아치 창 · 촛불 책상의 학원 도서관"
+   },
+   "fa_floating_books": {
+    "places": [
+     "magic_library",
+     "dr_sky_library"
+    ],
+    "why": "책이 공중에 떠다니는 높은 서가(마법 서고 · 꿈의 하늘 서가)"
+   },
+   "fa_glow_flowers": {
+    "places": [
+     "moon_glade",
+     "dr_flower_sea"
+    ],
+    "why": "밤하늘 아래 빛나는 꽃밭(달빛 숲 빈터 · 꿈의 빛나는 꽃 바다)"
+   },
+   "fa_bakery": {
+    "places": [
+     "bakery_kitchen",
+     "wd_fantasy_bakery"
+    ],
+    "worlds": [
+     "fantasy"
+    ],
+    "why": "돌 화덕 · 밀가루 작업대의 빵집"
+   },
+   "fa_lantern_fair": {
+    "places": [
+     "stage_festival",
+     "wd_fantasy_spirit_market"
+    ],
+    "worlds": [
+     "fantasy"
+    ],
+    "why": "종이 등불 · 정령 빛 · 노점의 밤 축제 거리"
+   },
+   "fa_sky_ship": {
+    "places": [
+     "airship_deck",
+     "wd_fantasy_sky_ferry"
+    ],
+    "worlds": [
+     "fantasy"
+    ],
+    "why": "구름 위 하늘배 갑판 — 조각 난간 · 돛"
+   },
+   "fa_apothecary": {
+    "places": [
+     "potion_lab",
+     "wd_fantasy_apothecary"
+    ],
+    "worlds": [
+     "fantasy"
+    ],
+    "why": "빛나는 병 선반 · 들보에 매단 마른 약초의 연금술 공방"
+   },
+   "fa_balcony": {
+    "places": [
+     "suite_balcony",
+     "wd_fantasy_ball_balcony"
+    ],
+    "worlds": [
+     "fantasy"
+    ],
+    "why": "밤의 석조 난간 발코니 — 열린 높은 문"
+   },
+   "fa_steam_hut": {
+    "places": [
+     "spa_sauna",
+     "wd_fantasy_steam_hut"
+    ],
+    "worlds": [
+     "fantasy"
+    ],
+    "why": "뜨거운 돌에 물 붓는 나무 증기 오두막"
+   },
+   "fa_orchard": {
+    "places": [
+     "orchard_pick",
+     "wd_fantasy_glow_orchard"
+    ],
+    "worlds": [
+     "fantasy"
+    ],
+    "why": "사다리 · 바구니가 놓인 과수원"
+   },
+   "fa_tailor": {
+    "places": [
+     "tailor_room",
+     "wd_fantasy_tailor_atelier"
+    ],
+    "worlds": [
+     "fantasy"
+    ],
+    "why": "긴 재단대 · 드레스 폼 · 비단 천의 재단실"
+   },
+   "fa_dressing": {
+    "places": [
+     "backstage_dressing",
+     "wd_fantasy_minstrel_room"
+    ],
+    "worlds": [
+     "fantasy"
+    ],
+    "why": "촛불 거울 · 의상 걸이의 극장 대기실"
+   },
+   "cp_noodle": {
+    "places": [
+     "street_noodle_stall",
+     "wd_cyberpunk_noodle_bar"
+    ],
+    "worlds": [
+     "cyberpunk"
+    ],
+    "why": "김 오르는 밤 국숫집 카운터"
+   },
+   "cp_balcony": {
+    "places": [
+     "home_balcony",
+     "wd_cyberpunk_sky_balcony"
+    ],
+    "worlds": [
+     "cyberpunk"
+    ],
+    "why": "화분 놓인 높은 탑 발코니 너머 빛나는 도시"
+   },
+   "cp_arcade": {
+    "places": [
+     "arcade_hall",
+     "wd_cyberpunk_holo_arcade"
+    ],
+    "worlds": [
+     "cyberpunk"
+    ],
+    "why": "빛나는 오락기 줄"
+   },
+   "cp_capsule": {
+    "places": [
+     "capsule_hotel",
+     "wd_cyberpunk_capsule_flat"
+    ],
+    "worlds": [
+     "cyberpunk"
+    ],
+    "why": "캡슐 침상 · 벽 화면"
+   },
+   "cp_stall_market": {
+    "places": [
+     "street_market",
+     "wd_cyberpunk_stair_market"
+    ],
+    "worlds": [
+     "cyberpunk"
+    ],
+    "why": "층층이 쌓인 노점 · 빛 띠"
+   },
+   "cp_dojo": {
+    "places": [
+     "dojang",
+     "wd_cyberpunk_roof_dojo"
+    ],
+    "worlds": [
+     "cyberpunk"
+    ],
+    "why": "푹신한 바닥의 수련 도장"
+   },
+   "cp_club": {
+    "places": [
+     "night_club",
+     "wd_cyberpunk_lower_club"
+    ],
+    "worlds": [
+     "cyberpunk"
+    ],
+    "why": "빛 격자 바닥의 클럽"
+   },
+   "cp_ferry": {
+    "places": [
+     "travel_ferry",
+     "wd_cyberpunk_hover_ferry"
+    ],
+    "worlds": [
+     "cyberpunk"
+    ],
+    "why": "만을 건너는 페리 갑판 · 불 켜진 탑"
+   },
+   "cp_office": {
+    "places": [
+     "street_office",
+     "wd_cyberpunk_late_office"
+    ],
+    "worlds": [
+     "cyberpunk"
+    ],
+    "why": "떠 있는 화면 · 유리 책상의 밤 사무실"
+   },
+   "cp_dive_chair": {
+    "places": [
+     "dive_den",
+     "wd_cyberpunk_vr_booth"
+    ],
+    "worlds": [
+     "cyberpunk"
+    ],
+    "why": "기대 눕는 접속 의자 · 파란 빛 부스"
+   },
+   "cp_bathhouse": {
+    "places": [
+     "spa_jjimjil",
+     "wd_cyberpunk_glow_bathhouse"
+    ],
+    "worlds": [
+     "cyberpunk"
+    ],
+    "why": "빛나는 바닥 · 쉼 자리의 찜질방 · 대중탕"
+   },
+   "cp_cat_cafe": {
+    "places": [
+     "cafe_cat",
+     "wd_cyberpunk_cat_tower"
+    ],
+    "worlds": [
+     "cyberpunk"
+    ],
+    "why": "탑 안 고양이 카페"
+   },
+   "cp_tram_stop": {
+    "places": [
+     "tram_stop",
+     "wd_cyberpunk_sky_tram"
+    ],
+    "worlds": [
+     "cyberpunk"
+    ],
+    "why": "유리 정류장에 미끄러져 들어오는 트램"
+   },
+   "cp_aquarium": {
+    "places": [
+     "aquarium_tank",
+     "wd_cyberpunk_aquarium_bar"
+    ],
+    "worlds": [
+     "cyberpunk"
+    ],
+    "why": "가오리가 떠가는 거대 수조 앞 낮은 자리"
+   },
+   "me_hangar": {
+    "places": [
+     "maintenance_shed",
+     "wd_mecha_frame_hangar",
+     "wd_mecha_parts_shop"
+    ],
+    "worlds": [
+     "mecha"
+    ],
+    "why": "기체가 선 격납고 작업대"
+   },
+   "me_star_window": {
+    "places": [
+     "orbit_cupola",
+     "wd_mecha_star_window"
+    ],
+    "worlds": [
+     "mecha"
+    ],
+    "why": "별 · 행성이 가득한 큰 곡면 관측창"
+   },
+   "me_star_bar": {
+    "places": [
+     "night_bar",
+     "night_jazz",
+     "wd_mecha_earth_bar"
+    ],
+    "worlds": [
+     "mecha"
+    ],
+    "why": "별 · 지구가 보이는 긴 창 앞 곡면 카운터 라운지 바"
+   },
+   "me_colony_park": {
+    "places": [
+     "street_park",
+     "wd_mecha_colony_park"
+    ],
+    "worlds": [
+     "mecha"
+    ],
+    "why": "땅이 위로 휘어 오르는 콜로니 원통 공원"
+   },
+   "me_cabin": {
+    "places": [
+     "home_bedroom",
+     "wd_mecha_crew_cabin"
+    ],
+    "worlds": [
+     "mecha"
+    ],
+    "why": "둥근 현창의 승무원 선실 침상"
+   },
+   "me_gym": {
+    "places": [
+     "sports_gym",
+     "weight_room",
+     "wd_mecha_crew_gym"
+    ],
+    "worlds": [
+     "mecha"
+    ],
+    "why": "흰 격벽 승무원 체력 단련실"
+   },
+   "me_cafe": {
+    "places": [
+     "street_cafe",
+     "wd_mecha_ring_cafe"
+    ],
+    "worlds": [
+     "mecha"
+    ],
+    "why": "콜로니 링의 카페"
+   },
+   "me_hydro": {
+    "places": [
+     "greenhouse",
+     "wd_mecha_hydro_farm"
+    ],
+    "worlds": [
+     "mecha"
+    ],
+    "why": "조명 아래 수경 재배 칸"
+   },
+   "me_briefing": {
+    "places": [
+     "lecture_hall",
+     "wd_mecha_briefing_room"
+    ],
+    "worlds": [
+     "mecha"
+    ],
+    "why": "계단식 자리 · 큰 표시 벽의 브리핑실"
+   },
+   "me_dome_beach": {
+    "places": [
+     "water_beach",
+     "water_resort",
+     "wd_mecha_dome_beach"
+    ],
+    "worlds": [
+     "mecha"
+    ],
+    "why": "콜로니 돔 안 인공 해변 · 카바나"
+   },
+   "me_shuttle_seat": {
+    "places": [
+     "plane_window",
+     "wd_mecha_ring_shuttle"
+    ],
+    "worlds": [
+     "mecha"
+    ],
+    "why": "접이 탁자 · 작은 창의 셔틀 좌석"
+   },
+   "me_track": {
+    "places": [
+     "sports_track",
+     "wd_mecha_academy_roof"
+    ],
+    "worlds": [
+     "mecha"
+    ],
+    "why": "원통 하늘 아래 달리기 트랙"
+   },
+   "me_court": {
+    "places": [
+     "indoor_court",
+     "wd_mecha_cargo_court"
+    ],
+    "worlds": [
+     "mecha"
+    ],
+    "why": "칠한 선 · 골대의 함내 코트"
+   },
+   "me_ring_lake": {
+    "places": [
+     "swan_boat",
+     "wd_mecha_ring_lake"
+    ],
+    "worlds": [
+     "mecha"
+    ],
+    "why": "링 공원 호수의 작은 배 · 버드나무"
+   },
+   "so_rooftop": {
+    "places": [
+     "street_rooftop",
+     "wd_solarpunk_roof_farm"
+    ],
+    "worlds": [
+     "solarpunk"
+    ],
+    "why": "화단 · 물탱크 · 숲 탑이 보이는 초록 옥상"
+   },
+   "so_night_roof": {
+    "places": [
+     "night_rooftop",
+     "wd_solarpunk_stargazing_deck"
+    ],
+    "worlds": [
+     "solarpunk"
+    ],
+    "why": "은은한 화분 · 나무 의자의 밤 옥상"
+   },
+   "so_workshop": {
+    "places": [
+     "maintenance_shed",
+     "wd_solarpunk_repair_shop"
+    ],
+    "worlds": [
+     "solarpunk"
+    ],
+    "why": "대나무 · 목재 공구 선반의 수리 공방"
+   },
+   "so_glasshouse": {
+    "places": [
+     "greenhouse",
+     "wd_solarpunk_bio_lab"
+    ],
+    "worlds": [
+     "solarpunk"
+    ],
+    "why": "목재 · 유리 온실의 모종 · 작업대"
+   },
+   "so_cafe": {
+    "places": [
+     "street_cafe",
+     "wd_solarpunk_forest_cafe"
+    ],
+    "worlds": [
+     "solarpunk"
+    ],
+    "why": "식물이 늘어진 나무 카페"
+   },
+   "so_flat": {
+    "places": [
+     "home_living",
+     "wd_solarpunk_green_flat"
+    ],
+    "worlds": [
+     "solarpunk"
+    ],
+    "why": "살아 있는 벽 · 큰 창 너머 숲 탑의 거실"
+   },
+   "so_sauna": {
+    "places": [
+     "spa_sauna",
+     "wd_solarpunk_lake_sauna"
+    ],
+    "worlds": [
+     "solarpunk"
+    ],
+    "why": "찬물 웅덩이가 딸린 목재 사우나"
+   },
+   "so_amphitheatre": {
+    "places": [
+     "stage_open_air",
+     "wd_solarpunk_amphitheatre"
+    ],
+    "worlds": [
+     "solarpunk"
+    ],
+    "why": "태양광 차양 아래 잔디 계단 야외 극장"
+   },
+   "so_kitchen": {
+    "places": [
+     "home_kitchen",
+     "wd_solarpunk_community_kitchen"
+    ],
+    "worlds": [
+     "solarpunk"
+    ],
+    "why": "목재 작업대 · 유리병 선반의 부엌"
+   },
+   "lo_hot_spring": {
+    "places": [
+     "spa_onsen",
+     "wd_lore_wild_spring"
+    ],
+    "worlds": [
+     "lore"
+    ],
+    "why": "바위 사이 김 오르는 노천 온천"
+   },
+   "lo_cypress_bath": {
+    "places": [
+     "spa_cedar",
+     "wd_lore_inn_cypress_bath"
+    ],
+    "worlds": [
+     "lore"
+    ],
+    "why": "나무 탕 · 나무 바가지의 여관 탕"
+   },
+   "lo_tatami_room": {
+    "places": [
+     "ryokan_room",
+     "wd_lore_tea_house"
+    ],
+    "worlds": [
+     "lore"
+    ],
+    "why": "다다미 · 낮은 상 · 열린 장지문의 방"
+   },
+   "lo_domed_bath": {
+    "places": [
+     "spa_hammam",
+     "wd_lore_bath_rest_room",
+     "ll_jinn_hammam"
+    ],
+    "worlds": [
+     "lore"
+    ],
+    "why": "별 모양 천창의 둥근 지붕 목욕탕 · 대리석 걸상"
+   },
+   "lo_wine_cellar": {
+    "places": [
+     "wine_cellar",
+     "ll_vampire_wine_cellar"
+    ],
+    "worlds": [
+     "lore"
+    ],
+    "why": "돌 아치 아래 참나무 통 · 병 선반의 와인 셀러"
+   },
+   "lo_rock_pools": {
+    "places": [
+     "rock_pools",
+     "ll_siren_tide_pools"
+    ],
+    "worlds": [
+     "lore"
+    ],
+    "why": "썰물 갯바위 웅덩이"
+   },
+   "lo_sea_cave": {
+    "places": [
+     "sea_cave_skylight",
+     "ll_medusa_gorgon_cave"
+    ],
+    "worlds": [
+     "lore"
+    ],
+    "why": "청록 물이 찰랑이는 바다 동굴"
+   },
+   "lo_waterfall": {
+    "places": [
+     "water_waterfall",
+     "ll_unicorn_glen_falls",
+     "ll_anansi_forest_falls",
+     "ll_qinglong_jade_falls",
+     "ll_tengu_gorge_falls"
+    ],
+    "worlds": [
+     "lore"
+    ],
+    "why": "이끼 바위 · 초록 웅덩이로 떨어지는 폭포(얼음 폭포는 뺐다)"
+   },
+   "lo_lotus_pond": {
+    "places": [
+     "wd_lore_lotus_pavilion",
+     "ll_moon_rabbit_lotus_pond",
+     "ll_qilin_lotus_pavilion",
+     "ll_jujak_lotus_pond",
+     "ll_ureong_lotus_pond",
+     "ll_samjoko_palace_pond",
+     "ll_kalavinka_palace_pond",
+     "ll_yakshini_lotus_pond"
+    ],
+    "worlds": [
+     "lore"
+    ],
+    "why": "연잎 · 분홍 연꽃 위 작은 정자 · 다리의 연못"
+   },
+   "lo_oasis": {
+    "places": [
+     "wd_lore_palm_oasis",
+     "ll_phoenix_oasis_pool"
+    ],
+    "worlds": [
+     "lore"
+    ],
+    "why": "대추야자에 둘러싸인 사막 샘"
+   },
+   "lo_nile": {
+    "places": [
+     "wd_lore_nile_bank",
+     "ll_phoenix_nile_palms"
+    ],
+    "worlds": [
+     "lore"
+    ],
+    "why": "야자 · 갈대배 · 따오기의 나일 강가"
+   },
+   "lo_temple_court": {
+    "places": [
+     "wd_lore_temple_court",
+     "ll_phoenix_sun_temple"
+    ],
+    "worlds": [
+     "lore"
+    ],
+    "why": "사암 기둥의 이집트 신전 뜰"
+   },
+   "lo_caravanserai": {
+    "places": [
+     "wd_lore_caravanserai",
+     "ll_jinn_caravanserai"
+    ],
+    "worlds": [
+     "lore"
+    ],
+    "why": "낙타가 무릎 꿇은 아치 회랑 안뜰"
+   },
+   "lo_cenote": {
+    "places": [
+     "wd_lore_cenote",
+     "ll_balam_cenote"
+    ],
+    "worlds": [
+     "lore"
+    ],
+    "why": "뿌리가 늘어진 석회암 구멍 속 맑은 물"
+   },
+   "lo_stepwell": {
+    "places": [
+     "wd_lore_stepwell",
+     "ll_yali_stepped_tank"
+    ],
+    "worlds": [
+     "lore"
+    ],
+    "why": "사방 돌계단이 초록 물로 내려가는 계단 우물"
+   },
+   "lo_medieval_square": {
+    "places": [
+     "wd_lore_village_square",
+     "ll_melusine_poitiers_market",
+     "ll_salamander_market_square",
+     "ll_succubus_cathedral_square"
+    ],
+    "worlds": [
+     "lore"
+    ],
+    "why": "목조 골조 집에 둘러싸인 중세 광장 · 장터"
+   },
+   "lo_cloister": {
+    "places": [
+     "wd_lore_herb_cloister",
+     "ll_succubus_moon_cloister",
+     "ll_gargoyle_cloister_garth"
+    ],
+    "worlds": [
+     "lore"
+    ],
+    "why": "돌 회랑 · 약초 화단 · 가운데 우물의 수도원 회랑"
+   },
+   "lo_stone_ring": {
+    "places": [
+     "wd_lore_oak_stones",
+     "ll_unicorn_stone_circle"
+    ],
+    "worlds": [
+     "lore"
+    ],
+    "why": "안개 속 둥근 선돌"
+   },
+   "lo_marble_ruin": {
+    "places": [
+     "wd_lore_marble_cliff",
+     "ll_medusa_hill_temple"
+    ],
+    "worlds": [
+     "lore"
+    ],
+    "why": "바다 위 무너진 흰 대리석 신전 기둥"
+   },
+   "lo_moon_ridge": {
+    "places": [
+     "wd_lore_moon_road",
+     "ll_asena_moon_ridge"
+    ],
+    "worlds": [
+     "lore"
+    ],
+    "why": "보름달만 비추는 산마루 · 어둡고 고요한 골짜기"
+   },
+   "lo_river_market": {
+    "places": [
+     "wd_lore_river_market",
+     "ll_ninki_nanka_river_market"
+    ],
+    "worlds": [
+     "lore"
+    ],
+    "why": "통나무배가 닿는 아프리카 강가 장터"
+   },
+   "lo_canoe_bank": {
+    "places": [
+     "wd_lore_canoe_landing",
+     "ll_anansi_river_ford",
+     "ll_balam_river_landing"
+    ],
+    "worlds": [
+     "lore"
+    ],
+    "why": "통나무배를 끌어 올린 숲 강가"
+   }
+  }
+ },
+ "variety": {
+  "note": "일상컷 반복 줄이기(2026-12-17 — 다섯 단계 가운데 2 · 3단계, 사용자 「같은 옵션이 배정되더라도 장면이 다르게 구성되도록 생성룰을 개선」). version — 새로 짜는 컷의 판(장면 칸 vary). 판이 적힌 컷에만 아래 규칙이 걸리고 옛 계획 · 옛 기록(vary 없음)은 그대로 통과한다. 0 이나 없으면 꺼진다",
+  "version": 1,
+  "similar_presets": {
+   "note": "자세 추천의 보이는 꼴 열쇠 — 이름만 다르고 지시문 줄이 사실상 같은 추천을 한 꼴로(손으로 묶지 않고 셈으로). 표 312 추천을 세어 정했다: 자세 · 받침은 그대로(앉기 · 기대기 · 눕기가 꼴을 가른다), 몸 방향은 앞(front · front_3q) · 옆 · 뒤(rear_3q · back) 셋, 카메라는 눈높이 · 위(high · top) · 아래(low · worm · floor) 셋, 두 손은 손의 자리(zone — 얼굴 · 가슴 · 허리 · 머리 위 …, 소품은 prop) 짝(좌우 무관), 시선은 카메라 · 딴 데 둘. 구도(frame) · 머리 기울기 · 다리는 뺐다(같은 자세를 무릎 위 · 전신으로 자른 것은 같은 꼴). 이렇게 312 → 271 꼴(둘 이상 묶인 꼴 30 — 난간 뒷모습 rail_rear · rail_rear_3q, 뒷모습 풍경 보기 셋 짝, 얼굴 옆 손 클로즈업 일곱 …). 계획기가 한 묶음에 같은 꼴 둘을 안 두고, 쓴 횟수 무게도 꼴의 다른 추천 횟수를 본다",
+   "fields": [
+    "posture",
+    "support",
+    "body",
+    "camera",
+    "hands",
+    "gaze"
+   ],
+   "body": {
+    "front": "front",
+    "front_3q": "front",
+    "side": "side",
+    "rear_3q": "rear",
+    "back": "rear"
+   },
+   "camera": {
+    "eye": "eye",
+    "high": "high",
+    "top": "high",
+    "low": "low",
+    "worm": "low",
+    "floor": "low"
+   },
+   "gaze": {
+    "camera": "camera",
+    "*": "away"
+   }
+  },
+  "caps": {
+   "note": "쏠림 상한 — 한 묶음 장면 컷(자유 설계 둘 빼고 아홉)에서 그 꼴이 이 장 수에 차면 그 뒤 컷이 그 꼴을 고를 무게에 weight 를 곱한다(찬 꼴마다, 필수 칸은 그 제곱근). 2026-12-17 그림 저장소 기록(지금 판 · 2.5 판 596 묶음 5,363 장면 컷)을 세어 정했다: 서기 53.6%(묶음 평균 4.8장) · 받침 없음 76.5%(6.9) · 눈높이 카메라 45.5%(4.1) · 카메라 보기 50.5%(4.5) · 머리 = 몸 방향 55.2%(5.0) → 평균 아래로. 필수 칸(신수 장소 · 노출 갈래 · 코스프레 · 숨기)은 반만 깎고 막지 않는다(필수 칸이 이긴다). 처음엔 넘으면 막았는데 필수 칸이 상한 다섯을 다 채운 묶음에서 보통 칸이 다섯 조건을 한꺼번에 찾느라 둘째 판을 다 버려 계획이 두 배 반 느려져(같은 날 재기) 무게로 바꿨다",
+   "stand": 4,
+   "support_none": 6,
+   "camera_eye": 4,
+   "gaze_camera": 4,
+   "head_with_body": 4,
+   "weight": 0.1
+  },
+  "aux": {
+   "note": "보조 축 늘 고르기 — 전엔 확률로만 붙어 기록에 빛 51% · 깊이 46% · 화면 자리 28% · 시점 18% · 날씨 17% · 순간 13% 였다(지금 판 · 2.5 판 5,363 장면 컷). 판이 적힌 새 컷은 axes 차례로 그 컷에서 되는 값(트리 표 light · spot · depth · view 의 조건 · 날씨는 장소 실외 · 계절 · 시간대 · 순간은 moments 조건 — 조건은 그대로) 가운데 덜 쓴 것(묶음 → 그 장소 → 그 자세 꼴 → 공방 전체)을 늘 고르고, 되는 값이 없으면 비운다. none: 「없음」 도 돌아가며 고르는 한 값 — 날씨는 모든 값이 비 · 눈 · 안개 같은 사건이고 시점은 유리 · 문틀 너머라 늘 붙이면 그 구도가 되레 반복이 된다. 사건 컷의 날씨 · 순간은 사건이 정하고, 순간은 코스프레 · 자유 설계 컷엔 없다. avoid — 한 컷에 같이 두지 않는 조합(칸 값 목록, '*' 는 비지 않은 아무 값)",
+   "axes": {
+    "light": {},
+    "depth": {},
+    "view": {
+     "none": true
+    },
+    "spot": {},
+    "cityWeather": {
+     "none": true
+    },
+    "moment": {}
+   },
+   "avoid": [
+    {
+     "light": [
+      "back"
+     ],
+     "body": [
+      "rear_3q",
+      "back"
+     ],
+     "why": "뒤 3/4 · 등 돌린 몸에 역광 — 얼굴 · 몸 앞이 그림자로 묻힌다"
+    },
+    {
+     "view": [
+      "glass",
+      "glass_water",
+      "glass_space",
+      "door_frame"
+     ],
+     "depth": [
+      "flat",
+      "layered"
+     ],
+     "why": "유리 · 문틀 너머로 보는 구도에 「바로 뒤 벽」 · 「문 너머 한 겹 더」 — 틀이 둘 겹친다"
+    },
+    {
+     "spot": [
+      "low_small"
+     ],
+     "depth": [
+      "flat"
+     ],
+     "why": "화면 아래 작게 둔 사람 바로 뒤에 벽 — 「장소가 위로 솟는」 구도와 안 맞는다"
+    },
+    {
+     "spot": [
+      "low_small"
+     ],
+     "event": [
+      "*"
+     ],
+     "why": "사건 컷은 몸짓이 읽혀야 한다 — 화면 아래 작게 두지 않는다"
+    },
+    {
+     "light": [
+      "dappled"
+     ],
+     "cityWeather": [
+      "shower",
+      "downpour",
+      "drizzle",
+      "fog",
+      "snowfall"
+     ],
+     "why": "햇빛 얼룩 그림자에 비 · 안개 · 눈"
+    },
+    {
+     "cityWeather": [
+      "snowfall",
+      "clear_cold",
+      "downpour"
+     ],
+     "ofam": [
+      "swimwear"
+     ],
+     "why": "수영복 컷에 눈 · 맑고 찬 날 · 장대비"
+    }
+   ]
+  }
+ },
  "places": {
   "urban_legend": [
    {
