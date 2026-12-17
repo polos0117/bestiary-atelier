@@ -1,3 +1,6 @@
+## 2026-12-17 · gpt · 가마이타치 사이버펑크 4번과 일상컷 등록 요청
+- .github/workflows/register-images.yml — 선택한 세계컷 1장과 일상컷 12장의 자동 등록 실행 요청. 원본 보존, 생성 기록·참고 해시·크기와 일상컷 묶음 검사 통과.
+
 <!-- 2026-12-16: Yali solarpunk selection 1 and all twelve casual images uploaded through connected GitHub app, non-force main updates. Casual 2 uses a fully clothed everyday alternative after the original was rejected. Original generated images preserved. -->
 Warning: truncated output (original token count: 68349)
 Total output lines: 1735
