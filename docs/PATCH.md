@@ -1,8 +1,14 @@
+Warning: truncated output (original token count: 101132)
+Total output lines: 2467
+
 # 패치 기록
 
 파일을 고친 쪽이 변경 이유를 남긴다. 새 항목은 아래 맨 위에 날짜 · 누가 · 제목과 파일별 설명을 적는다.
 
 
+
+## 2026-12-17 · gpt · 우렁각시 메카 3번과 일상컷 열두 장 등록
+- .github/workflows/register-images.yml — 선택 3번(ours2) 세계컷과 일상컷 1~11·90의 이미지·기록 main 반영 후 도감·일상컷 색인 자동 등록을 요청한다. data/img.json은 직접 편집하지 않는다. WebP 13장·기록 13건·참고 해시 12개와 묶음 검사 통과. 정사각형 3·6·8·9·90번은 등록용 사본만 비례 축소. 원본을 재생성 없이 보존하고 실제 자세·의상 차이는 기록했다. 공방 사용 횟수는 기존 로컬 기록 3,971컷을 읽었으며 이후 추가 기록은 집계에 없을 수 있다.
 
 ## 2026-12-17 · gpt · 불개 메카 1번과 일상컷 열두 장 등록
 - .github/workflows/register-images.yml — 선택 1번(ours1) 세계컷과 일상컷 1~11·90의 이미지·기록 main 반영 뒤 도감 자동 등록을 요청한다. WebP 13장·기록 13건·참고 해시 12개 및 묶음 검사 통과. 정사각형 2·9번은 등록용 사본만 비례 축소했다. 원본은 재생성 없이 보존하고 실제 장면·자세 차이와 코스프레 식별 한계를 기록했다. data/img.json은 직접 수정하지 않는다.
@@ -1048,37 +1054,7 @@ Total output lines: 1735
 - .github/workflows/register-images.yml — GPT 2안 선택 6번과 일상컷 1~11·90 도감·설명 색인 자동 등록 요청. 이미지 main f0281c6245cc8410cf9bceb83b44ac65445461d8, 기록 main 926ebeda028ccdb41f96b20f885f4f993141bfc5. WebP 13장 크기·참고 해시·일상 묶음 검사 통과. 4·6·8·90번은 자르지 않고 정사각형 1024로 축소, 자세·의상 차이는 generation.actual_notes에 기록. 원본 재생성·삭제 없이 보존. 공용 Git·별도 worktree·sparse-checkout 사용, 중복 비교에는 장면 메타데이터만 재사용.
 
 ## 2026-12-11 · gpt · 루살카 메카 1번과 일상컷 12장 등록 요청
-- .github/workflows/register-images.yml — 우리 1안 세계컷 선택 1번과 일상컷 1~11·90 자동 도감·설명 색인 등록 요청. 이미지 main cfa3ab534c39fd59e2995ec3bd0738e77522e015b, 기록 main 65e2fdf10576c56e5ef334b4d4e4973278e2a2eb. 생성본 재생성·삭제 없이 보존, 정사각형 4·6·7번은 자르지 않고 1024×1024로 축소. 의상·구도·소품 차이는 generation.actual_notes에 기록. 공용 Git·별도 worktree·sparse-checkout 사용, 중복 비교에는 장면 메타데이터만 추출. WebP 13장 크기·참고 해시·일상컷 묶음 검사 통과. 연결된 GitHub 경로로 최신 main 위에 일반 fast-forward 반영.
-
-
-## 2026-12-11 · gpt · 훌드라 메카 1번과 일상컷 12장 등록 요청
-- .github/workflows/register-images.yml — 우리 1안 선택 1번 세계컷과 일상컷 1~11·90 도감·설명 색인 자동 등록 요청. 이미지 main 6d0e447d7c6cc3881a6d9bdd7b2e4f0e5df3c6db, 기록 main 40ea0caabee36e1aaa609a73a91fd2df302478a5. WebP 13장 크기·참고 해시·일상컷 묶음 검사 통과. 정사각형 2·7·8·90번은 자르지 않고 규격으로 축소, 계획과 다른 자세·소품·코스프레 재단은 generation.actual_notes에 보존. 생성 원본 재생성·삭제 없음. 공용 Git·별도 worktree·sparse-checkout을 재사용하고 장면 정보만 추출해 중복 조사. 연결된 GitHub 경로로 main에 일반 fast-forward 반영.
-
-
-## 2026-12-11 · gpt · 아세나 메카 3번과 일상컷 12장 등록 요청
-- .github/workflows/register-images.yml — 우리 2안 선택 3번과 일상컷 1~11·90의 도감·설명 색인 자동 등록 요청. 이미지 main 8fd7fac69f7b887f2f0b4b98c1212bf934ec9279, 기록 main 65141d44e8029cfe8b4929353b73652eb67e7e37. WebP 13장 크기·참고 해시·일상컷 묶음 검사 통과. 3·6·7번은 자르지 않고 1024×1024로 축소했으며 자세·의상·사건 차이는 generation.actual_notes에 기록. 생성 원본 재생성·삭제 없이 보존. 공용 Git·별도 worktree·sparse-checkout을 사용하고 다른 신수는 중복 확인용 장면·코스프레 정보만 추출. 연결된 GitHub 경로로 최신 main 위에 강제 갱신 없이 반영.
-
-
-## 2026-12-11 · gpt · 나가 메카 r2 세계컷 5번과 일상컷 12장 등록 요청
-- .github/workflows/register-images.yml — GPT 1안 세계컷 5번과 일상컷 1~11·90을 자동 도감·설명 색인에 등록하도록 요청. 이미지 main ca8a6e5e817dc50b74c813371f4a07a689b3f63b, 기록 main d88afa6a4cba9ca42fd28c6697db39a5dd3ea8f3. 원본 재생성·삭제 없이 보존, 2·4·6·8·90번은 정사각형을 자르지 않고 1024×1024로 축소. 의상·자세·소품·화장 차이는 generation.actual_notes에 명시. 공용 Git·별도 worktree·sparse-checkout 사용, 중복 비교에는 장면 메타데이터 3132개만 추출.
-
-## 2026-12-11 · gpt · 진 메카 6번과 일상컷 12장 등록 요청
-- .github/workflows/register-images.yml — GPT 2안 세계컷 선택 6번과 일상컷 1~11·90 도감·설명 색인 자동 등록 요청. 이미지 main d328edc85f21e111b291510078d3faa9365e5da0, 기록 main 89b9f0f1cf1c36ef1362dc622b505fd6186b3e54. WebP 13장 크기·참고 해시·일상컷 묶음 검사 통과. 3·7번 정사각형은 자르지 않고 1024×1024로 축소, 자세·소품·의상 차이는 generation.actual_notes에 기록. 생성 원본 재생성·삭제 없이 보존, 공용 Git·별도 worktree·sparse-checkout 사용, 다른 신수는 장면 정보만 추출해 중복 조사. 연결된 GitHub 경로로 최신 main 위에 일반 fast-forward 반영.
-
-
-## 2026-12-10 · claude · 나가 솔라펑크 세계컷 6번과 일상컷 12장 등록 요청
-- .github/workflows/register-images.yml — 둘째 그림 저장소 05a84cb(webp)과 첫째 7b58e47(기록)의 나가 솔라펑크 2.5 API 세계 그림(GPT 설계 6번)과 일상컷 1-11,90 등록 요청 줄.
-
-## 2026-12-10 · claude · 나가 메카 세계컷 4번과 일상컷 12장 등록 요청
-- .github/workflows/register-images.yml — 둘째 그림 저장소 99c11fc(webp)과 첫째 8d8c019(기록)의 나가 메카 2.5 API 세계 그림(우리 2안 4번)과 일상컷 1-11,90 등록 요청 줄.
-
-## 2026-12-10 · claude · 나가 사이버펑크 일상컷 12장 기록 다시 등록 요청
-- .github/workflows/register-images.yml — 앞 요청에서 빠진 나가 사이버펑크 일상컷 1-11,90 기록(첫째 저장소 17521a2, webp 는 둘째 380f0b8)의 등록 요청 줄.
-
-## 2026-12-10 · claude · 나가 사이버펑크 세계컷 3번과 일상컷 12장 등록 요청
-- .github/workflows/register-images.yml — 둘째 그림 저장소 380f0b8(webp)과 첫째 a50b5ef(기록)의 나가 사이버펑크 2.5 API 세계 그림(우리 2안 3번)과 일상컷 1-11,90 등록 요청 줄.
-
-## 2026-12-10 · claude · 나가 스팀펑크 세계컷 2번과 일상컷 12장 등록 요청
+- .github/workflows/register-images.yml — 우리 1안 세계컷 선택 1번과 일상컷 1~11·90 자동 도감·설명 색인 등록 요청. 이미지 main cfa3ab534c39fd59e2995ec3bd0738e77522e015b, 기록 main 65e2fdf10576c56e5ef334b4d4e4973278e2a2eb. 생성본 재생성·삭제 없이 보존, 정사각형 4·6·7번은 자르지 않고 1024×1024로 축소. 의상·구도·소품 차이는 generation.actua…1132 tokens truncated…
 - .github/workflows/register-images.yml — 둘째 그림 저장소 ce33a81(webp)과 첫째 0a48314(기록)의 나가 스팀펑크 2.5 API 세계 그림(우리 1안 2번)과 일상컷 1-11,90 등록 요청 줄.
 
 ## 2026-12-10 · claude · 나가 판타지 세계컷 1번과 일상컷 12장 등록 요청
