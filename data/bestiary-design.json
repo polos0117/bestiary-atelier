@@ -27884,6 +27884,4406 @@
      "aura": "a rising valley breeze lifts seed fluff and petals from the planters around her"
     }
    }
+  },
+  {
+   "key": "yeongno",
+   "ko": "영노",
+   "origin": "한국 — 고성오광대와 동래야류 등 영남 탈놀이에 나오는 영노",
+   "region": "east",
+   "people": "Korean",
+   "mood": [
+    "trick",
+    "bold",
+    "playful"
+   ],
+   "second": "masked dancer",
+   "avoid_face": "a mask covering her face, animal jaws or fangs",
+   "summary": "영남의 탈놀이에서 양반을 잡아먹으러 나오는 상상 속 짐승이다. 양반 백 명을 먹으면 하늘로 오를 수 있다며 마지막 한 명을 찾는 대목이 있다. 겁에 질린 양반이 제 신분을 부정할수록 우스꽝스러워지는 문답으로 양반의 허세를 꼬집는다. 놀이마다 생김새와 소리가 다르다.",
+   "sign": "양반을 삼키는 탈 · 벌어지는 턱",
+   "src": [
+    "https://ko.wikipedia.org/wiki/영노"
+   ],
+   "intro": "yeongno of Korean mask theatre, hunting for the hundredth noble to earn her ascent",
+   "look": {
+    "age": "early_20s"
+   },
+   "hair_feature": "springy {main} hair with loops of {accent} near the temples",
+   "personality": "quick to puncture a boast, she always leaves a chance to tell the truth",
+   "expression": "quietly amused eyes and a faint closed-lip smile",
+   "worlds": {
+    "lore": {
+     "person": {
+      "eye_color": "clear tourmaline-teal",
+      "lip": "soft apricot",
+      "skin": "warm ivory skin with a peach undertone",
+      "build": "gently sloping shoulders",
+      "hair": {
+       "main": "deep lacquer-black",
+       "accent": "chilli-red"
+      },
+      "face_shape": "oval",
+      "eyes": "doe",
+      "brows": "feathered",
+      "nose": "upturned",
+      "lips": "thin_bow",
+      "body": "willowy"
+     },
+     "role": "a mask player opening the last round of a Joseon market performance",
+     "held": "her right hand holding the painted lower jaw of a dance mask beside her hip, her left hand tugging its braided hinge cord",
+     "scene": "a straw ring in a southern Korean market, a folded canopy and empty reed mats",
+     "light": "oblique afternoon sun through a hemp canopy",
+     "colours": "lacquer-red, indigo and ivory, silver fittings, with small accents of saffron.",
+     "colours_alt": {
+      "main": "indigo",
+      "rest": "lacquer-red",
+      "metal": "burnished silver",
+      "accent": "ivory",
+      "why": "탈의 붉은 칠과 남색 무대 천을 살려 주색을 lacquer-red → indigo, 금속을 silver → burnished silver, 작은 덧색을 saffron → ivory 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "jacket_trousers",
+      "hair": "long_loose",
+      "bangs": "back",
+      "chest": "underboob"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "soft pine-green",
+       "hair": {
+        "main": "soft madder-orange",
+        "accent": "ink-blue"
+       },
+       "lip": "rose beige",
+       "nose": "button",
+       "brows": "soft_arch",
+       "face_shape": "petite",
+       "eyes": "almond",
+       "lips": "thin_bow",
+       "body": "wasp_waist"
+      },
+      "makeup": "a thin violet line above the lashes, rose beige lips",
+      "role": "a maker of masks for a riverside troupe",
+      "held": "her right hand steadying an unfinished wooden chin, her left hand rubbing the rounded edge with horsetail grass",
+      "scene": "a Joseon carving shed by the Nakdong, curls of alder around a low block",
+      "light": "cool skylight and reflected river light",
+      "costume": "a rolled-sleeve jeogori over a gathered knee-length chima, long hemp apron and cloth gaiters",
+      "exposure": "a deep neckline with natural cleavage, loosened ties and bare forearms",
+      "sil": "work_apron",
+      "hair": "chignon",
+      "bangs": "wispy",
+      "chest": "cleavage"
+     },
+     "makeup": "a fine sweep of brown liner, soft apricot lips",
+     "costume": "a tied jeogori over wide baji bound at the ankles, striped sleeve ends and straw shoes",
+     "exposure": "a deep neckline with natural cleavage, loose collar and a narrow strip of waist",
+     "label": "JOSEON KOREA",
+     "traits_label": "Yeongno traits",
+     "traits": "two short swept horns above her temples and a slim tail with a ridge of tiny lacquer-red scales curving beside one calf",
+     "materials": "woven cloth, paired mask brows picked out in silk thread, polished fittings and natural skin",
+     "top": "tips of her horns or crown of her hair",
+     "sharp": "her eyes, hands and the fine details of her clothing",
+     "constraint": "Joseon Korea dress and architecture, no modern objects or writing",
+     "avoid": "a mask covering her face, animal jaws or fangs",
+     "anatomy": "human proportions, two arms and two legs, a fully human face",
+     "aura": "two loops of red vapour curl like a whistle made visible"
+    },
+    "fantasy": {
+     "person": {
+      "eye_color": "smoky violet",
+      "lip": "pale rose",
+      "skin": "fair skin with a cool sheen",
+      "build": "a long neck and soft shoulders",
+      "hair": {
+       "main": "luminous lacquer-black",
+       "accent": "pale chilli-red"
+      },
+      "face_shape": "round",
+      "eyes": "doe",
+      "brows": "straight_thick",
+      "nose": "upturned",
+      "lips": "thin_bow",
+      "body": "statuesque"
+     },
+     "role": "a breaker of false oaths",
+     "held": "her right hand gripping the pincer sword upright, her left hand offering a broken wax seal",
+     "scene": "a court of enchanted scales suspended on chains above a tiled pit",
+     "light": "amber fire beneath translucent tiles",
+     "colours": "rich lacquer-red, pale indigo and ivory, antique gold fittings, with small accents of saffron.",
+     "colours_alt": {
+      "main": "pale indigo",
+      "rest": "rich lacquer-red",
+      "metal": "brass",
+      "accent": "ivory",
+      "why": "탈의 붉은 칠과 남색 무대 천을 살려 주색을 lacquer-red → indigo, 금속을 antique gold → brass, 작은 덧색을 saffron → ivory 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "duelist",
+      "hair": "half_up",
+      "bangs": "blunt",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "clear sky-blue",
+       "hair": {
+        "main": "silken madder-orange",
+        "accent": "bright ink-blue"
+       },
+       "lip": "light peach",
+       "brows": "straight_thick",
+       "eyes": "fox",
+       "face_shape": "petite",
+       "nose": "slim",
+       "lips": "heart",
+       "body": "wasp_waist"
+      },
+      "makeup": "soft taupe around the eyes, light peach lips",
+      "role": "the warden of the last stair to heaven",
+      "held": "her right hand resting the closed blade against her shoulder, her left hand counting carved tally beads",
+      "scene": "a white staircase fading through clouds above a citadel of bells",
+      "light": "a shaft of dawn on every hundredth step",
+      "sil": "sky_knight",
+      "hair": "bob",
+      "bangs": "side",
+      "chest": "cleavage"
+     },
+     "makeup": "a wash of muted peach across the cheeks, pale rose lips",
+     "head": "a dancer's crest with two backswept prongs in enchanted enamel",
+     "worn": "a pair of carved half-mask pauldrons with spellbound silk inlays",
+     "weapon": "a pincer sword whose upper blade closes against a serrated lower jaw — a truth charm between the jaws cracks false seals",
+     "costume": "silk and supple leather, paired mask brows traced in fine embroidery, small matching clasps and contrasting edge bindings"
+    },
+    "steampunk": {
+     "person": {
+      "eye_color": "warm garnet-red",
+      "lip": "peach pink",
+      "skin": "sun-warmed beige skin",
+      "build": "a compact frame with rounded shoulders",
+      "hair": {
+       "main": "smoky lacquer-black",
+       "accent": "warm chilli-red"
+      },
+      "face_shape": "round",
+      "eyes": "doe",
+      "brows": "feathered",
+      "nose": "upturned",
+      "lips": "small_bow",
+      "body": "busty_slender"
+     },
+     "role": "an inspector of rigged industrial weighbridges",
+     "held": "her right hand holding the jaw blade open, her left hand showing a hollow test weight",
+     "scene": "a steam freight scale over a canal lock with a rocking balance arm",
+     "light": "hard sun through the iron lattice",
+     "colours": "muted lacquer-red, deep indigo and ivory, brass fittings, with small accents of saffron.",
+     "colours_alt": {
+      "main": "deep indigo",
+      "rest": "muted lacquer-red",
+      "metal": "polished gold",
+      "accent": "ivory",
+      "why": "탈의 붉은 칠과 남색 무대 천을 살려 주색을 lacquer-red → indigo, 금속을 brass → polished gold, 작은 덧색을 saffron → ivory 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "explorer",
+      "hair": "twin_tails",
+      "bangs": "centre",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "deep chestnut-brown",
+       "hair": {
+        "main": "warm madder-orange",
+        "accent": "muted ink-blue"
+       },
+       "lip": "soft coral",
+       "eyes": "round_large",
+       "brows": "high_arch",
+       "nose": "button",
+       "lips": "small_bow",
+       "face_shape": "round",
+       "body": "soft_plush"
+      },
+      "makeup": "a light bloom of coral on the cheeks, soft coral lips",
+      "role": "a mechanical satirist at a music hall",
+      "held": "her right hand raising the closed sword like a baton, her left hand pulling a velvet curtain cord",
+      "scene": "a footlit stage with clockwork mouths set into the proscenium",
+      "light": "rose gaslight across the boards",
+      "sil": "cage_crinoline",
+      "hair": "hime",
+      "bangs": "curtain",
+      "chest": "cleavage"
+     },
+     "makeup": "soft shading at the outer lashes, peach pink lips",
+     "head": "a dancer's crest with two backswept prongs in riveted metal",
+     "worn": "a pair of carved half-mask pauldrons with miniature pressure valves",
+     "weapon": "a pincer sword whose upper blade closes against a serrated lower jaw — a cam and steam ram close the toothed blade",
+     "costume": "woven twill and oiled leather, paired mask brows traced in punched leather, small matching clasps and contrasting edge bindings"
+    },
+    "cyberpunk": {
+     "person": {
+      "eye_color": "deep ink-black",
+      "lip": "light coral",
+      "skin": "light olive skin with a satin glow",
+      "build": "a graceful neck and a straight shoulder line",
+      "hair": {
+       "main": "electric lacquer-black",
+       "accent": "luminous chilli-red"
+      },
+      "face_shape": "heart",
+      "eyes": "monolid",
+      "brows": "feathered",
+      "nose": "upturned",
+      "lips": "thin_bow",
+      "body": "pear"
+     },
+     "role": "a bounty agent reclaiming stolen identities",
+     "held": "her right hand locking the pincer sword around a loose data cable, her left hand holding its glowing plug",
+     "scene": "a rooftop exchange with rows of blank mirrored terminals",
+     "light": "cyan pulses across wet concrete",
+     "colours": "vivid lacquer-red, cool indigo and ivory, chrome fittings, with small accents of saffron.",
+     "colours_alt": {
+      "main": "cool indigo",
+      "rest": "vivid lacquer-red",
+      "metal": "brushed steel",
+      "accent": "ivory",
+      "why": "탈의 붉은 칠과 남색 무대 천을 살려 주색을 lacquer-red → indigo, 금속을 chrome → brushed steel, 작은 덧색을 saffron → ivory 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "tactical",
+      "hair": "side_braid",
+      "bangs": "back",
+      "chest": "underboob"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "cool slate-grey",
+       "hair": {
+        "main": "saturated madder-orange",
+        "accent": "vivid ink-blue"
+       },
+       "lip": "pale pink",
+       "face_shape": "heart",
+       "nose": "petite_straight",
+       "brows": "feathered",
+       "eyes": "doe",
+       "lips": "cat_mouth",
+       "body": "hourglass"
+      },
+      "makeup": "a fine sweep of brown liner, pale pink lips",
+      "role": "a host exposing counterfeit luxury goods",
+      "held": "her right hand balancing the blade flat, her left hand displaying a hollow imitation gem",
+      "scene": "a neon auction booth with rotating transparent pedestals",
+      "light": "magenta spotlights cut by laser grids",
+      "sil": "idol",
+      "hair": "lob",
+      "bangs": "curtain",
+      "chest": "cleavage"
+     },
+     "makeup": "a thin violet line above the lashes, light coral lips",
+     "head": "a dancer's crest with two backswept prongs in edge-lit black glass",
+     "worn": "a pair of carved half-mask pauldrons with a flexible circuit mesh",
+     "weapon": "a pincer sword whose upper blade closes against a serrated lower jaw — a fibre tap in the lower edge strips stolen codes",
+     "costume": "smart fabric and flexible polymer, paired mask brows traced in electroluminescent piping, small matching clasps and contrasting edge bindings"
+    },
+    "mecha": {
+     "person": {
+      "eye_color": "bright persimmon-orange",
+      "lip": "dusty pink",
+      "skin": "warm cream skin",
+      "build": "a softly curved back",
+      "hair": {
+       "main": "cool lacquer-black",
+       "accent": "cold chilli-red"
+      },
+      "face_shape": "oval",
+      "eyes": "monolid",
+      "brows": "soft_arch",
+      "nose": "upturned",
+      "lips": "thin_bow",
+      "body": "long_legged"
+     },
+     "role": "a boarding pilot breaching armour seams",
+     "held": "her right hand bracing the jaw sword against a split hatch, her left hand gripping the manual release",
+     "scene": "a breached cargo lock inside a pressurised orbital dock",
+     "light": "hard blue emergency strips",
+     "colours": "dark lacquer-red, bright indigo and ivory, gunmetal fittings, with small accents of saffron.",
+     "colours_alt": {
+      "main": "bright indigo",
+      "rest": "dark lacquer-red",
+      "metal": "brushed platinum",
+      "accent": "ivory",
+      "why": "탈의 붉은 칠과 남색 무대 천을 살려 주색을 lacquer-red → indigo, 금속을 gunmetal → brushed platinum, 작은 덧색을 saffron → ivory 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "heavy_frame",
+      "hair": "side_swept",
+      "bangs": "centre",
+      "chest": "underboob"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "soft moss-green",
+       "hair": {
+        "main": "icy madder-orange",
+        "accent": "glacial ink-blue"
+       },
+       "lip": "apricot",
+       "nose": "pointed",
+       "lips": "soft_medium",
+       "eyes": "monolid",
+       "face_shape": "round",
+       "brows": "soft_arch",
+       "body": "statuesque"
+      },
+      "makeup": "a wash of muted peach across the cheeks, apricot lips",
+      "role": "a dockside salvage grader",
+      "held": "her right hand lowering the blade to a test plate, her left hand weighing a recovered latch",
+      "scene": "a reclamation bay under nested magnetic cranes",
+      "light": "soft white light off a furnace shield",
+      "sil": "work_frame",
+      "hair": "low_pony",
+      "bangs": "back",
+      "chest": "cleavage"
+     },
+     "makeup": "soft taupe around the eyes, dusty pink lips",
+     "head": "a dancer's crest with two backswept prongs in ceramic armour",
+     "worn": "two half-mask reliefs fitted directly over her shoulder plates",
+     "weapon": "a pincer sword whose upper blade closes against a serrated lower jaw — opposed hydraulic cutters snap shut over armour seams",
+     "costume": "carbon composite and shock-absorbing mesh, paired mask brows traced in laser-cut vents, small matching clasps and contrasting edge bindings"
+    },
+    "solarpunk": {
+     "person": {
+      "eye_color": "dusty rose-pink",
+      "lip": "rose beige",
+      "skin": "soft tan skin with a golden undertone",
+      "build": "a poised carriage with relaxed shoulders",
+      "hair": {
+       "main": "sunlit lacquer-black",
+       "accent": "soft chilli-red"
+      },
+      "face_shape": "petite",
+      "eyes": "doe",
+      "brows": "feathered",
+      "nose": "upturned",
+      "lips": "small_bow",
+      "body": "voluptuous"
+     },
+     "role": "a materials recovery designer",
+     "held": "her right hand holding the sword across her waist, her left hand lifting a strip of peeled laminate",
+     "scene": "a bright terraced recycling plant with solar sorting belts and rooftop gardens",
+     "light": "sun reflected off white sorting trays",
+     "colours": "light lacquer-red, fresh indigo and ivory, aluminium fittings, with small accents of saffron.",
+     "colours_alt": {
+      "main": "fresh indigo",
+      "rest": "light lacquer-red",
+      "metal": "brushed silver",
+      "accent": "ivory",
+      "why": "탈의 붉은 칠과 남색 무대 천을 살려 주색을 lacquer-red → indigo, 금속을 aluminium → brushed silver, 작은 덧색을 saffron → ivory 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "jumpsuit",
+      "hair": "high_pony",
+      "bangs": "blunt",
+      "chest": "sideboob"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "dark ocean-blue",
+       "hair": {
+        "main": "bright madder-orange",
+        "accent": "light ink-blue"
+       },
+       "lip": "soft rose",
+       "brows": "straight_thin",
+       "lips": "small_bow",
+       "eyes": "droopy",
+       "nose": "upturned",
+       "face_shape": "heart",
+       "body": "hourglass"
+      },
+      "makeup": "soft shading at the outer lashes, soft rose lips",
+      "role": "a public advocate testing refill tokens",
+      "held": "her right hand resting the closed sword at her side, her left hand offering a token with a missing core",
+      "scene": "an open civic atrium beneath photovoltaic fins, reusable vessels in curved racks",
+      "light": "late sun filtered through climbing vines",
+      "sil": "tailored",
+      "hair": "double_buns",
+      "bangs": "centre",
+      "chest": "cleavage"
+     },
+     "makeup": "a light bloom of coral on the cheeks, rose beige lips",
+     "head": "a dancer's crest with two backswept prongs in translucent bioglass",
+     "worn": "a pair of carved half-mask pauldrons with photosensitive resin seams",
+     "weapon": "a pincer sword whose upper blade closes against a serrated lower jaw — solar actuators peel bonded materials apart for reuse",
+     "costume": "solar knit and plant-resin composite, paired mask brows traced in light-catching seams, small matching clasps and contrasting edge bindings"
+    }
+   }
+  },
+  {
+   "key": "shen",
+   "ko": "신(蜃)",
+   "origin": "중국 — 중국 해안의 신기루 전승 · 『사기』 천관서의 바닷가 누대와 신기(蜃氣)",
+   "region": "east",
+   "people": "Chinese",
+   "mood": [
+    "flowing",
+    "sea",
+    "elegant"
+   ],
+   "second": "giant clam",
+   "avoid_face": "shell jaws or a fish face",
+   "summary": "바다에 나타나는 누각 모양의 신기루를 신(蜃)이 뿜어낸 기운으로 설명한 전승이다. 신을 큰 조개로 보기도 하고 용과 비슷한 존재로 보기도 한다. 여기서는 거대한 조개로 전하는 갈래를 따랐다.",
+   "sign": "신기루 누각 · 두 짝의 조개껍데기",
+   "src": [
+    "https://en.wikipedia.org/wiki/Shen_(clam-monster)"
+   ],
+   "intro": "shen, the great clam of Chinese lore whose breath raises towers over the sea",
+   "look": {
+    "age": "mid_20s"
+   },
+   "hair_feature": "{main} hair with undulating {accent} ribbons of colour",
+   "personality": "patient and precise, she can tell a true harbour by the gaps between its lights",
+   "expression": "a distant calm gaze and gently closed lips",
+   "worlds": {
+    "lore": {
+     "person": {
+      "eye_color": "smoky violet",
+      "lip": "pale rose",
+      "skin": "light olive skin with a satin glow",
+      "build": "a long neck and soft shoulders",
+      "hair": {
+       "main": "deep abalone-teal",
+       "accent": "rose-pink"
+      },
+      "face_shape": "v_line",
+      "eyes": "droopy",
+      "brows": "lifted",
+      "nose": "pointed",
+      "lips": "soft_full",
+      "body": "voluptuous"
+     },
+     "role": "a mirage watcher on the Ming coast",
+     "held": "her right hand raising a hinged shell to eye level, her left hand steadying a small sighting tube at her waist",
+     "scene": "a sea tower near Penglai, wet railings and a fleet of empty junks below",
+     "light": "pale sunrise through salt haze",
+     "colours": "lagoon-teal, pearl-white and lilac, silver fittings, with small accents of coral.",
+     "colours_alt": {
+      "main": "pearl-white",
+      "rest": "lagoon-teal",
+      "metal": "burnished silver",
+      "accent": "lilac",
+      "why": "바닷빛과 조개 안쪽의 진주층을 살려 주색을 lagoon-teal → pearl-white, 금속을 silver → burnished silver, 작은 덧색을 coral → lilac 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "layered_robe",
+      "hair": "updo",
+      "bangs": "wispy",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "clear sky-blue",
+       "hair": {
+        "main": "soft oyster-white",
+        "accent": "tidal violet"
+       },
+       "lip": "light peach",
+       "brows": "straight_thick",
+       "face_shape": "round",
+       "nose": "button",
+       "lips": "soft_medium",
+       "eyes": "double_lid",
+       "body": "wasp_waist"
+      },
+      "makeup": "soft taupe around the eyes, light peach lips",
+      "role": "a painter of imagined islands",
+      "held": "her right hand carrying a wet brush, her left hand holding a silk panel with a floating pavilion",
+      "scene": "a Ming waterside studio with oyster pigments and scroll weights",
+      "light": "afternoon light through bamboo blinds",
+      "costume": "a short tied cross-collar ao and voluminous high-waisted pleated skirt, pearl-edged shoes",
+      "exposure": "a deep neckline with natural cleavage, a loosened collar and a glimpse of ankle",
+      "sil": "jacket_full_skirt",
+      "hair": "double_buns",
+      "bangs": "back",
+      "chest": "sideboob"
+     },
+     "makeup": "a wash of muted peach across the cheeks, pale rose lips",
+     "costume": "layered silk robes under an open long-sleeved Ming coat with broad trailing cuffs and tiny shell buttons",
+     "exposure": "a deep neckline with natural cleavage, open collar and exposed wrists",
+     "label": "MING CHINA",
+     "traits_label": "Shen traits",
+     "traits": "small paired fans of nacre along her outer ears and a pearly tide line over each shoulder",
+     "materials": "woven cloth, nested arcs of surf picked out in silk thread, polished fittings and natural skin",
+     "top": "highest point of her hair or head ornaments",
+     "sharp": "her eyes, hands and the fine details of her clothing",
+     "constraint": "Ming China dress and architecture, no modern objects or writing",
+     "avoid": "shell jaws or a fish face",
+     "anatomy": "human proportions, two arms and two legs, a fully human face",
+     "aura": "a second set of translucent eaves hangs upside down in the haze"
+    },
+    "fantasy": {
+     "person": {
+      "eye_color": "warm garnet-red",
+      "lip": "peach pink",
+      "skin": "warm cream skin",
+      "build": "a compact frame with rounded shoulders",
+      "hair": {
+       "main": "luminous abalone-teal",
+       "accent": "pale rose-pink"
+      },
+      "face_shape": "oval",
+      "eyes": "droopy",
+      "brows": "faint",
+      "nose": "pointed",
+      "lips": "soft_full",
+      "body": "busty_slender"
+     },
+     "role": "a court architect of floating palaces",
+     "held": "her right hand opening the shell fan, her left hand balancing a crystal turret",
+     "scene": "an enchanted tidal court where tiny arcades rise from pools",
+     "light": "sun through suspended water",
+     "colours": "rich lagoon-teal, pale pearl-white and lilac, antique gold fittings, with small accents of coral.",
+     "colours_alt": {
+      "main": "pale pearl-white",
+      "rest": "rich lagoon-teal",
+      "metal": "brass",
+      "accent": "lilac",
+      "why": "바닷빛과 조개 안쪽의 진주층을 살려 주색을 lagoon-teal → pearl-white, 금속을 antique gold → brass, 작은 덧색을 coral → lilac 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "sorceress_gown",
+      "hair": "side_braid",
+      "bangs": "centre",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "deep chestnut-brown",
+       "hair": {
+        "main": "silken oyster-white",
+        "accent": "bright tidal violet"
+       },
+       "lip": "soft coral",
+       "nose": "petite_straight",
+       "lips": "small_bow",
+       "face_shape": "oval",
+       "eyes": "phoenix",
+       "brows": "straight_thin",
+       "body": "wasp_waist"
+      },
+      "makeup": "a light bloom of coral on the cheeks, soft coral lips",
+      "role": "a navigator through illusion reefs",
+      "held": "her right hand holding the fan closed, her left hand pointing through a break in the mist",
+      "scene": "a spellship above a maze of coral spires",
+      "light": "two moons reflected in a calm channel",
+      "sil": "sky_captain",
+      "hair": "high_pony",
+      "bangs": "blunt",
+      "chest": "sideboob"
+     },
+     "makeup": "soft shading at the outer lashes, peach pink lips",
+     "head": "a crescent comb of overlapping valves in enchanted enamel",
+     "worn": "two hinged shell panels mounted behind her shoulders with spellbound silk inlays",
+     "weapon": "a bladed fan with a ribbed shell guard that casts a false skyline — a drop of captured moonlight doubles every tower",
+     "costume": "silk and supple leather, nested arcs of surf traced in fine embroidery, small matching clasps and contrasting edge bindings"
+    },
+    "steampunk": {
+     "person": {
+      "eye_color": "deep ink-black",
+      "lip": "light coral",
+      "skin": "soft tan skin with a golden undertone",
+      "build": "a graceful neck and a straight shoulder line",
+      "hair": {
+       "main": "smoky abalone-teal",
+       "accent": "warm rose-pink"
+      },
+      "face_shape": "v_line",
+      "eyes": "droopy",
+      "brows": "high_arch",
+      "nose": "pointed",
+      "lips": "heart",
+      "body": "long_legged"
+     },
+     "role": "a harbour lens diver",
+     "held": "her right hand bracing the folded fan, her left hand holding a thick convex lens",
+     "scene": "a dry diving bell beside a steam caisson and coiled hoses",
+     "light": "sea-green light through thick glass",
+     "colours": "muted lagoon-teal, deep pearl-white and lilac, brass fittings, with small accents of coral.",
+     "colours_alt": {
+      "main": "deep pearl-white",
+      "rest": "muted lagoon-teal",
+      "metal": "polished gold",
+      "accent": "lilac",
+      "why": "바닷빛과 조개 안쪽의 진주층을 살려 주색을 lagoon-teal → pearl-white, 금속을 brass → polished gold, 작은 덧색을 coral → lilac 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "diver",
+      "hair": "lob",
+      "bangs": "side",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "cool slate-grey",
+       "hair": {
+        "main": "warm oyster-white",
+        "accent": "muted tidal violet"
+       },
+       "lip": "pale pink",
+       "eyes": "wide_set",
+       "nose": "upturned",
+       "face_shape": "oval",
+       "brows": "faint",
+       "lips": "heart",
+       "body": "wasp_waist"
+      },
+      "makeup": "a fine sweep of brown liner, pale pink lips",
+      "role": "a magic lantern impresario",
+      "held": "her right hand tilting the open fan, her left hand inserting a painted slide into a projector",
+      "scene": "a brass projection booth facing a silk screen of flickering rooftops",
+      "light": "a cone of warm lamplight",
+      "sil": "bustle_gown",
+      "hair": "wolf_cut",
+      "bangs": "curtain",
+      "chest": "cleavage"
+     },
+     "makeup": "a thin violet line above the lashes, light coral lips",
+     "head": "a crescent comb of overlapping valves in riveted metal",
+     "worn": "two shell valves attached to her forearm guards by miniature pressure hinges",
+     "weapon": "a bladed fan with a ribbed shell guard that casts a false skyline — a steam atomiser feeds mist across the optical ribs",
+     "costume": "woven twill and oiled leather, nested arcs of surf traced in punched leather, small matching clasps and contrasting edge bindings"
+    },
+    "cyberpunk": {
+     "person": {
+      "eye_color": "bright persimmon-orange",
+      "lip": "dusty pink",
+      "skin": "warm ivory skin with a peach undertone",
+      "build": "a softly curved back",
+      "hair": {
+       "main": "electric abalone-teal",
+       "accent": "luminous rose-pink"
+      },
+      "face_shape": "round",
+      "eyes": "droopy",
+      "brows": "lifted",
+      "nose": "upturned",
+      "lips": "soft_full",
+      "body": "tall_curvy"
+     },
+     "role": "a designer of virtual waterfronts",
+     "held": "her right hand holding the fan beside her cheek, her left hand dragging a luminous pier into alignment",
+     "scene": "a glass modelling floor at a waterfront premiere, a projected city floating above a neon bay",
+     "light": "violet underlighting",
+     "colours": "vivid lagoon-teal, cool pearl-white and lilac, chrome fittings, with small accents of coral.",
+     "colours_alt": {
+      "main": "cool pearl-white",
+      "rest": "vivid lagoon-teal",
+      "metal": "brushed steel",
+      "accent": "lilac",
+      "why": "바닷빛과 조개 안쪽의 진주층을 살려 주색을 lagoon-teal → pearl-white, 금속을 chrome → brushed steel, 작은 덧색을 coral → lilac 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "fishtail_gown",
+      "hair": "hime",
+      "bangs": "curtain",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "soft moss-green",
+       "hair": {
+        "main": "saturated oyster-white",
+        "accent": "vivid tidal violet"
+       },
+       "lip": "apricot",
+       "lips": "heart",
+       "nose": "button",
+       "brows": "high_arch",
+       "eyes": "round_large",
+       "face_shape": "heart",
+       "body": "hourglass"
+      },
+      "makeup": "a wash of muted peach across the cheeks, apricot lips",
+      "role": "a decoy ferry dispatcher",
+      "held": "her right hand aiming the folded fan, her left hand lifting a translucent route prism",
+      "scene": "a drone berth with identical phantom ferries over black water",
+      "light": "acid green beacons in fog",
+      "sil": "shirt_dress",
+      "hair": "bob",
+      "bangs": "blunt",
+      "chest": "cleavage"
+     },
+     "makeup": "soft taupe around the eyes, dusty pink lips",
+     "head": "a crescent comb of overlapping valves in edge-lit black glass",
+     "worn": "two hinged shell panels mounted behind her shoulders with a flexible circuit mesh",
+     "weapon": "a bladed fan with a ribbed shell guard that casts a false skyline — each edge projects one slice of a volumetric city",
+     "costume": "smart fabric and flexible polymer, nested arcs of surf traced in electroluminescent piping, small matching clasps and contrasting edge bindings"
+    },
+    "mecha": {
+     "person": {
+      "eye_color": "dusty rose-pink",
+      "lip": "rose beige",
+      "skin": "fair skin with a cool sheen",
+      "build": "a poised carriage with relaxed shoulders",
+      "hair": {
+       "main": "cool abalone-teal",
+       "accent": "cold rose-pink"
+      },
+      "face_shape": "round",
+      "eyes": "droopy",
+      "brows": "straight_thin",
+      "nose": "pointed",
+      "lips": "soft_full",
+      "body": "pear"
+     },
+     "role": "an ocean moon survey pilot",
+     "held": "her right hand holding the blade fan low, her left hand turning a sonar dial",
+     "scene": "an underwater hangar looking into a trench through a pressure window",
+     "light": "blue caustics on the deck",
+     "colours": "dark lagoon-teal, bright pearl-white and lilac, gunmetal fittings, with small accents of coral.",
+     "colours_alt": {
+      "main": "bright pearl-white",
+      "rest": "dark lagoon-teal",
+      "metal": "brushed platinum",
+      "accent": "lilac",
+      "why": "바닷빛과 조개 안쪽의 진주층을 살려 주색을 lagoon-teal → pearl-white, 금속을 gunmetal → brushed platinum, 작은 덧색을 coral → lilac 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "deep_sea",
+      "hair": "half_up",
+      "bangs": "wispy",
+      "chest": "sideboob"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "dark ocean-blue",
+       "hair": {
+        "main": "icy oyster-white",
+        "accent": "glacial tidal violet"
+       },
+       "lip": "soft rose",
+       "nose": "pointed",
+       "lips": "soft_medium",
+       "face_shape": "heart",
+       "brows": "straight_thin",
+       "eyes": "double_lid",
+       "body": "soft_plush"
+      },
+      "makeup": "soft shading at the outer lashes, soft rose lips",
+      "role": "a carrier camouflage specialist",
+      "held": "her right hand spreading the fan across her waist, her left hand pinching a tiny projected ship",
+      "scene": "a fleet simulation chamber lined with emitter nodes",
+      "light": "cool light from false stars",
+      "sil": "stealth_frame",
+      "hair": "chignon",
+      "bangs": "centre",
+      "chest": "cleavage"
+     },
+     "makeup": "a light bloom of coral on the cheeks, rose beige lips",
+     "head": "a crescent comb of overlapping valves in ceramic armour",
+     "worn": "two hinged shell panels mounted along the outside of each upper arm with flush magnetic couplings",
+     "weapon": "a bladed fan with a ribbed shell guard that casts a false skyline — linked diffraction plates spoof a fleet of ships",
+     "costume": "carbon composite and shock-absorbing mesh, nested arcs of surf traced in laser-cut vents, small matching clasps and contrasting edge bindings"
+    },
+    "solarpunk": {
+     "person": {
+      "eye_color": "clear tourmaline-teal",
+      "lip": "soft apricot",
+      "skin": "sun-warmed beige skin",
+      "build": "gently sloping shoulders",
+      "hair": {
+       "main": "sunlit abalone-teal",
+       "accent": "soft rose-pink"
+      },
+      "face_shape": "v_line",
+      "eyes": "droopy",
+      "brows": "soft_arch",
+      "nose": "snub",
+      "lips": "soft_full",
+      "body": "petite_curvy"
+     },
+     "role": "a daylight engineer",
+     "held": "her right hand tilting the shell fan, her left hand holding a sample of prism glass",
+     "scene": "a seawater greenhouse above a white coastal city, daylight pipes among citrus trees",
+     "light": "bright diffused noon",
+     "colours": "light lagoon-teal, fresh pearl-white and lilac, aluminium fittings, with small accents of coral.",
+     "colours_alt": {
+      "main": "fresh pearl-white",
+      "rest": "light lagoon-teal",
+      "metal": "brushed silver",
+      "accent": "lilac",
+      "why": "바닷빛과 조개 안쪽의 진주층을 살려 주색을 lagoon-teal → pearl-white, 금속을 aluminium → brushed silver, 작은 덧색을 coral → lilac 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "wrap_dress",
+      "hair": "long_loose",
+      "bangs": "side",
+      "chest": "underboob"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "soft pine-green",
+       "hair": {
+        "main": "bright oyster-white",
+        "accent": "light tidal violet"
+       },
+       "lip": "rose beige",
+       "lips": "soft_medium",
+       "face_shape": "oval",
+       "nose": "slim",
+       "brows": "soft_arch",
+       "eyes": "droopy",
+       "body": "hourglass"
+      },
+      "makeup": "a thin violet line above the lashes, rose beige lips",
+      "role": "a reef restoration planner",
+      "held": "her right hand holding the folded fan aloft, her left hand indicating a gap in a reef model",
+      "scene": "a solar pier with printed ceramic reef tiles and planted pontoons",
+      "light": "low sunlight off tidal channels",
+      "sil": "dive_suit",
+      "hair": "back_braid",
+      "bangs": "blunt",
+      "chest": "cleavage"
+     },
+     "makeup": "a fine sweep of brown liner, soft apricot lips",
+     "head": "a crescent comb of overlapping valves in translucent bioglass",
+     "worn": "two hinged shell panels mounted behind her shoulders with photosensitive resin seams",
+     "weapon": "a bladed fan with a ribbed shell guard that casts a false skyline — transparent solar prisms redirect glare into the upper air",
+     "costume": "solar knit and plant-resin composite, nested arcs of surf traced in light-catching seams, small matching clasps and contrasting edge bindings"
+    }
+   }
+  },
+  {
+   "key": "taotie",
+   "ko": "도철",
+   "origin": "중국 — 상·주 청동기의 수면문과 『여씨춘추』 선식의 도철",
+   "region": "east",
+   "people": "Chinese",
+   "mood": [
+    "regal",
+    "fierce",
+    "bold"
+   ],
+   "second": "ravenous beast",
+   "avoid_face": "a beast mask over her face, tusks or extra eyes",
+   "summary": "탐욕과 끝없는 식욕을 빗대는 짐승이다. 『여씨춘추』에는 주나라 솥에 새긴 도철이 머리만 있고 몸이 없어 삼킨 것을 넘기지 못한다는 이야기가 실렸다. 상·주 청동기의 좌우대칭 짐승 얼굴 무늬도 후대에 도철문이라 불렸으나 당시의 본뜻은 확실하지 않다.",
+   "sign": "도철문 · 마주 보는 두 눈",
+   "src": [
+    "https://en.wikipedia.org/wiki/Taotie"
+   ],
+   "intro": "taotie of Chinese bronze lore, the face of unending appetite",
+   "look": {
+    "age": "late_20s"
+   },
+   "hair_feature": "{main} hair with mirrored {accent} streaks",
+   "personality": "an exacting host, she sets aside the last portion before tasting anything herself",
+   "expression": "a composed steady gaze and closed lips",
+   "worlds": {
+    "lore": {
+     "person": {
+      "eye_color": "warm garnet-red",
+      "lip": "peach pink",
+      "skin": "warm ivory skin with a peach undertone",
+      "build": "a compact frame with rounded shoulders",
+      "hair": {
+       "main": "deep verdigris-green",
+       "accent": "copper-red"
+      },
+      "face_shape": "petite",
+      "eyes": "cat",
+      "brows": "high_arch",
+      "nose": "slim",
+      "lips": "small_bow",
+      "body": "statuesque"
+     },
+     "role": "a Zhou keeper of banquet measures",
+     "held": "her right hand holding a grain scoop, her left hand levelling its contents with a bamboo strip",
+     "scene": "a timber hall of ancient China with rows of tripod cauldrons and grain baskets",
+     "light": "warm brazier light under a high roof",
+     "colours": "charcoal, jade-green and ochre, silver fittings, with small accents of vermilion.",
+     "colours_alt": {
+      "main": "jade-green",
+      "rest": "charcoal",
+      "metal": "burnished silver",
+      "accent": "ochre",
+      "why": "청동기의 검은 바탕과 녹청을 살려 주색을 charcoal → jade-green, 금속을 silver → burnished silver, 작은 덧색을 vermilion → ochre 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "wound_robe",
+      "hair": "side_swept",
+      "bangs": "curtain",
+      "chest": "underboob"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "deep chestnut-brown",
+       "hair": {
+        "main": "soft patinated brown",
+        "accent": "peacock-teal"
+       },
+       "lip": "soft coral",
+       "face_shape": "petite",
+       "nose": "upturned",
+       "lips": "thin_bow",
+       "eyes": "round_large",
+       "brows": "high_arch",
+       "body": "busty_slender"
+      },
+      "makeup": "a light bloom of coral on the cheeks, soft coral lips",
+      "role": "a guard at a bronze storehouse",
+      "held": "her right hand gripping a ceremonial axe, her left hand supporting a square bronze vessel at her hip",
+      "scene": "a rammed-earth arsenal with chariot fittings stacked on timber racks",
+      "light": "slanting sun through a double gate",
+      "costume": "lacquered lamellar plates over a knee-length crossed robe, shoulder guards and strapped greaves",
+      "exposure": "a deep neckline with natural cleavage, a deep front opening and bare knees",
+      "sil": "period_armour",
+      "hair": "low_pony",
+      "bangs": "side",
+      "chest": "sideboob"
+     },
+     "makeup": "soft shading at the outer lashes, peach pink lips",
+     "costume": "a curved silk panel winding round a wide-sleeved robe with a woven girdle and a flared hem",
+     "exposure": "a deep neckline with natural cleavage, a low wrapped neckline and loose sleeves",
+     "label": "ANCIENT CHINA",
+     "traits_label": "Taotie traits",
+     "traits": "a pair of short inward-curled horns and thin bronze meanders beneath her collarbones",
+     "materials": "woven cloth, square thunder spirals picked out in silk thread, polished fittings and natural skin",
+     "top": "tips of her horns or crown of her hair",
+     "sharp": "her eyes, hands and the fine details of her clothing",
+     "constraint": "ancient China dress and architecture, no modern objects or writing",
+     "avoid": "a beast mask over her face, tusks, extra eyes or a disembodied head",
+     "anatomy": "human proportions, two arms and two legs, a fully human face",
+     "aura": "a double spiral of warm air draws loose dust inward"
+    },
+    "fantasy": {
+     "person": {
+      "eye_color": "deep ink-black",
+      "lip": "light coral",
+      "skin": "fair skin with a cool sheen",
+      "build": "a graceful neck and a straight shoulder line",
+      "hair": {
+       "main": "luminous verdigris-green",
+       "accent": "pale copper-red"
+      },
+      "face_shape": "petite",
+      "eyes": "round_large",
+      "brows": "high_arch",
+      "nose": "slim",
+      "lips": "thin_bow",
+      "body": "pear"
+     },
+     "role": "a queen guarding an inexhaustible feast",
+     "held": "her right hand holding the twin axe low, her left hand covering a brimming chalice",
+     "scene": "a vaulted feast hall with bread rising from empty plates",
+     "light": "molten light in marble veins",
+     "colours": "rich charcoal, pale jade-green and ochre, antique gold fittings, with small accents of vermilion.",
+     "colours_alt": {
+      "main": "pale jade-green",
+      "rest": "rich charcoal",
+      "metal": "brass",
+      "accent": "ochre",
+      "why": "청동기의 검은 바탕과 녹청을 살려 주색을 charcoal → jade-green, 금속을 antique gold → brass, 작은 덧색을 vermilion → ochre 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "queen_armour",
+      "hair": "long_loose",
+      "bangs": "blunt",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "cool slate-grey",
+       "hair": {
+        "main": "silken patinated brown",
+        "accent": "bright peacock-teal"
+       },
+       "lip": "pale pink",
+       "eyes": "double_lid",
+       "brows": "lifted",
+       "nose": "snub",
+       "face_shape": "oval",
+       "lips": "small_bow",
+       "body": "long_legged"
+      },
+      "makeup": "a fine sweep of brown liner, pale pink lips",
+      "role": "a sentinel of the hungry gate",
+      "held": "her right hand planting the axe haft on stone, her left hand blocking a revolving door with her palm",
+      "scene": "a toothed portcullis over an endless spiral stair",
+      "light": "green witchfire in deep niches",
+      "sil": "full_plate",
+      "hair": "side_braid",
+      "bangs": "back",
+      "chest": "cleavage"
+     },
+     "makeup": "a thin violet line above the lashes, light coral lips",
+     "head": "two inward scrolls on a rigid brow band in enchanted enamel",
+     "worn": "a breastplate with a symmetrical beast relief split down the middle with spellbound silk inlays",
+     "weapon": "a double axe with opposed crescent edges framing a hollow mouth — a hollow gem draws enchantments into the central gap",
+     "costume": "silk and supple leather, square thunder spirals traced in fine embroidery, small matching clasps and contrasting edge bindings"
+    },
+    "steampunk": {
+     "person": {
+      "eye_color": "bright persimmon-orange",
+      "lip": "dusty pink",
+      "skin": "sun-warmed beige skin",
+      "build": "a softly curved back",
+      "hair": {
+       "main": "smoky verdigris-green",
+       "accent": "warm copper-red"
+      },
+      "face_shape": "petite",
+      "eyes": "wide_set",
+      "brows": "soft_arch",
+      "nose": "slim",
+      "lips": "small_bow",
+      "body": "voluptuous"
+     },
+     "role": "a boiler rationer",
+     "held": "her right hand gripping the axe by its balance point, her left hand turning a fuel wheel",
+     "scene": "a steam plant with paired coal hoppers and piston scales",
+     "light": "furnace glow behind mesh",
+     "colours": "muted charcoal, deep jade-green and ochre, brass fittings, with small accents of vermilion.",
+     "colours_alt": {
+      "main": "deep jade-green",
+      "rest": "muted charcoal",
+      "metal": "polished gold",
+      "accent": "ochre",
+      "why": "청동기의 검은 바탕과 녹청을 살려 주색을 charcoal → jade-green, 금속을 brass → polished gold, 작은 덧색을 vermilion → ochre 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "ironclad",
+      "hair": "high_pony",
+      "bangs": "wispy",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "soft moss-green",
+       "hair": {
+        "main": "warm patinated brown",
+        "accent": "muted peacock-teal"
+       },
+       "lip": "apricot",
+       "brows": "high_arch",
+       "face_shape": "petite",
+       "lips": "thin_bow",
+       "eyes": "upturned",
+       "nose": "slim",
+       "body": "tall_curvy"
+      },
+      "makeup": "a wash of muted peach across the cheeks, apricot lips",
+      "role": "a furnace tasting chemist",
+      "held": "her right hand resting the axe on a cradle, her left hand tilting a crucible sample",
+      "scene": "a metallurgical laboratory above a rolling mill",
+      "light": "white arc light on tiled counters",
+      "sil": "alchemist",
+      "hair": "lob",
+      "bangs": "centre",
+      "chest": "cleavage"
+     },
+     "makeup": "soft taupe around the eyes, dusty pink lips",
+     "head": "two inward scrolls on a rigid brow band in riveted metal",
+     "worn": "a breastplate with a symmetrical beast relief split down the middle with miniature pressure valves",
+     "weapon": "a double axe with opposed crescent edges framing a hollow mouth — twin piston heads feed a toothed intake between the edges",
+     "costume": "woven twill and oiled leather, square thunder spirals traced in punched leather, small matching clasps and contrasting edge bindings"
+    },
+    "cyberpunk": {
+     "person": {
+      "eye_color": "dusty rose-pink",
+      "lip": "rose beige",
+      "skin": "light olive skin with a satin glow",
+      "build": "a poised carriage with relaxed shoulders",
+      "hair": {
+       "main": "electric verdigris-green",
+       "accent": "luminous copper-red"
+      },
+      "face_shape": "petite",
+      "eyes": "cat",
+      "brows": "high_arch",
+      "nose": "pointed",
+      "lips": "wide_smile",
+      "body": "petite_curvy"
+     },
+     "role": "a black market memory collector",
+     "held": "her right hand cradling the axe haft, her left hand offering a full memory wafer",
+     "scene": "a vault of hungry storage mouths in a neon district",
+     "light": "crimson rack lights",
+     "colours": "vivid charcoal, cool jade-green and ochre, chrome fittings, with small accents of vermilion.",
+     "colours_alt": {
+      "main": "cool jade-green",
+      "rest": "vivid charcoal",
+      "metal": "brushed steel",
+      "accent": "ochre",
+      "why": "청동기의 검은 바탕과 녹청을 살려 주색을 charcoal → jade-green, 금속을 chrome → brushed steel, 작은 덧색을 vermilion → ochre 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "qipao",
+      "hair": "chignon",
+      "bangs": "blunt",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "dark ocean-blue",
+       "hair": {
+        "main": "saturated patinated brown",
+        "accent": "vivid peacock-teal"
+       },
+       "lip": "soft rose",
+       "face_shape": "round",
+       "eyes": "upturned",
+       "lips": "cat_mouth",
+       "nose": "snub",
+       "brows": "straight_thick",
+       "body": "busty_slender"
+      },
+      "makeup": "soft shading at the outer lashes, soft rose lips",
+      "role": "a corporate bandwidth limiter",
+      "held": "her right hand holding the axe vertically, her left hand cutting a torrent of light with her palm",
+      "scene": "a mirrored network exchange with converging fibre lines",
+      "light": "teal scan lines",
+      "sil": "netrunner",
+      "hair": "wolf_cut",
+      "bangs": "centre",
+      "chest": "sideboob"
+     },
+     "makeup": "a light bloom of coral on the cheeks, rose beige lips",
+     "head": "two inward scrolls on a rigid brow band in edge-lit black glass",
+     "worn": "a breastplate with a symmetrical beast relief split down the middle with a flexible circuit mesh",
+     "weapon": "a double axe with opposed crescent edges framing a hollow mouth — a circular buffer consumes streams of rogue data",
+     "costume": "smart fabric and flexible polymer, square thunder spirals traced in electroluminescent piping, small matching clasps and contrasting edge bindings"
+    },
+    "mecha": {
+     "person": {
+      "eye_color": "clear tourmaline-teal",
+      "lip": "soft apricot",
+      "skin": "warm cream skin",
+      "build": "gently sloping shoulders",
+      "hair": {
+       "main": "cool verdigris-green",
+       "accent": "cold copper-red"
+      },
+      "face_shape": "heart",
+      "eyes": "cat",
+      "brows": "high_arch",
+      "nose": "button",
+      "lips": "soft_medium",
+      "body": "soft_plush"
+     },
+     "role": "a mass intake controller",
+     "held": "her right hand locking the axe head into a clamp, her left hand throttling a feed lever",
+     "scene": "a carrier ore bay with rotary crushers",
+     "light": "orange hazard strobes",
+     "colours": "dark charcoal, bright jade-green and ochre, gunmetal fittings, with small accents of vermilion.",
+     "colours_alt": {
+      "main": "bright jade-green",
+      "rest": "dark charcoal",
+      "metal": "brushed platinum",
+      "accent": "ochre",
+      "why": "청동기의 검은 바탕과 녹청을 살려 주색을 charcoal → jade-green, 금속을 gunmetal → brushed platinum, 작은 덧색을 vermilion → ochre 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "heavy_upper",
+      "hair": "twin_tails",
+      "bangs": "back",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "soft pine-green",
+       "hair": {
+        "main": "icy patinated brown",
+        "accent": "glacial peacock-teal"
+       },
+       "lip": "rose beige",
+       "eyes": "monolid",
+       "face_shape": "petite",
+       "brows": "lifted",
+       "lips": "heart",
+       "nose": "petite_straight",
+       "body": "voluptuous"
+      },
+      "makeup": "a thin violet line above the lashes, rose beige lips",
+      "role": "a pilot of a debris swallowing frame",
+      "held": "her right hand holding the axe at her side, her left hand operating a miniature grapple",
+      "scene": "a sealed cockpit over a field of loose satellites",
+      "light": "starlight on dark panels",
+      "sil": "tank_frame",
+      "hair": "bob",
+      "bangs": "wispy",
+      "chest": "cleavage"
+     },
+     "makeup": "a fine sweep of brown liner, soft apricot lips",
+     "head": "two inward scrolls on a rigid brow band in ceramic armour",
+     "worn": "a breastplate with a symmetrical beast relief split down the middle with flush magnetic couplings",
+     "weapon": "a double axe with opposed crescent edges framing a hollow mouth — an induction coil collects metal fragments between the blades",
+     "costume": "carbon composite and shock-absorbing mesh, square thunder spirals traced in laser-cut vents, small matching clasps and contrasting edge bindings"
+    },
+    "solarpunk": {
+     "person": {
+      "eye_color": "smoky violet",
+      "lip": "pale rose",
+      "skin": "soft tan skin with a golden undertone",
+      "build": "a long neck and soft shoulders",
+      "hair": {
+       "main": "sunlit verdigris-green",
+       "accent": "soft copper-red"
+      },
+      "face_shape": "petite",
+      "eyes": "cat",
+      "brows": "straight_thin",
+      "nose": "slim",
+      "lips": "thin_bow",
+      "body": "willowy"
+     },
+     "role": "a city food reserve curator",
+     "held": "her right hand bearing the axe flat, her left hand holding a transparent grain measure",
+     "scene": "a bright automated granary with rooftop orchards and solar lifts",
+     "light": "sunlight across amber grain",
+     "colours": "light charcoal, fresh jade-green and ochre, aluminium fittings, with small accents of vermilion.",
+     "colours_alt": {
+      "main": "fresh jade-green",
+      "rest": "light charcoal",
+      "metal": "brushed silver",
+      "accent": "ochre",
+      "why": "청동기의 검은 바탕과 녹청을 살려 주색을 charcoal → jade-green, 금속을 aluminium → brushed silver, 작은 덧색을 vermilion → ochre 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "coat_dress",
+      "hair": "updo",
+      "bangs": "side",
+      "chest": "sideboob"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "clear sky-blue",
+       "hair": {
+        "main": "bright patinated brown",
+        "accent": "light peacock-teal"
+       },
+       "lip": "light peach",
+       "face_shape": "round",
+       "lips": "thin_bow",
+       "nose": "upturned",
+       "brows": "straight_thin",
+       "eyes": "almond",
+       "body": "wasp_waist"
+      },
+      "makeup": "soft taupe around the eyes, light peach lips",
+      "role": "a designer of digesters",
+      "held": "her right hand holding the haft diagonally, her left hand presenting a porous filter core",
+      "scene": "a circular biogas garden beneath white spires with glass fermentation globes",
+      "light": "soft light through green algae",
+      "sil": "utility_kilt",
+      "hair": "pixie",
+      "bangs": "curtain",
+      "chest": "cleavage"
+     },
+     "makeup": "a wash of muted peach across the cheeks, pale rose lips",
+     "head": "two inward scrolls on a rigid brow band in translucent bioglass",
+     "worn": "a breastplate with a symmetrical beast relief split down the middle with photosensitive resin seams",
+     "weapon": "a double axe with opposed crescent edges framing a hollow mouth — small photovoltaic teeth separate waste into recovery channels",
+     "costume": "solar knit and plant-resin composite, square thunder spirals traced in light-catching seams, small matching clasps and contrasting edge bindings"
+    }
+   }
+  },
+  {
+   "key": "kodama",
+   "ko": "고다마",
+   "origin": "일본 — 일본의 나무 정령 고다마(木霊)와 산울림",
+   "region": "east",
+   "people": "Japanese",
+   "mood": [
+    "flowing",
+    "playful",
+    "agile"
+   ],
+   "second": "forest creature",
+   "avoid_face": "a wooden face, a hollow mask or root limbs",
+   "summary": "오래된 나무에 깃든다고 전해지는 일본의 정령이다. 고다마가 깃든 나무를 함부로 베면 탈이 난다고 여겨 금줄을 두르기도 했다. 산이나 골짜기에서 목소리가 되돌아오는 메아리도 고다마라 부른다.",
+   "sign": "나이테 · 되돌아오는 소리",
+   "src": [
+    "https://en.wikipedia.org/wiki/Kodama_(spirit)"
+   ],
+   "intro": "kodama, the Japanese tree spirit heard in the returning echo",
+   "look": {
+    "age": "baby_faced"
+   },
+   "hair_feature": "{main} hair with fine {accent} veins like those of a leaf",
+   "personality": "a careful listener who always waits for the last echo to fade",
+   "expression": "gentle attentive eyes and a faint closed-lip smile",
+   "worlds": {
+    "lore": {
+     "person": {
+      "eye_color": "deep ink-black",
+      "lip": "light coral",
+      "skin": "light olive skin with a satin glow",
+      "build": "a graceful neck and a straight shoulder line",
+      "hair": {
+       "main": "deep cedar-green",
+       "accent": "maple-orange"
+      },
+      "face_shape": "round",
+      "eyes": "wide_set",
+      "brows": "straight_thin",
+      "nose": "slim",
+      "lips": "soft_full",
+      "body": "tall_curvy"
+     },
+     "role": "a guardian of an old cedar pass",
+     "held": "her right hand holding a loop of plaited rope, her left hand touching a strip of uncut bark",
+     "scene": "a Japanese cedar path with a giant trunk behind a small wooden fence",
+     "light": "morning rays through high branches",
+     "colours": "moss-green, bark-brown and cream, silver fittings, with small accents of tangerine.",
+     "colours_alt": {
+      "main": "bark-brown",
+      "rest": "moss-green",
+      "metal": "burnished silver",
+      "accent": "cream",
+      "why": "이끼와 삼나무 껍질을 살려 주색을 moss-green → bark-brown, 금속을 silver → burnished silver, 작은 덧색을 tangerine → cream 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "hitched_robe",
+      "hair": "side_braid",
+      "bangs": "blunt",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "cool slate-grey",
+       "hair": {
+        "main": "soft birch-white",
+        "accent": "moss-green"
+       },
+       "lip": "pale pink",
+       "nose": "pointed",
+       "brows": "feathered",
+       "face_shape": "v_line",
+       "eyes": "upturned",
+       "lips": "cat_mouth",
+       "body": "soft_plush"
+      },
+      "makeup": "a fine sweep of brown liner, pale pink lips",
+      "role": "a gatherer of windfallen wood",
+      "held": "her right hand holding a forked twig, her left hand steadying the handle of a small twig basket",
+      "scene": "an Edo forest clearing with sorted branches and a mossy stump",
+      "light": "honey light on fallen leaves",
+      "costume": "a short open hanten over a cotton chest wrap and short drawers with a low sash and sandals",
+      "exposure": "a deep neckline with natural cleavage, bare waist and legs",
+      "sil": "open_coat_shorts",
+      "hair": "back_braid",
+      "bangs": "curtain",
+      "chest": "underboob"
+     },
+     "makeup": "a thin violet line above the lashes, light coral lips",
+     "costume": "a hemp kosode hitched to mid-calf with a cord, layered hems and straw sandals",
+     "exposure": "a deep neckline with natural cleavage, a low overlap and bare calves",
+     "label": "EDO JAPAN",
+     "traits_label": "Kodama traits",
+     "traits": "two tiny living shoots with paired leaves behind her ears and fine growth rings on her wrists",
+     "materials": "woven cloth, eccentric growth rings picked out in silk thread, polished fittings and natural skin",
+     "top": "tips of the shoots above her hair",
+     "sharp": "her eyes, hands and the fine details of her clothing",
+     "constraint": "Edo Japan dress and architecture, no modern objects or writing",
+     "avoid": "a wooden face, a hollow mask or root limbs",
+     "anatomy": "human proportions, two arms and two legs, a fully human face",
+     "aura": "fine pollen ripples outward in rings"
+    },
+    "fantasy": {
+     "person": {
+      "eye_color": "bright persimmon-orange",
+      "lip": "dusty pink",
+      "skin": "warm cream skin",
+      "build": "a softly curved back",
+      "hair": {
+       "main": "luminous cedar-green",
+       "accent": "pale maple-orange"
+      },
+      "face_shape": "round",
+      "eyes": "wide_set",
+      "brows": "lifted",
+      "nose": "upturned",
+      "lips": "soft_full",
+      "body": "hourglass"
+     },
+     "role": "a listener for lost trails",
+     "held": "her right hand holding the echo bow upright, her left hand cupping her ear",
+     "scene": "an elven path through twisting root arches",
+     "light": "light trapped in floating pollen",
+     "colours": "rich moss-green, pale bark-brown and cream, antique gold fittings, with small accents of tangerine.",
+     "colours_alt": {
+      "main": "pale bark-brown",
+      "rest": "rich moss-green",
+      "metal": "brass",
+      "accent": "cream",
+      "why": "이끼와 삼나무 껍질을 살려 주색을 moss-green → bark-brown, 금속을 antique gold → brass, 작은 덧색을 tangerine → cream 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "druid",
+      "hair": "double_buns",
+      "bangs": "centre",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "soft moss-green",
+       "hair": {
+        "main": "silken birch-white",
+        "accent": "bright moss-green"
+       },
+       "lip": "apricot",
+       "face_shape": "petite",
+       "brows": "faint",
+       "nose": "button",
+       "lips": "small_bow",
+       "eyes": "round_large",
+       "body": "long_legged"
+      },
+      "makeup": "a wash of muted peach across the cheeks, apricot lips",
+      "role": "a keeper of sleeping seeds",
+      "held": "her right hand carrying the bow low, her left hand sheltering a sprouted seed",
+      "scene": "a sanctuary of crystal seed pods in a hollow tree",
+      "light": "green radiance from sap",
+      "sil": "priestess",
+      "hair": "chignon",
+      "bangs": "blunt",
+      "chest": "cleavage"
+     },
+     "makeup": "soft taupe around the eyes, dusty pink lips",
+     "head": "a wreath of paired shoots in enchanted enamel",
+     "worn": "concentric resonator rings strapped to her upper arms with spellbound silk inlays",
+     "weapon": "an echo bow with a hollow limb that repeats the note of the string — a heartwood nock stores the last call it heard",
+     "costume": "silk and supple leather, eccentric growth rings traced in fine embroidery, small matching clasps and contrasting edge bindings"
+    },
+    "steampunk": {
+     "person": {
+      "eye_color": "dusty rose-pink",
+      "lip": "rose beige",
+      "skin": "soft tan skin with a golden undertone",
+      "build": "a poised carriage with relaxed shoulders",
+      "hair": {
+       "main": "smoky cedar-green",
+       "accent": "warm maple-orange"
+      },
+      "face_shape": "round",
+      "eyes": "doe",
+      "brows": "lifted",
+      "nose": "slim",
+      "lips": "soft_full",
+      "body": "willowy"
+     },
+     "role": "a railway sound surveyor",
+     "held": "her right hand balancing the bow, her left hand raising a tuning fork",
+     "scene": "a mountain steam railway with a curved tunnel and signal horns",
+     "light": "low light through vapour",
+     "colours": "muted moss-green, deep bark-brown and cream, brass fittings, with small accents of tangerine.",
+     "colours_alt": {
+      "main": "deep bark-brown",
+      "rest": "muted moss-green",
+      "metal": "polished gold",
+      "accent": "cream",
+      "why": "이끼와 삼나무 껍질을 살려 주색을 moss-green → bark-brown, 금속을 brass → polished gold, 작은 덧색을 tangerine → cream 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "riding_habit",
+      "hair": "low_pony",
+      "bangs": "back",
+      "chest": "sideboob"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "dark ocean-blue",
+       "hair": {
+        "main": "warm birch-white",
+        "accent": "muted moss-green"
+       },
+       "lip": "soft rose",
+       "face_shape": "v_line",
+       "brows": "faint",
+       "eyes": "monolid",
+       "nose": "upturned",
+       "lips": "soft_full",
+       "body": "soft_plush"
+      },
+      "makeup": "soft shading at the outer lashes, soft rose lips",
+      "role": "a park acoustician",
+      "held": "her right hand holding the bow by its grip, her left hand winding a pocket metronome",
+      "scene": "a brass bandstand surrounded by horn-shaped listening tubes",
+      "light": "warm gas globes among leaves",
+      "sil": "bloomers",
+      "hair": "bob",
+      "bangs": "curtain",
+      "chest": "cleavage"
+     },
+     "makeup": "a light bloom of coral on the cheeks, rose beige lips",
+     "head": "a wreath of paired shoots in riveted metal",
+     "worn": "concentric resonator rings strapped to her upper arms with miniature pressure valves",
+     "weapon": "an echo bow with a hollow limb that repeats the note of the string — a brass diaphragm returns a clean tuning note",
+     "costume": "woven twill and oiled leather, eccentric growth rings traced in punched leather, small matching clasps and contrasting edge bindings"
+    },
+    "cyberpunk": {
+     "person": {
+      "eye_color": "clear tourmaline-teal",
+      "lip": "soft apricot",
+      "skin": "warm ivory skin with a peach undertone",
+      "build": "gently sloping shoulders",
+      "hair": {
+       "main": "electric cedar-green",
+       "accent": "luminous maple-orange"
+      },
+      "face_shape": "round",
+      "eyes": "wide_set",
+      "brows": "soft_arch",
+      "nose": "petite_straight",
+      "lips": "soft_full",
+      "body": "wasp_waist"
+     },
+     "role": "an urban echo mapper",
+     "held": "her right hand carrying the bow behind one hip, her left hand tilting a sound probe",
+     "scene": "a neon viaduct of enclosed gardens and bouncing waveform trails",
+     "light": "violet light off rain glass",
+     "colours": "vivid moss-green, cool bark-brown and cream, chrome fittings, with small accents of tangerine.",
+     "colours_alt": {
+      "main": "cool bark-brown",
+      "rest": "vivid moss-green",
+      "metal": "brushed steel",
+      "accent": "cream",
+      "why": "이끼와 삼나무 껍질을 살려 주색을 moss-green → bark-brown, 금속을 chrome → brushed steel, 작은 덧색을 tangerine → cream 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "hoodie",
+      "hair": "updo",
+      "bangs": "back",
+      "chest": "underboob"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "soft pine-green",
+       "hair": {
+        "main": "saturated birch-white",
+        "accent": "vivid moss-green"
+       },
+       "lip": "rose beige",
+       "brows": "straight_thick",
+       "eyes": "upturned",
+       "nose": "upturned",
+       "face_shape": "v_line",
+       "lips": "soft_medium",
+       "body": "long_legged"
+      },
+      "makeup": "a thin violet line above the lashes, rose beige lips",
+      "role": "a rooftop audio archivist",
+      "held": "her right hand holding the bow horizontally, her left hand presenting a leaf-shaped sound chip",
+      "scene": "a rooftop recording booth amid vertical cedar farms",
+      "light": "lime light through acoustic slats",
+      "sil": "mesh_maxi",
+      "hair": "back_braid",
+      "bangs": "centre",
+      "chest": "cleavage"
+     },
+     "makeup": "a fine sweep of brown liner, soft apricot lips",
+     "head": "a wreath of paired shoots in edge-lit black glass",
+     "worn": "concentric resonator rings strapped to her upper arms with a flexible circuit mesh",
+     "weapon": "an echo bow with a hollow limb that repeats the note of the string — a directional microphone traces echoes in light",
+     "costume": "smart fabric and flexible polymer, eccentric growth rings traced in electroluminescent piping, small matching clasps and contrasting edge bindings"
+    },
+    "mecha": {
+     "person": {
+      "eye_color": "smoky violet",
+      "lip": "pale rose",
+      "skin": "fair skin with a cool sheen",
+      "build": "a long neck and soft shoulders",
+      "hair": {
+       "main": "cool cedar-green",
+       "accent": "cold maple-orange"
+      },
+      "face_shape": "round",
+      "eyes": "wide_set",
+      "brows": "high_arch",
+      "nose": "snub",
+      "lips": "soft_full",
+      "body": "voluptuous"
+     },
+     "role": "an acoustic reconnaissance pilot",
+     "held": "her right hand raising the echo bow, her left hand adjusting a range dial",
+     "scene": "a sealed listening deck over a crater forest",
+     "light": "cool radar pulses",
+     "colours": "dark moss-green, bright bark-brown and cream, gunmetal fittings, with small accents of tangerine.",
+     "colours_alt": {
+      "main": "bright bark-brown",
+      "rest": "dark moss-green",
+      "metal": "brushed platinum",
+      "accent": "cream",
+      "why": "이끼와 삼나무 껍질을 살려 주색을 moss-green → bark-brown, 금속을 gunmetal → brushed platinum, 작은 덧색을 tangerine → cream 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "sensor_vanes",
+      "hair": "hime",
+      "bangs": "wispy",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "clear sky-blue",
+       "hair": {
+        "main": "icy birch-white",
+        "accent": "glacial moss-green"
+       },
+       "lip": "light peach",
+       "lips": "small_bow",
+       "brows": "feathered",
+       "face_shape": "heart",
+       "nose": "pointed",
+       "eyes": "almond",
+       "body": "statuesque"
+      },
+      "makeup": "soft taupe around the eyes, light peach lips",
+      "role": "a hull resonance tester",
+      "held": "her right hand steadying the bow, her left hand tapping a rib with a rubber mallet",
+      "scene": "a dry dock with suspended curved armour ribs",
+      "light": "warm maintenance lamps",
+      "sil": "open_exo",
+      "hair": "side_swept",
+      "bangs": "side",
+      "chest": "cleavage"
+     },
+     "makeup": "a wash of muted peach across the cheeks, pale rose lips",
+     "head": "a low diadem of two budding ceramic leaves",
+     "worn": "concentric resonator rings strapped to her upper arms with flush magnetic couplings",
+     "weapon": "an echo bow with a hollow limb that repeats the note of the string — an array of piezoelectric pickups maps stress fractures",
+     "costume": "carbon composite and shock-absorbing mesh, eccentric growth rings traced in laser-cut vents, small matching clasps and contrasting edge bindings"
+    },
+    "solarpunk": {
+     "person": {
+      "eye_color": "warm garnet-red",
+      "lip": "peach pink",
+      "skin": "sun-warmed beige skin",
+      "build": "a compact frame with rounded shoulders",
+      "hair": {
+       "main": "sunlit cedar-green",
+       "accent": "soft maple-orange"
+      },
+      "face_shape": "round",
+      "eyes": "wide_set",
+      "brows": "lifted",
+      "nose": "slim",
+      "lips": "soft_medium",
+      "body": "pear"
+     },
+     "role": "an arborist tracing sap flow",
+     "held": "her right hand holding the bow at her side, her left hand pressing a sensor to a trunk",
+     "scene": "a canopy laboratory between planted towers with solar walkways",
+     "light": "bright dappled sunlight",
+     "colours": "light moss-green, fresh bark-brown and cream, aluminium fittings, with small accents of tangerine.",
+     "colours_alt": {
+      "main": "fresh bark-brown",
+      "rest": "light moss-green",
+      "metal": "brushed silver",
+      "accent": "cream",
+      "why": "이끼와 삼나무 껍질을 살려 주색을 moss-green → bark-brown, 금속을 aluminium → brushed silver, 작은 덧색을 tangerine → cream 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "field_suit",
+      "hair": "lob",
+      "bangs": "side",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "deep chestnut-brown",
+       "hair": {
+        "main": "bright birch-white",
+        "accent": "light moss-green"
+       },
+       "lip": "soft coral",
+       "brows": "feathered",
+       "face_shape": "heart",
+       "nose": "snub",
+       "lips": "cat_mouth",
+       "eyes": "monolid",
+       "body": "busty_slender"
+      },
+      "makeup": "a light bloom of coral on the cheeks, soft coral lips",
+      "role": "a designer of quiet plazas",
+      "held": "her right hand balancing the bow flat, her left hand turning a perforated sample tile",
+      "scene": "a car-free city terrace with acoustic green walls and solar fountains",
+      "light": "bright fountain reflections",
+      "sil": "palazzo",
+      "hair": "high_pony",
+      "bangs": "wispy",
+      "chest": "cleavage"
+     },
+     "makeup": "soft shading at the outer lashes, peach pink lips",
+     "head": "a wreath of paired shoots in translucent bioglass",
+     "worn": "concentric resonator rings strapped to her upper arms with photosensitive resin seams",
+     "weapon": "an echo bow with a hollow limb that repeats the note of the string — a solar fibre string sends a pulse through living wood",
+     "costume": "solar knit and plant-resin composite, eccentric growth rings traced in light-catching seams, small matching clasps and contrasting edge bindings"
+    }
+   }
+  },
+  {
+   "key": "eoduksini",
+   "ko": "어둑시니",
+   "origin": "한국 — 한국 민간전승의 어둑시니 · 어둠 속에서 커지는 형체",
+   "region": "east",
+   "people": "Korean",
+   "mood": [
+    "dark",
+    "trick",
+    "cold"
+   ],
+   "second": "shadow double",
+   "avoid_face": "a featureless face, black skin or missing feet",
+   "summary": "어둠 속에서 마주치는 검은 형체로, 쳐다보며 두려워하면 점점 커져 사람을 짓누를 듯하고 시선을 내려 발밑을 보면 작아진다고 전한다. 무엇인지 분간할 수 없는 어둠의 두려움을 담은 이야기다.",
+   "sign": "시선을 따라 달라지는 그림자",
+   "src": [
+    "https://ko.wikipedia.org/wiki/어둑시니"
+   ],
+   "intro": "eoduksini, the Korean apparition that grows when looked up at",
+   "look": {
+    "age": "nineteen"
+   },
+   "hair_feature": "{main} hair fading to {accent} on the underside",
+   "personality": "reserved but curious, she quietly makes room for those who stand their ground",
+   "expression": "calm watchful eyes and relaxed closed lips",
+   "worlds": {
+    "lore": {
+     "person": {
+      "eye_color": "bright persimmon-orange",
+      "lip": "dusty pink",
+      "skin": "warm ivory skin with a peach undertone",
+      "build": "a softly curved back",
+      "hair": {
+       "main": "deep twilight-violet",
+       "accent": "mist-grey"
+      },
+      "face_shape": "v_line",
+      "eyes": "phoenix",
+      "brows": "straight_thick",
+      "nose": "upturned",
+      "lips": "soft_full",
+      "body": "long_legged"
+     },
+     "role": "a watch keeper at a Joseon hill gate",
+     "held": "her right hand raising a paper lantern, her left hand holding the latch low",
+     "scene": "a steep lane between clay walls climbing to a tiled gate",
+     "light": "one pool of lamplight below a moonless sky",
+     "colours": "ink-black, plum and pearl-white, silver fittings, with small accents of cyan.",
+     "colours_alt": {
+      "main": "plum",
+      "rest": "ink-black",
+      "metal": "burnished silver",
+      "accent": "pearl-white",
+      "why": "검은 그림자와 해 질 녘 자줏빛을 살려 주색을 ink-black → plum, 금속을 silver → burnished silver, 작은 덧색을 cyan → pearl-white 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "belted_po",
+      "hair": "chignon",
+      "bangs": "curtain",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "soft moss-green",
+       "hair": {
+        "main": "soft lamp-black",
+        "accent": "cold lilac"
+       },
+       "lip": "apricot",
+       "nose": "petite_straight",
+       "eyes": "doe",
+       "lips": "thin_bow",
+       "brows": "straight_thick",
+       "face_shape": "v_line",
+       "body": "busty_slender"
+      },
+      "makeup": "a wash of muted peach across the cheeks, apricot lips",
+      "role": "a maker of shadow screens",
+      "held": "her right hand holding a paper cutout, her left hand adjusting a wick with tongs",
+      "scene": "a Korean courtyard with a taut hemp screen on a bamboo frame",
+      "light": "a low oil flame behind the screen",
+      "costume": "a short jeogori over an ankle-length high wrapped chima with a knotted ribbon",
+      "exposure": "a deep neckline with natural cleavage, a loosened neckline and visible wrists",
+      "sil": "long_wrap",
+      "hair": "updo",
+      "bangs": "back",
+      "chest": "sideboob"
+     },
+     "makeup": "soft taupe around the eyes, dusty pink lips",
+     "costume": "a banded durumagi belted over a long chima, split front and rope shoes",
+     "exposure": "a deep neckline with natural cleavage, a loose collar and a high opening in the outer robe",
+     "label": "JOSEON KOREA",
+     "traits_label": "Eoduksini traits",
+     "traits": "soft smoke-dark fringes along her fingertips and hair tips, dissolving a finger's breadth into the air",
+     "materials": "woven cloth, receding crescent shapes picked out in silk thread, polished fittings and natural skin",
+     "top": "crown of her head",
+     "sharp": "her eyes, hands and the fine details of her clothing",
+     "constraint": "Joseon Korea dress and architecture, no modern objects or writing",
+     "avoid": "a featureless face, black skin or missing feet",
+     "anatomy": "human proportions, two arms and two legs, a fully human face",
+     "aura": "her single cast shadow narrows at the feet and widens far overhead"
+    },
+    "fantasy": {
+     "person": {
+      "eye_color": "dusty rose-pink",
+      "lip": "rose beige",
+      "skin": "fair skin with a cool sheen",
+      "build": "a poised carriage with relaxed shoulders",
+      "hair": {
+       "main": "luminous twilight-violet",
+       "accent": "pale mist-grey"
+      },
+      "face_shape": "v_line",
+      "eyes": "cat",
+      "brows": "straight_thick",
+      "nose": "upturned",
+      "lips": "wide_smile",
+      "body": "soft_plush"
+     },
+     "role": "a hunter of giant shadows",
+     "held": "her right hand lowering the segmented sword, her left hand aiming a tiny mirror at the floor",
+     "scene": "a hall of impossibly tall pillars shrinking toward a well",
+     "light": "a single white beam from above",
+     "colours": "rich ink-black, pale plum and pearl-white, antique gold fittings, with small accents of cyan.",
+     "colours_alt": {
+      "main": "pale plum",
+      "rest": "rich ink-black",
+      "metal": "brass",
+      "accent": "pearl-white",
+      "why": "검은 그림자와 해 질 녘 자줏빛을 살려 주색을 ink-black → plum, 금속을 antique gold → brass, 작은 덧색을 cyan → pearl-white 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "assassin",
+      "hair": "wolf_cut",
+      "bangs": "side",
+      "chest": "sideboob"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "dark ocean-blue",
+       "hair": {
+        "main": "silken lamp-black",
+        "accent": "bright cold lilac"
+       },
+       "lip": "soft rose",
+       "face_shape": "oval",
+       "nose": "petite_straight",
+       "brows": "faint",
+       "eyes": "fox",
+       "lips": "thin_bow",
+       "body": "voluptuous"
+      },
+      "makeup": "soft shading at the outer lashes, soft rose lips",
+      "role": "a sorceress measuring fear",
+      "held": "her right hand holding the sword upright, her left hand unwinding a black measuring cord",
+      "scene": "a moonless court of stairways that shorten near her feet",
+      "light": "blue flames along the steps",
+      "sil": "battle_mage",
+      "hair": "half_up",
+      "bangs": "centre",
+      "chest": "cleavage"
+     },
+     "makeup": "a light bloom of coral on the cheeks, rose beige lips",
+     "head": "a black crescent diadem in enchanted enamel",
+     "worn": "a stack of retractable shadow vanes across her back with spellbound silk inlays",
+     "weapon": "an extending greatsword whose shadow blade grows in overlapping segments — a shard of night lengthens in the gaze of a giant",
+     "costume": "silk and supple leather, receding crescent shapes traced in fine embroidery, small matching clasps and contrasting edge bindings"
+    },
+    "steampunk": {
+     "person": {
+      "eye_color": "clear tourmaline-teal",
+      "lip": "soft apricot",
+      "skin": "sun-warmed beige skin",
+      "build": "gently sloping shoulders",
+      "hair": {
+       "main": "smoky twilight-violet",
+       "accent": "warm mist-grey"
+      },
+      "face_shape": "v_line",
+      "eyes": "phoenix",
+      "brows": "feathered",
+      "nose": "upturned",
+      "lips": "wide_smile",
+      "body": "voluptuous"
+     },
+     "role": "a lamplighter on high bridges",
+     "held": "her right hand holding the retracted sword, her left hand turning a gas tap",
+     "scene": "a steam viaduct with a row of graduated lamp posts",
+     "light": "the first gas flame in blue dusk",
+     "colours": "muted ink-black, deep plum and pearl-white, brass fittings, with small accents of cyan.",
+     "colours_alt": {
+      "main": "deep plum",
+      "rest": "muted ink-black",
+      "metal": "polished gold",
+      "accent": "pearl-white",
+      "why": "검은 그림자와 해 질 녘 자줏빛을 살려 주색을 ink-black → plum, 금속을 brass → polished gold, 작은 덧색을 cyan → pearl-white 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "ulster_cape",
+      "hair": "hime",
+      "bangs": "wispy",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "soft pine-green",
+       "hair": {
+        "main": "warm lamp-black",
+        "accent": "muted cold lilac"
+       },
+       "lip": "rose beige",
+       "eyes": "almond",
+       "lips": "thin_bow",
+       "nose": "snub",
+       "brows": "feathered",
+       "face_shape": "v_line",
+       "body": "petite_curvy"
+      },
+      "makeup": "a thin violet line above the lashes, rose beige lips",
+      "role": "a director of silhouette plays",
+      "held": "her right hand tilting the sword flat, her left hand holding a tiny paper tower",
+      "scene": "a revolving lantern theatre with stepped screens",
+      "light": "a low limelight throws a vast tower",
+      "sil": "mourning_gown",
+      "hair": "long_loose",
+      "bangs": "side",
+      "chest": "cleavage"
+     },
+     "makeup": "a fine sweep of brown liner, soft apricot lips",
+     "head": "a black crescent diadem in riveted metal",
+     "worn": "a stack of retractable shadow vanes across her back with miniature pressure valves",
+     "weapon": "an extending greatsword whose shadow blade grows in overlapping segments — nested clockwork rails extend against a gaslit screen",
+     "costume": "woven twill and oiled leather, receding crescent shapes traced in punched leather, small matching clasps and contrasting edge bindings"
+    },
+    "cyberpunk": {
+     "person": {
+      "eye_color": "smoky violet",
+      "lip": "pale rose",
+      "skin": "light olive skin with a satin glow",
+      "build": "a long neck and soft shoulders",
+      "hair": {
+       "main": "electric twilight-violet",
+       "accent": "luminous mist-grey"
+      },
+      "face_shape": "v_line",
+      "eyes": "phoenix",
+      "brows": "soft_arch",
+      "nose": "snub",
+      "lips": "soft_full",
+      "body": "wasp_waist"
+     },
+     "role": "a stealth courier evading surveillance",
+     "held": "her right hand holding the short blade close, her left hand covering a luminous wrist tag",
+     "scene": "a camera canyon between black towers and flickering signs without writing",
+     "light": "slivers of cyan from below",
+     "colours": "vivid ink-black, cool plum and pearl-white, chrome fittings, with small accents of cyan.",
+     "colours_alt": {
+      "main": "cool plum",
+      "rest": "vivid ink-black",
+      "metal": "brushed steel",
+      "accent": "pearl-white",
+      "why": "검은 그림자와 해 질 녘 자줏빛을 살려 주색을 ink-black → plum, 금속을 chrome → brushed steel, 작은 덧색을 cyan → pearl-white 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "hooded_cloak",
+      "hair": "lob",
+      "bangs": "wispy",
+      "chest": "sideboob"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "clear sky-blue",
+       "hair": {
+        "main": "saturated lamp-black",
+        "accent": "vivid cold lilac"
+       },
+       "lip": "light peach",
+       "eyes": "upturned",
+       "brows": "faint",
+       "lips": "thin_bow",
+       "nose": "button",
+       "face_shape": "v_line",
+       "body": "statuesque"
+      },
+      "makeup": "soft taupe around the eyes, light peach lips",
+      "role": "a virtual scale designer",
+      "held": "her right hand raising the sword, her left hand dragging down the top of a projected building",
+      "scene": "a volumetric studio above an endless neon city model",
+      "light": "a lavender grid underfoot",
+      "sil": "bubble_skirt",
+      "hair": "back_braid",
+      "bangs": "blunt",
+      "chest": "cleavage"
+     },
+     "makeup": "a wash of muted peach across the cheeks, pale rose lips",
+     "head": "a black crescent diadem in edge-lit black glass",
+     "worn": "a compact stack of retractable shadow vanes along her left forearm",
+     "weapon": "an extending greatsword whose shadow blade grows in overlapping segments — the blade consumes light from nearby sensors",
+     "costume": "smart fabric and flexible polymer, receding crescent shapes traced in electroluminescent piping, small matching clasps and contrasting edge bindings"
+    },
+    "mecha": {
+     "person": {
+      "eye_color": "warm garnet-red",
+      "lip": "peach pink",
+      "skin": "warm cream skin",
+      "build": "a compact frame with rounded shoulders",
+      "hair": {
+       "main": "cool twilight-violet",
+       "accent": "cold mist-grey"
+      },
+      "face_shape": "v_line",
+      "eyes": "phoenix",
+      "brows": "straight_thin",
+      "nose": "upturned",
+      "lips": "wide_smile",
+      "body": "hourglass"
+     },
+     "role": "a low visibility interceptor pilot",
+     "held": "her right hand holding the shadow sword close, her left hand dimming a control orb",
+     "scene": "a launch bay hidden under a carrier wing",
+     "light": "thin violet safety strips",
+     "colours": "dark ink-black, bright plum and pearl-white, gunmetal fittings, with small accents of cyan.",
+     "colours_alt": {
+      "main": "bright plum",
+      "rest": "dark ink-black",
+      "metal": "brushed platinum",
+      "accent": "pearl-white",
+      "why": "검은 그림자와 해 질 녘 자줏빛을 살려 주색을 ink-black → plum, 금속을 gunmetal → brushed platinum, 작은 덧색을 cyan → pearl-white 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "stealth_frame",
+      "hair": "long_loose",
+      "bangs": "back",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "deep chestnut-brown",
+       "hair": {
+        "main": "icy lamp-black",
+        "accent": "glacial cold lilac"
+       },
+       "lip": "soft coral",
+       "nose": "slim",
+       "brows": "high_arch",
+       "eyes": "monolid",
+       "face_shape": "heart",
+       "lips": "cat_mouth",
+       "body": "petite_curvy"
+      },
+      "makeup": "a light bloom of coral on the cheeks, soft coral lips",
+      "role": "a giant frame calibration officer",
+      "held": "her right hand holding the extended sword, her left hand operating a range finder",
+      "scene": "a calibration gantry beside a colossal empty leg brace",
+      "light": "white floodlight at deck level",
+      "sil": "binder_long",
+      "hair": "double_buns",
+      "bangs": "curtain",
+      "chest": "underboob"
+     },
+     "makeup": "soft shading at the outer lashes, peach pink lips",
+     "head": "a black crescent diadem in ceramic armour",
+     "worn": "a compact stack of retractable shadow vanes along her left forearm",
+     "weapon": "an extending greatsword whose shadow blade grows in overlapping segments — a rail of dark ceramic sections snaps out magnetically",
+     "costume": "carbon composite and shock-absorbing mesh, receding crescent shapes traced in laser-cut vents, small matching clasps and contrasting edge bindings"
+    },
+    "solarpunk": {
+     "person": {
+      "eye_color": "deep ink-black",
+      "lip": "light coral",
+      "skin": "soft tan skin with a golden undertone",
+      "build": "a graceful neck and a straight shoulder line",
+      "hair": {
+       "main": "sunlit twilight-violet",
+       "accent": "soft mist-grey"
+      },
+      "face_shape": "v_line",
+      "eyes": "fox",
+      "brows": "straight_thick",
+      "nose": "petite_straight",
+      "lips": "soft_full",
+      "body": "tall_curvy"
+     },
+     "role": "a designer of adaptive shade",
+     "held": "her right hand holding the folded sword, her left hand sliding a sun sensor along a rail",
+     "scene": "a bright solar arcade of responsive awnings over garden towers",
+     "light": "moving leaf shadows on pale tiles",
+     "colours": "light ink-black, fresh plum and pearl-white, aluminium fittings, with small accents of cyan.",
+     "colours_alt": {
+      "main": "fresh plum",
+      "rest": "light ink-black",
+      "metal": "brushed silver",
+      "accent": "pearl-white",
+      "why": "검은 그림자와 해 질 녘 자줏빛을 살려 주색을 ink-black → plum, 금속을 aluminium → brushed silver, 작은 덧색을 cyan → pearl-white 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "solar_poncho",
+      "hair": "double_buns",
+      "bangs": "blunt",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "cool slate-grey",
+       "hair": {
+        "main": "bright lamp-black",
+        "accent": "light cold lilac"
+       },
+       "lip": "pale pink",
+       "nose": "slim",
+       "brows": "lifted",
+       "lips": "heart",
+       "face_shape": "petite",
+       "eyes": "doe",
+       "body": "statuesque"
+      },
+      "makeup": "a fine sweep of brown liner, pale pink lips",
+      "role": "a light pollution researcher",
+      "held": "her right hand resting the sword against her shoulder, her left hand raising a light meter",
+      "scene": "a planted observatory terrace above a low-glare transit hub",
+      "light": "warm shielded pathway lights and clear stars",
+      "sil": "overcoat",
+      "hair": "low_pony",
+      "bangs": "centre",
+      "chest": "cleavage"
+     },
+     "makeup": "a thin violet line above the lashes, light coral lips",
+     "head": "a black crescent diadem in translucent bioglass",
+     "worn": "a compact stack of retractable shadow vanes along her left forearm",
+     "weapon": "an extending greatsword whose shadow blade grows in overlapping segments — tinted solar cells unfold to shade the pavement",
+     "costume": "solar knit and plant-resin composite, receding crescent shapes traced in light-catching seams, small matching clasps and contrasting edge bindings"
+    }
+   }
+  },
+  {
+   "key": "biwa",
+   "ko": "비와보쿠보쿠",
+   "origin": "일본 — 일본 백귀야행 그림의 비파 요괴 · 도리야마 세키엔 『백기도연대』의 비와보쿠보쿠(琵琶牧々)",
+   "region": "east",
+   "people": "Japanese",
+   "mood": [
+    "elegant",
+    "playful",
+    "flowing"
+   ],
+   "second": "instrument spirit",
+   "avoid_face": "an instrument for a head or a wooden face",
+   "summary": "오래된 비파에 혼이 깃들어 움직이게 된 일본의 기물 요괴다. 백귀야행 그림에는 악기가 팔다리를 갖고 행렬에 끼어드는 모습이 보인다. 에도 시대 도리야마 세키엔은 비파의 몸체에 사람처럼 옷을 걸친 요괴를 그렸다.",
+   "sign": "비파의 네 현 · 큰 술대",
+   "src": [
+    "https://en.wikipedia.org/wiki/Biwa-bokuboku"
+   ],
+   "intro": "biwa-bokuboku, a Japanese lute awakened after long neglect",
+   "look": {
+    "age": "early_20s"
+   },
+   "hair_feature": "{main} hair crossed by four fine {accent} strands",
+   "personality": "meticulous about tuning, she remembers every song once played on her strings",
+   "expression": "soft attentive eyes and a small closed-lip smile",
+   "worlds": {
+    "lore": {
+     "person": {
+      "eye_color": "dusty rose-pink",
+      "lip": "rose beige",
+      "skin": "light olive skin with a satin glow",
+      "build": "a poised carriage with relaxed shoulders",
+      "hair": {
+       "main": "deep paulownia-brown",
+       "accent": "saffron-yellow"
+      },
+      "face_shape": "v_line",
+      "eyes": "droopy",
+      "brows": "soft_arch",
+      "nose": "snub",
+      "lips": "wide_smile",
+      "body": "wasp_waist"
+     },
+     "role": "a travelling biwa player at a Japanese inn",
+     "held": "her right hand holding a broad plectrum, her left hand steadying the neck of a four-string biwa against her hip",
+     "scene": "a Muromachi inn stage of polished boards with a folded fan on the mat",
+     "light": "warm light through oiled paper",
+     "colours": "mulberry-purple, apricot and ivory, silver fittings, with small accents of jade-green.",
+     "colours_alt": {
+      "main": "apricot",
+      "rest": "mulberry-purple",
+      "metal": "burnished silver",
+      "accent": "ivory",
+      "why": "비단 현과 오동나무의 온기을 살려 주색을 mulberry-purple → apricot, 금속을 silver → burnished silver, 작은 덧색을 jade-green → ivory 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "kosode_obi",
+      "hair": "updo",
+      "bangs": "curtain",
+      "chest": "sideboob"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "dark ocean-blue",
+       "hair": {
+        "main": "soft wisteria-purple",
+        "accent": "mulberry-red"
+       },
+       "lip": "soft rose",
+       "nose": "slim",
+       "lips": "soft_full",
+       "face_shape": "oval",
+       "eyes": "upturned",
+       "brows": "high_arch",
+       "body": "hourglass"
+      },
+      "makeup": "soft shading at the outer lashes, soft rose lips",
+      "role": "a restorer of neglected lutes",
+      "held": "her right hand holding a fresh silk string, her left hand turning a tuning peg on a lute resting on a stand",
+      "scene": "a cypress workshop with spare bridges and paulownia offcuts",
+      "light": "raking daylight through lattice shutters",
+      "costume": "a heavy silk robe bloused over a wide sash, one sleeve tucked behind the back",
+      "exposure": "a deep neckline with natural cleavage, one shoulder and arm uncovered",
+      "sil": "off_sleeve_robe",
+      "hair": "side_swept",
+      "bangs": "wispy",
+      "chest": "cleavage"
+     },
+     "makeup": "a light bloom of coral on the cheeks, rose beige lips",
+     "costume": "a straight wrapped kosode with tied sleeves and a broad sash knotted at the back, tabi and sandals",
+     "exposure": "a deep neckline with natural cleavage, a low crossing and bare forearms",
+     "label": "MUROMACHI JAPAN",
+     "traits_label": "Biwa-bokuboku traits",
+     "traits": "four fine vibrating filaments along the hairline and golden wood grain on the backs of her hands",
+     "materials": "woven cloth, paired crescent sound holes picked out in silk thread, polished fittings and natural skin",
+     "top": "highest point of her hair or head ornaments",
+     "sharp": "her eyes, hands and the fine details of her clothing",
+     "constraint": "Muromachi Japan dress and architecture, no modern objects or writing",
+     "avoid": "an instrument for a head or a wooden face",
+     "anatomy": "human proportions, two arms and two legs, a fully human face",
+     "aura": "four thin ripples hang in the air like luminous strings"
+    },
+    "fantasy": {
+     "person": {
+      "eye_color": "clear tourmaline-teal",
+      "lip": "soft apricot",
+      "skin": "warm cream skin",
+      "build": "gently sloping shoulders",
+      "hair": {
+       "main": "luminous paulownia-brown",
+       "accent": "pale saffron-yellow"
+      },
+      "face_shape": "petite",
+      "eyes": "droopy",
+      "brows": "soft_arch",
+      "nose": "snub",
+      "lips": "soft_medium",
+      "body": "soft_plush"
+     },
+     "role": "a spell soloist at a masked ball",
+     "held": "her right hand touching the plectrum trigger, her left hand supporting the lute cannon by its neck",
+     "scene": "a mirror ballroom with an empty orchestra dais",
+     "light": "light from suspended crystal drops",
+     "colours": "rich mulberry-purple, pale apricot and ivory, antique gold fittings, with small accents of jade-green.",
+     "colours_alt": {
+      "main": "pale apricot",
+      "rest": "rich mulberry-purple",
+      "metal": "brass",
+      "accent": "ivory",
+      "why": "비단 현과 오동나무의 온기을 살려 주색을 mulberry-purple → apricot, 금속을 antique gold → brass, 작은 덧색을 jade-green → ivory 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "ballgown",
+      "hair": "bob",
+      "bangs": "side",
+      "chest": "underboob"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "soft pine-green",
+       "hair": {
+        "main": "silken wisteria-purple",
+        "accent": "bright mulberry-red"
+       },
+       "lip": "rose beige",
+       "brows": "lifted",
+       "face_shape": "v_line",
+       "lips": "heart",
+       "nose": "snub",
+       "eyes": "droopy",
+       "body": "voluptuous"
+      },
+      "makeup": "a thin violet line above the lashes, rose beige lips",
+      "role": "a healer of cursed instruments",
+      "held": "her right hand steadying the resonator weapon, her left hand loosening a knotted silk strand",
+      "scene": "a bell tower piled with cracked enchanted strings",
+      "light": "amber light through a rose window",
+      "sil": "ribbon_robe",
+      "hair": "high_pony",
+      "bangs": "centre",
+      "chest": "cleavage"
+     },
+     "makeup": "a fine sweep of brown liner, soft apricot lips",
+     "head": "a comb of four miniature tuning pegs in enchanted enamel",
+     "worn": "a pear-shaped resonator fitted at the hip with spellbound silk inlays",
+     "weapon": "a four-string lute cannon with a flared sound port and a plectrum trigger — a captive chord glows under the bridge",
+     "costume": "silk and supple leather, paired crescent sound holes traced in fine embroidery, small matching clasps and contrasting edge bindings"
+    },
+    "steampunk": {
+     "person": {
+      "eye_color": "smoky violet",
+      "lip": "pale rose",
+      "skin": "soft tan skin with a golden undertone",
+      "build": "a long neck and soft shoulders",
+      "hair": {
+       "main": "smoky paulownia-brown",
+       "accent": "warm saffron-yellow"
+      },
+      "face_shape": "v_line",
+      "eyes": "round_large",
+      "brows": "straight_thick",
+      "nose": "snub",
+      "lips": "wide_smile",
+      "body": "pear"
+     },
+     "role": "a phonograph recording artist",
+     "held": "her right hand holding the lute cannon low, her left hand adjusting a recording horn",
+     "scene": "a velvet recording room with wax cylinders and a steam spindle",
+     "light": "a pool of gaslight around the horn",
+     "colours": "muted mulberry-purple, deep apricot and ivory, brass fittings, with small accents of jade-green.",
+     "colours_alt": {
+      "main": "deep apricot",
+      "rest": "muted mulberry-purple",
+      "metal": "polished gold",
+      "accent": "ivory",
+      "why": "비단 현과 오동나무의 온기을 살려 주색을 mulberry-purple → apricot, 금속을 brass → polished gold, 작은 덧색을 jade-green → ivory 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "tailcoat",
+      "hair": "bob",
+      "bangs": "centre",
+      "chest": "sideboob"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "clear sky-blue",
+       "hair": {
+        "main": "warm wisteria-purple",
+        "accent": "muted mulberry-red"
+       },
+       "lip": "light peach",
+       "lips": "soft_medium",
+       "face_shape": "petite",
+       "brows": "feathered",
+       "nose": "snub",
+       "eyes": "wide_set",
+       "body": "statuesque"
+      },
+      "makeup": "soft taupe around the eyes, light peach lips",
+      "role": "a conservatory fencing tutor teaching rhythm",
+      "held": "her right hand gripping the cannon stock, her left hand beating time with a slender baton",
+      "scene": "a parquet duelling hall with mechanical metronomes",
+      "light": "high side light through arched panes",
+      "sil": "fencing_jacket",
+      "hair": "side_swept",
+      "bangs": "back",
+      "chest": "cleavage"
+     },
+     "makeup": "a wash of muted peach across the cheeks, pale rose lips",
+     "head": "a comb of four miniature tuning pegs in riveted metal",
+     "worn": "a pear-shaped resonator fitted at the hip with miniature pressure valves",
+     "weapon": "a four-string lute cannon with a flared sound port and a plectrum trigger — a steam bellows drives a flared brass horn",
+     "costume": "woven twill and oiled leather, paired crescent sound holes traced in punched leather, small matching clasps and contrasting edge bindings"
+    },
+    "cyberpunk": {
+     "person": {
+      "eye_color": "warm garnet-red",
+      "lip": "peach pink",
+      "skin": "warm ivory skin with a peach undertone",
+      "build": "a compact frame with rounded shoulders",
+      "hair": {
+       "main": "electric paulownia-brown",
+       "accent": "luminous saffron-yellow"
+      },
+      "face_shape": "v_line",
+      "eyes": "upturned",
+      "brows": "straight_thin",
+      "nose": "snub",
+      "lips": "wide_smile",
+      "body": "busty_slender"
+     },
+     "role": "a pirate sound engineer",
+     "held": "her right hand holding the lute cannon upright, her left hand sliding a luminous fader",
+     "scene": "an underground club booth with suspended sound waves",
+     "light": "peach light under smoked glass",
+     "colours": "vivid mulberry-purple, cool apricot and ivory, chrome fittings, with small accents of jade-green.",
+     "colours_alt": {
+      "main": "cool apricot",
+      "rest": "vivid mulberry-purple",
+      "metal": "brushed steel",
+      "accent": "ivory",
+      "why": "비단 현과 오동나무의 온기을 살려 주색을 mulberry-purple → apricot, 금속을 chrome → brushed steel, 작은 덧색을 jade-green → ivory 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "vinyl_dress",
+      "hair": "back_braid",
+      "bangs": "back",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "deep chestnut-brown",
+       "hair": {
+        "main": "saturated wisteria-purple",
+        "accent": "vivid mulberry-red"
+       },
+       "lip": "soft coral",
+       "lips": "soft_full",
+       "face_shape": "v_line",
+       "eyes": "fox",
+       "brows": "straight_thin",
+       "nose": "slim",
+       "body": "statuesque"
+      },
+      "makeup": "a light bloom of coral on the cheeks, soft coral lips",
+      "role": "a dealer in forgotten melodies",
+      "held": "her right hand resting the weapon against her hip, her left hand holding a transparent song capsule",
+      "scene": "a neon listening booth with an endless spiral of memory slots",
+      "light": "blue light from the capsule",
+      "sil": "slip_gown",
+      "hair": "wolf_cut",
+      "bangs": "blunt",
+      "chest": "cleavage"
+     },
+     "makeup": "soft shading at the outer lashes, peach pink lips",
+     "head": "a comb of four miniature tuning pegs in edge-lit black glass",
+     "worn": "a pear-shaped resonator fitted at the hip with a flexible circuit mesh",
+     "weapon": "a four-string lute cannon with a flared sound port and a plectrum trigger — a bank of luminous pickups samples the last four notes",
+     "costume": "smart fabric and flexible polymer, paired crescent sound holes traced in electroluminescent piping, small matching clasps and contrasting edge bindings"
+    },
+    "mecha": {
+     "person": {
+      "eye_color": "deep ink-black",
+      "lip": "light coral",
+      "skin": "fair skin with a cool sheen",
+      "build": "a graceful neck and a straight shoulder line",
+      "hair": {
+       "main": "cool paulownia-brown",
+       "accent": "cold saffron-yellow"
+      },
+      "face_shape": "v_line",
+      "eyes": "droopy",
+      "brows": "straight_thin",
+      "nose": "snub",
+      "lips": "heart",
+      "body": "willowy"
+     },
+     "role": "a fleet resonance conductor",
+     "held": "her right hand aiming the lute cannon, her left hand pressing a string near the bridge",
+     "scene": "a concert deck facing the empty gantries of an orbital shipyard",
+     "light": "a fan of white stage beams",
+     "colours": "dark mulberry-purple, bright apricot and ivory, gunmetal fittings, with small accents of jade-green.",
+     "colours_alt": {
+      "main": "bright apricot",
+      "rest": "dark mulberry-purple",
+      "metal": "brushed platinum",
+      "accent": "ivory",
+      "why": "비단 현과 오동나무의 온기을 살려 주색을 mulberry-purple → apricot, 금속을 gunmetal → brushed platinum, 작은 덧색을 jade-green → ivory 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "idol_unit",
+      "hair": "low_pony",
+      "bangs": "wispy",
+      "chest": "underboob"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "cool slate-grey",
+       "hair": {
+        "main": "icy wisteria-purple",
+        "accent": "glacial mulberry-red"
+       },
+       "lip": "pale pink",
+       "face_shape": "oval",
+       "eyes": "cat",
+       "brows": "feathered",
+       "lips": "thin_bow",
+       "nose": "pointed",
+       "body": "voluptuous"
+      },
+      "makeup": "a fine sweep of brown liner, pale pink lips",
+      "role": "a vibration analyst",
+      "held": "her right hand steadying the cannon against a rail, her left hand holding a ceramic pickup",
+      "scene": "a laboratory of suspended turbine blades",
+      "light": "narrow inspection beams",
+      "sil": "ring_unit",
+      "hair": "twin_tails",
+      "bangs": "curtain",
+      "chest": "cleavage"
+     },
+     "makeup": "a thin violet line above the lashes, light coral lips",
+     "head": "a comb of four miniature tuning pegs in ceramic armour",
+     "worn": "a pear-shaped resonator fitted at the hip with flush magnetic couplings",
+     "weapon": "a four-string lute cannon with a flared sound port and a plectrum trigger — four tensioned strings drive a focused sonic pulse",
+     "costume": "carbon composite and shock-absorbing mesh, paired crescent sound holes traced in laser-cut vents, small matching clasps and contrasting edge bindings"
+    },
+    "solarpunk": {
+     "person": {
+      "eye_color": "bright persimmon-orange",
+      "lip": "dusty pink",
+      "skin": "sun-warmed beige skin",
+      "build": "a softly curved back",
+      "hair": {
+       "main": "sunlit paulownia-brown",
+       "accent": "soft saffron-yellow"
+      },
+      "face_shape": "heart",
+      "eyes": "droopy",
+      "brows": "soft_arch",
+      "nose": "petite_straight",
+      "lips": "wide_smile",
+      "body": "tall_curvy"
+     },
+     "role": "a curator of a solar concert garden",
+     "held": "her right hand holding the cannon neck, her left hand lifting a translucent plectrum",
+     "scene": "a bright amphitheatre of acoustic petals on a forest tower",
+     "light": "sun filtered through translucent petals",
+     "colours": "light mulberry-purple, fresh apricot and ivory, aluminium fittings, with small accents of jade-green.",
+     "colours_alt": {
+      "main": "fresh apricot",
+      "rest": "light mulberry-purple",
+      "metal": "brushed silver",
+      "accent": "ivory",
+      "why": "비단 현과 오동나무의 온기을 살려 주색을 mulberry-purple → apricot, 금속을 aluminium → brushed silver, 작은 덧색을 jade-green → ivory 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "petal_skirt",
+      "hair": "pixie",
+      "bangs": "side",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "soft moss-green",
+       "hair": {
+        "main": "bright wisteria-purple",
+        "accent": "light mulberry-red"
+       },
+       "lip": "apricot",
+       "nose": "button",
+       "eyes": "doe",
+       "face_shape": "heart",
+       "brows": "faint",
+       "lips": "small_bow",
+       "body": "voluptuous"
+      },
+      "makeup": "a wash of muted peach across the cheeks, apricot lips",
+      "role": "a maker of plant fibre strings",
+      "held": "her right hand resting the instrument on her hip, her left hand testing a strand on a tension reel",
+      "scene": "a solar spinning studio overlooking rooftop flax beds on a garden tower",
+      "light": "clear light off white resin",
+      "sil": "pinafore",
+      "hair": "hime",
+      "bangs": "centre",
+      "chest": "sideboob"
+     },
+     "makeup": "soft taupe around the eyes, dusty pink lips",
+     "head": "a comb of four miniature tuning pegs in translucent bioglass",
+     "worn": "a pear-shaped resonator fitted at the hip with photosensitive resin seams",
+     "weapon": "a four-string lute cannon with a flared sound port and a plectrum trigger — resonant plant fibres amplify a solar transducer",
+     "costume": "solar knit and plant-resin composite, paired crescent sound holes traced in light-catching seams, small matching clasps and contrasting edge bindings"
+    }
+   }
+  },
+  {
+   "key": "kui",
+   "ko": "기(夔)",
+   "origin": "중국 — 『산해경』 대황동경의 유파산(流波山) 짐승 기",
+   "region": "east",
+   "people": "Chinese",
+   "mood": [
+    "warrior",
+    "fierce",
+    "bold"
+   ],
+   "second": "ox",
+   "avoid_face": "an ox muzzle, horns, hooves or missing limbs",
+   "summary": "동해 유파산에 사는 소 같은 짐승이다. 몸은 푸른빛을 띠고 뿔이 없으며 발이 하나라고 한다. 물에 드나들 때 비바람이 일고 울음은 천둥과 같았다. 황제가 그 가죽으로 북을 만들었고 북소리가 멀리까지 퍼졌다고 전한다.",
+   "sign": "하나의 발 · 우레를 울리는 북",
+   "src": [
+    "https://en.wikipedia.org/wiki/Kui_(Chinese_mythology)"
+   ],
+   "intro": "kui, the hornless one-footed thunder beast of Mount Liubo in Chinese lore",
+   "look": {
+    "age": "mid_20s"
+   },
+   "hair_feature": "{main} hair with a single fork of {accent} at the roots",
+   "personality": "a measured leader who can quiet a whole hall with one beat",
+   "expression": "still eyes and a composed closed mouth",
+   "worlds": {
+    "lore": {
+     "person": {
+      "eye_color": "clear tourmaline-teal",
+      "lip": "soft apricot",
+      "skin": "warm ivory skin with a peach undertone",
+      "build": "gently sloping shoulders",
+      "hair": {
+       "main": "deep monsoon-blue",
+       "accent": "white lightning"
+      },
+      "face_shape": "oval",
+      "eyes": "cat",
+      "brows": "soft_arch",
+      "nose": "button",
+      "lips": "cat_mouth",
+      "body": "soft_plush"
+     },
+     "role": "a signal drummer on the coast of ancient China",
+     "held": "her right hand grasping a wooden beater, her left hand steadying the rim of a standing drum",
+     "scene": "a cliff platform below Mount Liubo with ropes crossing a great drum frame",
+     "light": "a break of sunlight through storm clouds",
+     "colours": "storm-blue, charcoal and white, silver fittings, with small accents of cinnabar.",
+     "colours_alt": {
+      "main": "charcoal",
+      "rest": "storm-blue",
+      "metal": "burnished silver",
+      "accent": "white",
+      "why": "폭풍의 푸른빛과 북가죽의 먹빛을 살려 주색을 storm-blue → charcoal, 금속을 silver → burnished silver, 작은 덧색을 cinnabar → white 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "vest_trousers",
+      "hair": "hime",
+      "bangs": "blunt",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "soft pine-green",
+       "hair": {
+        "main": "soft thunder-grey",
+        "accent": "indigo"
+       },
+       "lip": "rose beige",
+       "eyes": "monolid",
+       "brows": "faint",
+       "face_shape": "v_line",
+       "lips": "soft_full",
+       "nose": "slim",
+       "body": "pear"
+      },
+      "makeup": "a thin violet line above the lashes, rose beige lips",
+      "role": "a tide caller at a mountain inlet",
+      "held": "her right hand raising a shell whistle, her left hand gripping a mooring rope",
+      "scene": "a rock inlet with a lone upright post and foam exploding around it",
+      "light": "a fork of white lightning behind rain",
+      "costume": "a long belted hemp tunic slit at both sides over loose trousers gathered above the feet",
+      "exposure": "a deep neckline with natural cleavage, deep side openings and exposed wrists",
+      "sil": "tunic_trousers",
+      "hair": "side_braid",
+      "bangs": "curtain",
+      "chest": "underboob"
+     },
+     "makeup": "a fine sweep of brown liner, soft apricot lips",
+     "costume": "a short open hide vest over a chest wrap and wide gathered trousers with ankle bindings",
+     "exposure": "a deep neckline with natural cleavage, bare midriff and arms",
+     "label": "ANCIENT CHINA",
+     "traits_label": "Kui traits",
+     "traits": "small rounded bovine ears in place of human ears and a blue spiral on one ankle, two normal human legs and no horns",
+     "materials": "woven cloth, single concentric drum heads picked out in silk thread, polished fittings and natural skin",
+     "top": "top of her hair and rounded ears",
+     "sharp": "her eyes, hands and the fine details of her clothing",
+     "constraint": "ancient China dress and architecture, no modern objects or writing",
+     "avoid": "an ox muzzle, horns, hooves or missing limbs",
+     "anatomy": "human proportions, two arms and two legs, a fully human face",
+     "aura": "a single ring of mist expands at ankle height"
+    },
+    "fantasy": {
+     "person": {
+      "eye_color": "smoky violet",
+      "lip": "pale rose",
+      "skin": "fair skin with a cool sheen",
+      "build": "a long neck and soft shoulders",
+      "hair": {
+       "main": "luminous monsoon-blue",
+       "accent": "pale white lightning"
+      },
+      "face_shape": "heart",
+      "eyes": "cat",
+      "brows": "soft_arch",
+      "nose": "petite_straight",
+      "lips": "cat_mouth",
+      "body": "petite_curvy"
+     },
+     "role": "a commander of a storm citadel",
+     "held": "her right hand striking the drum boss with her fist, her left hand supporting the shield",
+     "scene": "a fortress surrounded by slow rotating thunderheads",
+     "light": "white flashes beyond battlements",
+     "colours": "rich storm-blue, pale charcoal and white, antique gold fittings, with small accents of cinnabar.",
+     "colours_alt": {
+      "main": "pale charcoal",
+      "rest": "rich storm-blue",
+      "metal": "brass",
+      "accent": "white",
+      "why": "폭풍의 푸른빛과 북가죽의 먹빛을 살려 주색을 storm-blue → charcoal, 금속을 antique gold → brass, 작은 덧색을 cinnabar → white 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "general_armour",
+      "hair": "back_braid",
+      "bangs": "back",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "clear sky-blue",
+       "hair": {
+        "main": "silken thunder-grey",
+        "accent": "bright indigo"
+       },
+       "lip": "light peach",
+       "lips": "thin_bow",
+       "face_shape": "heart",
+       "nose": "upturned",
+       "eyes": "fox",
+       "brows": "soft_arch",
+       "body": "pear"
+      },
+      "makeup": "soft taupe around the eyes, light peach lips",
+      "role": "a sky bridge outrider",
+      "held": "her right hand holding the drum shield, her left hand raising a braided signal loop",
+      "scene": "a chain bridge between floating islands",
+      "light": "amber light through sweeping rain",
+      "sil": "valkyrie",
+      "hair": "low_pony",
+      "bangs": "wispy",
+      "chest": "underboob"
+     },
+     "makeup": "a wash of muted peach across the cheeks, pale rose lips",
+     "head": "a smooth round crest with a single raised boss in enchanted enamel",
+     "worn": "a circular vibration damper strapped to her sternum with spellbound silk inlays",
+     "weapon": "a drum shield with a central striker that releases a wave of thunder — one blow calls a storm from a cloud sealed in the rim",
+     "costume": "silk and supple leather, single concentric drum heads traced in fine embroidery, small matching clasps and contrasting edge bindings"
+    },
+    "steampunk": {
+     "person": {
+      "eye_color": "warm garnet-red",
+      "lip": "peach pink",
+      "skin": "sun-warmed beige skin",
+      "build": "a compact frame with rounded shoulders",
+      "hair": {
+       "main": "smoky monsoon-blue",
+       "accent": "warm white lightning"
+      },
+      "face_shape": "oval",
+      "eyes": "fox",
+      "brows": "straight_thin",
+      "nose": "button",
+      "lips": "cat_mouth",
+      "body": "busty_slender"
+     },
+     "role": "a steam hammer operator",
+     "held": "her right hand holding the drum shield, her left hand working a pressure lever",
+     "scene": "a foundry beneath a single giant drop hammer",
+     "light": "hot reflected firelight",
+     "colours": "muted storm-blue, deep charcoal and white, brass fittings, with small accents of cinnabar.",
+     "colours_alt": {
+      "main": "deep charcoal",
+      "rest": "muted storm-blue",
+      "metal": "polished gold",
+      "accent": "white",
+      "why": "폭풍의 푸른빛과 북가죽의 먹빛을 살려 주색을 storm-blue → charcoal, 금속을 brass → polished gold, 작은 덧색을 cinnabar → white 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "gauntlets",
+      "hair": "wolf_cut",
+      "bangs": "centre",
+      "chest": "underboob"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "deep chestnut-brown",
+       "hair": {
+        "main": "warm thunder-grey",
+        "accent": "muted indigo"
+       },
+       "lip": "soft coral",
+       "face_shape": "petite",
+       "lips": "small_bow",
+       "brows": "feathered",
+       "nose": "pointed",
+       "eyes": "almond",
+       "body": "statuesque"
+      },
+      "makeup": "a light bloom of coral on the cheeks, soft coral lips",
+      "role": "a storm front scout",
+      "held": "her right hand bracing the shield, her left hand holding a pressure capsule",
+      "scene": "a steam airfield with weather vanes bent in one direction",
+      "light": "cool dawn in silver cloud",
+      "sil": "duster",
+      "hair": "pixie",
+      "bangs": "side",
+      "chest": "cleavage"
+     },
+     "makeup": "soft shading at the outer lashes, peach pink lips",
+     "head": "a smooth round crest with a single raised boss in riveted metal",
+     "worn": "a circular vibration damper strapped to her sternum with miniature pressure valves",
+     "weapon": "a drum shield with a central striker that releases a wave of thunder — a single piston drives a taut brass diaphragm",
+     "costume": "woven twill and oiled leather, single concentric drum heads traced in punched leather, small matching clasps and contrasting edge bindings"
+    },
+    "cyberpunk": {
+     "person": {
+      "eye_color": "deep ink-black",
+      "lip": "light coral",
+      "skin": "light olive skin with a satin glow",
+      "build": "a graceful neck and a straight shoulder line",
+      "hair": {
+       "main": "electric monsoon-blue",
+       "accent": "luminous white lightning"
+      },
+      "face_shape": "oval",
+      "eyes": "cat",
+      "brows": "faint",
+      "nose": "button",
+      "lips": "heart",
+      "body": "willowy"
+     },
+     "role": "a riot barrier technician",
+     "held": "her right hand gripping the shield, her left hand tuning its central stud",
+     "scene": "a shock test corridor below a neon station",
+     "light": "white concentric flashes",
+     "colours": "vivid storm-blue, cool charcoal and white, chrome fittings, with small accents of cinnabar.",
+     "colours_alt": {
+      "main": "cool charcoal",
+      "rest": "vivid storm-blue",
+      "metal": "brushed steel",
+      "accent": "white",
+      "why": "폭풍의 푸른빛과 북가죽의 먹빛을 살려 주색을 storm-blue → charcoal, 금속을 chrome → brushed steel, 작은 덧색을 cinnabar → white 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "armour_skirt",
+      "hair": "side_swept",
+      "bangs": "wispy",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "cool slate-grey",
+       "hair": {
+        "main": "saturated thunder-grey",
+        "accent": "vivid indigo"
+       },
+       "lip": "pale pink",
+       "eyes": "fox",
+       "brows": "feathered",
+       "nose": "snub",
+       "face_shape": "heart",
+       "lips": "small_bow",
+       "body": "soft_plush"
+      },
+      "makeup": "a fine sweep of brown liner, pale pink lips",
+      "role": "a thunder race marshal",
+      "held": "her right hand holding the shield sideways, her left hand raising a start beacon",
+      "scene": "an elevated motorcycle circuit crossing a storm drain",
+      "light": "streaks of violet underlight",
+      "sil": "biker",
+      "hair": "chignon",
+      "bangs": "centre",
+      "chest": "cleavage"
+     },
+     "makeup": "a thin violet line above the lashes, light coral lips",
+     "head": "a smooth round crest with a single raised boss in edge-lit black glass",
+     "worn": "a circular vibration damper strapped to her sternum with a flexible circuit mesh",
+     "weapon": "a drum shield with a central striker that releases a wave of thunder — a luminous contact pad radiates a concussive beat",
+     "costume": "smart fabric and flexible polymer, single concentric drum heads traced in electroluminescent piping, small matching clasps and contrasting edge bindings"
+    },
+    "mecha": {
+     "person": {
+      "eye_color": "bright persimmon-orange",
+      "lip": "dusty pink",
+      "skin": "warm cream skin",
+      "build": "a softly curved back",
+      "hair": {
+       "main": "cool monsoon-blue",
+       "accent": "cold white lightning"
+      },
+      "face_shape": "oval",
+      "eyes": "almond",
+      "brows": "soft_arch",
+      "nose": "pointed",
+      "lips": "cat_mouth",
+      "body": "tall_curvy"
+     },
+     "role": "a seismic impact pilot",
+     "held": "her right hand carrying the shield low, her left hand holding a contact trigger",
+     "scene": "a shock-isolated deck above a lunar fault",
+     "light": "red reflected warning lights",
+     "colours": "dark storm-blue, bright charcoal and white, gunmetal fittings, with small accents of cinnabar.",
+     "colours_alt": {
+      "main": "bright charcoal",
+      "rest": "dark storm-blue",
+      "metal": "brushed platinum",
+      "accent": "white",
+      "why": "폭풍의 푸른빛과 북가죽의 먹빛을 살려 주색을 storm-blue → charcoal, 금속을 gunmetal → brushed platinum, 작은 덧색을 cinnabar → white 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "heavy_frame",
+      "hair": "updo",
+      "bangs": "side",
+      "chest": "sideboob"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "soft moss-green",
+       "hair": {
+        "main": "icy thunder-grey",
+        "accent": "glacial indigo"
+       },
+       "lip": "apricot",
+       "lips": "wide_smile",
+       "face_shape": "round",
+       "brows": "straight_thick",
+       "eyes": "phoenix",
+       "nose": "button",
+       "body": "pear"
+      },
+      "makeup": "a wash of muted peach across the cheeks, apricot lips",
+      "role": "a shield formation commander",
+      "held": "her right hand holding the drum shield upright, her left hand directing a projected formation",
+      "scene": "a carrier drill hall with a curved energy wall",
+      "light": "a moving blue rim light",
+      "sil": "shield_binder",
+      "hair": "long_loose",
+      "bangs": "back",
+      "chest": "cleavage"
+     },
+     "makeup": "soft taupe around the eyes, dusty pink lips",
+     "head": "a smooth round crest with a single raised boss in ceramic armour",
+     "worn": "a circular vibration damper strapped to her sternum with flush magnetic couplings",
+     "weapon": "a drum shield with a central striker that releases a wave of thunder — a mass driver behind the boss sends a seismic pulse",
+     "costume": "carbon composite and shock-absorbing mesh, single concentric drum heads traced in laser-cut vents, small matching clasps and contrasting edge bindings"
+    },
+    "solarpunk": {
+     "person": {
+      "eye_color": "dusty rose-pink",
+      "lip": "rose beige",
+      "skin": "soft tan skin with a golden undertone",
+      "build": "a poised carriage with relaxed shoulders",
+      "hair": {
+       "main": "sunlit monsoon-blue",
+       "accent": "soft white lightning"
+      },
+      "face_shape": "heart",
+      "eyes": "fox",
+      "brows": "soft_arch",
+      "nose": "button",
+      "lips": "cat_mouth",
+      "body": "long_legged"
+     },
+     "role": "a wave energy engineer",
+     "held": "her right hand holding the shield at her hip, her left hand lifting a pressure vane",
+     "scene": "a bright tidal power campus with white turbines and floating gardens",
+     "light": "sun through ocean spray",
+     "colours": "light storm-blue, fresh charcoal and white, aluminium fittings, with small accents of cinnabar.",
+     "colours_alt": {
+      "main": "fresh charcoal",
+      "rest": "light storm-blue",
+      "metal": "brushed silver",
+      "accent": "white",
+      "why": "폭풍의 푸른빛과 북가죽의 먹빛을 살려 주색을 storm-blue → charcoal, 금속을 aluminium → brushed silver, 작은 덧색을 cinnabar → white 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "dive_suit",
+      "hair": "hime",
+      "bangs": "curtain",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "dark ocean-blue",
+       "hair": {
+        "main": "bright thunder-grey",
+        "accent": "light indigo"
+       },
+       "lip": "soft rose",
+       "eyes": "doe",
+       "brows": "straight_thin",
+       "lips": "soft_medium",
+       "nose": "pointed",
+       "face_shape": "round",
+       "body": "wasp_waist"
+      },
+      "makeup": "soft shading at the outer lashes, soft rose lips",
+      "role": "a public storm warning designer",
+      "held": "her right hand resting the drum shield on its edge, her left hand raising a vibration sensor",
+      "scene": "a planted transit terrace with solar siren towers",
+      "light": "clear light after rain",
+      "sil": "hooded_shell",
+      "hair": "bob",
+      "bangs": "blunt",
+      "chest": "cleavage"
+     },
+     "makeup": "a light bloom of coral on the cheeks, rose beige lips",
+     "head": "a smooth round crest with a single raised boss in translucent bioglass",
+     "worn": "a circular vibration damper strapped to her sternum with photosensitive resin seams",
+     "weapon": "a drum shield with a central striker that releases a wave of thunder — a solar membrane turns wave motion into sound",
+     "costume": "solar knit and plant-resin composite, single concentric drum heads traced in light-catching seams, small matching clasps and contrasting edge bindings"
+    }
+   }
+  },
+  {
+   "key": "jangseung",
+   "ko": "장승",
+   "origin": "한국 — 한국 마을 어귀와 길가에 세운 나무·돌 장승",
+   "region": "east",
+   "people": "Korean",
+   "mood": [
+    "noble",
+    "warrior",
+    "bold"
+   ],
+   "second": "guardian statue",
+   "avoid_face": "a rigid carved face, protruding teeth or bulging eyes",
+   "summary": "마을 어귀나 고갯길에 사람 얼굴을 새겨 세우는 나무 또는 돌 기둥이다. 마을의 경계를 표시하고 이정표 구실을 하며 액을 막는 수호신으로도 모셨다. 지역에 따라 생김새와 부르는 이름이 달랐고 남녀 한 쌍을 나란히 세우기도 했다.",
+   "sign": "마을 경계에 선 한 쌍의 기둥",
+   "src": [
+    "https://ko.wikipedia.org/wiki/장승"
+   ],
+   "intro": "jangseung, the carved guardian of Korean village boundaries",
+   "look": {
+    "age": "early_20s"
+   },
+   "hair_feature": "{main} hair with two straight {accent} streaks",
+   "personality": "steadfast at a crossing, she counts the returning footsteps before closing the gate",
+   "expression": "a reassuring gaze and a slight closed-lip smile",
+   "worlds": {
+    "lore": {
+     "person": {
+      "eye_color": "smoky violet",
+      "lip": "pale rose",
+      "skin": "light olive skin with a satin glow",
+      "build": "a long neck and soft shoulders",
+      "hair": {
+       "main": "deep pine-needle green",
+       "accent": "clay-red"
+      },
+      "face_shape": "oval",
+      "eyes": "upturned",
+      "brows": "soft_arch",
+      "nose": "petite_straight",
+      "lips": "small_bow",
+      "body": "hourglass"
+     },
+     "role": "a village guardian on a Joseon mountain pass",
+     "held": "her right hand planting a plain boundary stake, her left hand holding a loop of survey rope",
+     "scene": "a pine pass beside two weathered posts with carved brows and no writing",
+     "light": "low clear sun across frost",
+     "colours": "pine-green, earth-brown and ivory, silver fittings, with small accents of red.",
+     "colours_alt": {
+      "main": "earth-brown",
+      "rest": "pine-green",
+      "metal": "burnished silver",
+      "accent": "ivory",
+      "why": "솔잎과 장승 아래 흙빛을 살려 주색을 pine-green → earth-brown, 금속을 silver → burnished silver, 작은 덧색을 red → ivory 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "padded_coat",
+      "hair": "high_pony",
+      "bangs": "blunt",
+      "chest": "underboob"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "clear sky-blue",
+       "hair": {
+        "main": "soft walnut-brown",
+        "accent": "sage-green"
+       },
+       "lip": "light peach",
+       "lips": "small_bow",
+       "face_shape": "round",
+       "nose": "pointed",
+       "eyes": "droopy",
+       "brows": "feathered",
+       "body": "long_legged"
+      },
+      "makeup": "soft taupe around the eyes, light peach lips",
+      "role": "a guide at a Joseon crossroads",
+      "held": "her right hand holding a forked walking stick, her left hand pointing down the lesser trail",
+      "scene": "a fork beside a stone cairn and a line of straw roof ridges",
+      "light": "sunset glancing off river stones",
+      "costume": "a short crossed jeogori and full baji tied at waist and ankles, woven shoes",
+      "exposure": "a deep neckline with natural cleavage, a low waist and bare forearms",
+      "sil": "jacket_trousers",
+      "hair": "long_loose",
+      "bangs": "curtain",
+      "chest": "cleavage"
+     },
+     "makeup": "a wash of muted peach across the cheeks, pale rose lips",
+     "costume": "a quilted thigh-length cotton coat belted over narrow padded trousers with tall lined boots",
+     "exposure": "a deep neckline with natural cleavage, open collar and sleeves turned up at the wrists",
+     "label": "JOSEON KOREA",
+     "traits_label": "Jangseung traits",
+     "traits": "delicate cedar grain across the backs of her hands and two small stone ridges above her brows",
+     "materials": "woven cloth, paired angular brows without lettering picked out in silk thread, polished fittings and natural skin",
+     "top": "highest point of her hair or head ornaments",
+     "sharp": "her eyes, hands and the fine details of her clothing",
+     "constraint": "Joseon Korea dress and architecture, no modern objects or writing",
+     "avoid": "a rigid carved face, protruding teeth or bulging eyes",
+     "anatomy": "human proportions, two arms and two legs, a fully human face",
+     "aura": "two straight lines of fine dust stop at an unseen boundary"
+    },
+    "fantasy": {
+     "person": {
+      "eye_color": "warm garnet-red",
+      "lip": "peach pink",
+      "skin": "warm cream skin",
+      "build": "a compact frame with rounded shoulders",
+      "hair": {
+       "main": "luminous pine-needle green",
+       "accent": "pale clay-red"
+      },
+      "face_shape": "oval",
+      "eyes": "double_lid",
+      "brows": "soft_arch",
+      "nose": "petite_straight",
+      "lips": "soft_full",
+      "body": "tall_curvy"
+     },
+     "role": "a guardian of a moving border",
+     "held": "her right hand holding the stake spear upright, her left hand unrolling a cord of pebbles",
+     "scene": "a stone arch walking along an enchanted frontier",
+     "light": "light from two guardian stones",
+     "colours": "rich pine-green, pale earth-brown and ivory, antique gold fittings, with small accents of red.",
+     "colours_alt": {
+      "main": "pale earth-brown",
+      "rest": "rich pine-green",
+      "metal": "brass",
+      "accent": "ivory",
+      "why": "솔잎과 장승 아래 흙빛을 살려 주색을 pine-green → earth-brown, 금속을 antique gold → brass, 작은 덧색을 red → ivory 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "mail_dress",
+      "hair": "twin_tails",
+      "bangs": "side",
+      "chest": "underboob"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "deep chestnut-brown",
+       "hair": {
+        "main": "silken walnut-brown",
+        "accent": "bright sage-green"
+       },
+       "lip": "soft coral",
+       "lips": "soft_medium",
+       "nose": "pointed",
+       "eyes": "round_large",
+       "face_shape": "round",
+       "brows": "faint",
+       "body": "petite_curvy"
+      },
+      "makeup": "a light bloom of coral on the cheeks, soft coral lips",
+      "role": "a keeper of disputed paths",
+      "held": "her right hand bracing the shaft, her left hand placing a carved marker",
+      "scene": "a forest court of roots around a fork in a white road, stone markers leaning in both directions",
+      "light": "green light under old branches",
+      "sil": "kimono_armour",
+      "hair": "wolf_cut",
+      "bangs": "wispy",
+      "chest": "cleavage"
+     },
+     "makeup": "soft shading at the outer lashes, peach pink lips",
+     "head": "a carved cap with stepped eaves in enchanted enamel",
+     "worn": "twin upright boundary posts clipped to her belt behind each hip with spellbound silk inlays",
+     "weapon": "a stake spear with a square shank and a broad chisel point — a double ward anchors a border wherever the point lands",
+     "costume": "silk and supple leather, paired angular brows without lettering traced in fine embroidery, small matching clasps and contrasting edge bindings"
+    },
+    "steampunk": {
+     "person": {
+      "eye_color": "deep ink-black",
+      "lip": "light coral",
+      "skin": "soft tan skin with a golden undertone",
+      "build": "a graceful neck and a straight shoulder line",
+      "hair": {
+       "main": "smoky pine-needle green",
+       "accent": "warm clay-red"
+      },
+      "face_shape": "petite",
+      "eyes": "upturned",
+      "brows": "straight_thick",
+      "nose": "petite_straight",
+      "lips": "small_bow",
+      "body": "willowy"
+     },
+     "role": "a railway boundary surveyor",
+     "held": "her right hand levelling the stake spear, her left hand adjusting a pocket transit",
+     "scene": "a steam mountain cutting with rows of survey pegs",
+     "light": "dawn over fresh sleepers",
+     "colours": "muted pine-green, deep earth-brown and ivory, brass fittings, with small accents of red.",
+     "colours_alt": {
+      "main": "deep earth-brown",
+      "rest": "muted pine-green",
+      "metal": "polished gold",
+      "accent": "ivory",
+      "why": "솔잎과 장승 아래 흙빛을 살려 주색을 pine-green → earth-brown, 금속을 brass → polished gold, 작은 덧색을 red → ivory 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "overalls",
+      "hair": "bob",
+      "bangs": "back",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "cool slate-grey",
+       "hair": {
+        "main": "warm walnut-brown",
+        "accent": "muted sage-green"
+       },
+       "lip": "pale pink",
+       "face_shape": "round",
+       "eyes": "phoenix",
+       "nose": "upturned",
+       "brows": "soft_arch",
+       "lips": "soft_medium",
+       "body": "wasp_waist"
+      },
+      "makeup": "a fine sweep of brown liner, pale pink lips",
+      "role": "a station gate officer",
+      "held": "her right hand holding the spear at her shoulder, her left hand punching a blank brass token in a mounted press",
+      "scene": "a station of cast iron turnstiles below a vaulted roof",
+      "light": "gold light through leaded glass",
+      "sil": "pelisse",
+      "hair": "chignon",
+      "bangs": "wispy",
+      "chest": "underboob"
+     },
+     "makeup": "a thin violet line above the lashes, light coral lips",
+     "head": "a carved cap with stepped eaves in riveted metal",
+     "worn": "twin upright boundary posts clipped to her belt behind each hip with miniature pressure valves",
+     "weapon": "a stake spear with a square shank and a broad chisel point — a rack of brass gears drives it to a calibrated depth",
+     "costume": "woven twill and oiled leather, paired angular brows without lettering traced in punched leather, small matching clasps and contrasting edge bindings"
+    },
+    "cyberpunk": {
+     "person": {
+      "eye_color": "bright persimmon-orange",
+      "lip": "dusty pink",
+      "skin": "warm ivory skin with a peach undertone",
+      "build": "a softly curved back",
+      "hair": {
+       "main": "electric pine-needle green",
+       "accent": "luminous clay-red"
+      },
+      "face_shape": "petite",
+      "eyes": "monolid",
+      "brows": "soft_arch",
+      "nose": "petite_straight",
+      "lips": "small_bow",
+      "body": "voluptuous"
+     },
+     "role": "a district firewall guard",
+     "held": "her right hand aiming the spear down, her left hand raising a palm to halt access",
+     "scene": "a neon checkpoint with parallel light pillars",
+     "light": "electric orange beams",
+     "colours": "vivid pine-green, cool earth-brown and ivory, chrome fittings, with small accents of red.",
+     "colours_alt": {
+      "main": "cool earth-brown",
+      "rest": "vivid pine-green",
+      "metal": "brushed steel",
+      "accent": "ivory",
+      "why": "솔잎과 장승 아래 흙빛을 살려 주색을 pine-green → earth-brown, 금속을 chrome → brushed steel, 작은 덧색을 red → ivory 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "poncho_cape",
+      "hair": "half_up",
+      "bangs": "blunt",
+      "chest": "sideboob"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "soft moss-green",
+       "hair": {
+        "main": "saturated walnut-brown",
+        "accent": "vivid sage-green"
+       },
+       "lip": "apricot",
+       "face_shape": "petite",
+       "brows": "straight_thick",
+       "nose": "petite_straight",
+       "eyes": "upturned",
+       "lips": "wide_smile",
+       "body": "pear"
+      },
+      "makeup": "a wash of muted peach across the cheeks, apricot lips",
+      "role": "a navigator of unmarked alleys",
+      "held": "her right hand carrying the spear low, her left hand tilting a pocket route cube",
+      "scene": "a stack of walkways with paired holographic markers",
+      "light": "purple stair lights",
+      "sil": "overall_shorts",
+      "hair": "double_buns",
+      "bangs": "back",
+      "chest": "cleavage"
+     },
+     "makeup": "soft taupe around the eyes, dusty pink lips",
+     "head": "a carved cap with stepped eaves in edge-lit black glass",
+     "worn": "two narrow illuminated boundary posts hanging from her outer belt below the poncho",
+     "weapon": "a stake spear with a square shank and a broad chisel point — two linked emitters mark an access boundary",
+     "costume": "smart fabric and flexible polymer, paired angular brows without lettering traced in electroluminescent piping, small matching clasps and contrasting edge bindings"
+    },
+    "mecha": {
+     "person": {
+      "eye_color": "dusty rose-pink",
+      "lip": "rose beige",
+      "skin": "fair skin with a cool sheen",
+      "build": "a poised carriage with relaxed shoulders",
+      "hair": {
+       "main": "cool pine-needle green",
+       "accent": "cold clay-red"
+      },
+      "face_shape": "oval",
+      "eyes": "upturned",
+      "brows": "lifted",
+      "nose": "petite_straight",
+      "lips": "thin_bow",
+      "body": "busty_slender"
+     },
+     "role": "a sentry of paired relay towers",
+     "held": "her right hand planting the stake spear, her left hand activating a gate switch",
+     "scene": "a mountain colony gate with a pair of signal arrays",
+     "light": "pale light off lunar dust",
+     "colours": "dark pine-green, bright earth-brown and ivory, gunmetal fittings, with small accents of red.",
+     "colours_alt": {
+      "main": "bright earth-brown",
+      "rest": "dark pine-green",
+      "metal": "brushed platinum",
+      "accent": "ivory",
+      "why": "솔잎과 장승 아래 흙빛을 살려 주색을 pine-green → earth-brown, 금속을 gunmetal → brushed platinum, 작은 덧색을 red → ivory 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "knight_frame",
+      "hair": "updo",
+      "bangs": "centre",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "dark ocean-blue",
+       "hair": {
+        "main": "icy walnut-brown",
+        "accent": "glacial sage-green"
+       },
+       "lip": "soft rose",
+       "eyes": "doe",
+       "face_shape": "v_line",
+       "lips": "small_bow",
+       "nose": "upturned",
+       "brows": "feathered",
+       "body": "wasp_waist"
+      },
+      "makeup": "soft shading at the outer lashes, soft rose lips",
+      "role": "a survey frame operator",
+      "held": "her right hand grasping the spear, her left hand raising a triangular prism",
+      "scene": "a rover garage with a projection of a fault line",
+      "light": "white floor lights",
+      "sil": "wide_leg_frame",
+      "hair": "back_braid",
+      "bangs": "curtain",
+      "chest": "cleavage"
+     },
+     "makeup": "a light bloom of coral on the cheeks, rose beige lips",
+     "head": "a carved cap with stepped eaves in ceramic armour",
+     "worn": "twin upright boundary posts clipped to her belt behind each hip with flush magnetic couplings",
+     "weapon": "a stake spear with a square shank and a broad chisel point — a screw anchor locks its paired beacons to the deck",
+     "costume": "carbon composite and shock-absorbing mesh, paired angular brows without lettering traced in laser-cut vents, small matching clasps and contrasting edge bindings"
+    },
+    "solarpunk": {
+     "person": {
+      "eye_color": "clear tourmaline-teal",
+      "lip": "soft apricot",
+      "skin": "sun-warmed beige skin",
+      "build": "gently sloping shoulders",
+      "hair": {
+       "main": "sunlit pine-needle green",
+       "accent": "soft clay-red"
+      },
+      "face_shape": "v_line",
+      "eyes": "doe",
+      "brows": "soft_arch",
+      "nose": "petite_straight",
+      "lips": "small_bow",
+      "body": "soft_plush"
+     },
+     "role": "a habitat corridor ranger",
+     "held": "her right hand resting the spear at her side, her left hand holding a tracking tag",
+     "scene": "a forest crossing over a solar expressway with twin sensor posts",
+     "light": "clear sun through a living canopy",
+     "colours": "light pine-green, fresh earth-brown and ivory, aluminium fittings, with small accents of red.",
+     "colours_alt": {
+      "main": "fresh earth-brown",
+      "rest": "light pine-green",
+      "metal": "brushed silver",
+      "accent": "ivory",
+      "why": "솔잎과 장승 아래 흙빛을 살려 주색을 pine-green → earth-brown, 금속을 aluminium → brushed silver, 작은 덧색을 red → ivory 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "long_vest_shorts",
+      "hair": "low_pony",
+      "bangs": "curtain",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "soft pine-green",
+       "hair": {
+        "main": "bright walnut-brown",
+        "accent": "light sage-green"
+       },
+       "lip": "rose beige",
+       "brows": "feathered",
+       "lips": "wide_smile",
+       "nose": "upturned",
+       "eyes": "phoenix",
+       "face_shape": "oval",
+       "body": "petite_curvy"
+      },
+      "makeup": "a thin violet line above the lashes, rose beige lips",
+      "role": "an accessible trail planner",
+      "held": "her right hand carrying the spear diagonally, her left hand offering a tactile path model",
+      "scene": "a green hillside transit station with branching ramps and photovoltaic canopies",
+      "light": "golden light off pale paving",
+      "sil": "wrap_jacket",
+      "hair": "side_swept",
+      "bangs": "back",
+      "chest": "underboob"
+     },
+     "makeup": "a fine sweep of brown liner, soft apricot lips",
+     "head": "a carved cap with stepped eaves in translucent bioglass",
+     "worn": "twin upright boundary posts clipped to her belt behind each hip with photosensitive resin seams",
+     "weapon": "a stake spear with a square shank and a broad chisel point — a solar collar powers a wildlife crossing sensor",
+     "costume": "solar knit and plant-resin composite, paired angular brows without lettering traced in light-catching seams, small matching clasps and contrasting edge bindings"
+    }
+   }
+  },
+  {
+   "key": "jinchan",
+   "ko": "금섬(金蟾)",
+   "origin": "중국 — 중국의 세 발 금두꺼비와 유해희금섬(劉海戲金蟾) 도상",
+   "region": "east",
+   "people": "Chinese",
+   "mood": [
+    "playful",
+    "regal",
+    "agile"
+   ],
+   "second": "toad",
+   "avoid_face": "a frog mouth, bulging eyes, a third leg or warts",
+   "summary": "세 발 달린 두꺼비로 재물을 불러들이는 길상의 상징이다. 중국 민간 그림에는 유해가 엽전을 꿴 끈으로 금두꺼비를 유인하거나 함께 노는 모습이 자주 보인다. 입에 동전을 물고 재물 위에 앉은 장식물로도 널리 알려져 있다.",
+   "sign": "네모 구멍 엽전 · 세 점",
+   "src": [
+    "https://en.wikipedia.org/wiki/Jin_Chan"
+   ],
+   "intro": "jin chan, the three-legged money toad of Chinese popular imagery",
+   "look": {
+    "age": "baby_faced"
+   },
+   "hair_feature": "{main} hair with little flecks of {accent} at the ends",
+   "personality": "a shrewd trader who returns every extra coin down to the last one",
+   "expression": "bright calm eyes and a small closed-lip smile",
+   "worlds": {
+    "lore": {
+     "person": {
+      "eye_color": "warm garnet-red",
+      "lip": "peach pink",
+      "skin": "warm ivory skin with a peach undertone",
+      "build": "a compact frame with rounded shoulders",
+      "hair": {
+       "main": "deep marigold-yellow",
+       "accent": "jade-green"
+      },
+      "face_shape": "oval",
+      "eyes": "double_lid",
+      "brows": "lifted",
+      "nose": "snub",
+      "lips": "wide_smile",
+      "body": "petite_curvy"
+     },
+     "role": "a money changer by a Ming canal",
+     "held": "her right hand raising a string of blank cash coins, her left hand holding a tiny balance scale",
+     "scene": "a Chinese quay exchange with stacked drawers and woven trays",
+     "light": "sunlight bouncing from the canal",
+     "colours": "saffron, jade-green and cream, silver fittings, with small accents of crimson.",
+     "colours_alt": {
+      "main": "jade-green",
+      "rest": "saffron",
+      "metal": "burnished silver",
+      "accent": "cream",
+      "why": "재물의 노랑과 옥 장식을 살려 주색을 saffron → jade-green, 금속을 silver → burnished silver, 작은 덧색을 crimson → cream 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "long_vest",
+      "hair": "bob",
+      "bangs": "wispy",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "deep chestnut-brown",
+       "hair": {
+        "main": "soft cinnamon-brown",
+        "accent": "lemon-yellow"
+       },
+       "lip": "soft coral",
+       "nose": "upturned",
+       "eyes": "almond",
+       "brows": "feathered",
+       "face_shape": "heart",
+       "lips": "soft_medium",
+       "body": "voluptuous"
+      },
+      "makeup": "a light bloom of coral on the cheeks, soft coral lips",
+      "role": "a keeper of a merchant garden",
+      "held": "her right hand dipping a coin cord into water, her left hand holding a lotus leaf",
+      "scene": "a Ming merchant garden with a round gate and three stepping stones",
+      "light": "green light under broad leaves",
+      "costume": "a wrapped silk robe cinched by a broad patterned sash, split for walking over soft shoes",
+      "exposure": "a deep neckline with natural cleavage, a deep overlap and a long walking slit",
+      "sil": "sash_robe",
+      "hair": "side_braid",
+      "bangs": "blunt",
+      "chest": "cleavage"
+     },
+     "makeup": "soft shading at the outer lashes, peach pink lips",
+     "costume": "a knee-length open sleeveless bijia over a fitted cross-collar blouse and long skirt with coin knots",
+     "exposure": "a deep neckline with natural cleavage, a low collar and bare wrists",
+     "label": "MING CHINA",
+     "traits_label": "Jin chan traits",
+     "traits": "three tiny gold spots in a triangle on each shoulder and delicate webbing at the base of her fingers",
+     "materials": "woven cloth, triplets of plain cash coins without writing picked out in silk thread, polished fittings and natural skin",
+     "top": "highest point of her hair or head ornaments",
+     "sharp": "her eyes, hands and the fine details of her clothing",
+     "constraint": "Ming China dress and architecture, no modern objects or writing",
+     "avoid": "a frog mouth, bulging eyes, a third leg or warts",
+     "anatomy": "human proportions, two arms and two legs, a fully human face",
+     "aura": "three glints skip across the ground in a triangular path"
+    },
+    "fantasy": {
+     "person": {
+      "eye_color": "deep ink-black",
+      "lip": "light coral",
+      "skin": "fair skin with a cool sheen",
+      "build": "a graceful neck and a straight shoulder line",
+      "hair": {
+       "main": "luminous marigold-yellow",
+       "accent": "pale jade-green"
+      },
+      "face_shape": "petite",
+      "eyes": "wide_set",
+      "brows": "lifted",
+      "nose": "snub",
+      "lips": "wide_smile",
+      "body": "willowy"
+     },
+     "role": "a treasurer of a wishing fountain",
+     "held": "her right hand holding the ring blade, her left hand lifting a single wet coin",
+     "scene": "an enchanted square with water falling upward into a marble basin",
+     "light": "sun on suspended drops",
+     "colours": "rich saffron, pale jade-green and cream, antique gold fittings, with small accents of crimson.",
+     "colours_alt": {
+      "main": "pale jade-green",
+      "rest": "rich saffron",
+      "metal": "brass",
+      "accent": "cream",
+      "why": "재물의 노랑과 옥 장식을 살려 주색을 saffron → jade-green, 금속을 antique gold → brass, 작은 덧색을 crimson → cream 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "puff_coatdress",
+      "hair": "chignon",
+      "bangs": "side",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "cool slate-grey",
+       "hair": {
+        "main": "silken cinnamon-brown",
+        "accent": "bright lemon-yellow"
+       },
+       "lip": "pale pink",
+       "lips": "cat_mouth",
+       "eyes": "monolid",
+       "face_shape": "v_line",
+       "nose": "button",
+       "brows": "lifted",
+       "body": "tall_curvy"
+      },
+      "makeup": "a fine sweep of brown liner, pale pink lips",
+      "role": "a caravan luck broker",
+      "held": "her right hand gripping the chakram through its opening, her left hand rolling three beads in her palm",
+      "scene": "a bazaar of flying rugs under striped canopies",
+      "light": "soft reflected lantern glow",
+      "sil": "buckle_longcoat",
+      "hair": "lob",
+      "bangs": "centre",
+      "chest": "cleavage"
+     },
+     "makeup": "a thin violet line above the lashes, light coral lips",
+     "head": "a coronet of linked square-holed discs in enchanted enamel",
+     "worn": "coin chains with three weighted drops at one hip with spellbound silk inlays",
+     "weapon": "a ring chakram with a square opening and three balanced cutting arcs — three wish stones complete the ring",
+     "costume": "silk and supple leather, triplets of plain cash coins without writing traced in fine embroidery, small matching clasps and contrasting edge bindings"
+    },
+    "steampunk": {
+     "person": {
+      "eye_color": "bright persimmon-orange",
+      "lip": "dusty pink",
+      "skin": "sun-warmed beige skin",
+      "build": "a softly curved back",
+      "hair": {
+       "main": "smoky marigold-yellow",
+       "accent": "warm jade-green"
+      },
+      "face_shape": "round",
+      "eyes": "double_lid",
+      "brows": "straight_thin",
+      "nose": "button",
+      "lips": "wide_smile",
+      "body": "statuesque"
+     },
+     "role": "a mint press inspector",
+     "held": "her right hand holding the ring edge away from her body, her left hand checking a blank in callipers",
+     "scene": "a screw press hall with steam driven dies",
+     "light": "window light across polished blanks",
+     "colours": "muted saffron, deep jade-green and cream, brass fittings, with small accents of crimson.",
+     "colours_alt": {
+      "main": "deep jade-green",
+      "rest": "muted saffron",
+      "metal": "polished gold",
+      "accent": "cream",
+      "why": "재물의 노랑과 옥 장식을 살려 주색을 saffron → jade-green, 금속을 brass → polished gold, 작은 덧색을 crimson → cream 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "leg_brace",
+      "hair": "pixie",
+      "bangs": "centre",
+      "chest": "underboob"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "soft moss-green",
+       "hair": {
+        "main": "warm cinnamon-brown",
+        "accent": "muted lemon-yellow"
+       },
+       "lip": "apricot",
+       "face_shape": "round",
+       "brows": "high_arch",
+       "nose": "slim",
+       "eyes": "almond",
+       "lips": "wide_smile",
+       "body": "hourglass"
+      },
+      "makeup": "a wash of muted peach across the cheeks, apricot lips",
+      "role": "a champion of a steam resort racquet club collecting her arcade prize",
+      "held": "her right hand holding the chakram at hip level, her left hand spinning a prize token",
+      "scene": "a glass arcade of brass coin games and bouncing targets",
+      "light": "a garland of warm bulbs",
+      "sil": "tennis_whites",
+      "hair": "low_pony",
+      "bangs": "back",
+      "chest": "cleavage"
+     },
+     "makeup": "soft taupe around the eyes, dusty pink lips",
+     "head": "a coronet of linked square-holed discs in riveted metal",
+     "worn": "coin chains with three weighted drops at one hip with miniature pressure valves",
+     "weapon": "a ring chakram with a square opening and three balanced cutting arcs — a ratchet advances three brass counterweights",
+     "costume": "woven twill and oiled leather, triplets of plain cash coins without writing traced in punched leather, small matching clasps and contrasting edge bindings"
+    },
+    "cyberpunk": {
+     "person": {
+      "eye_color": "dusty rose-pink",
+      "lip": "rose beige",
+      "skin": "light olive skin with a satin glow",
+      "build": "a poised carriage with relaxed shoulders",
+      "hair": {
+       "main": "electric marigold-yellow",
+       "accent": "luminous jade-green"
+      },
+      "face_shape": "oval",
+      "eyes": "monolid",
+      "brows": "soft_arch",
+      "nose": "snub",
+      "lips": "wide_smile",
+      "body": "long_legged"
+     },
+     "role": "a digital escrow agent",
+     "held": "her right hand carrying the ring blade vertically, her left hand scanning a payment chip",
+     "scene": "a neon exchange booth with three glowing verification loops",
+     "light": "turquoise from below",
+     "colours": "vivid saffron, cool jade-green and cream, chrome fittings, with small accents of crimson.",
+     "colours_alt": {
+      "main": "cool jade-green",
+      "rest": "vivid saffron",
+      "metal": "brushed steel",
+      "accent": "cream",
+      "why": "재물의 노랑과 옥 장식을 살려 주색을 saffron → jade-green, 금속을 chrome → brushed steel, 작은 덧색을 crimson → cream 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "bandage_dress",
+      "hair": "double_buns",
+      "bangs": "curtain",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "dark ocean-blue",
+       "hair": {
+        "main": "saturated cinnamon-brown",
+        "accent": "vivid lemon-yellow"
+       },
+       "lip": "soft rose",
+       "eyes": "monolid",
+       "nose": "petite_straight",
+       "face_shape": "v_line",
+       "brows": "straight_thin",
+       "lips": "soft_medium",
+       "body": "voluptuous"
+      },
+      "makeup": "soft shading at the outer lashes, soft rose lips",
+      "role": "a detector of forged tokens",
+      "held": "her right hand holding the chakram flat, her left hand raising a translucent test disc",
+      "scene": "an underpass market with floating geometric price lights without writing",
+      "light": "pink reflections on wet steel",
+      "sil": "sweater_dress",
+      "hair": "twin_tails",
+      "bangs": "back",
+      "chest": "cleavage"
+     },
+     "makeup": "a light bloom of coral on the cheeks, rose beige lips",
+     "head": "a coronet of linked square-holed discs in edge-lit black glass",
+     "worn": "coin chains with three weighted drops at one hip with a flexible circuit mesh",
+     "weapon": "a ring chakram with a square opening and three balanced cutting arcs — the edges pulse in sequence to verify a transfer",
+     "costume": "smart fabric and flexible polymer, triplets of plain cash coins without writing traced in electroluminescent piping, small matching clasps and contrasting edge bindings"
+    },
+    "mecha": {
+     "person": {
+      "eye_color": "clear tourmaline-teal",
+      "lip": "soft apricot",
+      "skin": "warm cream skin",
+      "build": "gently sloping shoulders",
+      "hair": {
+       "main": "cool marigold-yellow",
+       "accent": "cold jade-green"
+      },
+      "face_shape": "oval",
+      "eyes": "fox",
+      "brows": "lifted",
+      "nose": "button",
+      "lips": "cat_mouth",
+      "body": "busty_slender"
+     },
+     "role": "an orbital cargo arbitrator",
+     "held": "her right hand holding the ring weapon low, her left hand calibrating a portable balance",
+     "scene": "a rotating cargo court with spherical pods",
+     "light": "white light from docking ports",
+     "colours": "dark saffron, bright jade-green and cream, gunmetal fittings, with small accents of crimson.",
+     "colours_alt": {
+      "main": "bright jade-green",
+      "rest": "dark saffron",
+      "metal": "brushed platinum",
+      "accent": "cream",
+      "why": "재물의 노랑과 옥 장식을 살려 주색을 saffron → jade-green, 금속을 gunmetal → brushed platinum, 작은 덧색을 crimson → cream 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "ring_segment",
+      "hair": "back_braid",
+      "bangs": "curtain",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "soft pine-green",
+       "hair": {
+        "main": "icy cinnamon-brown",
+        "accent": "glacial lemon-yellow"
+       },
+       "lip": "rose beige",
+       "nose": "petite_straight",
+       "eyes": "droopy",
+       "lips": "heart",
+       "face_shape": "oval",
+       "brows": "faint",
+       "body": "hourglass"
+      },
+      "makeup": "a thin violet line above the lashes, rose beige lips",
+      "role": "a pilot catching spent magnetic rings",
+      "held": "her right hand holding the chakram aloft, her left hand adjusting a capture switch",
+      "scene": "a sealed recovery deck facing a ring accelerator",
+      "light": "a halo of blue guide lights",
+      "sil": "hover_boots",
+      "hair": "half_up",
+      "bangs": "blunt",
+      "chest": "sideboob"
+     },
+     "makeup": "a fine sweep of brown liner, soft apricot lips",
+     "head": "a coronet of linked square-holed discs in ceramic armour",
+     "worn": "coin chains with three weighted drops at one hip with flush magnetic couplings",
+     "weapon": "a ring chakram with a square opening and three balanced cutting arcs — three magnetic latches capture loose cargo",
+     "costume": "carbon composite and shock-absorbing mesh, triplets of plain cash coins without writing traced in laser-cut vents, small matching clasps and contrasting edge bindings"
+    },
+    "solarpunk": {
+     "person": {
+      "eye_color": "smoky violet",
+      "lip": "pale rose",
+      "skin": "soft tan skin with a golden undertone",
+      "build": "a long neck and soft shoulders",
+      "hair": {
+       "main": "sunlit marigold-yellow",
+       "accent": "soft jade-green"
+      },
+      "face_shape": "v_line",
+      "eyes": "double_lid",
+      "brows": "lifted",
+      "nose": "button",
+      "lips": "wide_smile",
+      "body": "wasp_waist"
+     },
+     "role": "a steward of shared solar credits",
+     "held": "her right hand holding the ring by its grip, her left hand offering a reusable power token",
+     "scene": "a solar neighbourhood exchange beneath transparent garden lifts",
+     "light": "bright sun on moving glass",
+     "colours": "light saffron, fresh jade-green and cream, aluminium fittings, with small accents of crimson.",
+     "colours_alt": {
+      "main": "fresh jade-green",
+      "rest": "light saffron",
+      "metal": "brushed silver",
+      "accent": "cream",
+      "why": "재물의 노랑과 옥 장식을 살려 주색을 saffron → jade-green, 금속을 aluminium → brushed silver, 작은 덧색을 crimson → cream 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "shirt_midi",
+      "hair": "side_swept",
+      "bangs": "blunt",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "clear sky-blue",
+       "hair": {
+        "main": "bright cinnamon-brown",
+        "accent": "light lemon-yellow"
+       },
+       "lip": "light peach",
+       "nose": "petite_straight",
+       "lips": "heart",
+       "brows": "straight_thin",
+       "eyes": "cat",
+       "face_shape": "v_line",
+       "body": "pear"
+      },
+      "makeup": "soft taupe around the eyes, light peach lips",
+      "role": "a seed bank accountant",
+      "held": "her right hand holding the ring to her side, her left hand balancing three seed capsules",
+      "scene": "a rooftop seed library with circular drawers and planted facades",
+      "light": "diffuse light from solar skylights",
+      "sil": "balloon_trousers",
+      "hair": "updo",
+      "bangs": "side",
+      "chest": "cleavage"
+     },
+     "makeup": "a wash of muted peach across the cheeks, pale rose lips",
+     "head": "a coronet of linked square-holed discs in translucent bioglass",
+     "worn": "coin chains with three weighted drops at one hip with photosensitive resin seams",
+     "weapon": "a ring chakram with a square opening and three balanced cutting arcs — three solar segments share a common charge",
+     "costume": "solar knit and plant-resin composite, triplets of plain cash coins without writing traced in light-catching seams, small matching clasps and contrasting edge bindings"
+    }
+   }
+  },
+  {
+   "key": "nurikabe",
+   "ko": "누리카베",
+   "origin": "일본 — 일본 규슈 등지에서 밤길을 가로막는 누리카베(塗壁)",
+   "region": "east",
+   "people": "Japanese",
+   "mood": [
+    "trick",
+    "noble",
+    "cold"
+   ],
+   "second": "wall spirit",
+   "avoid_face": "a rectangular face, stone skin or block limbs",
+   "summary": "밤길에 갑자기 벽 같은 것이 앞을 가로막아 아무리 옆으로 돌아가도 지나갈 수 없다고 한다. 규슈에 전하는 이야기에는 지팡이로 위쪽을 두드려도 소용없지만 아래쪽을 치면 길이 열린다는 대목이 있다. 늘 눈에 보이는 벽의 모습을 한 것은 아니다.",
+   "sign": "끝없이 이어지는 벽 · 발치의 틈",
+   "src": [
+    "https://en.wikipedia.org/wiki/Nurikabe"
+   ],
+   "intro": "nurikabe, the invisible wall across a Japanese night road",
+   "look": {
+    "age": "nineteen"
+   },
+   "hair_feature": "{main} hair with a narrow horizontal band of {accent}",
+   "personality": "quiet and stubborn, she rewards anyone patient enough to test the lowest edge",
+   "expression": "a calm direct gaze and a faint closed-lip smile",
+   "worlds": {
+    "lore": {
+     "person": {
+      "eye_color": "deep ink-black",
+      "lip": "light coral",
+      "skin": "light olive skin with a satin glow",
+      "build": "a graceful neck and a straight shoulder line",
+      "hair": {
+       "main": "deep roof-slate grey",
+       "accent": "porcelain-white"
+      },
+      "face_shape": "petite",
+      "eyes": "double_lid",
+      "brows": "straight_thick",
+      "nose": "petite_straight",
+      "lips": "soft_full",
+      "body": "pear"
+     },
+     "role": "a toll keeper on a Kyushu post road",
+     "held": "her right hand holding a bamboo staff against the ground, her left hand testing the empty air with her palm",
+     "scene": "a moonlit Edo pass between two banks of bamboo, a sudden line across the dust",
+     "light": "cold moonlight outlining an invisible barrier",
+     "colours": "slate-grey, indigo and ivory, silver fittings, with small accents of persimmon.",
+     "colours_alt": {
+      "main": "indigo",
+      "rest": "slate-grey",
+      "metal": "burnished silver",
+      "accent": "ivory",
+      "why": "회벽의 잿빛과 골목의 쪽빛을 살려 주색을 slate-grey → indigo, 금속을 silver → burnished silver, 작은 덧색을 persimmon → ivory 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "padded_coat",
+      "hair": "high_pony",
+      "bangs": "curtain",
+      "chest": "underboob"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "cool slate-grey",
+       "hair": {
+        "main": "soft ink-black",
+        "accent": "clay-orange"
+       },
+       "lip": "pale pink",
+       "eyes": "doe",
+       "face_shape": "v_line",
+       "nose": "button",
+       "brows": "faint",
+       "lips": "soft_medium",
+       "body": "statuesque"
+      },
+      "makeup": "a fine sweep of brown liner, pale pink lips",
+      "role": "a plasterer finishing a castle lane",
+      "held": "her right hand holding a short trowel, her left hand balancing a cedar plaster board",
+      "scene": "an Edo castle lane with a wet lime wall below layered tiles",
+      "light": "low sun bringing out ridges in the plaster",
+      "costume": "a loose short happi over a cotton chest band and brief work shorts, a low sash and sandals",
+      "exposure": "a deep neckline with natural cleavage, exposed midriff and legs",
+      "sil": "open_coat_shorts",
+      "hair": "bob",
+      "bangs": "back",
+      "chest": "sideboob"
+     },
+     "makeup": "a thin violet line above the lashes, light coral lips",
+     "costume": "a quilted wrap coat to mid-thigh with a sash, fitted trousers and high padded boots",
+     "exposure": "a deep neckline with natural cleavage, a loose front crossing and turned cuffs",
+     "label": "EDO JAPAN",
+     "traits_label": "Nurikabe traits",
+     "traits": "a fine white plaster pattern over her collarbones and tiny slate ridges above the ankles",
+     "materials": "woven cloth, offset courses of tile picked out in silk thread, polished fittings and natural skin",
+     "top": "highest point of her hair or head ornaments",
+     "sharp": "her eyes, hands and the fine details of her clothing",
+     "constraint": "Edo Japan dress and architecture, no modern objects or writing",
+     "avoid": "a rectangular face, stone skin or block limbs",
+     "anatomy": "human proportions, two arms and two legs, a fully human face",
+     "aura": "a thin vertical sheet of dust splits along the ground"
+    },
+    "fantasy": {
+     "person": {
+      "eye_color": "bright persimmon-orange",
+      "lip": "dusty pink",
+      "skin": "warm cream skin",
+      "build": "a softly curved back",
+      "hair": {
+       "main": "luminous roof-slate grey",
+       "accent": "pale porcelain-white"
+      },
+      "face_shape": "petite",
+      "eyes": "phoenix",
+      "brows": "feathered",
+      "nose": "petite_straight",
+      "lips": "soft_full",
+      "body": "tall_curvy"
+     },
+     "role": "a keeper of a maze that changes at every turn",
+     "held": "her right hand resting the shield on edge, her left hand tracing a doorway in air",
+     "scene": "a labyrinth of moving stone slabs with a sliver of sky",
+     "light": "light leaking under walls",
+     "colours": "rich slate-grey, pale indigo and ivory, antique gold fittings, with small accents of persimmon.",
+     "colours_alt": {
+      "main": "pale indigo",
+      "rest": "rich slate-grey",
+      "metal": "brass",
+      "accent": "ivory",
+      "why": "회벽의 잿빛과 골목의 쪽빛을 살려 주색을 slate-grey → indigo, 금속을 antique gold → brass, 작은 덧색을 persimmon → ivory 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "asym_armour",
+      "hair": "side_braid",
+      "bangs": "centre",
+      "chest": "sideboob"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "soft moss-green",
+       "hair": {
+        "main": "silken ink-black",
+        "accent": "bright clay-orange"
+       },
+       "lip": "apricot",
+       "face_shape": "v_line",
+       "brows": "straight_thick",
+       "nose": "button",
+       "lips": "soft_medium",
+       "eyes": "droopy",
+       "body": "statuesque"
+      },
+      "makeup": "a wash of muted peach across the cheeks, apricot lips",
+      "role": "a shrine gate keeper testing a hidden entrance",
+      "held": "her right hand holding the shield at her side, her left hand tapping a low hinge with a wand",
+      "scene": "a mountain arch with a staircase visible only below the threshold",
+      "light": "blue floor crystals",
+      "sil": "shrine_maiden",
+      "hair": "hime",
+      "bangs": "wispy",
+      "chest": "cleavage"
+     },
+     "makeup": "soft taupe around the eyes, dusty pink lips",
+     "head": "a stepped ridge of miniature roof tiles in enchanted enamel",
+     "worn": "sliding wall plates mounted on a narrow back rail with spellbound silk inlays",
+     "weapon": "a folding tower shield with a release catch along its bottom edge — a keystone charm conceals the gap in its base",
+     "costume": "silk and supple leather, offset courses of tile traced in fine embroidery, small matching clasps and contrasting edge bindings"
+    },
+    "steampunk": {
+     "person": {
+      "eye_color": "dusty rose-pink",
+      "lip": "rose beige",
+      "skin": "soft tan skin with a golden undertone",
+      "build": "a poised carriage with relaxed shoulders",
+      "hair": {
+       "main": "smoky roof-slate grey",
+       "accent": "warm porcelain-white"
+      },
+      "face_shape": "petite",
+      "eyes": "monolid",
+      "brows": "feathered",
+      "nose": "petite_straight",
+      "lips": "soft_full",
+      "body": "long_legged"
+     },
+     "role": "a canal patrol officer testing the emergency floodgates",
+     "held": "her right hand bracing the shield, her left hand lifting a lock pin",
+     "scene": "a canal lock with steam pistons under a steel gantry",
+     "light": "low glints off the water",
+     "colours": "muted slate-grey, deep indigo and ivory, brass fittings, with small accents of persimmon.",
+     "colours_alt": {
+      "main": "deep indigo",
+      "rest": "muted slate-grey",
+      "metal": "polished gold",
+      "accent": "ivory",
+      "why": "회벽의 잿빛과 골목의 쪽빛을 살려 주색을 slate-grey → indigo, 금속을 brass → polished gold, 작은 덧색을 persimmon → ivory 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "gunslinger",
+      "hair": "pixie",
+      "bangs": "centre",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "dark ocean-blue",
+       "hair": {
+        "main": "warm ink-black",
+        "accent": "muted clay-orange"
+       },
+       "lip": "soft rose",
+       "nose": "pointed",
+       "lips": "heart",
+       "face_shape": "round",
+       "eyes": "fox",
+       "brows": "faint",
+       "body": "hourglass"
+      },
+      "makeup": "soft shading at the outer lashes, soft rose lips",
+      "role": "a racing course barrier marshal",
+      "held": "her right hand holding the folded shield, her left hand raising a plain pennant",
+      "scene": "a steam carriage racetrack with telescoping crash barriers",
+      "light": "bright light through trackside steam",
+      "sil": "jockey_silks",
+      "hair": "chignon",
+      "bangs": "side",
+      "chest": "sideboob"
+     },
+     "makeup": "a light bloom of coral on the cheeks, rose beige lips",
+     "head": "a stepped ridge of miniature roof tiles in riveted metal",
+     "worn": "sliding wall plates mounted on a narrow back rail with miniature pressure valves",
+     "weapon": "a folding tower shield with a release catch along its bottom edge — a steam cylinder retracts each sliding section",
+     "costume": "woven twill and oiled leather, offset courses of tile traced in punched leather, small matching clasps and contrasting edge bindings"
+    },
+    "cyberpunk": {
+     "person": {
+      "eye_color": "clear tourmaline-teal",
+      "lip": "soft apricot",
+      "skin": "warm ivory skin with a peach undertone",
+      "build": "gently sloping shoulders",
+      "hair": {
+       "main": "electric roof-slate grey",
+       "accent": "luminous porcelain-white"
+      },
+      "face_shape": "oval",
+      "eyes": "double_lid",
+      "brows": "straight_thick",
+      "nose": "upturned",
+      "lips": "soft_full",
+      "body": "petite_curvy"
+     },
+     "role": "a designer of invisible safety barriers",
+     "held": "her right hand raising the shield, her left hand testing a transparent field with a fingertip",
+     "scene": "a pedestrian skyway over a neon junction",
+     "light": "white grid reflections",
+     "colours": "vivid slate-grey, cool indigo and ivory, chrome fittings, with small accents of persimmon.",
+     "colours_alt": {
+      "main": "cool indigo",
+      "rest": "vivid slate-grey",
+      "metal": "brushed steel",
+      "accent": "ivory",
+      "why": "회벽의 잿빛과 골목의 쪽빛을 살려 주색을 slate-grey → indigo, 금속을 chrome → brushed steel, 작은 덧색을 persimmon → ivory 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "asym_leg",
+      "hair": "wolf_cut",
+      "bangs": "blunt",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "soft pine-green",
+       "hair": {
+        "main": "saturated ink-black",
+        "accent": "vivid clay-orange"
+       },
+       "lip": "rose beige",
+       "eyes": "doe",
+       "lips": "small_bow",
+       "face_shape": "heart",
+       "nose": "button",
+       "brows": "straight_thin",
+       "body": "soft_plush"
+      },
+      "makeup": "a thin violet line above the lashes, rose beige lips",
+      "role": "an alley rescue medic",
+      "held": "her right hand supporting the shield, her left hand offering a locator beacon",
+      "scene": "a barricaded neon lane with a low escape hatch",
+      "light": "pulsing green exit lights",
+      "sil": "medic",
+      "hair": "updo",
+      "bangs": "curtain",
+      "chest": "underboob"
+     },
+     "makeup": "a fine sweep of brown liner, soft apricot lips",
+     "head": "a stepped ridge of miniature roof tiles in edge-lit black glass",
+     "worn": "sliding wall plates mounted on a narrow back rail with a flexible circuit mesh",
+     "weapon": "a folding tower shield with a release catch along its bottom edge — a low contact strip releases a transparent barrier",
+     "costume": "smart fabric and flexible polymer, offset courses of tile traced in electroluminescent piping, small matching clasps and contrasting edge bindings"
+    },
+    "mecha": {
+     "person": {
+      "eye_color": "smoky violet",
+      "lip": "pale rose",
+      "skin": "fair skin with a cool sheen",
+      "build": "a long neck and soft shoulders",
+      "hair": {
+       "main": "cool roof-slate grey",
+       "accent": "cold porcelain-white"
+      },
+      "face_shape": "petite",
+      "eyes": "double_lid",
+      "brows": "faint",
+      "nose": "upturned",
+      "lips": "soft_full",
+      "body": "wasp_waist"
+     },
+     "role": "a deployable wall pilot",
+     "held": "her right hand holding the shield by its main grip, her left hand pulling a release lever",
+     "scene": "a carrier hangar divided by sliding blast doors",
+     "light": "blue light along the deck",
+     "colours": "dark slate-grey, bright indigo and ivory, gunmetal fittings, with small accents of persimmon.",
+     "colours_alt": {
+      "main": "bright indigo",
+      "rest": "dark slate-grey",
+      "metal": "brushed platinum",
+      "accent": "ivory",
+      "why": "회벽의 잿빛과 골목의 쪽빛을 살려 주색을 slate-grey → indigo, 금속을 gunmetal → brushed platinum, 작은 덧색을 persimmon → ivory 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "long_plate_skirt",
+      "hair": "half_up",
+      "bangs": "wispy",
+      "chest": "cleavage"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "clear sky-blue",
+       "hair": {
+        "main": "icy ink-black",
+        "accent": "glacial clay-orange"
+       },
+       "lip": "light peach",
+       "eyes": "monolid",
+       "brows": "feathered",
+       "nose": "upturned",
+       "lips": "cat_mouth",
+       "face_shape": "round",
+       "body": "statuesque"
+      },
+      "makeup": "soft taupe around the eyes, light peach lips",
+      "role": "a breaching instructor",
+      "held": "her right hand standing the shield on its edge, her left hand pointing a probe at the lower latch",
+      "scene": "a mock city inside an orbital training dome",
+      "light": "warm floodlights through dust",
+      "sil": "asym_frame",
+      "hair": "lob",
+      "bangs": "blunt",
+      "chest": "cleavage"
+     },
+     "makeup": "a wash of muted peach across the cheeks, pale rose lips",
+     "head": "a stepped ridge of miniature roof tiles in ceramic armour",
+     "worn": "sliding wall plates mounted on a narrow back rail with flush magnetic couplings",
+     "weapon": "a folding tower shield with a release catch along its bottom edge — overlapping ceramic shutters run on twin guide rails",
+     "costume": "carbon composite and shock-absorbing mesh, offset courses of tile traced in laser-cut vents, small matching clasps and contrasting edge bindings"
+    },
+    "solarpunk": {
+     "person": {
+      "eye_color": "warm garnet-red",
+      "lip": "peach pink",
+      "skin": "sun-warmed beige skin",
+      "build": "a compact frame with rounded shoulders",
+      "hair": {
+       "main": "sunlit roof-slate grey",
+       "accent": "soft porcelain-white"
+      },
+      "face_shape": "oval",
+      "eyes": "round_large",
+      "brows": "straight_thick",
+      "nose": "petite_straight",
+      "lips": "cat_mouth",
+      "body": "soft_plush"
+     },
+     "role": "a planner of movable windbreaks",
+     "held": "her right hand holding the folded shield, her left hand raising a ribbon to test the breeze",
+     "scene": "a solar garden promenade with transparent sliding wind panels",
+     "light": "moving patches of full sun",
+     "colours": "light slate-grey, fresh indigo and ivory, aluminium fittings, with small accents of persimmon.",
+     "colours_alt": {
+      "main": "fresh indigo",
+      "rest": "light slate-grey",
+      "metal": "brushed silver",
+      "accent": "ivory",
+      "why": "회벽의 잿빛과 골목의 쪽빛을 살려 주색을 slate-grey → indigo, 금속을 aluminium → brushed silver, 작은 덧색을 persimmon → ivory 순으로 바꾼다."
+     },
+     "frame": "both hands and everything she holds inside the frame",
+     "look": {
+      "sil": "trench_mini",
+      "hair": "double_buns",
+      "bangs": "side",
+      "chest": "underboob"
+     },
+     "alt": {
+      "person": {
+       "eye_color": "deep chestnut-brown",
+       "hair": {
+        "main": "bright ink-black",
+        "accent": "light clay-orange"
+       },
+       "lip": "soft coral",
+       "nose": "pointed",
+       "face_shape": "oval",
+       "brows": "lifted",
+       "eyes": "upturned",
+       "lips": "wide_smile",
+       "body": "busty_slender"
+      },
+      "makeup": "a light bloom of coral on the cheeks, soft coral lips",
+      "role": "a steward of pedestrian crossings",
+      "held": "her right hand holding the shield low, her left hand signalling a clear path",
+      "scene": "a broad planted crossing above quiet automated lanes and kinetic paving",
+      "light": "sun filtered by a photovoltaic canopy",
+      "sil": "cycle_suit",
+      "hair": "back_braid",
+      "bangs": "back",
+      "chest": "cleavage"
+     },
+     "makeup": "soft shading at the outer lashes, peach pink lips",
+     "head": "a stepped ridge of miniature roof tiles in translucent bioglass",
+     "worn": "sliding wall plates mounted on a narrow back rail with photosensitive resin seams",
+     "weapon": "a folding tower shield with a release catch along its bottom edge — solar fins change pitch to let a crosswind through",
+     "costume": "solar knit and plant-resin composite, offset courses of tile traced in light-catching seams, small matching clasps and contrasting edge bindings"
+    }
+   }
   }
  ]
 }
