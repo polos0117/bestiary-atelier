@@ -314,7 +314,49 @@ def new_cell_errors(D, drawn=None):
                     err.append(f'{wat}.{hn} — 새 칸은 두 손이 다 하는 일을 쓴다(2026-12-10): {str(hv or "")[:60]}')
             if not all(b.get(f) for f in STAGE_ALT):
                 err.append(f'{wat}.alt 역할 · 손 · 장면 · 빛 — 새 칸은 2안을 1안과 다르게 넷 다 쓴다(2026-12-10)')
-    return err + colour_errors(D, drawn)
+    return err + colour_errors(D, drawn) + thin_errors(D, drawn)
+
+
+# 글 분량 · 틀 글(2026-12-18 사용자 검토 「10종 추가했는데 기존 신수추가 때 했던 검토 부탁해」 → 「응 넣어줘」) — 그날 들어온 열 종이 검사는 다 통과했는데
+# 장면 · 빛 · 역할이 한 구절(옛 예순 평균 36 · 19 · 13 낱말 → 10 · 5 · 6)이고, 옷 · 재질 글이 세계마다 같은 문장에 낱말만 갈아 끼운 꼴이었다
+# (열 종이 똑같이 쓰는 여섯 낱말 구절이 신수마다 39개 — 옛 예순은 많아야 5개). 아직 그림이 하나도 없는 신수에만 건다(그린 신수의 글은 바꾸지 않는다).
+THIN_MIN = {'role': 7, 'held': 14, 'costume': 16, 'scene': 18, 'light': 8}   # 칸마다 낱말 수 — 옛 예순의 아래 5% 언저리
+SAME_N, SAME_BY, SAME_MOST = 6, 6, 12   # 같은 세계 · 같은 칸에서 여섯 낱말 구절을 여섯 신수 넘게 같이 쓰면 틀 글 — 한 신수에 열둘까지
+SAME_FIELDS = ('costume', 'materials', 'scene', 'light')
+
+
+def thin_errors(D, drawn):
+    err, cs = [], D.get('creatures') or []
+    idx = collections.defaultdict(set)
+    for c in cs:
+        for w, x in (c.get('worlds') or {}).items():
+            for f in SAME_FIELDS:
+                for src in (x.get(f, ''), (x.get('alt') or {}).get(f, '')):
+                    ws = re.findall(r"[a-z']+", str(src).lower())
+                    for i in range(len(ws) - SAME_N + 1):
+                        idx[(w, f, ' '.join(ws[i:i + SAME_N]))].add(c.get('key', '?'))
+    same = collections.defaultdict(list)
+    for (w, f, g), ks in idx.items():
+        if len(ks) >= SAME_BY:
+            for k in ks:
+                same[k].append(f'{w}.{f} 「{g}」')
+    for c in cs:
+        key, ws = c.get('key', '?'), c.get('worlds') or {}
+        if any((key, w) in drawn for w in ws):
+            continue
+        short = collections.Counter()
+        for w, x in ws.items():
+            b = x.get('alt') or {}
+            for f, n in THIN_MIN.items():
+                for slot, v in (('', x.get(f)), ('alt.', b.get(f))):
+                    if v and len(str(v).split()) < n:
+                        short[f] += 1
+        if short:
+            err.append(f'[{key}] 글이 짧다 — ' + ' · '.join(f'{f} {v}칸({THIN_MIN[f]} 낱말 아래)' for f, v in short.items())
+                       + ' — 본보기(dokkaebi · kappa)처럼 무엇이 · 어디에 · 어떤 재질 · 빛인지 적는다(docs/NEW_CREATURE.md 3)')
+        if len(same[key]) > SAME_MOST:
+            err.append(f'[{key}] 틀 글 — 다른 신수 {SAME_BY - 1}종 넘게와 같은 구절 {len(same[key])}개(한도 {SAME_MOST}): ' + ' · '.join(same[key][:3]) + ' … — 그 신수만의 재질 · 문양 · 물건으로 다시 쓴다')
+    return err
 
 
 def check(D, V=None):

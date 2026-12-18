@@ -66,10 +66,15 @@ for (const k of CARDS) {
 const FILLED = CARDS;   /* 2026-12-05 열 신수 모두 채웠다 — 빈 신수도 막는다 */
 assert(FILLED.includes('gumiho'), '구미호는 채움');
 const evKeys = new Set(), ownPresets = {};
+/* 글 분량(2026-12-18 사용자 검토 → 「응 넣어줘」) — 그날 들어온 열 종의 사건 글이 한 줄(평균 11 낱말 — 옛 예순은 33, 가장 짧은 것 21), 전승의 땅 글이 12 낱말(옛 28 · 가장 짧은 것 14)이었다.
+   사건은 무슨 일이 왜 벌어졌고 그녀가 지금 무엇을 하는지, 땅은 그곳에 무엇이 있는지 적는다 */
+const EVENT_WORDS = 18, LAND_WORDS = 13, thin = [];
 for (const k of FILLED) {
   const G = BC.creatures[k];
   assert(G.land_en && G.hide.conceal && G.lore_land.length >= 6, k + ' — 땅 · 숨기 · 전승의 땅(여섯 곳 이상)');
   assert(G.events.length >= 8, k + ' 인물 사건 8 개 이상');
+  for (const e of G.events) if (String(e.en || '').split(/\s+/).length < EVENT_WORDS) thin.push(k + ' 사건 ' + e.key);
+  for (const r of G.lore_land) if (String(r.en || '').split(/\s+/).length < LAND_WORDS) thin.push(k + ' 땅 ' + r.key);
   for (const r of G.lore_land) { for (const f of ['key', 'ko', 'base', 'en']) assert(r[f], k + '.lore_land.' + r.key + ': ' + f); assert(treeHas(r.base), k + '.lore_land.' + r.key + ': 받침'); }
   for (const e of G.events) {
     const at = k + '.events.' + e.key;
@@ -93,6 +98,8 @@ for (const k of FILLED) {
   }
   assert.equal(new Set(WORLDS.map(w => OG[w].preset)).size, WORLDS.length, k + ' 90번 자세는 세계마다 다르다');
 }
+{ const by = {}; for (const t of thin) { const k = t.split(' ')[0]; by[k] = (by[k] || 0) + 1; }
+  assert(!thin.length, '글이 짧다(사건 ' + EVENT_WORDS + ' · 전승의 땅 ' + LAND_WORDS + ' 낱말 아래) — ' + Object.keys(by).map(k => k + ' ' + by[k] + '줄').join(' · ') + ' — 예: ' + thin.slice(0, 3).join(', ')); }
 assert.equal(OWN.number, 90); assert.deepEqual(OWN.levels, ['bold', 'moderate', 'low']);
 const G = BC.creatures.gumiho;
 
