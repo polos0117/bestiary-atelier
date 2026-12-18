@@ -35671,49 +35671,49 @@
      "key": "mask",
      "ko": "탈 깎는 헛간",
      "base": "museum_workshop",
-     "en": "an alder carving shed with a shaving bench and half-finished hinged jaws in Joseon Korea"
+     "en": "an alder shed beside a reed bed in southern Korea, jaw blanks drying on pegs above a low shaving bench with bowls of red lacquer"
     },
     {
      "key": "arena",
      "ko": "고성 탈판",
      "base": "stage_dance",
-     "en": "a beaten earth ring edged with straw rope and folded mats in Joseon Korea"
+     "en": "a Goseong performance ring of packed ochre earth, a straw boundary rope, folded mats and a rack of empty hats waiting behind the cloth wings"
     },
     {
      "key": "inn",
      "ko": "장터 주막",
      "base": "street_diner",
-     "en": "a tiled market inn with brass bowls of rice and flat wooden stools in Joseon Korea"
+     "en": "a Joseon market inn with a raised plank floor, shallow brass bowls stacked upside down and two mismatched spoons tucked beside a rice chest"
     },
     {
      "key": "wardrobe",
      "ko": "재인들의 옷방",
      "base": "home_living",
-     "en": "a room of open trunks, striped sleeve panels and spare sashes in Joseon Korea"
+     "en": "the troupe's dressing room, open paulownia trunks spilling striped sleeve panels, false bellies stuffed with straw and a coil of knotted sashes"
     },
     {
      "key": "ford",
      "ko": "강변 나루",
      "base": "travel_ferry",
-     "en": "a shallow ferry landing with drums under a reed shelter in Joseon Korea"
+     "en": "a ferry slip below the Nakdong bank where a reed shelter protects barrel drums and thick mooring ropes lie in loops on damp planks"
     },
     {
      "key": "bridge",
      "ko": "돌다리 길목",
      "base": "water_river",
-     "en": "a stone bridge with a bundle of coloured streamers tied to the parapet in Joseon Korea"
+     "en": "a low bridge of fitted stone blocks, a broad arch that catches every sound and a handful of coloured ribbons tangled on the parapet"
     },
     {
      "key": "yard",
      "ko": "양반집 대문",
      "base": "home_entry",
-     "en": "a high tiled gate above a small inset door with iron studs in Joseon Korea"
+     "en": "the front gate of a wealthy Joseon household with brass bosses high above a narrow wicket polished smooth at the level of a hand"
     },
     {
      "key": "hill",
      "ko": "승천 고갯길",
      "base": "travel_trail",
-     "en": "a ridge path with a hundred stone steps disappearing into cloud in Joseon Korea"
+     "en": "a steep ridge behind the market town where stone steps vanish into a bank of cloud and a frayed rope ends at the last visible tread"
     }
    ],
    "events": [
@@ -35721,7 +35721,7 @@
      "key": "yeongno_mask_eases_freshly",
      "kind": "mishap",
      "ko": "덜 마른 탈의 턱을 벌리자 경첩이 붙는다",
-     "en": "she eases the jaws of a freshly painted mask apart and a sticky thread stretches between them",
+     "en": "The lacquer has set across the mouth before the hinge could move. She prises the wooden jaws apart by the cord and watches a sticky thread lengthen between the teeth.",
      "exprs": [
       "flustered",
       "surprised"
@@ -35747,7 +35747,7 @@
      "key": "yeongno_arena_separates_tally",
      "kind": "stillness",
      "ko": "아흔아홉 번째 매듭에서 셈을 멈춘다",
-     "en": "she separates the last knot of a long tally cord and leaves room for one more",
+     "en": "One more catch will complete the hundred she needs to ascend. She runs her fingers along the tally string, stops at the ninety-ninth knot and measures the bare end.",
      "exprs": [
       "focused",
       "calm"
@@ -35773,7 +35773,7 @@
      "key": "yeongno_inn_makes_spoons",
      "kind": "prank",
      "ko": "거들먹거리는 걸음을 숟가락 두 개로 흉내 낸다",
-     "en": "she makes two spoons strut across the table like a boastful noble",
+     "en": "A boast about noble ancestry has gone on too long. She stands two spoons on their tips and makes them strut stiffly across the table in perfect imitation.",
      "exprs": [
       "playful",
       "amused"
@@ -35799,7 +35799,7 @@
      "key": "yeongno_wardrobe_pulls_fistful",
      "kind": "discovery",
      "ko": "비단 소매 속 짚을 꺼낸다",
-     "en": "she pulls a fistful of straw from a borrowed costume sleeve puffed up to look imposing",
+     "en": "A grand sleeve splits just as she tries a sweeping salute. She pulls the stuffing out a wisp at a time until the imposing arm collapses into a limp rag.",
      "exprs": [
       "surprised",
       "amused"
@@ -35825,7 +35825,7 @@
      "key": "yeongno_ford_whistles_mooring",
      "kind": "challenge",
      "ko": "휘파람 한 번에 뱃줄이 뛴다",
-     "en": "she whistles a high note and a coil of mooring rope springs upright",
+     "en": "Her shrill stage whistle has startled even the mooring rope. She cuts the note short and holds out a foot to catch a springing loop before it slips into the river.",
      "exprs": [
       "focused",
       "determined",
@@ -35850,7 +35850,7 @@
      "key": "yeongno_bridge_leans_toward",
      "kind": "challenge",
      "ko": "다리 밑 울림과 소리 겨루기를 한다",
-     "en": "she leans toward the arch and answers her own echo in a lower key",
+     "en": "A low voice under the arch has answered her challenge. She braces a hand on the parapet and calls back an octave lower to see which voice gives way first.",
      "exprs": [
       "focused",
       "determined",
@@ -35877,7 +35877,7 @@
      "key": "yeongno_yard_unlatches_humblest",
      "kind": "stillness",
      "ko": "큰 문 앞에서 작은 쪽문을 열어 준다",
-     "en": "she unlatches the humblest door beside a grand entrance and offers a courtly bow",
+     "en": "The grand doors have stayed shut throughout her ceremonial greeting. She lifts the tiny latch beside them instead and offers the little opening her most elaborate bow.",
      "exprs": [
       "calm",
       "gentle",
@@ -35904,7 +35904,7 @@
      "key": "yeongno_hill_lifts_above",
      "kind": "stillness",
      "ko": "마지막 돌계단에서 한 발을 떼 본다",
-     "en": "she lifts one heel above the last step to see if the clouds will carry her",
+     "en": "The stair ends one stride short of the cloud bank. She lifts her heel from the last stone, spreading her arms to feel whether the air will bear her weight.",
      "exprs": [
       "focused",
       "calm"
@@ -35930,7 +35930,7 @@
      "key": "yeongno_arena_noble_empty",
      "kind": "prank",
      "ko": "빈 갓을 향해 정중히 절한다",
-     "en": "she bows to a noble's empty hat as if it could answer for its owner",
+     "en": "Only a horsehair hat remains where the noble was standing. She bows to the vacant brim, then holds an ear close as though expecting it to deny its rank.",
      "exprs": [
       "playful",
       "amused"
@@ -35956,7 +35956,7 @@
      "key": "yeongno_mask_tests_hinged",
      "kind": "stillness",
      "ko": "깎은 입에 손가락 대신 볏짚을 넣어 본다",
-     "en": "she tests a hinged wooden jaw with a tuft of straw and it snaps cleanly shut",
+     "en": "The new teeth look too sharp for the comedy. She feeds a tuft of straw between them and pulls the hinge shut, leaving two neatly clipped ends.",
      "exprs": [
       "focused",
       "calm"
@@ -35982,7 +35982,7 @@
      "key": "yeongno_inn_lifts_oversized",
      "kind": "discovery",
      "ko": "큰 그릇 밑에 숨긴 작은 떡을 찾아낸다",
-     "en": "she lifts an oversized bowl to reveal a single tiny rice cake",
+     "en": "An enormous bowl has been turned over to hide someone's share of the feast. She lifts it with both hands and discovers one tiny rice cake beneath the rim.",
      "exprs": [
       "surprised",
       "amused"
@@ -36008,7 +36008,7 @@
      "key": "yeongno_wardrobe_stretches_borrowed",
      "kind": "prank",
      "ko": "양반 흉내를 마치고 허리띠를 풀어 길이를 잰다",
-     "en": "she stretches out a borrowed sash to measure the girth of her latest caricature",
+     "en": "The borrowed sash still holds the shape of the swaggering noble's belly. She stretches it to full arm's length and finds another loop hanging almost to the floor.",
      "exprs": [
       "playful",
       "amused"
@@ -36044,49 +36044,49 @@
      "key": "pigment",
      "ko": "패각 안료방",
      "base": "museum_workshop",
-     "en": "a grinding bench with bowls of powdered mother of pearl in Ming China"
+     "en": "a Ming pigment workshop above the Penglai shore with stone mortars, sieves of crushed shell and clean porcelain dishes graded from fine dust to flakes"
     },
     {
      "key": "lookout",
      "ko": "봉래 바다 망루",
      "base": "travel_lookout",
-     "en": "a timber watchtower above a bank of drifting sea mist in Ming China"
+     "en": "a timber lookout on the Penglai cliffs, damp railings polished by salt and a row of distant headlands that dissolve into the sea haze"
     },
     {
      "key": "quay",
      "ko": "포구 잔교",
      "base": "travel_ferry",
-     "en": "an old pier of black piles between moored junks in Ming China"
+     "en": "the old customs pier on black timber piles, fraying anchor lines stretched across its steps and a line of junks moored behind reed fenders"
     },
     {
      "key": "flat",
      "ko": "조개 갯벌",
      "base": "water_beach",
-     "en": "a tidal flat with deep winding pools and shell banks in Ming China"
+     "en": "a tidal flat where pools wind between long ridges of empty shells and bands of wet sand mirror the high roofs on the shore"
     },
     {
      "key": "court",
      "ko": "누각 연못",
      "base": "park_pond",
-     "en": "a garden pool doubling the outline of a red pavilion in Ming China"
+     "en": "a walled garden on the coast of Ming China with a red pavilion, a still square pool and a zigzag walkway just above its reflection"
     },
     {
      "key": "market",
      "ko": "패물전",
      "base": "street_market",
-     "en": "a shell ornament stall with strings of polished nacre in Ming China"
+     "en": "a waterside ornament stall with bamboo trays of polished nacre, pearl strings looped over a crossbar and a little covered chest for matched shells"
     },
     {
      "key": "sail",
      "ko": "돛 수선 마당",
      "base": "street_park",
-     "en": "a sandy yard with patched sails stretched on poles in Ming China"
+     "en": "a sandy sail loft yard between two warehouses, heavy patched cloth stretched upright on poles and flat stone weights securing the lower corners"
     },
     {
      "key": "rock",
      "ko": "해안 절벽",
      "base": "travel_coast",
-     "en": "a cliff of pale stone where sea spray hangs above a cave in Ming China"
+     "en": "a chalky coastal ledge split by a narrow cleft, a sea cave underneath and spray hanging in the air above the opening"
     }
    ],
    "events": [
@@ -36094,7 +36094,7 @@
      "key": "shen_pigment_blows_pearl",
      "kind": "discovery",
      "ko": "패각 가루를 불어 작은 누각을 띄운다",
-     "en": "she blows pearl dust off a dish and a tiny pavilion rises in the cloud",
+     "en": "A draught has scattered the finest pigment across her bench. She blows the dust clear of a dish and a tiny three-storey pavilion takes shape in the drifting powder.",
      "exprs": [
       "surprised",
       "amused"
@@ -36120,7 +36120,7 @@
      "key": "shen_lookout_covers_higher",
      "kind": "stillness",
      "ko": "손가락으로 가짜 수평선을 가린다",
-     "en": "she covers the higher of two horizons with one finger until the lower one steadies",
+     "en": "Two horizons have appeared where the water was flat a moment ago. She holds one finger across the higher line and waits for the real coast to stop moving.",
      "exprs": [
       "focused",
       "calm"
@@ -36146,7 +36146,7 @@
      "key": "shen_quay_follows_anchor",
      "kind": "stillness",
      "ko": "허공에 뜬 배와 닻줄을 대조한다",
-     "en": "she follows a taut anchor rope past a floating phantom hull to the real boat below",
+     "en": "A boat seems to be floating well above its mooring. She follows the taut rope down past the phantom keel until she finds the real gunwale in the mist.",
      "exprs": [
       "focused",
       "calm"
@@ -36172,7 +36172,7 @@
      "key": "shen_flat_touches_reflection",
      "kind": "discovery",
      "ko": "물웅덩이에만 비친 성문을 건드린다",
-     "en": "she touches the reflection of a gate that stands nowhere on the shore",
+     "en": "A city gate has appeared in a pool on an empty stretch of shore. She touches its arch and the reflection opens in a series of ripples.",
      "exprs": [
       "surprised",
       "amused"
@@ -36198,7 +36198,7 @@
      "key": "shen_court_draws_fingertip",
      "kind": "stillness",
      "ko": "거꾸로 비친 처마 한 귀퉁이를 바로잡는다",
-     "en": "she draws a fingertip along an inverted roof until its crooked corner lifts",
+     "en": "One end of the reflected roof has slipped below the others. She skims a finger under the crooked corner until the eaves spring back into line.",
      "exprs": [
       "focused",
       "calm"
@@ -36224,7 +36224,7 @@
      "key": "shen_market_leaking_shell",
      "kind": "mishap",
      "ko": "빈 조개를 열자 안개가 샌다",
-     "en": "she cups a leaking shell to keep a little cloud from escaping",
+     "en": "The two halves of a shell will no longer close. She cups her hands over the seam to stop a tiny bank of fog from escaping between her fingers.",
      "exprs": [
       "flustered",
       "surprised"
@@ -36250,7 +36250,7 @@
      "key": "shen_sail_folds_halves",
      "kind": "stillness",
      "ko": "돛에 비친 섬 그림자를 접는다",
-     "en": "she folds a sail so that two halves of a distant island meet",
+     "en": "A distant island has split across two patched panels of sailcloth. She takes a fold in the canvas and brings the halves of the mountain back together.",
      "exprs": [
       "focused",
       "calm"
@@ -36274,7 +36274,7 @@
      "key": "shen_rock_breath_stretches",
      "kind": "challenge",
      "ko": "입김으로 바위 틈에 다리를 잇는다",
-     "en": "her breath stretches into a filmy bridge across a narrow cleft",
+     "en": "The tide has covered the stepping stones below the cliff. She breathes across the gap and holds still as a thread of mist thickens into a delicate arched bridge.",
      "exprs": [
       "focused",
       "determined",
@@ -36301,7 +36301,7 @@
      "key": "shen_lookout_counts_floating",
      "kind": "discovery",
      "ko": "신기루의 층수를 세다 한 층이 사라진다",
-     "en": "she counts the floating floors on her fingers as the top storey evaporates",
+     "en": "Each time she counts the windows of the floating tower another floor disappears. She holds up the remaining count on her fingers as the last roof dissolves.",
      "exprs": [
       "surprised",
       "amused"
@@ -36327,7 +36327,7 @@
      "key": "shen_pigment_nacre_until",
      "kind": "mishap",
      "ko": "자개 조각을 기울여 탑을 지운다",
-     "en": "she tips a chip of nacre until a reflected tower vanishes",
+     "en": "A gleam on a discarded chip of nacre has taken the shape of a tower. She tips the chip away from the light to see where the tower goes.",
      "exprs": [
       "focused",
       "flustered"
@@ -36353,7 +36353,7 @@
      "key": "shen_market_peers_through",
      "kind": "discovery",
      "ko": "진주에 맺힌 지붕을 확대해 본다",
-     "en": "she peers through a bead of water at a roof trapped in a pearl",
+     "en": "A bead of water on a pearl has caught an entire roof inside it. She brings it close to one eye to count the tiny upturned corners.",
      "exprs": [
       "surprised",
       "amused"
@@ -36379,7 +36379,7 @@
      "key": "shen_flat_scoops_scrap",
      "kind": "stillness",
      "ko": "썰물에 남은 구름 한 조각을 건져 본다",
-     "en": "she scoops a scrap of cloud from a shallow pool and it drains between her fingers",
+     "en": "The ebbing sea has left a patch of cloud trapped in a hollow. She scoops it up with both hands and watches it drain through her fingers.",
      "exprs": [
       "calm",
       "gentle",
@@ -36416,49 +36416,49 @@
      "key": "mould",
      "ko": "거푸집 공방",
      "base": "museum_workshop",
-     "en": "a clay mould workshop with a bench of paired eye stamps in ancient China"
+     "en": "a Zhou mould maker's bench crowded with damp clay sections, paired eye stamps of different sizes and a little heap of broken spiral impressions"
     },
     {
      "key": "hall",
      "ko": "솥이 늘어선 대청",
      "base": "home_living",
-     "en": "a timber hall of low mats and bronze tripods in ancient China"
+     "en": "a timber banquet hall with woven mats in measured rows, smoke holes between the rafters and a succession of bronze tripods along the central aisle"
     },
     {
      "key": "store",
      "ko": "곡식 창고",
      "base": "home_entry",
-     "en": "a raised granary with a ladder and sealed millet jars in ancient China"
+     "en": "a raised millet store reached by a timber ladder, sealed jars under the eaves and baskets lined with straw beneath the measuring chute"
     },
     {
      "key": "kitchen",
      "ko": "청동 솥 부엌",
      "base": "home_kitchen",
-     "en": "a sunken cooking hearth with bamboo steamers in ancient China"
+     "en": "a sunken cooking hearth edged in clay, nested steamers balanced over bronze pots and a bamboo ladle resting across a bed of warm stones"
     },
     {
      "key": "stall",
      "ko": "곡물전",
      "base": "street_market",
-     "en": "a grain market of wicker trays and wooden measures in ancient China"
+     "en": "a grain stall at the gate of a walled town, level measures stacked on the counter beside a beam scale and baskets of millet"
     },
     {
      "key": "wall",
      "ko": "성벽 망대",
      "base": "travel_lookout",
-     "en": "a rammed earth parapet above a bronze studded gate in ancient China"
+     "en": "an earthen parapet above a great double gate whose two bronze bosses form the eyes of a single beast when the leaves meet"
     },
     {
      "key": "pit",
      "ko": "주물터",
      "base": "studio_art",
-     "en": "a casting yard of cooling pots and cracked clay moulds in ancient China"
+     "en": "a casting yard paved with fragments of fired clay, newly freed bronze vessels cooling in shallow pits and long tongs propped against the furnace"
     },
     {
      "key": "pond",
      "ko": "그릇 씻는 물가",
      "base": "water_river",
-     "en": "a stream with flat washing stones and baskets of vessels in ancient China"
+     "en": "a shallow bend below the foundry with broad washing stones, baskets of vessels waiting to be scoured and eddies of fine green sediment"
     }
    ],
    "events": [
@@ -36466,7 +36466,7 @@
      "key": "taotie_mould_joins_moulds",
      "kind": "stillness",
      "ko": "두 눈 거푸집을 맞대 얼굴을 찾는다",
-     "en": "she joins two clay moulds and a grinning relief appears along the seam",
+     "en": "The craftsman left the mould in two pieces. She turns one half against the other until a pair of staring eyes and a broad grin spring into view across the seam.",
      "exprs": [
       "focused",
       "calm"
@@ -36492,7 +36492,7 @@
      "key": "taotie_hall_calls_hollow",
      "kind": "mishap",
      "ko": "빈 솥 안으로 메아리가 빨려 든다",
-     "en": "she calls into a hollow tripod and cups an ear for an echo that never returns",
+     "en": "An empty pot has swallowed the sound of her greeting. She bends an ear to the bronze rim and waits while the last vibration drains into the hollow feet.",
      "exprs": [
       "flustered",
       "surprised"
@@ -36518,7 +36518,7 @@
      "key": "taotie_store_presses_grain",
      "kind": "mishap",
      "ko": "곡식이 끝없이 빠지는 항아리를 막는다",
-     "en": "she presses a lid over a jar as grain spirals into its depths",
+     "en": "The grain level is dropping although the jar has no visible hole. She presses down the lid as the last kernels spiral through a gap beneath her palm.",
      "exprs": [
       "flustered",
       "surprised"
@@ -36544,7 +36544,7 @@
      "key": "taotie_kitchen_cracks_steam",
      "kind": "discovery",
      "ko": "김을 들이키는 솥의 뚜껑을 연다",
-     "en": "she cracks a lid and steam streams back into the pot",
+     "en": "Instead of escaping from the pot, steam has begun to stream under the lid. She lifts one edge with a cloth and watches the vapour fold inward.",
      "exprs": [
       "surprised",
       "amused"
@@ -36570,7 +36570,7 @@
      "key": "taotie_stall_draws_straight",
      "kind": "stillness",
      "ko": "넘치는 됫박을 평평하게 깎는다",
-     "en": "she draws a straight edge across a measure while the grain keeps rising",
+     "en": "The grain rises back above the rim after every stroke. She holds the straightedge in place this time to see where the extra kernels are coming from.",
      "exprs": [
       "focused",
       "calm"
@@ -36596,7 +36596,7 @@
      "key": "taotie_wall_pushes_until",
      "kind": "challenge",
      "ko": "성문 두 짝의 눈을 맞춘다",
-     "en": "she pushes one gate leaf until its bronze eye meets its twin",
+     "en": "One bronze eye sits lower than its twin because the gate has sagged. She pushes the heavier leaf up its worn track until the two pupils meet.",
      "exprs": [
       "focused",
       "determined",
@@ -36623,7 +36623,7 @@
      "key": "taotie_pit_rotates_cooled",
      "kind": "stillness",
      "ko": "갓 식은 그릇에 얼굴이 비친다",
-     "en": "she rotates a cooled vessel until its paired eyes frame her reflection",
+     "en": "A new vessel has cooled enough to show a reflection. She turns it by the handles until her own eyes sit precisely inside the two raised circles.",
      "exprs": [
       "focused",
       "calm"
@@ -36649,7 +36649,7 @@
      "key": "taotie_pond_scatters_reflected",
      "kind": "prank",
      "ko": "물에 뜬 도철문을 손으로 깨뜨린다",
-     "en": "she scatters a reflected beast mask with a splash",
+     "en": "The beast in the water seems to be drinking the stream dry. She flicks a handful of water across its brow and scatters the face into ripples.",
      "exprs": [
       "playful",
       "amused"
@@ -36675,7 +36675,7 @@
      "key": "taotie_hall_flips_filling",
      "kind": "mishap",
      "ko": "끝없이 차오르는 접시를 뒤집는다",
-     "en": "she flips a self-filling plate before the pile topples",
+     "en": "Fresh food keeps appearing under the last morsel. She slides a hand beneath the plate and flips it over before the growing pile can tumble into her lap.",
      "exprs": [
       "flustered",
       "surprised"
@@ -36701,7 +36701,7 @@
      "key": "taotie_stall_lifts_empty",
      "kind": "discovery",
      "ko": "저울 위의 빈 그릇이 더 무겁다",
-     "en": "she lifts the empty bowl that outweighs a full one",
+     "en": "The empty bowl has tipped the balance against a full one. She lifts it by both handles and feels something heavy roll around inside the sealed foot.",
      "exprs": [
       "surprised",
       "amused"
@@ -36727,7 +36727,7 @@
      "key": "taotie_mould_smooths_misplaced",
      "kind": "mishap",
      "ko": "잘못 찍은 이빨 무늬 하나를 메운다",
-     "en": "she smooths one misplaced tooth out of a clay pattern",
+     "en": "One extra tooth breaks the symmetry of a newly pressed mouth. She smooths it away with a wet thumb and checks the spacing against the opposite side.",
      "exprs": [
       "focused",
       "flustered"
@@ -36753,7 +36753,7 @@
      "key": "taotie_kitchen_spoonful_aside",
      "kind": "stillness",
      "ko": "마지막 한 숟갈을 따로 남긴다",
-     "en": "she sets the last spoonful aside under an inverted cup",
+     "en": "The cauldron is almost empty and she has promised to save a portion. She slips the last spoonful under an inverted cup before the hungry pot can reclaim it.",
      "exprs": [
       "calm",
       "gentle",
@@ -36790,49 +36790,49 @@
      "key": "wood",
      "ko": "고목 돌봄터",
      "base": "museum_workshop",
-     "en": "a bench of fallen cedar rounds and plaited ropes in Edo Japan"
+     "en": "a cedar worker's shed at the foot of an Edo mountain pass, shelves of windfall sections above a rough bench and plaited ropes drying under the eaves"
     },
     {
      "key": "pass",
      "ko": "메아리 고개",
      "base": "travel_trail",
-     "en": "a rocky pass between two cedar slopes in Edo Japan"
+     "en": "a rocky saddle between steep cedar slopes with two sheer outcrops facing each other across a trail just wide enough for a packhorse"
     },
     {
      "key": "stump",
      "ko": "그루터기 쉼터",
      "base": "street_park",
-     "en": "a clearing with a huge mossy stump in Edo Japan"
+     "en": "a round clearing carpeted in reddish needles where an enormous moss-covered stump forms a low table and miniature ferns grow inside old axe marks"
     },
     {
      "key": "woodlot",
      "ko": "삼나무 숲",
      "base": "travel_trail",
-     "en": "a grove of straight red trunks bound with straw in Edo Japan"
+     "en": "a stand of straight Japanese cedars whose intertwined roots cross the path, with a single ancient trunk encircled by a weathered straw rope"
     },
     {
      "key": "falls",
      "ko": "골짜기 폭포",
      "base": "water_waterfall",
-     "en": "a thin cascade under a curved cliff in Edo Japan"
+     "en": "a narrow fall of water under an overhanging cliff, wet stone shelves arranged like steps and a deep recess that catches the rushing sound"
     },
     {
      "key": "gate",
      "ko": "숲길 문",
      "base": "home_entry",
-     "en": "a wooden gate with a rope of woven straw in Edo Japan"
+     "en": "a mountain gate hung from two living trees, smooth wooden hinges under a little tiled cap and a plaited rope stretched across the approach"
     },
     {
      "key": "hut",
      "ko": "숯막",
      "base": "travel_camp",
-     "en": "a charcoal hut among bundles of fallen branches in Edo Japan"
+     "en": "a charcoal burner's shelter of overlapping bark sheets beside a low clay kiln, bundles of fallen branches sorted by thickness and hollow reeds in a jar"
     },
     {
      "key": "pond",
      "ko": "산못",
      "base": "park_pond",
-     "en": "a pool holding the reflection of a hollow tree in Edo Japan"
+     "en": "a still forest pool beneath a hollow cedar, a fallen branch spanning the narrow end and small islands of luminous green moss around the margin"
     }
    ],
    "events": [
@@ -36840,7 +36840,7 @@
      "key": "kodama_wood_traces_pulse",
      "kind": "stillness",
      "ko": "나이테에 손을 대고 나무의 맥을 짚는다",
-     "en": "she traces a pulse through the rings of a cedar round",
+     "en": "Something taps beneath the oldest ring of a cedar round cut from a fallen branch. She presses two fingers to the grain to follow the slow beat towards the centre.",
      "exprs": [
       "focused",
       "calm"
@@ -36866,7 +36866,7 @@
      "key": "kodama_pass_claps_counts",
      "kind": "prank",
      "ko": "손뼉 한 번에 세 번 돌아온다",
-     "en": "she claps once and counts three returning beats",
+     "en": "One clap has come back from three different directions. She holds up one finger for each reply and turns towards the last, almost inaudible note.",
      "exprs": [
       "playful",
       "amused"
@@ -36892,7 +36892,7 @@
      "key": "kodama_stump_leans_stump",
      "kind": "discovery",
      "ko": "그루터기에서 들리는 소리에 귀를 댄다",
-     "en": "she leans an ear to a stump and hears a tiny knock",
+     "en": "A tiny knock interrupts her rest beside an old stump. She puts her ear against the moss and taps back with a knuckle on the opposite side.",
      "exprs": [
       "surprised",
       "amused"
@@ -36918,7 +36918,7 @@
      "key": "kodama_woodlot_braids_frayed",
      "kind": "stillness",
      "ko": "풀린 금줄을 다시 꼰다",
-     "en": "she braids a frayed rope back around the old tree",
+     "en": "The rope marking the oldest cedar has frayed where the trunk has thickened. She plaits fresh straw through the loose ends, leaving space for another year's growth.",
      "exprs": [
       "focused",
       "calm"
@@ -36942,7 +36942,7 @@
      "key": "kodama_falls_single_clear",
      "kind": "stillness",
      "ko": "폭포 소리 사이에서 자기 목소리를 찾는다",
-     "en": "she cups an ear as a single clear note rises through the spray",
+     "en": "A clear note is threading its way through the roar of falling water. She folds a hand behind one ear and matches the pitch until she recognises her own voice.",
      "exprs": [
       "focused",
       "calm"
@@ -36966,7 +36966,7 @@
      "key": "kodama_gate_stills_creak",
      "kind": "mishap",
      "ko": "문을 닫아도 삐걱임이 이어진다",
-     "en": "she stills the gate but its creak repeats behind her",
+     "en": "The gate has been shut for several breaths but the hinge keeps singing. She lays her palm on the wood and feels the creak returning through the grain.",
      "exprs": [
       "flustered",
       "surprised"
@@ -36992,7 +36992,7 @@
      "key": "kodama_hut_blows_across",
      "kind": "prank",
      "ko": "빈 가지로 두 음을 낸다",
-     "en": "she blows across two hollow twigs in turn",
+     "en": "Two windfallen twigs have hollow centres of different lengths. She blows across them in turn, trying to reproduce the interval she heard between the trees.",
      "exprs": [
       "playful",
       "amused"
@@ -37018,7 +37018,7 @@
      "key": "kodama_pond_rings_spread",
      "kind": "stillness",
      "ko": "메아리가 수면에 동심원을 만든다",
-     "en": "she hums and rings spread across still water",
+     "en": "The surface is still even though she hears her own humming twice. She leans closer and the second note spreads out from the far bank in perfect circles.",
      "exprs": [
       "calm",
       "gentle",
@@ -37045,7 +37045,7 @@
      "key": "kodama_pass_breaks_whistle",
      "kind": "discovery",
      "ko": "휘파람이 끝나기 전에 답이 온다",
-     "en": "she breaks off a whistle as its answer arrives early",
+     "en": "Before she finishes the first half of a whistle, the answering phrase arrives. She breaks off mid-note and raises a finger to let the echo finish alone.",
      "exprs": [
       "surprised",
       "amused"
@@ -37071,7 +37071,7 @@
      "key": "kodama_wood_turns_fallen",
      "kind": "discovery",
      "ko": "죽은 나무토막에 새순이 난다",
-     "en": "she turns a fallen branch to reveal a pair of new leaves",
+     "en": "A branch set aside for firewood has pushed out two fresh leaves. She turns it over carefully and rubs away just enough dust to expose the roots.",
      "exprs": [
       "surprised",
       "amused"
@@ -37097,7 +37097,7 @@
      "key": "kodama_woodlot_tilts_match",
      "kind": "prank",
      "ko": "나무와 똑같이 기울어 본다",
-     "en": "she tilts to match a leaning trunk and its leaves tilt back",
+     "en": "A crooked trunk seems to lean towards every sound she makes. She inclines her head to match its angle and catches the leaves inclining the other way.",
      "exprs": [
       "playful",
       "amused"
@@ -37123,7 +37123,7 @@
      "key": "kodama_stump_releases_curled",
      "kind": "prank",
      "ko": "나뭇잎 하나가 되돌아온다",
-     "en": "she releases a curled leaf and catches it on its return",
+     "en": "She flicks a curled leaf away to test which way the air is moving. The leaf circles the clearing and settles back in the hollow of her waiting palm.",
      "exprs": [
       "playful",
       "amused"
@@ -37159,49 +37159,49 @@
      "key": "screen",
      "ko": "그림자극 공방",
      "base": "museum_workshop",
-     "en": "a bench of cut paper and thin bamboo screen frames in Joseon Korea"
+     "en": "a Joseon workshop where thin paper buildings hang on threads over a cutting bench, with bamboo ribs and a chest of screens stacked against a clay wall"
     },
     {
      "key": "lane",
      "ko": "흙담 골목",
      "base": "street_alley",
-     "en": "an uphill lane with high earthen walls in Joseon Korea"
+     "en": "a rising alley between tiled houses with tall earthen walls that converge towards a single lamp hook, each doorway set lower than the one before"
     },
     {
      "key": "gate",
      "ko": "산문",
      "base": "home_entry",
-     "en": "a tiled gate with a low threshold in Joseon Korea"
+     "en": "a hill gate with an iron latch close to the ground, a stone sill worn smooth in the middle and a tiny lamp niche below the eaves"
     },
     {
      "key": "slope",
      "ko": "고갯마루",
      "base": "travel_trail",
-     "en": "a winding ridge path between leaning pines in Joseon Korea"
+     "en": "a path along a bare ridge where leaning pines cast crooked shapes across a sequence of pale stones set a stride apart"
     },
     {
      "key": "well",
      "ko": "두레박 우물",
      "base": "park_pond",
-     "en": "a stone well framed by overhanging eaves in Joseon Korea"
+     "en": "a stone well between deep projecting roofs, its wooden winding drum almost hidden above the narrow shaft and a dark bucket suspended from twisted rope"
     },
     {
      "key": "room",
      "ko": "등잔방",
      "base": "home_living",
-     "en": "a papered room with a single wick lamp in Joseon Korea"
+     "en": "a quiet papered room in a Korean courtyard house, two shallow oil lamps on unequal stands and a wick trimmer within reach of the floor mat"
     },
     {
      "key": "yard",
      "ko": "달구경 마당",
      "base": "street_park",
-     "en": "a courtyard paved in alternating pale and dark slabs in Joseon Korea"
+     "en": "a courtyard of alternating dark and pale paving slabs cut by a fine drainage channel, with a blank lime wall below the ridge of the roof"
     },
     {
      "key": "roof",
      "ko": "누각 위",
      "base": "travel_lookout",
-     "en": "a narrow lookout above overlapping tiled roofs in Joseon Korea"
+     "en": "a high timber gallery above a patchwork of dark tiled roofs, narrow alleys cutting wedges through the slope towards the valley floor"
     }
    ],
    "events": [
@@ -37209,7 +37209,7 @@
      "key": "eoduksini_screen_holds_paper",
      "kind": "discovery",
      "ko": "작은 종이 인형이 벽 끝까지 커진다",
-     "en": "she holds a paper figure close to a lamp and its outline fills the wall",
+     "en": "The figure she cut from a scrap of paper has grown too tall for the screen. She draws it back from the lamp until its head fits beneath the frame.",
      "exprs": [
       "surprised",
       "amused"
@@ -37235,7 +37235,7 @@
      "key": "eoduksini_lane_looks_darkness",
      "kind": "mishap",
      "ko": "시선을 내리자 검은 형체가 발밑으로 접힌다",
-     "en": "she looks down and the tall darkness folds under her feet",
+     "en": "Something towers over her at the bend in the lane. Instead of searching for its face she studies her toes, and the entire shape collapses into a fold at her feet.",
      "exprs": [
       "flustered",
       "surprised"
@@ -37265,7 +37265,7 @@
      "key": "eoduksini_gate_strip_shade",
      "kind": "stillness",
      "ko": "문지방에 걸린 그림자를 잡아당긴다",
-     "en": "she tugs a long strip of shade caught on the sill",
+     "en": "She has stepped over the threshold but her shadow is still outside. She grips its trailing edge at the sill and pulls until it comes loose like a strip of cloth.",
      "exprs": [
       "focused",
       "calm"
@@ -37291,7 +37291,7 @@
      "key": "eoduksini_slope_steps_across",
      "kind": "challenge",
      "ko": "발끝에 붙은 어둠을 한 걸음에 넘는다",
-     "en": "she steps across the darkness gathered at her toes",
+     "en": "A patch of darkness has wrapped itself around her toes. Keeping her eyes on the ground, she takes a deliberate step over it before it can rise again.",
      "exprs": [
       "focused",
       "determined",
@@ -37318,7 +37318,7 @@
      "key": "eoduksini_well_bucket_pours",
      "kind": "stillness",
      "ko": "두레박에 그림자만 담겨 올라온다",
-     "en": "she tips a bucket and pours out a patch of darkness",
+     "en": "The bucket feels heavy enough to be full, yet the rim is dry. She tips it sideways and a ribbon of pure darkness spills across the stones.",
      "exprs": [
       "focused",
       "calm"
@@ -37342,7 +37342,7 @@
      "key": "eoduksini_room_lowers_shadow",
      "kind": "discovery",
      "ko": "심지를 낮추자 천장의 그림자가 커진다",
-     "en": "she lowers a wick and a shadow spreads across the ceiling",
+     "en": "She lowers the wick to quiet a flickering lamp. A dark shape expands across the ceiling instead, and she holds her hand flat over the flame to test its height.",
      "exprs": [
       "surprised",
       "amused"
@@ -37372,7 +37372,7 @@
      "key": "eoduksini_yard_tries_catch",
      "kind": "mishap",
      "ko": "돌 틈으로 검은 자락이 빠진다",
-     "en": "she tries to catch the last dark fold slipping between stones",
+     "en": "A long black fold is slipping between two paving stones as though drawn by a current. She pinches the narrowing end just before it disappears into the joint.",
      "exprs": [
       "flustered",
       "surprised"
@@ -37398,7 +37398,7 @@
      "key": "eoduksini_roof_blots_silhouette",
      "kind": "challenge",
      "ko": "지붕보다 커진 그림자를 손바닥으로 가린다",
-     "en": "she blots out a roof-high silhouette with her palm",
+     "en": "The shadow has climbed past the highest roof on the slope. She closes one eye and covers it with her palm, reducing the giant to the width of her hand.",
      "exprs": [
       "focused",
       "determined",
@@ -37429,7 +37429,7 @@
      "key": "eoduksini_lane_shadow_stopped",
      "kind": "mishap",
      "ko": "뒤늦게 멈춘 그림자에 발을 댄다",
-     "en": "she pins the tip of a shadow that stopped a beat late",
+     "en": "Her footsteps have stopped but the shape behind her takes one more stride. She plants her heel on its tip and waits for it to settle into place.",
      "exprs": [
       "flustered",
       "surprised"
@@ -37455,7 +37455,7 @@
      "key": "eoduksini_room_nudges_lamps",
      "kind": "stillness",
      "ko": "두 등불을 모아 그림자를 하나로 합친다",
-     "en": "she nudges two lamps together until their shadows merge",
+     "en": "Two lamplights have given her two shadows that refuse to move together. She slides the lamps towards each other until their edges meet in one clean outline.",
      "exprs": [
       "focused",
       "calm"
@@ -37485,7 +37485,7 @@
      "key": "eoduksini_gate_marks_shrinking",
      "kind": "discovery",
      "ko": "눈높이에 맞춰 줄어드는 문을 잰다",
-     "en": "she marks the shrinking height of a door with a flat hand",
+     "en": "The lintel seems to descend every time she lowers her gaze. She marks its apparent height with one palm and compares it with the fixed line of the hinge.",
      "exprs": [
       "surprised",
       "amused"
@@ -37511,7 +37511,7 @@
      "key": "eoduksini_screen_peels_shadow",
      "kind": "mishap",
      "ko": "잘라낸 종이보다 작은 그림자를 떼어 본다",
-     "en": "she peels a tiny shadow from a much larger cutout",
+     "en": "A paper cutout has left a shadow smaller than her thumbnail. She slips a fingernail beneath the dark edge and lifts it from the paper in one piece.",
      "exprs": [
       "focused",
       "flustered"
@@ -37551,49 +37551,49 @@
      "key": "shop",
      "ko": "비파 수리방",
      "base": "museum_workshop",
-     "en": "a bench of spare pegs and silk strings in Muromachi Japan"
+     "en": "a Muromachi lute workshop with curled shavings of paulownia on the floor, four sizes of tuning peg and silk strings stretched between bench hooks"
     },
     {
      "key": "stage",
      "ko": "객주 마루",
      "base": "stage_dance",
-     "en": "a polished timber stage beside travel chests in Muromachi Japan"
+     "en": "a raised inn stage polished by years of performance, with a folding screen at one end and battered instrument chests stacked beside the steps"
     },
     {
      "key": "lane",
      "ko": "악기 골목",
      "base": "street_alley",
-     "en": "a narrow passage hung with empty instrument cases in Muromachi Japan"
+     "en": "a narrow passage through the instrument makers' quarter, empty pear-shaped cases swinging from hooks between shuttered shops and a low tiled wall"
     },
     {
      "key": "market",
      "ko": "술대 좌판",
      "base": "street_market",
-     "en": "a stall displaying fan-shaped plectrums in Muromachi Japan"
+     "en": "a plectrum seller's stall with graduated fans of boxwood, a little tapping block for testing their tone and scraps of polished horn in a dish"
     },
     {
      "key": "room",
      "ko": "오동나무 창고",
      "base": "home_living",
-     "en": "a dry storeroom with paulownia boards on racks in Muromachi Japan"
+     "en": "a dry timber room where paulownia boards rest on narrow crosspieces and finished soundboards lean face inwards against a row of woven screens"
     },
     {
      "key": "ford",
      "ko": "다리 밑 울림터",
      "base": "water_river",
-     "en": "a resonant wooden bridge above a slow stream in Muromachi Japan"
+     "en": "the hollow beneath a timber bridge where running water amplifies every footfall and flat stones make a little stage between the piles"
     },
     {
      "key": "garden",
      "ko": "연못 연주터",
      "base": "park_pond",
-     "en": "a waterside platform with a low music stand in Muromachi Japan"
+     "en": "a platform built out over a quiet garden pond, four worn grooves in the rail and a low rest for an instrument beside the water"
     },
     {
      "key": "gate",
      "ko": "행렬이 지나는 문",
      "base": "home_entry",
-     "en": "a broad gate under trailing paper streamers in Muromachi Japan"
+     "en": "a wide gate on the procession route with lengths of paper fluttering from a lintel and the tracks of wooden wheels turning sharply below"
     }
    ],
    "events": [
@@ -37601,7 +37601,7 @@
      "key": "biwa_shop_offers_snapped",
      "kind": "mishap",
      "ko": "끊어진 줄이 스스로 매듭을 짓는다",
-     "en": "she offers two snapped ends and the silk knots itself",
+     "en": "A string has snapped just as she reaches the final note. She brings the ends together to measure the gap and watches the loosened silk tie its own knot.",
      "exprs": [
       "flustered",
       "surprised"
@@ -37627,7 +37627,7 @@
      "key": "biwa_stage_lifts_hands",
      "kind": "discovery",
      "ko": "비파를 내려놓아도 마지막 음이 남는다",
-     "en": "she lifts her hands away and the last string keeps vibrating",
+     "en": "The performance ended several moments ago but one string refuses to fall silent. She lifts both hands well clear of the bridge to show where the sound is coming from.",
      "exprs": [
       "surprised",
       "amused"
@@ -37653,7 +37653,7 @@
      "key": "biwa_lane_stops_empty",
      "kind": "mishap",
      "ko": "빈 악기집이 뒤따라온다",
-     "en": "she stops as an empty case bumps against her heel",
+     "en": "A rhythmic knock has followed her down the passage. She stops abruptly, and an empty instrument case bumps her heel before settling upright as if nothing had happened.",
      "exprs": [
       "flustered",
       "surprised"
@@ -37679,7 +37679,7 @@
      "key": "biwa_market_plectrums_together",
      "kind": "prank",
      "ko": "술대 두 개의 소리를 견준다",
-     "en": "she taps two plectrums together and listens to the beat",
+     "en": "Two plectrums of the same size give unexpectedly different notes. She taps their tips together beside her ear and waits for the wavering beat to settle.",
      "exprs": [
       "playful",
       "amused"
@@ -37705,7 +37705,7 @@
      "key": "biwa_room_along_grain",
      "kind": "stillness",
      "ko": "나뭇결 속에서 옛 가락을 찾는다",
-     "en": "she runs a nail along a grain line and recognises a tune",
+     "en": "An old tune seems to be caught in a plank meant for a new lute. She follows a crooked line of grain with her nail until she finds the missing phrase.",
      "exprs": [
       "calm",
       "gentle",
@@ -37732,7 +37732,7 @@
      "key": "biwa_ford_below_bridge",
      "kind": "prank",
      "ko": "다리 밑 메아리에 한 박자를 보탠다",
-     "en": "she adds a beat to the echo below the bridge",
+     "en": "Her last note has come back one beat late from beneath the bridge. She taps the rail in the gap and turns the delayed echo into an accompaniment.",
      "exprs": [
       "playful",
       "amused"
@@ -37758,7 +37758,7 @@
      "key": "biwa_garden_plucks_chord",
      "kind": "stillness",
      "ko": "줄을 켜자 물결 네 줄이 갈라진다",
-     "en": "she plucks a chord and four ripples part on the pond",
+     "en": "Each string has found a slightly different pitch. She sweeps the plectrum across all four and watches four narrow waves travel separately towards the opposite bank.",
      "exprs": [
       "focused",
       "calm"
@@ -37784,7 +37784,7 @@
      "key": "biwa_gate_straightens_carrying",
      "kind": "stillness",
      "ko": "행렬을 놓친 악기의 끈을 바로잡는다",
-     "en": "she straightens the carrying strap of a lute that has fallen behind",
+     "en": "A little lute has fallen behind the procession because its strap is twisted around a peg. She lifts the neck and straightens the loop before the gate swings shut.",
      "exprs": [
       "calm",
       "gentle",
@@ -37811,7 +37811,7 @@
      "key": "biwa_shop_catches_tuning",
      "kind": "mishap",
      "ko": "조이던 줄감개가 거꾸로 돈다",
-     "en": "she catches a tuning peg spinning backward on its own",
+     "en": "Every turn of the peg makes the note lower. She catches it unwinding under her thumb and leans close to see which strand is pulling it backwards.",
      "exprs": [
       "focused",
       "flustered"
@@ -37837,7 +37837,7 @@
      "key": "biwa_stage_boards_answer",
      "kind": "prank",
      "ko": "박자에 맞춰 마룻장이 들썩인다",
-     "en": "she taps a heel and the boards answer in rhythm",
+     "en": "A loose board has started to answer her foot. She changes the rhythm with a sharp heel tap and waits for the floor to attempt the more difficult beat.",
      "exprs": [
       "playful",
       "amused"
@@ -37863,7 +37863,7 @@
      "key": "biwa_room_brushes_sound",
      "kind": "discovery",
      "ko": "먼지를 털자 몸통 안에서 화음이 난다",
-     "en": "she brushes dust from a sound hole and a chord escapes",
+     "en": "Dust has packed the curved opening of an old soundboard. She clears it with the tip of a brush and flinches as a full chord escapes through the gap.",
      "exprs": [
       "surprised",
       "amused"
@@ -37889,7 +37889,7 @@
      "key": "biwa_market_catches_skipping",
      "kind": "mishap",
      "ko": "달아난 술대를 손바닥으로 받는다",
-     "en": "she catches a skipping plectrum with her palm",
+     "en": "The plectrum springs away when she tries its edge against a string. She turns her hand just in time to catch it flat against her palm.",
      "exprs": [
       "flustered",
       "surprised"
@@ -37925,49 +37925,49 @@
      "key": "bench",
      "ko": "북 조임터",
      "base": "museum_workshop",
-     "en": "a low bench with drum hoops and rawhide cords in ancient China"
+     "en": "a drum maker's terrace facing the Eastern Sea, a low bench of wooden hoops and a stretching frame crisscrossed by cords weighted with smooth stones"
     },
     {
      "key": "cliff",
      "ko": "유파산 바위턱",
      "base": "travel_coast",
-     "en": "a basalt ledge above a turbulent sea in ancient China"
+     "en": "a shelf of black rock below Mount Liubo, narrow cracks opening towards the sea and white spray rising high over the outermost ledge"
     },
     {
      "key": "ford",
      "ko": "한 발 여울",
      "base": "water_river",
-     "en": "a ford around one broad stepping stone in ancient China"
+     "en": "a swift ford split around one enormous flat stone whose polished surface bears a single round hollow deep enough to hold a pool of water"
     },
     {
      "key": "bay",
      "ko": "물안개 포구",
      "base": "travel_ferry",
-     "en": "a pier of thick timbers lashed to a post in ancient China"
+     "en": "a sheltered inlet where heavy ropes bind timber piles into a landing, with one great mooring post leaning inland above a trough of salt foam"
     },
     {
      "key": "camp",
      "ko": "군북 마당",
      "base": "travel_camp",
-     "en": "a parade ground lined with tall drums in ancient China"
+     "en": "a level parade ground between rows of large standing drums, mallets hanging from pegs and a raised stone platform at the head of the line"
     },
     {
      "key": "cave",
      "ko": "천둥 굴목",
      "base": "travel_trail",
-     "en": "a trail below a hollow booming cliff in ancient China"
+     "en": "a ledge beneath a hollow cliff in the eastern mountains, a path of loose stones leading past several openings of different widths in the rock"
     },
     {
      "key": "pool",
      "ko": "빗물 못",
      "base": "park_pond",
-     "en": "a circular rain pool with a smooth stone rim in ancient China"
+     "en": "a perfectly round basin fed by rainwater from the mountain, smooth stones forming a low rim and a thin fringe of reeds bending above it"
     },
     {
      "key": "peak",
      "ko": "봉우리 망대",
      "base": "travel_lookout",
-     "en": "a ridge beacon beside a hide wind vane in ancient China"
+     "en": "a signal point on a treeless ridge with a long plain pennant, a hide vane on a pivot and a view across successive banks of cloud"
     }
    ],
    "events": [
@@ -37975,7 +37975,7 @@
      "key": "kui_bench_pulls_thong",
      "kind": "stillness",
      "ko": "가죽끈 하나를 당겨 북소리를 맞춘다",
-     "en": "she pulls one thong until two drum tones agree",
+     "en": "Two sides of the drum are sounding different notes after the damp air loosened the hide. She pulls a single thong tighter and tests the centre with a fingertip.",
      "exprs": [
       "focused",
       "calm"
@@ -38001,7 +38001,7 @@
      "key": "kui_cliff_stamps_spray",
      "kind": "challenge",
      "ko": "한 번 구르자 물보라가 솟는다",
-     "en": "she stamps once and spray rises over the ledge",
+     "en": "The sea has fallen silent just before a surge. She stamps once on the stone and a column of spray springs up directly in line with the print of her foot.",
      "exprs": [
       "focused",
       "determined",
@@ -38028,7 +38028,7 @@
      "key": "kui_ford_balances_current",
      "kind": "challenge",
      "ko": "외발로 균형을 잡고 물살을 가른다",
-     "en": "she balances on one foot and the current splits",
+     "en": "The current has covered every stepping stone but one. She balances on one foot above the water and the stream parts into two smooth channels below her.",
      "exprs": [
       "focused",
       "determined",
@@ -38055,7 +38055,7 @@
      "key": "kui_bay_feels_approach",
      "kind": "stillness",
      "ko": "밧줄의 떨림으로 풍랑을 읽는다",
-     "en": "she feels the approach of a swell in a taut rope",
+     "en": "The water looks deceptively flat inside the landing. She catches a mooring line between both hands and feels the long tremor of a swell still hidden beyond the rocks.",
      "exprs": [
       "focused",
       "calm"
@@ -38081,7 +38081,7 @@
      "key": "kui_camp_stills_beater",
      "kind": "discovery",
      "ko": "북채를 멈춰도 다음 북이 울린다",
-     "en": "she stills her beater as the next drum answers",
+     "en": "She stops the beat in the middle of a roll to test the range of the signal. The next drum answers by itself and she holds the beater perfectly still.",
      "exprs": [
       "surprised",
       "amused"
@@ -38107,7 +38107,7 @@
      "key": "kui_cave_ahead_thunder",
      "kind": "discovery",
      "ko": "천둥보다 먼저 울린 메아리를 듣는다",
-     "en": "she cups an ear to an echo ahead of the thunder",
+     "en": "A rumble comes out of the hollow before the sky has made a sound. She cups an ear to the opening and counts the pause before the thunder arrives.",
      "exprs": [
       "surprised",
       "amused"
@@ -38133,7 +38133,7 @@
      "key": "kui_pool_touches_sends",
      "kind": "stillness",
      "ko": "발끝에서 물결 한 줄만 내보낸다",
-     "en": "she touches the pool with one toe and sends a single ring outward",
+     "en": "The last step sent water over the rim. This time she barely touches the surface with one toe, watching a single unbroken circle reach the far side.",
      "exprs": [
       "calm",
       "gentle",
@@ -38160,7 +38160,7 @@
      "key": "kui_peak_lifts_plain",
      "kind": "challenge",
      "ko": "바람이 끊긴 순간 깃발을 올린다",
-     "en": "she lifts a plain pennant just as the wind falls silent",
+     "en": "Every vane goes slack together as the front passes overhead. She lifts a plain pennant above the rail and waits for the first pull from the opposite direction.",
      "exprs": [
       "focused",
       "determined",
@@ -38187,7 +38187,7 @@
      "key": "kui_bench_millet_grains",
      "kind": "prank",
      "ko": "북면에 놓은 좁쌀로 울림을 본다",
-     "en": "she taps a drum and millet grains gather in a ring",
+     "en": "A patch of slack hide has spoiled the tone. She scatters millet over the drum and taps the rim until the grains outline the quiet spot in a ring.",
      "exprs": [
       "playful",
       "amused"
@@ -38213,7 +38213,7 @@
      "key": "kui_camp_damps",
      "kind": "stillness",
      "ko": "손바닥으로 긴 울림을 멎게 한다",
-     "en": "she damps a long roll with the heel of her hand",
+     "en": "The signal is still rolling after the beat should have ended. She presses the heel of her hand firmly against the centre and feels the vibration die away.",
      "exprs": [
       "focused",
       "calm"
@@ -38239,7 +38239,7 @@
      "key": "kui_ford_measures_single",
      "kind": "stillness",
      "ko": "물속의 둥근 자국 하나를 잰다",
-     "en": "she measures a single round print in wet sand",
+     "en": "Only one perfectly round track remains in the wet sand. She stretches a piece of cord across its widest point before the next ripple can fill it.",
      "exprs": [
       "focused",
       "calm"
@@ -38265,7 +38265,7 @@
      "key": "kui_pool_exhales_beads",
      "kind": "prank",
      "ko": "숨을 내쉬자 빗방울이 튄다",
-     "en": "she exhales and beads of water leap off the rim",
+     "en": "A breath meant to sound the lowest note sets the rim trembling instead. She leans closer as the drops along its edge jump up together like a shower of beads.",
      "exprs": [
       "playful",
       "amused"
@@ -38301,49 +38301,49 @@
      "key": "yard",
      "ko": "장승 깎는 마당",
      "base": "museum_workshop",
-     "en": "a bench with a pine log and a rack of carving tools in Joseon Korea"
+     "en": "A long pine trunk rests on low trestles in a Joseon carving yard. Curled shavings collect below two dark knots opposite a rack of gouges and wooden mallets."
     },
     {
      "key": "fork",
      "ko": "갈림길",
      "base": "travel_trail",
-     "en": "a fork in the road between two upright posts in Joseon Korea"
+     "en": "Above a Joseon market village two carved guardians straddle a fork, one with round eyes facing the ridge and one grinning towards a reed bed along the river."
     },
     {
      "key": "gate",
      "ko": "마을 어귀",
      "base": "home_entry",
-     "en": "a village gate beneath a straw rope in Joseon Korea"
+     "en": "Twisted rice straw stretches between pine posts at the entrance to a Korean hamlet. Strips of white paper hang above cart ruts worn through the packed earth."
     },
     {
      "key": "hill",
      "ko": "고개 돌무지",
      "base": "travel_lookout",
-     "en": "a cairn above two winding tracks in Joseon Korea"
+     "en": "A mound of hand-sized stones crowns a bare Korean saddle between two valleys. The tracks wind out of sight behind separate spurs lined with scrub oak."
     },
     {
      "key": "pine",
      "ko": "소나무 숲",
      "base": "street_park",
-     "en": "a stand of straight pine trunks with ribbons on boughs in Joseon Korea"
+     "en": "In a stand of straight Korean pines, strips of cloth mark two trunks of equal girth. A coil of measuring cord rests on a bed of fallen needles."
     },
     {
      "key": "ford",
      "ko": "마을 경계 여울",
      "base": "water_river",
-     "en": "a stream dividing two fields at a stepping stone in Joseon Korea"
+     "en": "A shallow stream cuts between the paddies of two Joseon villages. One broad stepping stone stands beside a waterlogged stake tangled in a tuft of rice straw."
     },
     {
      "key": "inn",
      "ko": "길손 쉼터",
      "base": "street_diner",
-     "en": "a roadside rest house with a raised platform in Joseon Korea"
+     "en": "A thatched inn on a Joseon hill road has a raised wooden platform, a line of straw sandals under the eaves and a clear view down both valleys."
     },
     {
      "key": "fair",
      "ko": "장승 장터",
      "base": "street_market",
-     "en": "a market stall with miniature unlettered carvings in Joseon Korea"
+     "en": "On a rush mat in a Korean market, little wooden guardians stand in matching pairs behind a row of unfinished blocks and a dish of red pigment."
     }
    ],
    "events": [
@@ -38351,7 +38351,7 @@
      "key": "jangseung_yard_carves_around",
      "kind": "stillness",
      "ko": "옹이 두 개를 살려 눈매를 깎는다",
-     "en": "she carves around two knots to give a post its gaze",
+     "en": "A pair of knots in the new post already look like watchful eyes. She turns the cutting edge away from them and shaves a fine arch above each one.",
      "exprs": [
       "focused",
       "calm"
@@ -38377,7 +38377,7 @@
      "key": "jangseung_fork_turns_forked",
      "kind": "stillness",
      "ko": "뒤바뀐 길표를 돌려 놓는다",
-     "en": "she turns a forked marker back toward the right trail",
+     "en": "A gust has spun the forked waymarker around on its peg. She turns it back until its longer arm points towards the ridge, then wedges a thin chip beneath the joint.",
      "exprs": [
       "focused",
       "calm"
@@ -38403,7 +38403,7 @@
      "key": "jangseung_gate_twist_level",
      "kind": "challenge",
      "ko": "경계선을 넘으려는 먼지바람을 막는다",
-     "en": "she bars a twist of dust with a level palm at the threshold",
+     "en": "A twist of dust is trying to slip across the threshold between the two guardian posts. She holds her palm level above the boundary and the dust curls back on itself.",
      "exprs": [
       "focused",
       "determined",
@@ -38430,7 +38430,7 @@
      "key": "jangseung_hill_settles_capstone",
      "kind": "stillness",
      "ko": "무너진 돌탑에 마지막 돌을 얹는다",
-     "en": "she settles a capstone on a rebuilt cairn",
+     "en": "A loose stone brought down the top half of a little cairn. She steadies the rebuilt stack with one palm and slips the last flat stone onto its narrow crown.",
      "exprs": [
       "calm",
       "gentle",
@@ -38457,7 +38457,7 @@
      "key": "jangseung_pine_stretches_between",
      "kind": "stillness",
      "ko": "짝이 될 두 통나무의 키를 잰다",
-     "en": "she stretches a cord between two trunks to compare their heights",
+     "en": "The two logs chosen for the new guardians grew on different slopes. She draws a cord level between the upright trunks to mark where the taller one needs trimming.",
      "exprs": [
       "focused",
       "calm"
@@ -38483,7 +38483,7 @@
      "key": "jangseung_ford_drifted_upright",
      "kind": "challenge",
      "ko": "떠내려온 말뚝을 다시 세운다",
-     "en": "she sets a drifted post upright in the shallows",
+     "en": "Floodwater has left the boundary stake lying crosswise in the reeds. She levers it upright and packs the wet gravel down around its foot with the heel of her shoe.",
      "exprs": [
       "focused",
       "determined",
@@ -38510,7 +38510,7 @@
      "key": "jangseung_inn_arranges_pebbles",
      "kind": "stillness",
      "ko": "길 잃은 이에게 돌멩이로 길을 그려 준다",
-     "en": "she arranges pebbles into a route for a lost visitor",
+     "en": "The two roads look alike and a traveller has asked for directions. She lays pebbles in a winding line on a flat board and sets a twig across them for the bridge.",
      "exprs": [
       "calm",
       "gentle",
@@ -38537,7 +38537,7 @@
      "key": "jangseung_fair_pairs_carving",
      "kind": "stillness",
      "ko": "외톨이 목각상에 짝을 찾아 준다",
-     "en": "she pairs a lone carving with its mirrored companion",
+     "en": "One little guardian has lost its companion in the jumble of carvings. She turns the figures over and matches the grain on two bases cut from the same log.",
      "exprs": [
       "calm",
       "gentle",
@@ -38564,7 +38564,7 @@
      "key": "jangseung_fork_counts_tracks",
      "kind": "stillness",
      "ko": "갈라지는 발자국 수를 센다",
-     "en": "she counts two sets of tracks parting at the fork",
+     "en": "The muddy prints that arrived together divide near the fork. She counts off the tracks on her fingers, following each trail from the last overlapping heels to the first separate toes.",
      "exprs": [
       "focused",
       "calm"
@@ -38590,7 +38590,7 @@
      "key": "jangseung_yard_wooden_soften",
      "kind": "prank",
      "ko": "한쪽 눈썹을 올려 익살을 더한다",
-     "en": "she tips a wooden brow up to soften a stern expression",
+     "en": "The fresh carving looks so stern that even the sparrows keep away. She pares a sliver from under one eyebrow, lifting it into a teasing arch above the crooked grin.",
      "exprs": [
       "playful",
       "amused"
@@ -38616,7 +38616,7 @@
      "key": "jangseung_gate_tightens_keeps",
      "kind": "stillness",
      "ko": "헐거운 새끼줄을 조인다",
-     "en": "she tightens the rope that keeps a pair of posts aligned",
+     "en": "The straw rope has stretched between the two gateposts. She works a short stick through its slack loop and twists until the posts stand parallel again.",
      "exprs": [
       "focused",
       "calm"
@@ -38642,7 +38642,7 @@
      "key": "jangseung_hill_shades_check",
      "kind": "discovery",
      "ko": "고갯길 두 마을의 불빛을 확인한다",
-     "en": "she shades her eyes to check both distant village lights",
+     "en": "Mist has swallowed the far side of the pass. She cups both hands around her eyes to cut the glare nearby and picks out a small cluster of lights in each valley.",
      "exprs": [
       "surprised",
       "amused"
@@ -38682,49 +38682,49 @@
      "key": "mint",
      "ko": "엽전 손질방",
      "base": "museum_workshop",
-     "en": "a workbench with coin files and bamboo trays in Ming China"
+     "en": "Square files lie in grooves along a bench in a Ming coin workshop. A shallow bamboo sieve catches brass filings below a stack of smooth unfinished discs."
     },
     {
      "key": "quay",
      "ko": "운하 환전소",
      "base": "street_shop",
-     "en": "a waterside exchange of balances and drawers in Ming China"
+     "en": "A wooden exchange counter projects over the stone quay of a Ming canal. Pairs of shallow balance pans hang above drawers fitted with round porcelain pulls."
     },
     {
      "key": "pond",
      "ko": "세 돌 연못",
      "base": "park_pond",
-     "en": "a merchant pond with three round stepping stones in Ming China"
+     "en": "Three circular stepping stones rise between broad lotus leaves in a Chinese merchant's pond. A carved toad with three feet guards the lip of the overflow."
     },
     {
      "key": "market",
      "ko": "복물 장터",
      "base": "street_market",
-     "en": "a stall of red cords and plain coin charms in Ming China"
+     "en": "Skeins of red silk hang from the rafters of a Ming market booth. Plain round charms with square holes lie sorted by size in little wicker dishes."
     },
     {
      "key": "garden",
      "ko": "달문 정원",
      "base": "street_park",
-     "en": "a round gate overlooking low garden terraces in Ming China"
+     "en": "A round opening in a white garden wall frames low terraces of rock and clipped shrubs. A path of square tiles climbs towards a Chinese pavilion."
     },
     {
      "key": "boat",
      "ko": "돈궤 나루",
      "base": "travel_ferry",
-     "en": "a canal landing stacked with strapped chests in Ming China"
+     "en": "Iron bands hold the lids of camphorwood chests shut on a Ming canal landing. A sloping plank spans the gap between the last chest and a moored barge."
     },
     {
      "key": "tea",
      "ko": "찻집 계산대",
      "base": "street_cafe",
-     "en": "a tea counter with an abacus beside glazed cups in Ming China"
+     "en": "Glazed teacups stand on a dark counter in a Chinese canal town. The polished beads of a wooden abacus reflect the curved spout of a copper kettle."
     },
     {
      "key": "well",
      "ko": "안뜰 샘",
      "base": "water_river",
-     "en": "a spring running into a small square basin in Ming China"
+     "en": "A spring runs out of a cleft in a garden rock into a square stone basin. A few old cash coins lie wedged between the pebbles below."
     }
    ],
    "events": [
@@ -38732,7 +38732,7 @@
      "key": "jinchan_mint_checks_square",
      "kind": "stillness",
      "ko": "엽전 구멍으로 빛을 살핀다",
-     "en": "she checks the square of light cast by a coin",
+     "en": "One corner of a newly filed coin still feels rough. She holds it up to the light and turns it until a tiny tooth appears in the square projected on her palm.",
      "exprs": [
       "focused",
       "calm"
@@ -38758,7 +38758,7 @@
      "key": "jinchan_quay_steadies_balance",
      "kind": "mishap",
      "ko": "저울 양쪽에 동전이 하나씩 불어난다",
-     "en": "she steadies a balance as an extra coin appears on either side",
+     "en": "The instant the balance settles, a second coin sprouts from the one in each pan. She catches the swinging beam between two fingers as both new coins tip onto their rims.",
      "exprs": [
       "flustered",
       "surprised"
@@ -38784,7 +38784,7 @@
      "key": "jinchan_pond_follows_skipping",
      "kind": "prank",
      "ko": "세 돌을 건너는 동전을 따라 뛴다",
-     "en": "she follows a skipping coin over three stones",
+     "en": "A coin has slipped through her fingers and begun to skip across the water. She hops after it over three round stones, reaching ahead to catch its next bounce.",
      "exprs": [
       "playful",
       "amused"
@@ -38810,7 +38810,7 @@
      "key": "jinchan_market_sweeps_loose",
      "kind": "challenge",
      "ko": "끊긴 엽전 끈을 한 번에 꿴다",
-     "en": "she sweeps a loose cord through a stack of aligned coins",
+     "en": "A frayed knot has given way and the whole string of cash has come loose. She lines up the square holes and sends the stiff end of the cord through in one stroke.",
      "exprs": [
       "focused",
       "determined",
@@ -38837,7 +38837,7 @@
      "key": "jinchan_garden_frames_round",
      "kind": "stillness",
      "ko": "달문과 엽전 구멍을 포갠다",
-     "en": "she frames a round gate inside a square hole",
+     "en": "From this bend in the garden path the moon gate looks just small enough. She brings a coin towards her eye until the round opening touches all four sides of the square.",
      "exprs": [
       "focused",
       "calm"
@@ -38861,7 +38861,7 @@
      "key": "jinchan_boat_counts_chimes",
      "kind": "discovery",
      "ko": "닫힌 돈궤 속 울림으로 수를 센다",
-     "en": "she counts the chimes inside a sealed chest",
+     "en": "A jolt has set the coins ringing inside a chest still strapped shut. She presses an ear to the lid and folds down a finger at each distinct chime.",
      "exprs": [
       "surprised",
       "amused"
@@ -38887,7 +38887,7 @@
      "key": "jinchan_tea_slides_wandering",
      "kind": "stillness",
      "ko": "저절로 움직인 주판알을 되돌린다",
-     "en": "she slides a wandering abacus bead back into place",
+     "en": "A bead has crept across the abacus on its own, adding a coin to the price of tea. She slides it back with a fingernail and holds it against the frame.",
      "exprs": [
       "focused",
       "calm"
@@ -38913,7 +38913,7 @@
      "key": "jinchan_well_fishes_basin",
      "kind": "stillness",
      "ko": "샘물에서 주인 잃은 동전을 건진다",
-     "en": "she fishes a lost coin from a basin with a loop of thread",
+     "en": "A loose coin has fallen into the spring and lodged upright between two stones. She works a loop of thread through its square hole and draws it dripping out of the basin.",
      "exprs": [
       "calm",
       "gentle",
@@ -38940,7 +38940,7 @@
      "key": "jinchan_mint_picks_bearing",
      "kind": "discovery",
      "ko": "세 점이 찍힌 엽전을 골라낸다",
-     "en": "she picks out a disc bearing three raised dots",
+     "en": "One disc rocks when she runs a finger across a row of smooth blanks. She picks it out and turns it over to reveal three raised dots arranged in a triangle.",
      "exprs": [
       "surprised",
       "amused"
@@ -38966,7 +38966,7 @@
      "key": "jinchan_quay_holds_spare",
      "kind": "stillness",
      "ko": "거스름돈 한 닢을 돌려준다",
-     "en": "she holds out a spare coin that slipped into her change",
+     "en": "Two coins stuck together in her change. She rubs the rims apart with her thumb and holds out the extra piece on her open palm for the seller to take back.",
      "exprs": [
       "calm",
       "gentle",
@@ -38993,7 +38993,7 @@
      "key": "jinchan_pond_lotus_rolling",
      "kind": "prank",
      "ko": "연잎에 굴러온 엽전을 멈춘다",
-     "en": "she tips a lotus leaf to stop a rolling coin",
+     "en": "A rolling coin has landed on a lotus leaf and is heading straight for the edge. She lifts the stem just enough to send it circling back into the hollow centre.",
      "exprs": [
       "playful",
       "amused"
@@ -39019,7 +39019,7 @@
      "key": "jinchan_market_shakes_three",
      "kind": "prank",
      "ko": "엽전 꾸러미를 흔들어 장단을 맞춘다",
-     "en": "she shakes three strings of cash into a syncopated rhythm",
+     "en": "Three strings of cash knock together as she gathers them up. She gives the shortest one an extra shake between the beats of the other two, playing a lilting rhythm.",
      "exprs": [
       "playful",
       "amused"
@@ -39055,49 +39055,49 @@
      "key": "lime",
      "ko": "회벽 공방",
      "base": "museum_workshop",
-     "en": "a plasterer's bench with trowels and cedar floats in Edo Japan"
+     "en": "A plasterer's bench in an Edo castle town holds cedar floats in several widths, a shallow wooden tub of lime and an iron trowel with a curved handle."
     },
     {
      "key": "pass",
      "ko": "규슈 고갯길",
      "base": "travel_trail",
-     "en": "a dusty pass between banks of bamboo in Edo Japan"
+     "en": "On a Kyushu pass tall bamboo crowds both banks of an old post road. The tips of fallen leaves gather along a straight crease across the dust."
     },
     {
      "key": "lane",
      "ko": "성밑 골목",
      "base": "street_alley",
-     "en": "a narrow lane between tiled plaster walls in Edo Japan"
+     "en": "A lane in an Edo castle town doubles back between white lime walls. Three courses of dark tiles cap each wall and a stone drain hugs the bend."
     },
     {
      "key": "door",
      "ko": "아랫문",
      "base": "home_entry",
-     "en": "a wicket with a low sliding panel in Edo Japan"
+     "en": "A small wicket is set inside a much larger timber gate on a Japanese highway. A sliding panel near the sill runs in a groove half clogged with grit."
     },
     {
      "key": "bridge",
      "ko": "외나무다리",
      "base": "water_river",
-     "en": "a log bridge ending at a sheer bank in Edo Japan"
+     "en": "Rough logs lashed together span a ravine in Kyushu. At the far end a sheer bank of earth rises beside a path barely wide enough for a sandal."
     },
     {
      "key": "post",
      "ko": "역참",
      "base": "street_diner",
-     "en": "a roadside inn with a stand of walking sticks in Edo Japan"
+     "en": "A rack of bamboo walking sticks stands below the deep eaves of a Japanese post inn. A short length of polished wood lies across the lower pegs."
     },
     {
      "key": "shore",
      "ko": "해변 샛길",
      "base": "water_beach",
-     "en": "a sandy path with a sharp line of pebbles in Edo Japan"
+     "en": "Wind has blown fine sand across a coastal path in Kyushu. A stripe of dark pebbles runs straight from a clump of beach grass to a rocky outcrop."
     },
     {
      "key": "ridge",
      "ko": "성벽 위",
      "base": "travel_lookout",
-     "en": "a castle walk of interlocking stone blocks in Edo Japan"
+     "en": "Along the outer walk of a Japanese castle, great irregular blocks lock together without mortar. A single flat wedge sticks out above the lowest course of stone."
     }
    ],
    "events": [
@@ -39105,7 +39105,7 @@
      "key": "nurikabe_lime_draws_trowel",
      "kind": "stillness",
      "ko": "벽 한 조각을 흙손으로 얇게 편다",
-     "en": "she draws a trowel across a patch of plaster until its edge disappears",
+     "en": "A sliver of wall has come away in one piece and still holds its shape. She presses it flat with a trowel, feathering the wet edges until the seam disappears.",
      "exprs": [
       "focused",
       "calm"
@@ -39131,7 +39131,7 @@
      "key": "nurikabe_pass_bottom_unseen",
      "kind": "challenge",
      "ko": "지팡이로 발치를 쳐 길을 연다",
-     "en": "she taps the very bottom of an unseen wall and the path opens",
+     "en": "The clear way ahead has stopped her as firmly as stone. She taps the very foot of the invisible wall with her stick and the dust rushes through the opening.",
      "exprs": [
       "focused",
       "determined",
@@ -39162,7 +39162,7 @@
      "key": "nurikabe_lane_sidesteps_plaster",
      "kind": "mishap",
      "ko": "옆으로 돌 때마다 담도 길어진다",
-     "en": "she sidesteps and a plaster wall extends another span",
+     "en": "Each time she tries to go around the end of the plaster wall another length grows out of it. She sidesteps again with one hand poised to catch the advancing corner.",
      "exprs": [
       "flustered",
       "surprised"
@@ -39192,7 +39192,7 @@
      "key": "nurikabe_door_holds_thread",
      "kind": "discovery",
      "ko": "문 아래 작은 틈에서 바람을 찾는다",
-     "en": "she holds a thread to a low gap and it blows sideways",
+     "en": "A loose fibre stirs beside a door that seems sealed on every side. She lowers a thread towards the sill and watches it blow sideways above a hairline gap.",
      "exprs": [
       "surprised",
       "amused"
@@ -39218,7 +39218,7 @@
      "key": "nurikabe_bridge_flattens_against",
      "kind": "mishap",
      "ko": "다리 끝 빈 공간에 손바닥이 눌린다",
-     "en": "her palm flattens against empty air at the end of a bridge",
+     "en": "The bridge looks clear all the way across, but her outstretched hand stops just short of the far end. Her palm flattens against empty air as she leans into it.",
      "exprs": [
       "flustered",
       "surprised"
@@ -39248,7 +39248,7 @@
      "key": "nurikabe_post_chooses_shortest",
      "kind": "stillness",
      "ko": "긴 지팡이 대신 짧은 막대를 고른다",
-     "en": "she chooses the shortest stick to reach a hidden latch",
+     "en": "The space beneath the hidden latch is too tight to swing a walking staff. She puts the long one back and tests the shortest stick across the width of her palm.",
      "exprs": [
       "focused",
       "calm"
@@ -39274,7 +39274,7 @@
      "key": "nurikabe_shore_brushes_across",
      "kind": "stillness",
      "ko": "모래 위 발자국이 일렬로 멎는다",
-     "en": "she brushes a line across the place where every track stops",
+     "en": "Every trail of footprints in the sand ends with the toes against the same straight line. She brushes loose grains along it, exposing a sharp ridge that holds them back.",
      "exprs": [
       "focused",
       "calm"
@@ -39300,7 +39300,7 @@
      "key": "nurikabe_ridge_nudges_loose",
      "kind": "stillness",
      "ko": "빠진 돌 한 장을 밀어 넣는다",
-     "en": "she nudges a loose block flush and the whole course shifts",
+     "en": "One flat stone has worked its way out of the lowest row. She slides it into the gap with the heel of her hand and the entire course shifts sideways.",
      "exprs": [
       "focused",
       "calm"
@@ -39326,7 +39326,7 @@
      "key": "nurikabe_pass_reaches_knock",
      "kind": "challenge",
      "ko": "위쪽을 건드려도 꿈쩍하지 않는다",
-     "en": "she reaches high to knock and the invisible surface stays firm",
+     "en": "The unseen obstruction seems hollow near the top. She reaches up to knock on it and feels the blow come straight back through her knuckles without moving the wall at all.",
      "exprs": [
       "focused",
       "determined",
@@ -39357,7 +39357,7 @@
      "key": "nurikabe_lime_lifts_print",
      "kind": "discovery",
      "ko": "손자국만 남기고 회벽이 사라진다",
-     "en": "she lifts her palm and a print hangs in empty air",
+     "en": "Fresh plaster clings to her palm as she tests whether the patch has set. She draws her hand away and the wall vanishes, leaving a single white handprint hanging in space.",
      "exprs": [
       "surprised",
       "amused"
@@ -39383,7 +39383,7 @@
      "key": "nurikabe_lane_lowers_lantern",
      "kind": "stillness",
      "ko": "등불로 막힌 길의 모서리를 찾는다",
-     "en": "she lowers a lantern until a sharp corner appears in the glow",
+     "en": "The way is blocked but the lantern shows an empty passage. She lowers it slowly until the pool of light on the ground folds sharply around an invisible corner.",
      "exprs": [
       "focused",
       "calm"
@@ -39413,7 +39413,7 @@
      "key": "nurikabe_door_flicks_catch",
      "kind": "challenge",
      "ko": "걸쇠를 풀자 벽이 접힌다",
-     "en": "she flicks a low catch and the barrier folds like a fan",
+     "en": "A tiny catch stands proud of the lowest panel where the wall meets the floor. She flicks it free and the solid barrier pleats itself into a fan beside her.",
      "exprs": [
       "focused",
       "determined",

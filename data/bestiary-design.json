@@ -27929,9 +27929,9 @@
       "body": "willowy"
      },
      "role": "a mask player opening the last round of a Joseon market performance",
-     "held": "her right hand holding the painted lower jaw of a dance mask beside her hip, her left hand tugging its braided hinge cord",
-     "scene": "a straw ring in a southern Korean market, a folded canopy and empty reed mats",
-     "light": "oblique afternoon sun through a hemp canopy",
+     "held": "her right hand holding the lower half of a painted dance mask clear of her face, her left hand pulling its hinge cord taut to begin the dialogue",
+     "scene": "In a market yard in southern Joseon Korea, a straw rope marks the acting circle. An empty horsehair hat waits on a cushion under a hemp awning, with thatched stalls beyond.",
+     "light": "Late afternoon sun sifts through the awning and throws the moving teeth of the mask across her sleeve.",
      "colours": "lacquer-red, indigo and ivory, silver fittings, with small accents of saffron.",
      "colours_alt": {
       "main": "indigo",
@@ -27964,10 +27964,10 @@
       },
       "makeup": "a thin violet line above the lashes, rose beige lips",
       "role": "a maker of masks for a riverside troupe",
-      "held": "her right hand steadying an unfinished wooden chin, her left hand rubbing the rounded edge with horsetail grass",
-      "scene": "a Joseon carving shed by the Nakdong, curls of alder around a low block",
-      "light": "cool skylight and reflected river light",
-      "costume": "a rolled-sleeve jeogori over a gathered knee-length chima, long hemp apron and cloth gaiters",
+      "held": "her right hand cradling an unfinished alder chin against a work block, her left hand drawing a twist of rough horsetail along the lip",
+      "scene": "An open carving shed overlooks the Nakdong. Spare chins hang by length from a beam above pots of pigment, and fresh curls of wood blow towards the water steps.",
+      "light": "Morning light rebounds off the river onto the underside of the chin, picking out the last tool marks.",
+      "costume": "Indigo cotton jeogori, sleeves rolled above a flax apron dusted with alder chips, red bands on the gathered chima, an ivory tassel at the tie, wrapped shins and straw sandals",
       "exposure": "a deep neckline with natural cleavage, loosened ties and bare forearms",
       "sil": "work_apron",
       "hair": "chignon",
@@ -27975,12 +27975,12 @@
       "chest": "cleavage"
      },
      "makeup": "a fine sweep of brown liner, soft apricot lips",
-     "costume": "a tied jeogori over wide baji bound at the ankles, striped sleeve ends and straw shoes",
+     "costume": "A lacquer-red ramie jeogori with indigo ties, ivory hemp baji gathered with braided ankle cords, saffron patchwork at the elbows and a silver whistle tucked above woven straw shoes",
      "exposure": "a deep neckline with natural cleavage, loose collar and a narrow strip of waist",
      "label": "JOSEON KOREA",
      "traits_label": "Yeongno traits",
      "traits": "two short swept horns above her temples and a slim tail with a ridge of tiny lacquer-red scales curving beside one calf",
-     "materials": "woven cloth, paired mask brows picked out in silk thread, polished fittings and natural skin",
+     "materials": "springy horsehair knots, the soft nap of hemp, ridges of paint on a hand-carved alder jaw and a bright nick of silver",
      "top": "tips of her horns or crown of her hair",
      "sharp": "her eyes, hands and the fine details of her clothing",
      "constraint": "Joseon Korea dress and architecture, no modern objects or writing",
@@ -28005,10 +28005,10 @@
       "lips": "thin_bow",
       "body": "statuesque"
      },
-     "role": "a breaker of false oaths",
-     "held": "her right hand gripping the pincer sword upright, her left hand offering a broken wax seal",
-     "scene": "a court of enchanted scales suspended on chains above a tiled pit",
-     "light": "amber fire beneath translucent tiles",
+     "role": "a breaker of false oaths before the scales of the sky court",
+     "held": "her right hand presenting the pincer sword point up beside the nearer scale, her left palm displaying the two halves of a cracked wax seal",
+     "scene": "The roofless court hangs above a tiled abyss. One great balance pan holds a sumptuous empty robe, the other a bare copper button that has pulled it almost to the floor.",
+     "light": "At dusk amber fire beneath the tiles catches the broken seal and silhouettes each link of the balance chains.",
      "colours": "rich lacquer-red, pale indigo and ivory, antique gold fittings, with small accents of saffron.",
      "colours_alt": {
       "main": "pale indigo",
@@ -28041,9 +28041,9 @@
       },
       "makeup": "soft taupe around the eyes, light peach lips",
       "role": "the warden of the last stair to heaven",
-      "held": "her right hand resting the closed blade against her shoulder, her left hand counting carved tally beads",
-      "scene": "a white staircase fading through clouds above a citadel of bells",
-      "light": "a shaft of dawn on every hundredth step",
+      "held": "her right hand balancing the closed blade against her shoulder, the thumb of her left hand sliding the last of ninety-nine carved beads along a cord",
+      "scene": "A white staircase rises through cloud above a citadel of bells. Beyond the last occupied bead on the balustrade, a single socket stands empty at the threshold of the sky.",
+      "light": "A shaft of dawn strikes the top step and sends a narrow gleam down the blade to her knuckles.",
       "sil": "sky_knight",
       "hair": "bob",
       "bangs": "side",
@@ -28053,7 +28053,8 @@
      "head": "a dancer's crest with two backswept prongs in enchanted enamel",
      "worn": "a pair of carved half-mask pauldrons with spellbound silk inlays",
      "weapon": "a pincer sword whose upper blade closes against a serrated lower jaw — a truth charm between the jaws cracks false seals",
-     "costume": "silk and supple leather, paired mask brows traced in fine embroidery, small matching clasps and contrasting edge bindings"
+     "costume": "Raised silk stitches sketch the enormous eyebrows of a nobleman's mask. Two little hinged teeth meet across the waist fastening, with dangling tally knots ending just below them",
+     "materials": "lacquer sealed with tree resin, scalloped goldwork, soft knots of silk and the translucent core of the truth charm"
     },
     "steampunk": {
      "person": {
@@ -28072,10 +28073,10 @@
       "lips": "small_bow",
       "body": "busty_slender"
      },
-     "role": "an inspector of rigged industrial weighbridges",
-     "held": "her right hand holding the jaw blade open, her left hand showing a hollow test weight",
-     "scene": "a steam freight scale over a canal lock with a rocking balance arm",
-     "light": "hard sun through the iron lattice",
+     "role": "an inspector of rigged industrial weighbridges along the steam port's customs line",
+     "held": "her right hand keeping the open jaw blade level beside a scale pan, her left hand tipping a hollow brass weight to show its false bottom",
+     "scene": "A weighbridge spans the canal lock between bonded warehouses. Its great balance arm has slewed to one side although the freight cradle is empty, exposing a hidden counterweight among the girders.",
+     "light": "Noon shines through the iron lattice, drawing alternating bars across the scale pan and the hollow test weight.",
      "colours": "muted lacquer-red, deep indigo and ivory, brass fittings, with small accents of saffron.",
      "colours_alt": {
       "main": "deep indigo",
@@ -28108,9 +28109,9 @@
       },
       "makeup": "a light bloom of coral on the cheeks, soft coral lips",
       "role": "a mechanical satirist at a music hall",
-      "held": "her right hand raising the closed sword like a baton, her left hand pulling a velvet curtain cord",
-      "scene": "a footlit stage with clockwork mouths set into the proscenium",
-      "light": "rose gaslight across the boards",
+      "held": "her right hand raising the closed sword like a conductor's baton, her left hand pulling the curtain cord to set the brass mouths in motion",
+      "scene": "Beyond the velvet wings of a mechanical music hall, a row of enormous clockwork lips lines the proscenium. Each mouth opens a little wider than the one before it.",
+      "light": "Rose gas flames along the stage apron shine up under the painted brows and glint on the last exposed gear.",
       "sil": "cage_crinoline",
       "hair": "hime",
       "bangs": "curtain",
@@ -28120,7 +28121,8 @@
      "head": "a dancer's crest with two backswept prongs in riveted metal",
      "worn": "a pair of carved half-mask pauldrons with miniature pressure valves",
      "weapon": "a pincer sword whose upper blade closes against a serrated lower jaw — a cam and steam ram close the toothed blade",
-     "costume": "woven twill and oiled leather, paired mask brows traced in punched leather, small matching clasps and contrasting edge bindings"
+     "costume": "A double row of toothed catches bites into red saddle leather. Punched eyebrows arch over each pocket slit, and a short watch chain carries a hollow counterfeit weight",
+     "materials": "hammered brass beside recessed rivets, buffed leather on the gripping surfaces and a thin film of oil between working jaws"
     },
     "cyberpunk": {
      "person": {
@@ -28139,10 +28141,10 @@
       "lips": "thin_bow",
       "body": "pear"
      },
-     "role": "a bounty agent reclaiming stolen identities",
-     "held": "her right hand locking the pincer sword around a loose data cable, her left hand holding its glowing plug",
-     "scene": "a rooftop exchange with rows of blank mirrored terminals",
-     "light": "cyan pulses across wet concrete",
+     "role": "a bounty agent reclaiming stolen identities from the high district's data brokers",
+     "held": "her right hand closing the sword jaws around a loose data cable, her left hand holding its glowing plug away from the fibre tap",
+     "scene": "On a rooftop above the neon financial quarter, rows of mirrored identity terminals face an empty auction pit. Severed cables snake through rainwater towards a single active terminal.",
+     "light": "Midnight pulses of cyan travel from the plug to the blade and break into ripples in the puddles.",
      "colours": "vivid lacquer-red, cool indigo and ivory, chrome fittings, with small accents of saffron.",
      "colours_alt": {
       "main": "cool indigo",
@@ -28174,10 +28176,10 @@
        "body": "hourglass"
       },
       "makeup": "a fine sweep of brown liner, pale pink lips",
-      "role": "a host exposing counterfeit luxury goods",
-      "held": "her right hand balancing the blade flat, her left hand displaying a hollow imitation gem",
-      "scene": "a neon auction booth with rotating transparent pedestals",
-      "light": "magenta spotlights cut by laser grids",
+      "role": "a host exposing counterfeit luxury goods on the night exchange's auction feed",
+      "held": "her right hand supporting the flat blade horizontally as a testing shelf, her left hand rotating a hollow imitation gem above its sensor",
+      "scene": "Inside a glass auction booth, a necklace floats in separated pieces over a velvet turntable. A wall of magnifying lenses enlarges the bubbles trapped inside the stones.",
+      "light": "Magenta stage beams skim the turntable while a white inspection spot reveals the false gem's empty centre.",
       "sil": "idol",
       "hair": "lob",
       "bangs": "curtain",
@@ -28187,7 +28189,8 @@
      "head": "a dancer's crest with two backswept prongs in edge-lit black glass",
      "worn": "a pair of carved half-mask pauldrons with a flexible circuit mesh",
      "weapon": "a pincer sword whose upper blade closes against a serrated lower jaw — a fibre tap in the lower edge strips stolen codes",
-     "costume": "smart fabric and flexible polymer, paired mask brows traced in electroluminescent piping, small matching clasps and contrasting edge bindings"
+     "costume": "Flexible fibre bundles follow the jaw muscles of a dance mask in sweeping curves from hip to ribs. A snap tab hides the port for testing stolen identities",
+     "materials": "ink-dark glass at grazing angles, foil seals that break into spectral flecks and a hard chrome glint along the cable tap"
     },
     "mecha": {
      "person": {
@@ -28206,10 +28209,10 @@
       "lips": "thin_bow",
       "body": "long_legged"
      },
-     "role": "a boarding pilot breaching armour seams",
-     "held": "her right hand bracing the jaw sword against a split hatch, her left hand gripping the manual release",
-     "scene": "a breached cargo lock inside a pressurised orbital dock",
-     "light": "hard blue emergency strips",
+     "role": "a boarding pilot breaching armour seams at the fleet's outer lock",
+     "held": "her right hand wedging the lower jaw of the sword beneath a buckled hatch lip, her left fingers curled around the manual pressure release",
+     "scene": "At a carrier boarding lock the inner hatch has peeled away along a line of sheared bolts. A yellow safety curtain hangs slack inside the sealed docking tunnel.",
+     "light": "Blue emergency strips trace the lifted seam, with a white reflection along the hydraulic ram each time it moves.",
      "colours": "dark lacquer-red, bright indigo and ivory, gunmetal fittings, with small accents of saffron.",
      "colours_alt": {
       "main": "bright indigo",
@@ -28241,10 +28244,10 @@
        "body": "statuesque"
       },
       "makeup": "a wash of muted peach across the cheeks, apricot lips",
-      "role": "a dockside salvage grader",
-      "held": "her right hand lowering the blade to a test plate, her left hand weighing a recovered latch",
-      "scene": "a reclamation bay under nested magnetic cranes",
-      "light": "soft white light off a furnace shield",
+      "role": "a dockside salvage grader who sorts captured hardware for reuse",
+      "held": "her right hand easing the sword jaws onto a sample plate, her left hand weighing a recovered latch against the resistance of its spring",
+      "scene": "In the orbital reclamation bay, magnetic cranes hang in descending sizes over trays of stripped hinges. A covered furnace stands beyond a barrier of cloudy heat glass.",
+      "light": "Furnace light diffuses through the glass and brings out the different wear patterns on the latch and sample plate.",
       "sil": "work_frame",
       "hair": "low_pony",
       "bangs": "back",
@@ -28254,7 +28257,8 @@
      "head": "a dancer's crest with two backswept prongs in ceramic armour",
      "worn": "two half-mask reliefs fitted directly over her shoulder plates",
      "weapon": "a pincer sword whose upper blade closes against a serrated lower jaw — opposed hydraulic cutters snap shut over armour seams",
-     "costume": "carbon composite and shock-absorbing mesh, paired mask brows traced in laser-cut vents, small matching clasps and contrasting edge bindings"
+     "costume": "Interlocking ceramic teeth protect the coupling points. The lower row slides clear of the waist when she turns, revealing coarse mesh and a tether for salvaged parts",
+     "materials": "grainy ceramic fracture edges, dense carbon braid, a bright piston shaft inside the cutter and dark lubricant caught in the grooves"
     },
     "solarpunk": {
      "person": {
@@ -28273,10 +28277,10 @@
       "lips": "small_bow",
       "body": "voluptuous"
      },
-     "role": "a materials recovery designer",
-     "held": "her right hand holding the sword across her waist, her left hand lifting a strip of peeled laminate",
-     "scene": "a bright terraced recycling plant with solar sorting belts and rooftop gardens",
-     "light": "sun reflected off white sorting trays",
+     "role": "a materials recovery designer separating composite waste at the terrace plant",
+     "held": "her right hand angling the sword across her waist to separate two bonded sheets, her left hand drawing out a curling ribbon of clean fibre",
+     "scene": "A sorting terrace slopes gently from a planted roof towards clear vats of reclaimed pulp. On a solar conveyor, discarded panels emerge in separate layers like the leaves of an open book.",
+     "light": "Bright morning sun penetrates the thin laminate and paints its weave on the pale sorting belt.",
      "colours": "light lacquer-red, fresh indigo and ivory, aluminium fittings, with small accents of saffron.",
      "colours_alt": {
       "main": "fresh indigo",
@@ -28308,10 +28312,10 @@
        "body": "hourglass"
       },
       "makeup": "soft shading at the outer lashes, soft rose lips",
-      "role": "a public advocate testing refill tokens",
-      "held": "her right hand resting the closed sword at her side, her left hand offering a token with a missing core",
-      "scene": "an open civic atrium beneath photovoltaic fins, reusable vessels in curved racks",
-      "light": "late sun filtered through climbing vines",
+      "role": "a public advocate testing refill tokens at the city's first circular market",
+      "held": "her right hand resting the closed sword against its heel on the paving, her left hand holding a defective refill token up to the public scanner",
+      "scene": "In a circular civic atrium, reusable vessels ride a spiral rack beneath photovoltaic fins. One return chute has rejected a pile of tokens with perfectly hollow cores.",
+      "light": "Low sunlight slips between climbing vines and projects a ring through the token onto the scanner.",
       "sil": "tailored",
       "hair": "double_buns",
       "bangs": "centre",
@@ -28321,7 +28325,8 @@
      "head": "a dancer's crest with two backswept prongs in translucent bioglass",
      "worn": "a pair of carved half-mask pauldrons with photosensitive resin seams",
      "weapon": "a pincer sword whose upper blade closes against a serrated lower jaw — solar actuators peel bonded materials apart for reuse",
-     "costume": "solar knit and plant-resin composite, paired mask brows traced in light-catching seams, small matching clasps and contrasting edge bindings"
+     "costume": "A strip of reclaimed sailcloth preserves its old zigzag repairs. Peelable resin scales overlap like a folding jaw, with a sample loop of sorted fibres at the hip",
+     "materials": "light passing through pressed fibre laminates, soft recycled yarn and clean aluminium rollers with a satin finish"
     }
    }
   },
@@ -28369,9 +28374,9 @@
       "body": "voluptuous"
      },
      "role": "a mirage watcher on the Ming coast",
-     "held": "her right hand raising a hinged shell to eye level, her left hand steadying a small sighting tube at her waist",
-     "scene": "a sea tower near Penglai, wet railings and a fleet of empty junks below",
-     "light": "pale sunrise through salt haze",
+     "held": "her right hand lifting a hinged shell just outside her line of sight, her left hand resting a short bamboo sighting tube against her waist",
+     "scene": "From a timber sea tower at Penglai the tiled roofs descend towards a harbour of furled sails. Farther out, the same roofs hang inverted in a thin layer of mist.",
+     "light": "The rising sun turns the haze peach and catches a second, much smaller sunrise on the shell's inner lip.",
      "colours": "lagoon-teal, pearl-white and lilac, silver fittings, with small accents of coral.",
      "colours_alt": {
       "main": "pearl-white",
@@ -28403,11 +28408,11 @@
        "body": "wasp_waist"
       },
       "makeup": "soft taupe around the eyes, light peach lips",
-      "role": "a painter of imagined islands",
-      "held": "her right hand carrying a wet brush, her left hand holding a silk panel with a floating pavilion",
-      "scene": "a Ming waterside studio with oyster pigments and scroll weights",
-      "light": "afternoon light through bamboo blinds",
-      "costume": "a short tied cross-collar ao and voluminous high-waisted pleated skirt, pearl-edged shoes",
+      "role": "a painter of imagined islands who records vanishing coastlines in a Ming studio",
+      "held": "her right hand lifting a wet brush away from a painted shore, her left hand holding the silk taut by its weighted lower corner",
+      "scene": "Bamboo blinds frame a Ming waterfront studio. Open dishes of shell pigment surround a half-painted island whose last pavilion seems to continue into the real mist beyond the window.",
+      "light": "Afternoon stripes cross the painting table, leaving the wet roof tiles brighter than the dry mountain washes.",
+      "costume": "A pearl-white Ming ao fastened with shell buttons above a full pleated lagoon skirt, lilac silk at the hem, a tasselled brush case and soft cloth shoes",
       "exposure": "a deep neckline with natural cleavage, a loosened collar and a glimpse of ankle",
       "sil": "jacket_full_skirt",
       "hair": "double_buns",
@@ -28415,12 +28420,12 @@
       "chest": "sideboob"
      },
      "makeup": "a wash of muted peach across the cheeks, pale rose lips",
-     "costume": "layered silk robes under an open long-sleeved Ming coat with broad trailing cuffs and tiny shell buttons",
+     "costume": "Lagoon silk lined with layers of pearl-white gauze, wide cuffs bearing a pale lilac border of upturned eaves, a coral knot at the waist and embroidered cloud slippers",
      "exposure": "a deep neckline with natural cleavage, open collar and exposed wrists",
      "label": "MING CHINA",
      "traits_label": "Shen traits",
      "traits": "small paired fans of nacre along her outer ears and a pearly tide line over each shoulder",
-     "materials": "woven cloth, nested arcs of surf picked out in silk thread, polished fittings and natural skin",
+     "materials": "thin nacre splitting light into pink and green, damp silk, powdered oyster pigment and the dull back of a polished shell",
      "top": "highest point of her hair or head ornaments",
      "sharp": "her eyes, hands and the fine details of her clothing",
      "constraint": "Ming China dress and architecture, no modern objects or writing",
@@ -28445,10 +28450,10 @@
       "lips": "soft_full",
       "body": "busty_slender"
      },
-     "role": "a court architect of floating palaces",
-     "held": "her right hand opening the shell fan, her left hand balancing a crystal turret",
-     "scene": "an enchanted tidal court where tiny arcades rise from pools",
-     "light": "sun through suspended water",
+     "role": "a court architect of floating palaces commissioned to extend the tidal court",
+     "held": "her right hand opening the shell fan over the reflecting pool, her left palm supporting a crystal turret above its trembling double",
+     "scene": "An enchanted court rises from a staircase submerged in the tide. Miniature arcades float over its pools and a bridge of water joins the two unfinished wings of the palace.",
+     "light": "Midday sun falls through the water bridge in moving bars, concentrating in a single bright point beneath the turret.",
      "colours": "rich lagoon-teal, pale pearl-white and lilac, antique gold fittings, with small accents of coral.",
      "colours_alt": {
       "main": "pale pearl-white",
@@ -28480,10 +28485,10 @@
        "body": "wasp_waist"
       },
       "makeup": "a light bloom of coral on the cheeks, soft coral lips",
-      "role": "a navigator through illusion reefs",
-      "held": "her right hand holding the fan closed, her left hand pointing through a break in the mist",
-      "scene": "a spellship above a maze of coral spires",
-      "light": "two moons reflected in a calm channel",
+      "role": "a navigator through illusion reefs who finds the true channel by moonlight",
+      "held": "her right hand keeping the folded fan against the rail, the index finger of her left hand indicating the only gap where no false reflection appears",
+      "scene": "On the spellship's foredeck a web of silver ropes converges at the bowsprit. Beyond it, ranks of coral spires repeat themselves around one dark channel.",
+      "light": "Twin moons cast crossing paths on the water, but only one glints on the true reef.",
       "sil": "sky_captain",
       "hair": "high_pony",
       "bangs": "blunt",
@@ -28493,7 +28498,8 @@
      "head": "a crescent comb of overlapping valves in enchanted enamel",
      "worn": "two hinged shell panels mounted behind her shoulders with spellbound silk inlays",
      "weapon": "a bladed fan with a ribbed shell guard that casts a false skyline — a drop of captured moonlight doubles every tower",
-     "costume": "silk and supple leather, nested arcs of surf traced in fine embroidery, small matching clasps and contrasting edge bindings"
+     "costume": "Skein after skein of translucent silk traces the receding roofs of a palace. An oyster clasp opens onto a minute flight of stairs beneath a droplet of clear enamel.",
+     "materials": "opal glaze over vaulted enamel, fine silk that disappears against water, and moonlight caught between the shell ribs"
     },
     "steampunk": {
      "person": {
@@ -28512,10 +28518,10 @@
       "lips": "heart",
       "body": "long_legged"
      },
-     "role": "a harbour lens diver",
-     "held": "her right hand bracing the folded fan, her left hand holding a thick convex lens",
-     "scene": "a dry diving bell beside a steam caisson and coiled hoses",
-     "light": "sea-green light through thick glass",
+     "role": "a harbour lens diver recovering optics from the flooded breakwater",
+     "held": "her right hand bracing the folded fan by its guard, her left hand supporting a recovered convex lens in a loop of thick cord",
+     "scene": "A diving bell rests in its dry cradle beside the steam caisson. Coiled air hoses fill the foreground, and the broken harbour lantern is visible through a round inspection window.",
+     "light": "Daylight filtering through harbour water casts a wavering green oval across the lens and the bell's curved floor.",
      "colours": "muted lagoon-teal, deep pearl-white and lilac, brass fittings, with small accents of coral.",
      "colours_alt": {
       "main": "deep pearl-white",
@@ -28547,10 +28553,10 @@
        "body": "wasp_waist"
       },
       "makeup": "a fine sweep of brown liner, pale pink lips",
-      "role": "a magic lantern impresario",
-      "held": "her right hand tilting the open fan, her left hand inserting a painted slide into a projector",
-      "scene": "a brass projection booth facing a silk screen of flickering rooftops",
-      "light": "a cone of warm lamplight",
+      "role": "a magic lantern impresario projecting phantom ports in a steam theatre",
+      "held": "her right hand tipping the open fan into the projector beam, her left hand guiding a painted glass slide between two brass runners",
+      "scene": "In a narrow projection gallery, a steam atomiser sends mist across the fan ribs. Beyond a silk scrim a row of projected roofs appears to drift free of the stage.",
+      "light": "Warm lamplight narrows into a cone at the slide and scatters into pinpoints along the damp fan.",
       "sil": "bustle_gown",
       "hair": "wolf_cut",
       "bangs": "curtain",
@@ -28560,7 +28566,8 @@
      "head": "a crescent comb of overlapping valves in riveted metal",
      "worn": "two shell valves attached to her forearm guards by miniature pressure hinges",
      "weapon": "a bladed fan with a ribbed shell guard that casts a false skyline — a steam atomiser feeds mist across the optical ribs",
-     "costume": "woven twill and oiled leather, nested arcs of surf traced in punched leather, small matching clasps and contrasting edge bindings"
+     "costume": "Waterproof oilcloth carries a scalloped scale of brass studs along the seams. Small lens caps hang from waxed cords and the pockets close with miniature shutter blades.",
+     "materials": "salt bloom on oiled canvas, brass ground smooth at the edges, tiny bubbles inside thick optical glass"
     },
     "cyberpunk": {
      "person": {
@@ -28579,10 +28586,10 @@
       "lips": "soft_full",
       "body": "tall_curvy"
      },
-     "role": "a designer of virtual waterfronts",
-     "held": "her right hand holding the fan beside her cheek, her left hand dragging a luminous pier into alignment",
-     "scene": "a glass modelling floor at a waterfront premiere, a projected city floating above a neon bay",
-     "light": "violet underlighting",
+     "role": "a designer of virtual waterfronts unveiling a new district above the bay",
+     "held": "her right hand holding the open fan beside her cheek, her left hand drawing the end of a luminous model pier towards its matching reflection",
+     "scene": "A transparent presentation floor projects over the bay between two towers. Below its edge, the actual seawall curves away while a second, unfinished waterfront hangs at waist height.",
+     "light": "Violet uplight from the model separates the virtual pilings from the darker reflections of the city below.",
      "colours": "vivid lagoon-teal, cool pearl-white and lilac, chrome fittings, with small accents of coral.",
      "colours_alt": {
       "main": "cool pearl-white",
@@ -28614,10 +28621,10 @@
        "body": "hourglass"
       },
       "makeup": "a wash of muted peach across the cheeks, apricot lips",
-      "role": "a decoy ferry dispatcher",
-      "held": "her right hand aiming the folded fan, her left hand lifting a translucent route prism",
-      "scene": "a drone berth with identical phantom ferries over black water",
-      "light": "acid green beacons in fog",
+      "role": "a decoy ferry dispatcher confusing pursuit with copies of the last boat",
+      "held": "her right hand pointing the closed fan towards the empty berth, her left hand slowly turning a route prism until three ferry images separate",
+      "scene": "At a drone terminal under a neon viaduct, identical ferries cast identical wakes. Only the slack charging cable at the end of the pontoon betrays which vessel has left.",
+      "light": "Green harbour beacons cut horizontal bands through the fog and gather on three facets of the prism.",
       "sil": "shirt_dress",
       "hair": "bob",
       "bangs": "blunt",
@@ -28627,7 +28634,8 @@
      "head": "a crescent comb of overlapping valves in edge-lit black glass",
      "worn": "two hinged shell panels mounted behind her shoulders with a flexible circuit mesh",
      "weapon": "a bladed fan with a ribbed shell guard that casts a false skyline — each edge projects one slice of a volumetric city",
-     "costume": "smart fabric and flexible polymer, nested arcs of surf traced in electroluminescent piping, small matching clasps and contrasting edge bindings"
+     "costume": "Strips of lenticular film show a pier from one angle and an empty harbour from another. Edge lights run in pairs along the seams to register the two images.",
+     "materials": "fine prisms breaking a continuous glow into bands, smoked glass and wet synthetic fibres against the skin"
     },
     "mecha": {
      "person": {
@@ -28646,10 +28654,10 @@
       "lips": "soft_full",
       "body": "pear"
      },
-     "role": "an ocean moon survey pilot",
-     "held": "her right hand holding the blade fan low, her left hand turning a sonar dial",
-     "scene": "an underwater hangar looking into a trench through a pressure window",
-     "light": "blue caustics on the deck",
+     "role": "an ocean moon survey pilot charting the trenches below a floating base",
+     "held": "her right hand carrying the bladed fan low along her thigh, her left fingertips rotating a knurled sonar dial one notch",
+     "scene": "The hangar of a research platform opens onto a pressure window sunk below the waves. A trench drops away behind it, traced by a descending line of survey lights.",
+     "light": "Rippled blue daylight washes over the deck and fades abruptly at the rim of the trench.",
      "colours": "dark lagoon-teal, bright pearl-white and lilac, gunmetal fittings, with small accents of coral.",
      "colours_alt": {
       "main": "bright pearl-white",
@@ -28681,10 +28689,10 @@
        "body": "soft_plush"
       },
       "makeup": "soft shading at the outer lashes, soft rose lips",
-      "role": "a carrier camouflage specialist",
-      "held": "her right hand spreading the fan across her waist, her left hand pinching a tiny projected ship",
-      "scene": "a fleet simulation chamber lined with emitter nodes",
-      "light": "cool light from false stars",
+      "role": "a carrier camouflage specialist hiding ships among projected doubles",
+      "held": "her right hand spreading the fan across her waist, the thumb and forefinger of her left hand closing around the projection of a single escort ship",
+      "scene": "A dark fleet chamber curves around a field of suspended ships. Rows of diffraction nodes in the ceiling duplicate every hull until the carrier itself disappears between false stars.",
+      "light": "Cold simulation light edges the fan blades and leaves a bright broken outline between her fingers.",
       "sil": "stealth_frame",
       "hair": "chignon",
       "bangs": "centre",
@@ -28694,7 +28702,8 @@
      "head": "a crescent comb of overlapping valves in ceramic armour",
      "worn": "two hinged shell panels mounted along the outside of each upper arm with flush magnetic couplings",
      "weapon": "a bladed fan with a ribbed shell guard that casts a false skyline — linked diffraction plates spoof a fleet of ships",
-     "costume": "carbon composite and shock-absorbing mesh, nested arcs of surf traced in laser-cut vents, small matching clasps and contrasting edge bindings"
+     "costume": "Pressure seals lie in concentric rings around the fittings. The outer tiles carry a fine pattern of interference fringes interrupted at each joint by a flexible acoustic gasket.",
+     "materials": "milky ceramic plates, dark silicone joints, a cold sheen on the sonar controls and shifting colour across diffraction foil"
     },
     "solarpunk": {
      "person": {
@@ -28713,10 +28722,10 @@
       "lips": "soft_full",
       "body": "petite_curvy"
      },
-     "role": "a daylight engineer",
-     "held": "her right hand tilting the shell fan, her left hand holding a sample of prism glass",
-     "scene": "a seawater greenhouse above a white coastal city, daylight pipes among citrus trees",
-     "light": "bright diffused noon",
+     "role": "a daylight engineer bringing light into the lower greenhouse beds",
+     "held": "her right wrist tilting the shell fan towards a daylight pipe, her left hand sliding a prism sample across the mouth of the pipe",
+     "scene": "The lower terrace of a seawater greenhouse overlooks a white coastal city. Mirrored tubes descend among broad citrus leaves, ending above trays that receive no direct sunlight.",
+     "light": "At noon the redirected beam picks out individual veins in a leaf and warms the palm behind it.",
      "colours": "light lagoon-teal, fresh pearl-white and lilac, aluminium fittings, with small accents of coral.",
      "colours_alt": {
       "main": "fresh pearl-white",
@@ -28748,10 +28757,10 @@
        "body": "hourglass"
       },
       "makeup": "a thin violet line above the lashes, rose beige lips",
-      "role": "a reef restoration planner",
-      "held": "her right hand holding the folded fan aloft, her left hand indicating a gap in a reef model",
-      "scene": "a solar pier with printed ceramic reef tiles and planted pontoons",
-      "light": "low sunlight off tidal channels",
+      "role": "a reef restoration planner laying out nursery tiles along the tidal pier",
+      "held": "her right hand raising the closed fan above a reef model, her left hand tracing the break where a new tidal channel will run",
+      "scene": "Printed reef tiles await planting on a floating solar pier. A shallow model of the seabed sits between racks of coral plugs, with planted pontoons rising and falling beyond.",
+      "light": "Late sun comes through the gaps between pontoons, lighting the model channel from the water side.",
       "sil": "dive_suit",
       "hair": "back_braid",
       "bangs": "blunt",
@@ -28761,7 +28770,8 @@
      "head": "a crescent comb of overlapping valves in translucent bioglass",
      "worn": "two hinged shell panels mounted behind her shoulders with photosensitive resin seams",
      "weapon": "a bladed fan with a ribbed shell guard that casts a false skyline — transparent solar prisms redirect glare into the upper air",
-     "costume": "solar knit and plant-resin composite, nested arcs of surf traced in light-catching seams, small matching clasps and contrasting edge bindings"
+     "costume": "Dichroic threads in a loose solar weave redirect light towards pearlescent seed beads. A curved sample case clips to a resin loop shaped like an oyster hinge.",
+     "materials": "sunlit bioglass, porous reef ceramic, soft algae fibre and sharp rainbows along the cut edges of recycled prisms"
     }
    }
   },
@@ -28808,10 +28818,10 @@
       "lips": "small_bow",
       "body": "statuesque"
      },
-     "role": "a Zhou keeper of banquet measures",
-     "held": "her right hand holding a grain scoop, her left hand levelling its contents with a bamboo strip",
-     "scene": "a timber hall of ancient China with rows of tripod cauldrons and grain baskets",
-     "light": "warm brazier light under a high roof",
+     "role": "a Zhou keeper of banquet measures at the granary of the royal kitchens",
+     "held": "her right hand holding a deep wooden measure level over a basket, her left hand drawing a split bamboo strip across the heap of millet",
+     "scene": "In the timber hall of a Zhou kitchen, three bronze tripods stand in order of capacity. A narrow spill of grain runs from the measuring bench to a floor pit lined with rush mats.",
+     "light": "Before the feast the low braziers light the vessels from below, turning every raised spiral into a long shadow.",
      "colours": "charcoal, jade-green and ochre, silver fittings, with small accents of vermilion.",
      "colours_alt": {
       "main": "jade-green",
@@ -28843,11 +28853,11 @@
        "body": "busty_slender"
       },
       "makeup": "a light bloom of coral on the cheeks, soft coral lips",
-      "role": "a guard at a bronze storehouse",
-      "held": "her right hand gripping a ceremonial axe, her left hand supporting a square bronze vessel at her hip",
-      "scene": "a rammed-earth arsenal with chariot fittings stacked on timber racks",
-      "light": "slanting sun through a double gate",
-      "costume": "lacquered lamellar plates over a knee-length crossed robe, shoulder guards and strapped greaves",
+      "role": "a guard at a bronze storehouse on the inner rampart of a Zhou city",
+      "held": "her right hand grasping a ceremonial axe just below its head, her left forearm supporting a small square vessel against her hip",
+      "scene": "A storehouse built into the earthen rampart holds rows of bronze chariot fittings. One bare square on a dusty rack matches the foot of the vessel she carries.",
+      "light": "Late sun enters through the open gate and makes the polished edges of the missing vessel shine against the dark shelves.",
+      "costume": "Lacquered jade-green hide scales laced with charcoal cord over a knee-length hemp robe, paired brow bosses on the shoulder guards, ochre bindings on the greaves and thick rawhide shoes",
       "exposure": "a deep neckline with natural cleavage, a deep front opening and bare knees",
       "sil": "period_armour",
       "hair": "low_pony",
@@ -28855,12 +28865,12 @@
       "chest": "sideboob"
      },
      "makeup": "soft shading at the outer lashes, peach pink lips",
-     "costume": "a curved silk panel winding round a wide-sleeved robe with a woven girdle and a flared hem",
+     "costume": "Charcoal ramie wound over a flaring hem, broad bands of jade-green silk worked in square spirals, ochre sash ends threaded through a silver hook and vermilion stitching on cloth shoes",
      "exposure": "a deep neckline with natural cleavage, a low wrapped neckline and loose sleeves",
      "label": "ANCIENT CHINA",
      "traits_label": "Taotie traits",
      "traits": "a pair of short inward-curled horns and thin bronze meanders beneath her collarbones",
-     "materials": "woven cloth, square thunder spirals picked out in silk thread, polished fittings and natural skin",
+     "materials": "powdery millet, cast relief with green mineral deposits deep in the grooves, rubbed silk edges and silver polished by handling",
      "top": "tips of her horns or crown of her hair",
      "sharp": "her eyes, hands and the fine details of her clothing",
      "constraint": "ancient China dress and architecture, no modern objects or writing",
@@ -28885,10 +28895,10 @@
       "lips": "thin_bow",
       "body": "pear"
      },
-     "role": "a queen guarding an inexhaustible feast",
-     "held": "her right hand holding the twin axe low, her left hand covering a brimming chalice",
-     "scene": "a vaulted feast hall with bread rising from empty plates",
-     "light": "molten light in marble veins",
+     "role": "a queen guarding an inexhaustible feast in the palace of the hollow cup",
+     "held": "her right hand keeping the double axe close beside the throne, her left palm covering a chalice as its contents rise against her fingers",
+     "scene": "At the head of a vaulted banquet room, fresh loaves push older ones off a stone table. A cascade of grapes spills down the steps towards an empty mosaic mouth.",
+     "light": "Evening fire runs through the veins of the marble, reflected along the rim of the overflowing cup.",
      "colours": "rich charcoal, pale jade-green and ochre, antique gold fittings, with small accents of vermilion.",
      "colours_alt": {
       "main": "pale jade-green",
@@ -28920,10 +28930,10 @@
        "body": "long_legged"
       },
       "makeup": "a fine sweep of brown liner, pale pink lips",
-      "role": "a sentinel of the hungry gate",
-      "held": "her right hand planting the axe haft on stone, her left hand blocking a revolving door with her palm",
-      "scene": "a toothed portcullis over an endless spiral stair",
-      "light": "green witchfire in deep niches",
+      "role": "a sentinel of the hungry gate beneath the royal banquet hall",
+      "held": "her right hand planting the axe haft in a socket between the flagstones, her left hand pressed flat against a revolving stone panel",
+      "scene": "A portcullis of interlocking teeth hangs over an apparently endless spiral stair. Behind it a revolving wall has opened just wide enough to reveal shelves of untouched food.",
+      "light": "Green flames burn in the stair niches, casting twin hooks of light inside the axe head.",
       "sil": "full_plate",
       "hair": "side_braid",
       "bangs": "back",
@@ -28933,7 +28943,8 @@
      "head": "two inward scrolls on a rigid brow band in enchanted enamel",
      "worn": "a breastplate with a symmetrical beast relief split down the middle with spellbound silk inlays",
      "weapon": "a double axe with opposed crescent edges framing a hollow mouth — a hollow gem draws enchantments into the central gap",
-     "costume": "silk and supple leather, square thunder spirals traced in fine embroidery, small matching clasps and contrasting edge bindings"
+     "costume": "Two scrolls of raised couching wind out from the breast fastening to form a huge pair of watchful eyes. Polished cabochons sit deep in the coils, above a line of toothlike toggles.",
+     "materials": "darkened gold filigree, translucent green stones, a soft bloom on velvet and the lightless gap between the axe blades"
     },
     "steampunk": {
      "person": {
@@ -28952,10 +28963,10 @@
       "lips": "small_bow",
       "body": "voluptuous"
      },
-     "role": "a boiler rationer",
-     "held": "her right hand gripping the axe by its balance point, her left hand turning a fuel wheel",
-     "scene": "a steam plant with paired coal hoppers and piston scales",
-     "light": "furnace glow behind mesh",
+     "role": "a boiler rationer responsible for the steam district's twin furnace feeds",
+     "held": "her right hand balancing the double axe just above the feed grate, her left hand turning a brass ration wheel against its heavy spring",
+     "scene": "In the splitting house of a steam plant, two coal hoppers share one piston scale. One chute is nearly choked while the other rattles empty above the paired fireboxes.",
+     "light": "At shift change furnace glow stripes the grate and a high window picks out the trembling scale pointer.",
      "colours": "muted charcoal, deep jade-green and ochre, brass fittings, with small accents of vermilion.",
      "colours_alt": {
       "main": "deep jade-green",
@@ -28987,10 +28998,10 @@
        "body": "tall_curvy"
       },
       "makeup": "a wash of muted peach across the cheeks, apricot lips",
-      "role": "a furnace tasting chemist",
-      "held": "her right hand resting the axe on a cradle, her left hand tilting a crucible sample",
-      "scene": "a metallurgical laboratory above a rolling mill",
-      "light": "white arc light on tiled counters",
+      "role": "a furnace tasting chemist who assays each pour at the rolling mill",
+      "held": "her right hand holding the axe steady on a testing cradle, her left hand using long tongs to tip a cooled sample from a small crucible",
+      "scene": "An assay gallery bridges the rolling mill. Ceramic cups and cooling buttons of metal fill the tiled ledge, and a line of rollers recedes through haze below the observation glass.",
+      "light": "White arc lamps reveal a green film on the sample while the last pour glows orange below.",
       "sil": "alchemist",
       "hair": "lob",
       "bangs": "centre",
@@ -29000,7 +29011,8 @@
      "head": "two inward scrolls on a rigid brow band in riveted metal",
      "worn": "a breastplate with a symmetrical beast relief split down the middle with miniature pressure valves",
      "weapon": "a double axe with opposed crescent edges framing a hollow mouth — twin piston heads feed a toothed intake between the edges",
-     "costume": "woven twill and oiled leather, square thunder spirals traced in punched leather, small matching clasps and contrasting edge bindings"
+     "costume": "Square channels in waxed hide guide loose filings into a detachable tray. Twin convex rivets flank a tiny shutter that closes over the pocket for assay samples.",
+     "materials": "heat-blued metal around the intake, brass with sharp milled edges and scuffed leather thick with wax"
     },
     "cyberpunk": {
      "person": {
@@ -29019,10 +29031,10 @@
       "lips": "wide_smile",
       "body": "petite_curvy"
      },
-     "role": "a black market memory collector",
-     "held": "her right hand cradling the axe haft, her left hand offering a full memory wafer",
-     "scene": "a vault of hungry storage mouths in a neon district",
-     "light": "crimson rack lights",
+     "role": "a black market memory collector buying surplus recollections below the neon exchange",
+     "held": "her right arm cradling the hooked axe haft, her left hand holding a full memory wafer just short of the nearest open socket",
+     "scene": "Under the neon district an illicit vault has grown down through several floors. Drawer after drawer stands open like a mouth, a single blank wafer waiting on each tongue.",
+     "light": "Crimson rack lights pulse in descending order and the wafer throws their broken reflection across her cheek.",
      "colours": "vivid charcoal, cool jade-green and ochre, chrome fittings, with small accents of vermilion.",
      "colours_alt": {
       "main": "cool jade-green",
@@ -29054,10 +29066,10 @@
        "body": "busty_slender"
       },
       "makeup": "soft shading at the outer lashes, soft rose lips",
-      "role": "a corporate bandwidth limiter",
-      "held": "her right hand holding the axe vertically, her left hand cutting a torrent of light with her palm",
-      "scene": "a mirrored network exchange with converging fibre lines",
-      "light": "teal scan lines",
+      "role": "a corporate bandwidth limiter rationing data between the city's competing towers",
+      "held": "her right hand holding the axe vertical beside a data conduit, her left palm dividing a rushing stream of light into two unequal branches",
+      "scene": "In a mirrored exchange suspended between rival towers, fibres fan out from two narrow throats in the ceiling. A widening tide of discarded packets pools beneath a glass walkway.",
+      "light": "Cold teal scans move across the mirrors, stopping at the edge of her outstretched palm.",
       "sil": "netrunner",
       "hair": "wolf_cut",
       "bangs": "centre",
@@ -29067,7 +29079,8 @@
      "head": "two inward scrolls on a rigid brow band in edge-lit black glass",
      "worn": "a breastplate with a symmetrical beast relief split down the middle with a flexible circuit mesh",
      "weapon": "a double axe with opposed crescent edges framing a hollow mouth — a circular buffer consumes streams of rogue data",
-     "costume": "smart fabric and flexible polymer, square thunder spirals traced in electroluminescent piping, small matching clasps and contrasting edge bindings"
+     "costume": "A labyrinth of conductive embroidery converges on a pair of glossy memory sockets. Lenticular tabs blink shut in sequence as the storage space fills, leaving a single narrow red slit.",
+     "materials": "dense graphite yarn, slick memory wafers, chrome sockets and red light caught in the channels of black glass"
     },
     "mecha": {
      "person": {
@@ -29086,10 +29099,10 @@
       "lips": "soft_medium",
       "body": "soft_plush"
      },
-     "role": "a mass intake controller",
-     "held": "her right hand locking the axe head into a clamp, her left hand throttling a feed lever",
-     "scene": "a carrier ore bay with rotary crushers",
-     "light": "orange hazard strobes",
+     "role": "a mass intake controller feeding raw ore to a carrier's paired crushers",
+     "held": "her right hand lowering one axe blade into a magnetic clamp, her left hand drawing the ore feed lever back towards its stop",
+     "scene": "The carrier's intake deck straddles two rotary crushers. Beneath the safety grille a stream of ore divides around a wedge, stray fragments rising towards the induction coils above.",
+     "light": "Amber warning strobes catch the lifted filings while steady work lights reveal the teeth below the grate.",
      "colours": "dark charcoal, bright jade-green and ochre, gunmetal fittings, with small accents of vermilion.",
      "colours_alt": {
       "main": "bright jade-green",
@@ -29122,9 +29135,9 @@
       },
       "makeup": "a thin violet line above the lashes, rose beige lips",
       "role": "a pilot of a debris swallowing frame",
-      "held": "her right hand holding the axe at her side, her left hand operating a miniature grapple",
-      "scene": "a sealed cockpit over a field of loose satellites",
-      "light": "starlight on dark panels",
+      "held": "her right hand gripping the axe at her side, her left hand closing a small articulated control claw around a projected fragment",
+      "scene": "A standing pilot console looks out through the curved canopy of a salvage frame. Between the outer jaws, panels from a disused satellite drift past the thin curve of a moon.",
+      "light": "Reflected planetary light touches the jaw tips and draws a pale arc along the dark console.",
       "sil": "tank_frame",
       "hair": "bob",
       "bangs": "wispy",
@@ -29134,7 +29147,8 @@
      "head": "two inward scrolls on a rigid brow band in ceramic armour",
      "worn": "a breastplate with a symmetrical beast relief split down the middle with flush magnetic couplings",
      "weapon": "a double axe with opposed crescent edges framing a hollow mouth — an induction coil collects metal fragments between the blades",
-     "costume": "carbon composite and shock-absorbing mesh, square thunder spirals traced in laser-cut vents, small matching clasps and contrasting edge bindings"
+     "costume": "A row of ceramic intake louvers steps down towards a central void. Matching spiral grooves on either side expose a bright metal core where the surface has worn through.",
+     "materials": "blasted gunmetal, black abrasion pads, ferrous dust gathering into needles and a dense quilt of pressure mesh"
     },
     "solarpunk": {
      "person": {
@@ -29153,10 +29167,10 @@
       "lips": "thin_bow",
       "body": "willowy"
      },
-     "role": "a city food reserve curator",
-     "held": "her right hand bearing the axe flat, her left hand holding a transparent grain measure",
-     "scene": "a bright automated granary with rooftop orchards and solar lifts",
-     "light": "sunlight across amber grain",
+     "role": "a city food reserve curator overseeing grain distribution among the garden towers",
+     "held": "her right hand balancing the axe flat above the inspection rail, her left hand lifting a clear grain measure against the level of the nearest bin",
+     "scene": "A glass granary occupies the space between two rooftop orchards. Solar lifts travel down its outer face, collecting measured portions from the circular outlets at each planted floor.",
+     "light": "Sunlight passing through the filled bins warms the grain and shows a line of empty space beneath the lid.",
      "colours": "light charcoal, fresh jade-green and ochre, aluminium fittings, with small accents of vermilion.",
      "colours_alt": {
       "main": "fresh jade-green",
@@ -29188,10 +29202,10 @@
        "body": "wasp_waist"
       },
       "makeup": "soft taupe around the eyes, light peach lips",
-      "role": "a designer of digesters",
-      "held": "her right hand holding the haft diagonally, her left hand presenting a porous filter core",
-      "scene": "a circular biogas garden beneath white spires with glass fermentation globes",
-      "light": "soft light through green algae",
+      "role": "a designer of digesters turning the city's leftovers into cooking gas",
+      "held": "her right hand steadying the axe diagonally against her shoulder, her left hand offering a cutaway filter core with its open cells facing out",
+      "scene": "At the centre of a garden district, paths curve between transparent digestion tanks. Fine bubbles rise through the slurry into round collectors feeding the kitchens on the terraces above.",
+      "light": "Late light through a screen of green algae catches the wet perforations in the filter.",
       "sil": "utility_kilt",
       "hair": "pixie",
       "bangs": "curtain",
@@ -29201,7 +29215,8 @@
      "head": "two inward scrolls on a rigid brow band in translucent bioglass",
      "worn": "a breastplate with a symmetrical beast relief split down the middle with photosensitive resin seams",
      "weapon": "a double axe with opposed crescent edges framing a hollow mouth — small photovoltaic teeth separate waste into recovery channels",
-     "costume": "solar knit and plant-resin composite, square thunder spirals traced in light-catching seams, small matching clasps and contrasting edge bindings"
+     "costume": "Plant fibre panels carry the square relief of old casting moulds. Opposite the fastener, a translucent pocket displays a handful of pellets arranged like grains in a measuring cup.",
+     "materials": "porous pressed husk, glazed mineral beads and the faint translucency of starch resin against satin aluminium"
     }
    }
   },
@@ -29249,9 +29264,9 @@
       "body": "tall_curvy"
      },
      "role": "a guardian of an old cedar pass",
-     "held": "her right hand holding a loop of plaited rope, her left hand touching a strip of uncut bark",
-     "scene": "a Japanese cedar path with a giant trunk behind a small wooden fence",
-     "light": "morning rays through high branches",
+     "held": "her right hand carrying a loose coil of plaited straw, her left fingertips resting on a strip of bark left intact beside an old axe scar",
+     "scene": "A path climbs the roots of an ancient cedar above an Edo mountain village. Its fence bends around the trunk, and a frayed straw rope lies across a step deep in needles.",
+     "light": "Early sun falls between the high branches in narrow shafts, warming the bare strip of bark under her fingers.",
      "colours": "moss-green, bark-brown and cream, silver fittings, with small accents of tangerine.",
      "colours_alt": {
       "main": "bark-brown",
@@ -29283,11 +29298,11 @@
        "body": "soft_plush"
       },
       "makeup": "a fine sweep of brown liner, pale pink lips",
-      "role": "a gatherer of windfallen wood",
-      "held": "her right hand holding a forked twig, her left hand steadying the handle of a small twig basket",
-      "scene": "an Edo forest clearing with sorted branches and a mossy stump",
-      "light": "honey light on fallen leaves",
-      "costume": "a short open hanten over a cotton chest wrap and short drawers with a low sash and sandals",
+      "role": "a gatherer of windfallen wood sorting cedar branches after a mountain gale",
+      "held": "her right hand lifting a forked twig to test its balance, her left hand holding a shallow basket by the woven handle at her hip",
+      "scene": "In a clearing opened by a gale, windfalls are sorted into piles by the sound they make. A mossy stump serves as a work surface above a slope of broken branches.",
+      "light": "The last warm light slides under the canopy, picking out splinters and the branching veins of fallen leaves.",
+      "costume": "A bark-brown cotton hanten stencilled with cedar fans, a moss-green chest wrap, short work drawers with cream stitching, a netted pouch for cones and sandals tied with bast",
       "exposure": "a deep neckline with natural cleavage, bare waist and legs",
       "sil": "open_coat_shorts",
       "hair": "back_braid",
@@ -29295,12 +29310,12 @@
       "chest": "underboob"
      },
      "makeup": "a thin violet line above the lashes, light coral lips",
-     "costume": "a hemp kosode hitched to mid-calf with a cord, layered hems and straw sandals",
+     "costume": "Moss-green hemp kosode with a tucked double hem, brown bark-fibre cord and a cream lining patterned with split leaves, a tiny silver seed toggle and sandals of plaited sedge",
      "exposure": "a deep neckline with natural cleavage, a low overlap and bare calves",
      "label": "EDO JAPAN",
      "traits_label": "Kodama traits",
      "traits": "two tiny living shoots with paired leaves behind her ears and fine growth rings on her wrists",
-     "materials": "woven cloth, eccentric growth rings picked out in silk thread, polished fittings and natural skin",
+     "materials": "fibres lifting from damp bark, soft moss under clear drops of resin, coarse hemp and freshly split pale cedar",
      "top": "tips of the shoots above her hair",
      "sharp": "her eyes, hands and the fine details of her clothing",
      "constraint": "Edo Japan dress and architecture, no modern objects or writing",
@@ -29325,10 +29340,10 @@
       "lips": "soft_full",
       "body": "hourglass"
      },
-     "role": "a listener for lost trails",
-     "held": "her right hand holding the echo bow upright, her left hand cupping her ear",
-     "scene": "an elven path through twisting root arches",
-     "light": "light trapped in floating pollen",
+     "role": "a listener for lost trails who follows the answering note between the roots",
+     "held": "her right hand keeping the echo bow upright against a root, her left hand cupping one ear to catch the weaker answering note",
+     "scene": "A path in the elven forest has divided under a series of high root arches. One tunnel ends in a wall of fern, where golden pollen hangs in the shape of an open arch.",
+     "light": "At twilight the suspended pollen lights her listening ear and leaves the false path in soft shadow.",
      "colours": "rich moss-green, pale bark-brown and cream, antique gold fittings, with small accents of tangerine.",
      "colours_alt": {
       "main": "pale bark-brown",
@@ -29360,10 +29375,10 @@
        "body": "long_legged"
       },
       "makeup": "a wash of muted peach across the cheeks, apricot lips",
-      "role": "a keeper of sleeping seeds",
-      "held": "her right hand carrying the bow low, her left hand sheltering a sprouted seed",
-      "scene": "a sanctuary of crystal seed pods in a hollow tree",
-      "light": "green radiance from sap",
+      "role": "a keeper of sleeping seeds in the sanctuary of the first cedar",
+      "held": "her right hand lowering the bow beside a stone cradle, her left palm sheltering a seed whose shell has just begun to lift",
+      "scene": "A sanctuary winds up the hollow of a living tree. From the sapwood hang translucent seed cases, one open over a stair cut into a thick shelf of fungus.",
+      "light": "Green light wells up through channels of sap and catches the damp curl of the new shoot.",
       "sil": "priestess",
       "hair": "chignon",
       "bangs": "blunt",
@@ -29373,7 +29388,8 @@
      "head": "a wreath of paired shoots in enchanted enamel",
      "worn": "concentric resonator rings strapped to her upper arms with spellbound silk inlays",
      "weapon": "an echo bow with a hollow limb that repeats the note of the string — a heartwood nock stores the last call it heard",
-     "costume": "silk and supple leather, eccentric growth rings traced in fine embroidery, small matching clasps and contrasting edge bindings"
+     "costume": "Delicate rootlets worked in couched silk curve around oval hollows in the fabric. At each junction a seed of polished amber traps a tiny unfurling leaf.",
+     "materials": "irregular heartwood rings beneath clear resin, translucent leaf veins and the dusty velvet of seed husks"
     },
     "steampunk": {
      "person": {
@@ -29392,10 +29408,10 @@
       "lips": "soft_full",
       "body": "willowy"
      },
-     "role": "a railway sound surveyor",
-     "held": "her right hand balancing the bow, her left hand raising a tuning fork",
-     "scene": "a mountain steam railway with a curved tunnel and signal horns",
-     "light": "low light through vapour",
+     "role": "a railway sound surveyor checking the pitch of mountain tunnel linings",
+     "held": "her right hand balancing the bow by its padded grip, her left hand raising a vibrating tuning fork towards the arch of the tunnel",
+     "scene": "A steam railway curves into a mountain tunnel above a cedar gorge. Riveted sounding plates follow the brick vault, with one bent plate hanging free beside a signal horn.",
+     "light": "Sunrise burns through the vapour over the rails and outlines the open space behind the loose plate.",
      "colours": "muted moss-green, deep bark-brown and cream, brass fittings, with small accents of tangerine.",
      "colours_alt": {
       "main": "deep bark-brown",
@@ -29427,10 +29443,10 @@
        "body": "soft_plush"
       },
       "makeup": "soft shading at the outer lashes, soft rose lips",
-      "role": "a park acoustician",
-      "held": "her right hand holding the bow by its grip, her left hand winding a pocket metronome",
-      "scene": "a brass bandstand surrounded by horn-shaped listening tubes",
-      "light": "warm gas globes among leaves",
+      "role": "a park acoustician tuning the listening horns at the bandstand",
+      "held": "her right hand holding the bow against her hip, her left hand turning the key of a metronome clipped to the music stand",
+      "scene": "A park bandstand has a roof like the inside of a gramophone horn. Listening tubes circle its rail and disappear into beds of ferns beside the empty terrace.",
+      "light": "At dusk round gas lamps glow inside the brass bells, each reflection diminishing towards the throat.",
       "sil": "bloomers",
       "hair": "bob",
       "bangs": "curtain",
@@ -29440,7 +29456,8 @@
      "head": "a wreath of paired shoots in riveted metal",
      "worn": "concentric resonator rings strapped to her upper arms with miniature pressure valves",
      "weapon": "an echo bow with a hollow limb that repeats the note of the string — a brass diaphragm returns a clean tuning note",
-     "costume": "woven twill and oiled leather, eccentric growth rings traced in punched leather, small matching clasps and contrasting edge bindings"
+     "costume": "Leather tabs cut from the same hide are paired by pitch. A tiny brass fork hangs from a braided lanyard beside a row of graduated cork plugs for the ears.",
+     "materials": "spring brass under tension, felt absorbing stray vibrations, honeyed bow wood and a thin curl of steam"
     },
     "cyberpunk": {
      "person": {
@@ -29459,10 +29476,10 @@
       "lips": "soft_full",
       "body": "wasp_waist"
      },
-     "role": "an urban echo mapper",
-     "held": "her right hand carrying the bow behind one hip, her left hand tilting a sound probe",
-     "scene": "a neon viaduct of enclosed gardens and bouncing waveform trails",
-     "light": "violet light off rain glass",
+     "role": "an urban echo mapper locating blind turns beneath the garden viaduct",
+     "held": "her right hand carrying the bow by its central grip near her hip, her left hand tilting a sound probe towards a blind corner",
+     "scene": "Beneath a neon garden viaduct, sound traces bounce off rows of concrete ribs. One line bends sharply towards a hidden stair behind a curtain of hanging roots.",
+     "light": "Violet light slides across the wet ribs, with a sharper green flash on the probe at each returning pulse.",
      "colours": "vivid moss-green, cool bark-brown and cream, chrome fittings, with small accents of tangerine.",
      "colours_alt": {
       "main": "cool bark-brown",
@@ -29494,10 +29511,10 @@
        "body": "long_legged"
       },
       "makeup": "a thin violet line above the lashes, rose beige lips",
-      "role": "a rooftop audio archivist",
-      "held": "her right hand holding the bow horizontally, her left hand presenting a leaf-shaped sound chip",
-      "scene": "a rooftop recording booth amid vertical cedar farms",
-      "light": "lime light through acoustic slats",
+      "role": "a rooftop audio archivist preserving sounds from the city's last cedar groves",
+      "held": "her right hand laying the bow across a padded rail, her left hand offering a leaf-shaped sound chip to the recording slot",
+      "scene": "A rooftop archive looks into a vertical cedar plantation. Leaf-shaped chips fill transparent drawers, while swaying boughs brush a panel of slender microphones just beyond the glass.",
+      "light": "Lime light leaks through the acoustic slats and pools inside the translucent chip as the city darkens.",
       "sil": "mesh_maxi",
       "hair": "back_braid",
       "bangs": "centre",
@@ -29507,7 +29524,8 @@
      "head": "a wreath of paired shoots in edge-lit black glass",
      "worn": "concentric resonator rings strapped to her upper arms with a flexible circuit mesh",
      "weapon": "an echo bow with a hollow limb that repeats the note of the string — a directional microphone traces echoes in light",
-     "costume": "smart fabric and flexible polymer, eccentric growth rings traced in electroluminescent piping, small matching clasps and contrasting edge bindings"
+     "costume": "The stitched contours of a tree stump double as a circuit. A signal travels out from a tiny pickup at the waist and returns through the next ring.",
+     "materials": "concentric threads of green light in dark acoustic felt, clear conductive gel and smoked glass reflecting thin strips of sky"
     },
     "mecha": {
      "person": {
@@ -29526,10 +29544,10 @@
       "lips": "soft_full",
       "body": "voluptuous"
      },
-     "role": "an acoustic reconnaissance pilot",
-     "held": "her right hand raising the echo bow, her left hand adjusting a range dial",
-     "scene": "a sealed listening deck over a crater forest",
-     "light": "cool radar pulses",
+     "role": "an acoustic reconnaissance pilot tracking motion through a forest of crater trees",
+     "held": "her right hand lifting the echo bow until its pickup clears the console, the thumb of her left hand adjusting a range wheel on the console edge",
+     "scene": "A sealed listening deck projects above a crater filled with enormous trees. On its dark glass ceiling a map of pressure waves expands outwards from one disturbed crown.",
+     "light": "Faint pulses from the overhead plot trace the sensor fins and the outer edge of the crater below.",
      "colours": "dark moss-green, bright bark-brown and cream, gunmetal fittings, with small accents of tangerine.",
      "colours_alt": {
       "main": "bright bark-brown",
@@ -29561,10 +29579,10 @@
        "body": "statuesque"
       },
       "makeup": "soft taupe around the eyes, light peach lips",
-      "role": "a hull resonance tester",
-      "held": "her right hand steadying the bow, her left hand tapping a rib with a rubber mallet",
-      "scene": "a dry dock with suspended curved armour ribs",
-      "light": "warm maintenance lamps",
+      "role": "a hull resonance tester listening for fractures in the orbital dry dock",
+      "held": "her right hand pressing the bow's pickup to a curved armour rib, her left hand holding a rubber mallet just clear of the contact point",
+      "scene": "In the orbital dry dock, a dismounted hull hangs on isolation cables. Parallel ribs form a long vaulted corridor, interrupted by a tiny separation in one welded seam.",
+      "light": "A line of warm maintenance lamps shines through the gaps and throws the mallet's shadow across the suspect weld.",
       "sil": "open_exo",
       "hair": "side_swept",
       "bangs": "side",
@@ -29574,7 +29592,8 @@
      "head": "a low diadem of two budding ceramic leaves",
      "worn": "concentric resonator rings strapped to her upper arms with flush magnetic couplings",
      "weapon": "an echo bow with a hollow limb that repeats the note of the string — an array of piezoelectric pickups maps stress fractures",
-     "costume": "carbon composite and shock-absorbing mesh, eccentric growth rings traced in laser-cut vents, small matching clasps and contrasting edge bindings"
+     "costume": "Slivers of compressed wood sit between the sensor mounts and the frame to isolate vibration. Each pickup carries a different pattern of growth rings etched into ceramic.",
+     "materials": "thin ceramic membranes, charcoal foam inside the joints, metallic dust trembling on a taut strand"
     },
     "solarpunk": {
      "person": {
@@ -29593,10 +29612,10 @@
       "lips": "soft_medium",
       "body": "pear"
      },
-     "role": "an arborist tracing sap flow",
-     "held": "her right hand holding the bow at her side, her left hand pressing a sensor to a trunk",
-     "scene": "a canopy laboratory between planted towers with solar walkways",
-     "light": "bright dappled sunlight",
+     "role": "an arborist tracing sap flow through the oldest trees of the canopy district",
+     "held": "her right hand carrying the bow alongside her thigh, her left hand pressing a soft sensor pad into a shallow groove in the trunk",
+     "scene": "A canopy laboratory bridges two planted towers. Clear sap tubes climb the oldest cedar beside a spiral walkway, and a bank of solar pumps sits level with the topmost branches.",
+     "light": "Morning sun breaks into moving flecks on the trunk and makes each drop in the tubes visible.",
      "colours": "light moss-green, fresh bark-brown and cream, aluminium fittings, with small accents of tangerine.",
      "colours_alt": {
       "main": "fresh bark-brown",
@@ -29628,10 +29647,10 @@
        "body": "busty_slender"
       },
       "makeup": "a light bloom of coral on the cheeks, soft coral lips",
-      "role": "a designer of quiet plazas",
-      "held": "her right hand balancing the bow flat, her left hand turning a perforated sample tile",
-      "scene": "a car-free city terrace with acoustic green walls and solar fountains",
-      "light": "bright fountain reflections",
+      "role": "a designer of quiet plazas shielding the gardens from elevated transit noise",
+      "held": "her right hand resting the bow on a low test stand, her left hand rotating a perforated tile to interrupt the returning sound",
+      "scene": "At the centre of a pedestrian terrace, two planted walls face each other across a row of shallow solar fountains. An elevated tram line arcs behind the taller wall.",
+      "light": "Bright reflected light from the basins sends a shifting pattern through the holes onto her palm.",
       "sil": "palazzo",
       "hair": "high_pony",
       "bangs": "wispy",
@@ -29641,7 +29660,8 @@
      "head": "a wreath of paired shoots in translucent bioglass",
      "worn": "concentric resonator rings strapped to her upper arms with photosensitive resin seams",
      "weapon": "an echo bow with a hollow limb that repeats the note of the string — a solar fibre string sends a pulse through living wood",
-     "costume": "solar knit and plant-resin composite, eccentric growth rings traced in light-catching seams, small matching clasps and contrasting edge bindings"
+     "costume": "Tubes as fine as leaf veins wick moisture through a bark-fibre knit. A transparent inspection bead at the wrist reveals the passage of individual drops.",
+     "materials": "sun through capillary channels, yielding cork, pale bioresin and fine photovoltaic fibres stretched tight as a musical string"
     }
    }
   },
@@ -29689,9 +29709,9 @@
       "body": "long_legged"
      },
      "role": "a watch keeper at a Joseon hill gate",
-     "held": "her right hand raising a paper lantern, her left hand holding the latch low",
-     "scene": "a steep lane between clay walls climbing to a tiled gate",
-     "light": "one pool of lamplight below a moonless sky",
+     "held": "her right hand raising the lantern clear of the gatepost, her left hand holding down a low iron latch just as the shadow reaches the roof",
+     "scene": "The stone lane climbs steeply between two walls of packed clay. At the upper gate a lantern the size of a fist throws a human shadow almost as tall as the tiled watchtower.",
+     "light": "On a moonless night the flame burns low in its paper cage, stretching the shadow above the latch.",
      "colours": "ink-black, plum and pearl-white, silver fittings, with small accents of cyan.",
      "colours_alt": {
       "main": "plum",
@@ -29723,11 +29743,11 @@
        "body": "busty_slender"
       },
       "makeup": "a wash of muted peach across the cheeks, apricot lips",
-      "role": "a maker of shadow screens",
-      "held": "her right hand holding a paper cutout, her left hand adjusting a wick with tongs",
-      "scene": "a Korean courtyard with a taut hemp screen on a bamboo frame",
-      "light": "a low oil flame behind the screen",
-      "costume": "a short jeogori over an ankle-length high wrapped chima with a knotted ribbon",
+      "role": "a maker of shadow screens for travelling players in a Joseon hill town",
+      "held": "her right hand moving a cut paper tower close to the cloth, her left hand adjusting the oil lamp's wick with narrow iron tongs",
+      "scene": "A stretched hemp screen divides a Joseon courtyard. Behind it a short bamboo frame holds paper hills in diminishing sizes, and a low shelf carries shallow dishes of oil.",
+      "light": "At dusk a single wick shines through the cloth and enlarges the paper roof until it meets the real eaves.",
+      "costume": "A short plum jeogori tied with narrow black ribbons over a high wrapped chima, white folds visible through its dark gauze, a crescent pin and cotton shoes with stitched soles",
       "exposure": "a deep neckline with natural cleavage, a loosened neckline and visible wrists",
       "sil": "long_wrap",
       "hair": "updo",
@@ -29735,12 +29755,12 @@
       "chest": "sideboob"
      },
      "makeup": "soft taupe around the eyes, dusty pink lips",
-     "costume": "a banded durumagi belted over a long chima, split front and rope shoes",
+     "costume": "Ink-black silk po with plum bands along its parted edges, a pearl-white underskirt, a silver latch on the belt and a loop of cyan silk above dark rope shoes",
      "exposure": "a deep neckline with natural cleavage, a loose collar and a high opening in the outer robe",
      "label": "JOSEON KOREA",
      "traits_label": "Eoduksini traits",
      "traits": "soft smoke-dark fringes along her fingertips and hair tips, dissolving a finger's breadth into the air",
-     "materials": "woven cloth, receding crescent shapes picked out in silk thread, polished fittings and natural skin",
+     "materials": "light swallowed by layered ink dye, the dry grain of mulberry paper, silver against dark silk and a soft fringe of dissolving shadow",
      "top": "crown of her head",
      "sharp": "her eyes, hands and the fine details of her clothing",
      "constraint": "Joseon Korea dress and architecture, no modern objects or writing",
@@ -29765,10 +29785,10 @@
       "lips": "wide_smile",
       "body": "soft_plush"
      },
-     "role": "a hunter of giant shadows",
-     "held": "her right hand lowering the segmented sword, her left hand aiming a tiny mirror at the floor",
-     "scene": "a hall of impossibly tall pillars shrinking toward a well",
-     "light": "a single white beam from above",
+     "role": "a hunter of giant shadows below the vaulted hall of the vanishing stair",
+     "held": "her right hand angling the segmented sword down beside her boot, her left hand turning a small mirror to throw the overhead beam across the floor",
+     "scene": "In the hall of receding pillars each new shaft of stone is shorter than the last. Steps descend towards a well where an enormous outline meets a pair of tiny footprints.",
+     "light": "A narrow noon beam falls straight into the mirror and breaks the giant outline at the ankles.",
      "colours": "rich ink-black, pale plum and pearl-white, antique gold fittings, with small accents of cyan.",
      "colours_alt": {
       "main": "pale plum",
@@ -29800,10 +29820,10 @@
        "body": "voluptuous"
       },
       "makeup": "soft shading at the outer lashes, soft rose lips",
-      "role": "a sorceress measuring fear",
-      "held": "her right hand holding the sword upright, her left hand unwinding a black measuring cord",
-      "scene": "a moonless court of stairways that shorten near her feet",
-      "light": "blue flames along the steps",
+      "role": "a sorceress measuring fear at the foot of the moonless court",
+      "held": "her right hand holding the greatsword upright like a measuring rod, her left hand paying out a knotted black cord from a suspended spool",
+      "scene": "Stairways climb both sides of a moonless court and dwindle to toy steps beside her feet. The tallest landing is veiled by a single fold of shadow.",
+      "light": "Blue flames set into the lowest steps illuminate the first few knots and disappear into the folds above.",
       "sil": "battle_mage",
       "hair": "half_up",
       "bangs": "centre",
@@ -29813,7 +29833,8 @@
      "head": "a black crescent diadem in enchanted enamel",
      "worn": "a stack of retractable shadow vanes across her back with spellbound silk inlays",
      "weapon": "an extending greatsword whose shadow blade grows in overlapping segments — a shard of night lengthens in the gaze of a giant",
-     "costume": "silk and supple leather, receding crescent shapes traced in fine embroidery, small matching clasps and contrasting edge bindings"
+     "costume": "Scales of black velvet shrink from the breadth of a thumb to a grain of rice. Tiny white stitches between them form a stair that seems to recede into the cloth.",
+     "materials": "velvet darkening against its pile, a shard of frozen night beneath a gold lip and the watery shine of polished stone"
     },
     "steampunk": {
      "person": {
@@ -29832,10 +29853,10 @@
       "lips": "wide_smile",
       "body": "voluptuous"
      },
-     "role": "a lamplighter on high bridges",
-     "held": "her right hand holding the retracted sword, her left hand turning a gas tap",
-     "scene": "a steam viaduct with a row of graduated lamp posts",
-     "light": "the first gas flame in blue dusk",
+     "role": "a lamplighter on high bridges connecting the city's steam districts",
+     "held": "her right hand keeping the retracted sword alongside the handrail, her left hand opening the gas tap with a square socket key",
+     "scene": "An iron viaduct passes high above the steam works. Each successive lamp post is shorter towards the middle of the span, until the last burner sits at knee height.",
+     "light": "The first gas flame catches in blue dusk and sends a long lattice shadow down through the steam.",
      "colours": "muted ink-black, deep plum and pearl-white, brass fittings, with small accents of cyan.",
      "colours_alt": {
       "main": "deep plum",
@@ -29867,10 +29888,10 @@
        "body": "petite_curvy"
       },
       "makeup": "a thin violet line above the lashes, rose beige lips",
-      "role": "a director of silhouette plays",
-      "held": "her right hand tilting the sword flat, her left hand holding a tiny paper tower",
-      "scene": "a revolving lantern theatre with stepped screens",
-      "light": "a low limelight throws a vast tower",
+      "role": "a director of silhouette plays at the revolving lantern theatre",
+      "held": "her right hand resting the flat of the blade on a revolving stand, her left hand pinching a tiny paper watchtower by its base",
+      "scene": "A ring of screens surrounds the central lantern of a mechanical theatre. An ascending track carries scenery past the lens, turning a handful of cutouts into a city above the stage.",
+      "light": "As the evening show begins, low limelight stretches the tiny tower across three moving screens.",
       "sil": "mourning_gown",
       "hair": "long_loose",
       "bangs": "side",
@@ -29880,7 +29901,8 @@
      "head": "a black crescent diadem in riveted metal",
      "worn": "a stack of retractable shadow vanes across her back with miniature pressure valves",
      "weapon": "an extending greatsword whose shadow blade grows in overlapping segments — nested clockwork rails extend against a gaslit screen",
-     "costume": "woven twill and oiled leather, receding crescent shapes traced in punched leather, small matching clasps and contrasting edge bindings"
+     "costume": "Smoked mourning silk overlays plum ticking. Hinged shutters on the pocket flaps throw crescents across the weave, and a loop of lamp chain ends in a wick trimmer.",
+     "materials": "brass eaten dark by lamp fumes, transparent horn slides and the dry bloom of powdered charcoal on silk"
     },
     "cyberpunk": {
      "person": {
@@ -29899,10 +29921,10 @@
       "lips": "soft_full",
       "body": "wasp_waist"
      },
-     "role": "a stealth courier evading surveillance",
-     "held": "her right hand holding the short blade close, her left hand covering a luminous wrist tag",
-     "scene": "a camera canyon between black towers and flickering signs without writing",
-     "light": "slivers of cyan from below",
+     "role": "a stealth courier evading surveillance in the lower levels of the camera district",
+     "held": "her right hand keeping the shortened sword close against her side, her left palm covering the bright delivery tag on her right wrist",
+     "scene": "Rows of tracking lenses stare down into a passage between two neon towers. A narrow band of darkness follows the recessed service doors below a canopy of blank light panels.",
+     "light": "A passing vehicle sends a cyan streak up the wall, leaving the tag in the shadow of her fingers.",
      "colours": "vivid ink-black, cool plum and pearl-white, chrome fittings, with small accents of cyan.",
      "colours_alt": {
       "main": "cool plum",
@@ -29934,10 +29956,10 @@
        "body": "statuesque"
       },
       "makeup": "soft taupe around the eyes, light peach lips",
-      "role": "a virtual scale designer",
-      "held": "her right hand raising the sword, her left hand dragging down the top of a projected building",
-      "scene": "a volumetric studio above an endless neon city model",
-      "light": "a lavender grid underfoot",
+      "role": "a virtual scale designer building pocket versions of the upper city",
+      "held": "her right hand lifting the extended sword beside a projected building, her left hand drawing its roof down to match the height of the hilt",
+      "scene": "A volumetric studio looks down into a miniature city that seems to continue below the glass floor. The towers nearest her waist have already shrunk to the scale of game pieces.",
+      "light": "The lavender floor grid shines through the tiny windows and paints the height of each block across her hand.",
       "sil": "bubble_skirt",
       "hair": "back_braid",
       "bangs": "blunt",
@@ -29947,7 +29969,8 @@
      "head": "a black crescent diadem in edge-lit black glass",
      "worn": "a compact stack of retractable shadow vanes along her left forearm",
      "weapon": "an extending greatsword whose shadow blade grows in overlapping segments — the blade consumes light from nearby sensors",
-     "costume": "smart fabric and flexible polymer, receding crescent shapes traced in electroluminescent piping, small matching clasps and contrasting edge bindings"
+     "costume": "A field of matte pixels drinks the glow from nearby signs. Along one seam the pixels turn inside out, leaving a bright scale model of a distant tower district.",
+     "materials": "light caught inside privacy glass, fine black flocking around the sensors and a liquid edge of violet on chrome"
     },
     "mecha": {
      "person": {
@@ -29966,10 +29989,10 @@
       "lips": "wide_smile",
       "body": "hourglass"
      },
-     "role": "a low visibility interceptor pilot",
-     "held": "her right hand holding the shadow sword close, her left hand dimming a control orb",
-     "scene": "a launch bay hidden under a carrier wing",
-     "light": "thin violet safety strips",
+     "role": "a low visibility interceptor pilot guarding the dark side of the carrier",
+     "held": "her right hand keeping the shadow sword beneath the edge of the wing, her left hand closing around a control orb to dim it",
+     "scene": "A launch bay hides in the deep recess under a carrier wing. The smooth black interceptor almost disappears against the hangar lining, betrayed only by an unbroken seam along its leading edge.",
+     "light": "Violet safety strips graze the hull, with the last glow of the orb trapped between her fingers.",
      "colours": "dark ink-black, bright plum and pearl-white, gunmetal fittings, with small accents of cyan.",
      "colours_alt": {
       "main": "bright plum",
@@ -30001,10 +30024,10 @@
        "body": "petite_curvy"
       },
       "makeup": "a light bloom of coral on the cheeks, soft coral lips",
-      "role": "a giant frame calibration officer",
-      "held": "her right hand holding the extended sword, her left hand operating a range finder",
-      "scene": "a calibration gantry beside a colossal empty leg brace",
-      "light": "white floodlight at deck level",
+      "role": "a giant frame calibration officer at the orbital yard's height testing tower",
+      "held": "her right hand extending the sword parallel to the measuring rail, the thumb of her left hand turning the focus ring of a mounted range finder",
+      "scene": "A narrow gantry spans the ankle of a colossal empty frame. Calibration targets climb the leg brace in pairs, the highest disappearing into a ceiling of inspection mirrors.",
+      "light": "White floor lamps throw the small silhouette of the sword up the entire length of the brace.",
       "sil": "binder_long",
       "hair": "double_buns",
       "bangs": "curtain",
@@ -30014,7 +30037,8 @@
      "head": "a black crescent diadem in ceramic armour",
      "worn": "a compact stack of retractable shadow vanes along her left forearm",
      "weapon": "an extending greatsword whose shadow blade grows in overlapping segments — a rail of dark ceramic sections snaps out magnetically",
-     "costume": "carbon composite and shock-absorbing mesh, receding crescent shapes traced in laser-cut vents, small matching clasps and contrasting edge bindings"
+     "costume": "Graded ceramic slats close over the joints like the leaves of a shutter. A luminous calibration strip dwindles from broad panels near the hip to pinpricks at the wrist.",
+     "materials": "faceted radar coating, compressed rubber borders, a thin platinum line on the guide rail and violet instrument spill"
     },
     "solarpunk": {
      "person": {
@@ -30033,10 +30057,10 @@
       "lips": "soft_full",
       "body": "tall_curvy"
      },
-     "role": "a designer of adaptive shade",
-     "held": "her right hand holding the folded sword, her left hand sliding a sun sensor along a rail",
-     "scene": "a bright solar arcade of responsive awnings over garden towers",
-     "light": "moving leaf shadows on pale tiles",
+     "role": "a designer of adaptive shade for the garden district's busiest arcade",
+     "held": "her right hand holding the folded sword out of the test beam, her left hand sliding a sun sensor along the rail to the first patch of shade",
+     "scene": "A solar arcade crosses between planted residential towers. Its transparent awnings darken one cell at a time above a ribbon of sheltered paving, leaving the flower beds beside it in full sun.",
+     "light": "High noon makes the graduated shadows especially sharp on the pale stone beside the sensor.",
      "colours": "light ink-black, fresh plum and pearl-white, aluminium fittings, with small accents of cyan.",
      "colours_alt": {
       "main": "fresh plum",
@@ -30068,10 +30092,10 @@
        "body": "statuesque"
       },
       "makeup": "a fine sweep of brown liner, pale pink lips",
-      "role": "a light pollution researcher",
-      "held": "her right hand resting the sword against her shoulder, her left hand raising a light meter",
-      "scene": "a planted observatory terrace above a low-glare transit hub",
-      "light": "warm shielded pathway lights and clear stars",
+      "role": "a light pollution researcher measuring sky glow above the transit gardens",
+      "held": "her right hand resting the retracted sword against one shoulder, her left hand raising a shielded light meter above the observatory parapet",
+      "scene": "An open observatory terrace rises over a transit hub threaded with gardens. Downturned lamps mark each platform edge, leaving a clear patch of sky framed by two green towers.",
+      "light": "After the last tram passes, amber path lights outline her feet and starlight glints on the meter hood.",
       "sil": "overcoat",
       "hair": "low_pony",
       "bangs": "centre",
@@ -30081,7 +30105,8 @@
      "head": "a black crescent diadem in translucent bioglass",
      "worn": "a compact stack of retractable shadow vanes along her left forearm",
      "weapon": "an extending greatsword whose shadow blade grows in overlapping segments — tinted solar cells unfold to shade the pavement",
-     "costume": "solar knit and plant-resin composite, receding crescent shapes traced in light-catching seams, small matching clasps and contrasting edge bindings"
+     "costume": "Pleats of flexible shade film open independently above a fine breathable knit. Each casts a different depth of grey across a white sample strip woven into the textile.",
+     "materials": "milky photovoltaic film, deep plum dye in open mesh and pinhole reflections in the light meter glass"
     }
    }
   },
@@ -30129,9 +30154,9 @@
       "body": "wasp_waist"
      },
      "role": "a travelling biwa player at a Japanese inn",
-     "held": "her right hand holding a broad plectrum, her left hand steadying the neck of a four-string biwa against her hip",
-     "scene": "a Muromachi inn stage of polished boards with a folded fan on the mat",
-     "light": "warm light through oiled paper",
+     "held": "her right hand lifting a broad plectrum just clear of the lowest string, her left hand supporting the neck of the biwa angled across her hip",
+     "scene": "The raised floor of a Muromachi roadside inn forms a small stage. A folded travelling fan rests by the empty cushions, and the sliding screens beyond reveal a pine bending over the road.",
+     "light": "Late daylight through oiled paper warms the polished boards and leaves a bright edge on the plectrum.",
      "colours": "mulberry-purple, apricot and ivory, silver fittings, with small accents of jade-green.",
      "colours_alt": {
       "main": "apricot",
@@ -30163,11 +30188,11 @@
        "body": "hourglass"
       },
       "makeup": "soft shading at the outer lashes, soft rose lips",
-      "role": "a restorer of neglected lutes",
-      "held": "her right hand holding a fresh silk string, her left hand turning a tuning peg on a lute resting on a stand",
-      "scene": "a cypress workshop with spare bridges and paulownia offcuts",
-      "light": "raking daylight through lattice shutters",
-      "costume": "a heavy silk robe bloused over a wide sash, one sleeve tucked behind the back",
+      "role": "a restorer of neglected lutes in a workshop along the old Japanese highway",
+      "held": "her right hand guiding a new length of twisted silk through the bridge, her left hand turning a tuning peg on the lute secured in a wooden cradle",
+      "scene": "A cypress workroom opens onto a yard of paulownia planks stacked with spacers. Curved bridges lie beside a half-finished soundboard whose crescent holes still show the strokes of a knife.",
+      "light": "Morning light through the lattice falls across the pale soundboard and separates the strands of new silk.",
+      "costume": "Heavy apricot twill patterned with paired crescent openings, one sleeve slipped behind the broad mulberry sash, a little ivory pouch for spare frets and woven slippers with split toes",
       "exposure": "a deep neckline with natural cleavage, one shoulder and arm uncovered",
       "sil": "off_sleeve_robe",
       "hair": "side_swept",
@@ -30175,12 +30200,12 @@
       "chest": "cleavage"
      },
      "makeup": "a light bloom of coral on the cheeks, rose beige lips",
-     "costume": "a straight wrapped kosode with tied sleeves and a broad sash knotted at the back, tabi and sandals",
+     "costume": "Mulberry kosode of figured silk with sleeves caught back by ivory cords, a broad apricot sash with a jade-green knot, silver peg ornaments and white tabi in reed sandals",
      "exposure": "a deep neckline with natural cleavage, a low crossing and bare forearms",
      "label": "MUROMACHI JAPAN",
      "traits_label": "Biwa-bokuboku traits",
      "traits": "four fine vibrating filaments along the hairline and golden wood grain on the backs of her hands",
-     "materials": "woven cloth, paired crescent sound holes picked out in silk thread, polished fittings and natural skin",
+     "materials": "paulownia rubbed smooth beside the bridge, lacquer dark in the sound holes, taut silk filaments and silver reflecting warm wood",
      "top": "highest point of her hair or head ornaments",
      "sharp": "her eyes, hands and the fine details of her clothing",
      "constraint": "Muromachi Japan dress and architecture, no modern objects or writing",
@@ -30206,9 +30231,9 @@
       "body": "soft_plush"
      },
      "role": "a spell soloist at a masked ball",
-     "held": "her right hand touching the plectrum trigger, her left hand supporting the lute cannon by its neck",
-     "scene": "a mirror ballroom with an empty orchestra dais",
-     "light": "light from suspended crystal drops",
+     "held": "her right hand poised over the plectrum trigger, her left hand tilting the neck of the lute cannon so its strings face the mirrors",
+     "scene": "An empty orchestra dais stands at the centre of a palace ballroom. Crystal drops hang at different heights above the polished floor, each vibrating in sympathy with a different string.",
+     "light": "Candlelight leaps between the swinging crystals, sending flickers of apricot across the folds of her gown.",
      "colours": "rich mulberry-purple, pale apricot and ivory, antique gold fittings, with small accents of jade-green.",
      "colours_alt": {
       "main": "pale apricot",
@@ -30240,10 +30265,10 @@
        "body": "voluptuous"
       },
       "makeup": "a thin violet line above the lashes, rose beige lips",
-      "role": "a healer of cursed instruments",
-      "held": "her right hand steadying the resonator weapon, her left hand loosening a knotted silk strand",
-      "scene": "a bell tower piled with cracked enchanted strings",
-      "light": "amber light through a rose window",
+      "role": "a healer of cursed instruments whose patients hang from the bell tower rafters",
+      "held": "her right hand bracing the resonator against a stone ledge, her left hand easing a single black knot free of the trembling strings",
+      "scene": "In a bell tower above the court, a spiral stair passes racks of enchanted instruments. Broken strings have crept from their pegs and wound themselves around the silent clapper overhead.",
+      "light": "Sunset through a rose window stains the stair red and glows inside the newly loosened knot.",
       "sil": "ribbon_robe",
       "hair": "high_pony",
       "bangs": "centre",
@@ -30253,7 +30278,8 @@
      "head": "a comb of four miniature tuning pegs in enchanted enamel",
      "worn": "a pear-shaped resonator fitted at the hip with spellbound silk inlays",
      "weapon": "a four-string lute cannon with a flared sound port and a plectrum trigger — a captive chord glows under the bridge",
-     "costume": "silk and supple leather, paired crescent sound holes traced in fine embroidery, small matching clasps and contrasting edge bindings"
+     "costume": "Four rows of spun gold pass through frets of carved bone. Between them, knots of apricot silk mark the intervals of an old dance tune, ending in a plectrum clasp.",
+     "materials": "fine raised braid throwing hairline shadows, figured maple beneath violin varnish and a chord glowing through open fretwork"
     },
     "steampunk": {
      "person": {
@@ -30272,10 +30298,10 @@
       "lips": "wide_smile",
       "body": "pear"
      },
-     "role": "a phonograph recording artist",
-     "held": "her right hand holding the lute cannon low, her left hand adjusting a recording horn",
-     "scene": "a velvet recording room with wax cylinders and a steam spindle",
-     "light": "a pool of gaslight around the horn",
+     "role": "a phonograph recording artist cutting a master cylinder in the steam quarter",
+     "held": "her right hand supporting the lute cannon below its sound port, her left hand angling the recording horn down to meet the strings",
+     "scene": "In a padded recording room a steam spindle drives a wax cylinder under a diamond point. A narrow trail of wax curls drops into a velvet tray beneath the horn.",
+     "light": "A gas lamp at the end of the bench reveals the first groove and a thin arc of flying wax.",
      "colours": "muted mulberry-purple, deep apricot and ivory, brass fittings, with small accents of jade-green.",
      "colours_alt": {
       "main": "deep apricot",
@@ -30307,10 +30333,10 @@
        "body": "statuesque"
       },
       "makeup": "soft taupe around the eyes, light peach lips",
-      "role": "a conservatory fencing tutor teaching rhythm",
-      "held": "her right hand gripping the cannon stock, her left hand beating time with a slender baton",
-      "scene": "a parquet duelling hall with mechanical metronomes",
-      "light": "high side light through arched panes",
+      "role": "a conservatory fencing tutor teaching rhythm through the timing of a musical phrase",
+      "held": "her right hand holding the cannon stock steady against her hip, her left hand beating the second half of a fencing phrase with a slender baton",
+      "scene": "The conservatory's duelling room has strips of dark parquet set at measured intervals. A rank of mechanical metronomes runs along one wall beneath racks of practice foils.",
+      "light": "Late sun through arched panes casts the swinging pendulums across the floor in a succession of black strokes.",
       "sil": "fencing_jacket",
       "hair": "side_swept",
       "bangs": "back",
@@ -30320,7 +30346,8 @@
      "head": "a comb of four miniature tuning pegs in riveted metal",
      "worn": "a pear-shaped resonator fitted at the hip with miniature pressure valves",
      "weapon": "a four-string lute cannon with a flared sound port and a plectrum trigger — a steam bellows drives a flared brass horn",
-     "costume": "woven twill and oiled leather, paired crescent sound holes traced in punched leather, small matching clasps and contrasting edge bindings"
+     "costume": "Embossed leather panels carry the fluted pattern of a recording horn, with a row of tiny knurled knobs to tension four silk cords threaded through brass eyelets.",
+     "materials": "amber wax cut with a delicate groove, polished horn, velvet that drinks the light and fine brass filings"
     },
     "cyberpunk": {
      "person": {
@@ -30339,10 +30366,10 @@
       "lips": "wide_smile",
       "body": "busty_slender"
      },
-     "role": "a pirate sound engineer",
-     "held": "her right hand holding the lute cannon upright, her left hand sliding a luminous fader",
-     "scene": "an underground club booth with suspended sound waves",
-     "light": "peach light under smoked glass",
+     "role": "a pirate sound engineer mixing live performances beneath the neon district",
+     "held": "her right hand gripping the upright neck of the lute cannon, her left hand sliding a glowing fader until two sound bands meet",
+     "scene": "A pirate mixing booth hangs beneath the old railway in a neon district. Transparent ducts pulse with four independent streams of sound, feeding an array of improvised speaker cones.",
+     "light": "Peach light rises through the smoked console and outlines her moving fingers against a violet underpass.",
      "colours": "vivid mulberry-purple, cool apricot and ivory, chrome fittings, with small accents of jade-green.",
      "colours_alt": {
       "main": "cool apricot",
@@ -30374,10 +30401,10 @@
        "body": "statuesque"
       },
       "makeup": "a light bloom of coral on the cheeks, soft coral lips",
-      "role": "a dealer in forgotten melodies",
-      "held": "her right hand resting the weapon against her hip, her left hand holding a transparent song capsule",
-      "scene": "a neon listening booth with an endless spiral of memory slots",
-      "light": "blue light from the capsule",
+      "role": "a dealer in forgotten melodies at a listening booth above the night trains",
+      "held": "her right hand resting the body of the weapon against her hip, her left hand lifting a transparent capsule from its velvet recess",
+      "scene": "A listening booth above the night trains contains a spiral of glass slots. At its centre, an empty ear trumpet waits for the last recording of a forgotten melody.",
+      "light": "Passing train lights sweep the shelves while the blue capsule casts a steady pool of light on her palm.",
       "sil": "slip_gown",
       "hair": "wolf_cut",
       "bangs": "blunt",
@@ -30387,7 +30414,8 @@
      "head": "a comb of four miniature tuning pegs in edge-lit black glass",
      "worn": "a pear-shaped resonator fitted at the hip with a flexible circuit mesh",
      "weapon": "a four-string lute cannon with a flared sound port and a plectrum trigger — a bank of luminous pickups samples the last four notes",
-     "costume": "smart fabric and flexible polymer, paired crescent sound holes traced in electroluminescent piping, small matching clasps and contrasting edge bindings"
+     "costume": "Four parallel light guides weave beneath a translucent top layer, each carrying a separate note towards a crescent pickup. A removable capsule hangs from the final junction.",
+     "materials": "coloured pulses inside clear polymer, glossy black keys, the dull brushed surface of a mixer and a flare on the pickup"
     },
     "mecha": {
      "person": {
@@ -30406,10 +30434,10 @@
       "lips": "heart",
       "body": "willowy"
      },
-     "role": "a fleet resonance conductor",
-     "held": "her right hand aiming the lute cannon, her left hand pressing a string near the bridge",
-     "scene": "a concert deck facing the empty gantries of an orbital shipyard",
-     "light": "a fan of white stage beams",
+     "role": "a fleet resonance conductor coordinating the orbital yards through music",
+     "held": "her right hand aiming the flared port towards the conductor's rail, her left hand pressing one of the four strings close to the bridge",
+     "scene": "An orbital concert deck overlooks the empty gantries of a shipyard. Suspended hull sections form the pipes of a giant instrument, each aligned with one of the stage transducers.",
+     "light": "A fan of white beams opens behind the gantries and runs along the tensioned strings as the beat begins.",
      "colours": "dark mulberry-purple, bright apricot and ivory, gunmetal fittings, with small accents of jade-green.",
      "colours_alt": {
       "main": "bright apricot",
@@ -30441,10 +30469,10 @@
        "body": "voluptuous"
       },
       "makeup": "a fine sweep of brown liner, pale pink lips",
-      "role": "a vibration analyst",
-      "held": "her right hand steadying the cannon against a rail, her left hand holding a ceramic pickup",
-      "scene": "a laboratory of suspended turbine blades",
-      "light": "narrow inspection beams",
+      "role": "a vibration analyst testing turbine blades for the next launch",
+      "held": "her right hand steadying the lute cannon against a padded rail, her left hand bringing a ceramic pickup to the edge of a suspended blade",
+      "scene": "Turbine blades hang by fine wires in a carrier testing chamber. One polished blade is vibrating so quickly that its reflection doubles in the dark observation pane.",
+      "light": "Narrow inspection beams strike the cutting edges in sequence, picking out a tremor in the last reflected line.",
       "sil": "ring_unit",
       "hair": "twin_tails",
       "bangs": "curtain",
@@ -30454,7 +30482,8 @@
      "head": "a comb of four miniature tuning pegs in ceramic armour",
      "worn": "a pear-shaped resonator fitted at the hip with flush magnetic couplings",
      "weapon": "a four-string lute cannon with a flared sound port and a plectrum trigger — four tensioned strings drive a focused sonic pulse",
-     "costume": "carbon composite and shock-absorbing mesh, paired crescent sound holes traced in laser-cut vents, small matching clasps and contrasting edge bindings"
+     "costume": "Acoustic baffles lie in overlapping arcs around the connection points. Each is suspended on four elastic strands to isolate the pilot from vibrations travelling through the frame.",
+     "materials": "vibration-damping foam, satin ceramic, taut metallic strings catching a single line of light and deep recesses under the baffles"
     },
     "solarpunk": {
      "person": {
@@ -30474,9 +30503,9 @@
       "body": "tall_curvy"
      },
      "role": "a curator of a solar concert garden",
-     "held": "her right hand holding the cannon neck, her left hand lifting a translucent plectrum",
-     "scene": "a bright amphitheatre of acoustic petals on a forest tower",
-     "light": "sun filtered through translucent petals",
+     "held": "her right hand holding the instrument by its neck, her left hand lifting a translucent plectrum above the resonator to cue the opening note",
+     "scene": "High on a forest tower, terraces of flowering plants step down towards a concert garden. Curved solar petals turn slowly on their mounts, directing sound into the empty grass seats.",
+     "light": "Sun passing through the petals lays overlapping crescents across the stage and lights the veins in the plectrum.",
      "colours": "light mulberry-purple, fresh apricot and ivory, aluminium fittings, with small accents of jade-green.",
      "colours_alt": {
       "main": "fresh apricot",
@@ -30508,10 +30537,10 @@
        "body": "voluptuous"
       },
       "makeup": "a wash of muted peach across the cheeks, apricot lips",
-      "role": "a maker of plant fibre strings",
-      "held": "her right hand resting the instrument on her hip, her left hand testing a strand on a tension reel",
-      "scene": "a solar spinning studio overlooking rooftop flax beds on a garden tower",
-      "light": "clear light off white resin",
+      "role": "a maker of plant fibre strings growing her own raw material above the city",
+      "held": "her right hand supporting the instrument against her hip, her left hand testing the tension of a new flax string on a fixed reel",
+      "scene": "The open spinning studio looks down on narrow rooftop flax beds. Beside a solar drying rack, four strands pass through an ivory comb towards a waiting soundboard.",
+      "light": "Clear morning light bounces off the white resin floor and shows the fine loose fibres on the new string.",
       "sil": "pinafore",
       "hair": "hime",
       "bangs": "centre",
@@ -30521,7 +30550,8 @@
      "head": "a comb of four miniature tuning pegs in translucent bioglass",
      "worn": "a pear-shaped resonator fitted at the hip with photosensitive resin seams",
      "weapon": "a four-string lute cannon with a flared sound port and a plectrum trigger — resonant plant fibres amplify a solar transducer",
-     "costume": "solar knit and plant-resin composite, paired crescent sound holes traced in light-catching seams, small matching clasps and contrasting edge bindings"
+     "costume": "Fine flax cords cross a soundboard of translucent grown wood at the waist. Adjustable seed-shaped toggles keep the strings apart and cast four narrow shadows across the grain.",
+     "materials": "open plant fibres in backlight, smooth resin bridging the wood pores and cream-coloured ceramic tuning beads"
     }
    }
   },
@@ -30569,9 +30599,9 @@
       "body": "soft_plush"
      },
      "role": "a signal drummer on the coast of ancient China",
-     "held": "her right hand grasping a wooden beater, her left hand steadying the rim of a standing drum",
-     "scene": "a cliff platform below Mount Liubo with ropes crossing a great drum frame",
-     "light": "a break of sunlight through storm clouds",
+     "held": "her right hand holding a wooden beater just above the drum's centre, her left hand gripping the rim to damp the previous signal",
+     "scene": "A timber platform juts from the rocks below Mount Liubo. Thick ropes draw the skin tight on a single upright drum, and beyond its circular frame the sea heaves beneath dark banks of cloud.",
+     "light": "A sudden opening in the afternoon storm sends a white shaft across the hide and the beater's rounded end.",
      "colours": "storm-blue, charcoal and white, silver fittings, with small accents of cinnabar.",
      "colours_alt": {
       "main": "charcoal",
@@ -30604,10 +30634,10 @@
       },
       "makeup": "a thin violet line above the lashes, rose beige lips",
       "role": "a tide caller at a mountain inlet",
-      "held": "her right hand raising a shell whistle, her left hand gripping a mooring rope",
-      "scene": "a rock inlet with a lone upright post and foam exploding around it",
-      "light": "a fork of white lightning behind rain",
-      "costume": "a long belted hemp tunic slit at both sides over loose trousers gathered above the feet",
+      "held": "her right hand raising a spiral shell whistle near her cheek, her left hand taking the strain on a wet rope looped around the mooring post",
+      "scene": "At the narrow inlet below the mountain, a lone post divides two converging currents. Foam bursts over a stone stair and coils of heavy rope lift from the landing with each surge.",
+      "light": "Lightning behind the rain illuminates the shell from within and traces a white edge on the rising foam.",
+      "costume": "A charcoal hemp tunic with side slits reinforced by storm-blue triangular patches, loose trousers gathered above cloth shoes, a white shell toggle and knotted ankle ties framing the spiral",
       "exposure": "a deep neckline with natural cleavage, deep side openings and exposed wrists",
       "sil": "tunic_trousers",
       "hair": "side_braid",
@@ -30615,12 +30645,12 @@
       "chest": "underboob"
      },
      "makeup": "a fine sweep of brown liner, soft apricot lips",
-     "costume": "a short open hide vest over a chest wrap and wide gathered trousers with ankle bindings",
+     "costume": "Storm-blue hide vest edged with charcoal braid, a white linen chest wrap, wide hemp trousers gathered clear of the ankles, cinnabar drum laces at the hip and reed sandals",
      "exposure": "a deep neckline with natural cleavage, bare midriff and arms",
      "label": "ANCIENT CHINA",
      "traits_label": "Kui traits",
      "traits": "small rounded bovine ears in place of human ears and a blue spiral on one ankle, two normal human legs and no horns",
-     "materials": "woven cloth, single concentric drum heads picked out in silk thread, polished fittings and natural skin",
+     "materials": "rawhide stretched over a wooden hoop, pale rope fibres darkened by spray and polished silver beside rain-dark stone",
      "top": "top of her hair and rounded ears",
      "sharp": "her eyes, hands and the fine details of her clothing",
      "constraint": "ancient China dress and architecture, no modern objects or writing",
@@ -30645,10 +30675,10 @@
       "lips": "cat_mouth",
       "body": "petite_curvy"
      },
-     "role": "a commander of a storm citadel",
-     "held": "her right hand striking the drum boss with her fist, her left hand supporting the shield",
-     "scene": "a fortress surrounded by slow rotating thunderheads",
-     "light": "white flashes beyond battlements",
+     "role": "a commander of a storm citadel above the thunderheads of the eastern sea",
+     "held": "her right fist striking the central boss as her left hand braces the shield by its inner grip, the vibrating rim angled clear of her body",
+     "scene": "A fortress built around the eye of a storm rises from a ring of cloud. Stone spouts project from the parapet like drumsticks above a ravine lit by distant flashes.",
+     "light": "Lightning at the far wall cuts a white edge around the shield, then glows through the clouds below.",
      "colours": "rich storm-blue, pale charcoal and white, antique gold fittings, with small accents of cinnabar.",
      "colours_alt": {
       "main": "pale charcoal",
@@ -30680,10 +30710,10 @@
        "body": "pear"
       },
       "makeup": "soft taupe around the eyes, light peach lips",
-      "role": "a sky bridge outrider",
-      "held": "her right hand holding the drum shield, her left hand raising a braided signal loop",
-      "scene": "a chain bridge between floating islands",
-      "light": "amber light through sweeping rain",
+      "role": "a sky bridge outrider carrying storm signals between the floating islands",
+      "held": "her right hand carrying the drum shield against her hip, her left hand raising a loop of signal braid above the bridge rail",
+      "scene": "A single chain bridge crosses the space between two floating islands. Knotted signal ropes hang from its towers, with rain sweeping through the open gaps between the planks.",
+      "light": "Sunset catches the wet braid and turns the far curtain of rain into a sheet of amber.",
       "sil": "valkyrie",
       "hair": "low_pony",
       "bangs": "wispy",
@@ -30693,7 +30723,8 @@
      "head": "a smooth round crest with a single raised boss in enchanted enamel",
      "worn": "a circular vibration damper strapped to her sternum with spellbound silk inlays",
      "weapon": "a drum shield with a central striker that releases a wave of thunder — one blow calls a storm from a cloud sealed in the rim",
-     "costume": "silk and supple leather, single concentric drum heads traced in fine embroidery, small matching clasps and contrasting edge bindings"
+     "costume": "Rings of storm silk radiate from a single boss pressed into dark leather. The outermost circle breaks into tiny thunderclouds with bright cinnabar knots where lightning would strike.",
+     "materials": "convex gold reflecting the curved horizon, fine scales of polished horn and a charged shimmer beneath the taut drum skin"
     },
     "steampunk": {
      "person": {
@@ -30712,10 +30743,10 @@
       "lips": "cat_mouth",
       "body": "busty_slender"
      },
-     "role": "a steam hammer operator",
-     "held": "her right hand holding the drum shield, her left hand working a pressure lever",
-     "scene": "a foundry beneath a single giant drop hammer",
-     "light": "hot reflected firelight",
+     "role": "a steam hammer operator at the single-drop press in the ironworks",
+     "held": "her right hand keeping the drum shield against a padded stop, her left hand gripping the press lever beneath its locking notch",
+     "scene": "At the heart of a steam foundry one immense hammer hangs above an anvil sunk deep into brick. A single heated billet waits in a cradle between two ranks of pressure cylinders.",
+     "light": "The furnace door has just opened, spilling orange light over the lever and the ridges of her gauntlet.",
      "colours": "muted storm-blue, deep charcoal and white, brass fittings, with small accents of cinnabar.",
      "colours_alt": {
       "main": "deep charcoal",
@@ -30747,10 +30778,10 @@
        "body": "statuesque"
       },
       "makeup": "a light bloom of coral on the cheeks, soft coral lips",
-      "role": "a storm front scout",
-      "held": "her right hand bracing the shield, her left hand holding a pressure capsule",
-      "scene": "a steam airfield with weather vanes bent in one direction",
-      "light": "cool dawn in silver cloud",
+      "role": "a storm front scout attached to a mountain airship station",
+      "held": "her right hand bracing the shield edge against a rail, her left hand comparing a sealed pressure capsule with a trembling vane",
+      "scene": "On a mountain airfield, steam winches hold a narrow airship to a mast. Every weather vane has swung inland while a long shelf of cloud climbs the coastal cliffs.",
+      "light": "Cool dawn filters through the cloud shelf and lights the thin silver line inside the capsule.",
       "sil": "duster",
       "hair": "pixie",
       "bangs": "side",
@@ -30760,7 +30791,8 @@
      "head": "a smooth round crest with a single raised boss in riveted metal",
      "worn": "a circular vibration damper strapped to her sternum with miniature pressure valves",
      "weapon": "a drum shield with a central striker that releases a wave of thunder — a single piston drives a taut brass diaphragm",
-     "costume": "woven twill and oiled leather, single concentric drum heads traced in punched leather, small matching clasps and contrasting edge bindings"
+     "costume": "Heat-resistant felt pads are cross-laced like the head of a drum. At the centre a sprung pressure button rises and falls in a little brass cage with each change of air.",
+     "materials": "thick vulcanised rubber, a taut diaphragm, polished piston rings and thin condensate collecting under the cage"
     },
     "cyberpunk": {
      "person": {
@@ -30779,10 +30811,10 @@
       "lips": "heart",
       "body": "willowy"
      },
-     "role": "a riot barrier technician",
-     "held": "her right hand gripping the shield, her left hand tuning its central stud",
-     "scene": "a shock test corridor below a neon station",
-     "light": "white concentric flashes",
+     "role": "a riot barrier technician testing shields for the metropolitan rail patrol",
+     "held": "her right hand locking the shield grip against her forearm, her left hand turning the centre stud to adjust the force of the next pulse",
+     "scene": "Under a neon station an empty test corridor ends in a bank of suspended pressure plates. A bright wave is just reaching the outer plates, leaving a clear circle in the floor dust.",
+     "light": "White pulses race down the corridor, briefly revealing the fine mesh between the plates.",
      "colours": "vivid storm-blue, cool charcoal and white, chrome fittings, with small accents of cinnabar.",
      "colours_alt": {
       "main": "cool charcoal",
@@ -30814,10 +30846,10 @@
        "body": "soft_plush"
       },
       "makeup": "a fine sweep of brown liner, pale pink lips",
-      "role": "a thunder race marshal",
-      "held": "her right hand holding the shield sideways, her left hand raising a start beacon",
-      "scene": "an elevated motorcycle circuit crossing a storm drain",
-      "light": "streaks of violet underlight",
+      "role": "a thunder race marshal giving the start signal above the flood canal",
+      "held": "her right hand turning the drum shield edge-on towards the track, her left hand lifting a start beacon with one unlit ring remaining",
+      "scene": "An elevated motorcycle circuit bends over an enormous flood channel. Empty starting gates stand below three suspended light rings, the final one poised directly above the centre lane.",
+      "light": "Violet track lighting grazes the wet curve while the first two rings flare against the evening sky.",
       "sil": "biker",
       "hair": "chignon",
       "bangs": "centre",
@@ -30827,7 +30859,8 @@
      "head": "a smooth round crest with a single raised boss in edge-lit black glass",
      "worn": "a circular vibration damper strapped to her sternum with a flexible circuit mesh",
      "weapon": "a drum shield with a central striker that releases a wave of thunder — a luminous contact pad radiates a concussive beat",
-     "costume": "smart fabric and flexible polymer, single concentric drum heads traced in electroluminescent piping, small matching clasps and contrasting edge bindings"
+     "costume": "A line of impact sensors stitched into ballistic mesh converges at a round contact patch. Its luminous perimeter freezes in a jagged waveform when it registers the start pulse.",
+     "materials": "rubberised shock mesh with a dry grain, bright chrome on the pressure switch and vivid reflections from the active ring"
     },
     "mecha": {
      "person": {
@@ -30846,10 +30879,10 @@
       "lips": "cat_mouth",
       "body": "tall_curvy"
      },
-     "role": "a seismic impact pilot",
-     "held": "her right hand carrying the shield low, her left hand holding a contact trigger",
-     "scene": "a shock-isolated deck above a lunar fault",
-     "light": "red reflected warning lights",
+     "role": "a seismic impact pilot mapping faults below the lunar settlement",
+     "held": "her right hand carrying the shield low beside the impact platform, her left thumb poised over the single trigger in her gloved hand",
+     "scene": "A shock-isolated deck hangs over a fault in the lunar crust. Beyond its clear pressure barrier, instrument stakes mark the two sides of a fissure winding towards the settlement.",
+     "light": "Red warnings reflect from the pressure barrier and a thin line of sunlight reaches the far lip of the fault.",
      "colours": "dark storm-blue, bright charcoal and white, gunmetal fittings, with small accents of cinnabar.",
      "colours_alt": {
       "main": "bright charcoal",
@@ -30881,10 +30914,10 @@
        "body": "pear"
       },
       "makeup": "a wash of muted peach across the cheeks, apricot lips",
-      "role": "a shield formation commander",
-      "held": "her right hand holding the drum shield upright, her left hand directing a projected formation",
-      "scene": "a carrier drill hall with a curved energy wall",
-      "light": "a moving blue rim light",
+      "role": "a shield formation commander drilling the carrier's mobile defence line",
+      "held": "her right hand holding the shield upright by its internal brace, her left hand drawing the outermost projected disc into the formation",
+      "scene": "A carrier drill hall contains a curved wall of light divided into overlapping shields. One gap interrupts the pattern above a row of silent training pylons on the deck.",
+      "light": "A moving blue rim travels from disc to disc, picking out the exposed edge of the gap.",
       "sil": "shield_binder",
       "hair": "long_loose",
       "bangs": "back",
@@ -30894,7 +30927,8 @@
      "head": "a smooth round crest with a single raised boss in ceramic armour",
      "worn": "a circular vibration damper strapped to her sternum with flush magnetic couplings",
      "weapon": "a drum shield with a central striker that releases a wave of thunder — a mass driver behind the boss sends a seismic pulse",
-     "costume": "carbon composite and shock-absorbing mesh, single concentric drum heads traced in laser-cut vents, small matching clasps and contrasting edge bindings"
+     "costume": "A circular stack of damping discs spreads the recoil from the single central driver. Flexible seals between the discs reveal narrow bands of white when the suspension opens.",
+     "materials": "matte impact ceramic, cool metal compression rings, translucent shock gel and a line of light on the sprung boss"
     },
     "solarpunk": {
      "person": {
@@ -30913,10 +30947,10 @@
       "lips": "cat_mouth",
       "body": "long_legged"
      },
-     "role": "a wave energy engineer",
-     "held": "her right hand holding the shield at her hip, her left hand lifting a pressure vane",
-     "scene": "a bright tidal power campus with white turbines and floating gardens",
-     "light": "sun through ocean spray",
+     "role": "a wave energy engineer maintaining the tidal district's first power station",
+     "held": "her right hand steadying the drum shield at her hip, her left hand lifting a flexible pressure vane from a slot in the wave tank",
+     "scene": "An open research pier runs between white tidal turbines and floating beds of salt-tolerant plants. A transparent test channel carries a miniature version of the incoming swell past her boots.",
+     "light": "Bright sun breaks through the spray and throws a moving stripe across the vane as it flexes.",
      "colours": "light storm-blue, fresh charcoal and white, aluminium fittings, with small accents of cinnabar.",
      "colours_alt": {
       "main": "fresh charcoal",
@@ -30948,10 +30982,10 @@
        "body": "wasp_waist"
       },
       "makeup": "soft shading at the outer lashes, soft rose lips",
-      "role": "a public storm warning designer",
-      "held": "her right hand resting the drum shield on its edge, her left hand raising a vibration sensor",
-      "scene": "a planted transit terrace with solar siren towers",
-      "light": "clear light after rain",
+      "role": "a public storm warning designer linking garden stations across the coastal city",
+      "held": "her right hand resting the shield on its reinforced rim, her left hand raising a vibration sensor towards the nearest suspended warning disc",
+      "scene": "A planted transit terrace opens to the coast between two solar siren towers. Suspended discs relay their warning along the curved canopy towards the smaller garden stations inland.",
+      "light": "Clean light after a shower shines through the wet canopy, leaving small bright circles beneath each disc.",
       "sil": "hooded_shell",
       "hair": "bob",
       "bangs": "blunt",
@@ -30961,7 +30995,8 @@
      "head": "a smooth round crest with a single raised boss in translucent bioglass",
      "worn": "a circular vibration damper strapped to her sternum with photosensitive resin seams",
      "weapon": "a drum shield with a central striker that releases a wave of thunder — a solar membrane turns wave motion into sound",
-     "costume": "solar knit and plant-resin composite, single concentric drum heads traced in light-catching seams, small matching clasps and contrasting edge bindings"
+     "costume": "Ripples moulded into a flexible piezoelectric skin widen around one central button. Fine braided leads follow the pattern back to a waterproof cell with a shell-like cap.",
+     "materials": "water collecting on a stretched solar membrane, pliant blue elastomer and clean white reflections on salt-resistant alloy"
     }
    }
   },
@@ -31009,9 +31044,9 @@
       "body": "hourglass"
      },
      "role": "a village guardian on a Joseon mountain pass",
-     "held": "her right hand planting a plain boundary stake, her left hand holding a loop of survey rope",
-     "scene": "a pine pass beside two weathered posts with carved brows and no writing",
-     "light": "low clear sun across frost",
+     "held": "her right hand pressing a square pine stake into the soft verge, her left hand drawing the knotted survey line tight against its upper notch",
+     "scene": "Two huge wooden faces grin across a saddle in the Joseon mountains. A length of twisted straw runs from one post to a pine, with the thatched roofs of the village far below.",
+     "light": "Low winter sunlight catches frost on the carved eyebrows and draws the shadow of the survey line across her boots.",
      "colours": "pine-green, earth-brown and ivory, silver fittings, with small accents of red.",
      "colours_alt": {
       "main": "earth-brown",
@@ -31043,11 +31078,11 @@
        "body": "long_legged"
       },
       "makeup": "soft taupe around the eyes, light peach lips",
-      "role": "a guide at a Joseon crossroads",
-      "held": "her right hand holding a forked walking stick, her left hand pointing down the lesser trail",
-      "scene": "a fork beside a stone cairn and a line of straw roof ridges",
-      "light": "sunset glancing off river stones",
-      "costume": "a short crossed jeogori and full baji tied at waist and ankles, woven shoes",
+      "role": "a guide at a Joseon crossroads who directs travellers between two market towns",
+      "held": "her right hand hooking a forked stick over the top stone of the cairn, her left hand pointing towards the path beside the river",
+      "scene": "A country road divides around a heap of flat stones at the edge of a Korean village. One branch climbs past a thatched inn while the other follows a bend of the river.",
+      "light": "The setting sun shines along the lower road and picks out the pale gravel between her woven shoes.",
+      "costume": "An earth-brown jeogori with an ivory collar and curved pine boughs stitched across the cuffs, roomy baji caught with green ankle ties, a silver acorn pendant and plaited straw shoes",
       "exposure": "a deep neckline with natural cleavage, a low waist and bare forearms",
       "sil": "jacket_trousers",
       "hair": "long_loose",
@@ -31055,12 +31090,12 @@
       "chest": "cleavage"
      },
      "makeup": "a wash of muted peach across the cheeks, pale rose lips",
-     "costume": "a quilted thigh-length cotton coat belted over narrow padded trousers with tall lined boots",
+     "costume": "Pine-green cotton quilted in rows that bend around two embroidered knots in the wood, a red cord belt over a thigh-length coat, brown padded trousers and tall felt boots with silver tabs",
      "exposure": "a deep neckline with natural cleavage, open collar and sleeves turned up at the wrists",
      "label": "JOSEON KOREA",
      "traits_label": "Jangseung traits",
      "traits": "delicate cedar grain across the backs of her hands and two small stone ridges above her brows",
-     "materials": "woven cloth, paired angular brows without lettering picked out in silk thread, polished fittings and natural skin",
+     "materials": "slubs in handwoven cotton, split straw twisted into rope, worn silver and resin glistening in the nicks of a pine shaft",
      "top": "highest point of her hair or head ornaments",
      "sharp": "her eyes, hands and the fine details of her clothing",
      "constraint": "Joseon Korea dress and architecture, no modern objects or writing",
@@ -31085,10 +31120,10 @@
       "lips": "soft_full",
       "body": "tall_curvy"
      },
-     "role": "a guardian of a moving border",
-     "held": "her right hand holding the stake spear upright, her left hand unrolling a cord of pebbles",
-     "scene": "a stone arch walking along an enchanted frontier",
-     "light": "light from two guardian stones",
+     "role": "a guardian of a moving border along the marches of the wandering arch",
+     "held": "her right hand driving the chisel tip of the stake spear into a fresh footprint, her left hand paying out a string of holed pebbles",
+     "scene": "An arch on two enormous stone feet has stepped clear of its foundations. A trail of paired hollows crosses the heath towards a fortress stranded on the wrong side of the ditch.",
+     "light": "At twilight the stones on either side of the ditch cast twin shafts of green light across the spear.",
      "colours": "rich pine-green, pale earth-brown and ivory, antique gold fittings, with small accents of red.",
      "colours_alt": {
       "main": "pale earth-brown",
@@ -31120,10 +31155,10 @@
        "body": "petite_curvy"
       },
       "makeup": "a light bloom of coral on the cheeks, soft coral lips",
-      "role": "a keeper of disputed paths",
-      "held": "her right hand bracing the shaft, her left hand placing a carved marker",
-      "scene": "a forest court of roots around a fork in a white road, stone markers leaning in both directions",
-      "light": "green light under old branches",
+      "role": "a keeper of disputed paths where the two forest roads meet",
+      "held": "her right hand bracing the square spear shaft against her shoulder, her left hand fitting a carved wooden face into a socket on a waist-high marker",
+      "scene": "Roots rise like benches around a clearing where two white roads cross. Rows of slanting milestones lead away under the trees, each row bending steadily towards the other road.",
+      "light": "Noon light sifted through leaves pools in the hollow roots and shows the tilt of each stone in shadow.",
       "sil": "kimono_armour",
       "hair": "wolf_cut",
       "bangs": "wispy",
@@ -31133,7 +31168,8 @@
      "head": "a carved cap with stepped eaves in enchanted enamel",
      "worn": "twin upright boundary posts clipped to her belt behind each hip with spellbound silk inlays",
      "weapon": "a stake spear with a square shank and a broad chisel point — a double ward anchors a border wherever the point lands",
-     "costume": "silk and supple leather, paired angular brows without lettering traced in fine embroidery, small matching clasps and contrasting edge bindings"
+     "costume": "A pair of long wooden toggles carved with opposite expressions fastens the forest silk. Fine lines of metallic thread follow the grain from the brows down to the square ends.",
+     "materials": "deep cuts under the wooden brows, translucent pine resin in the hollows and glints of hammered metal between silk cords"
     },
     "steampunk": {
      "person": {
@@ -31152,10 +31188,10 @@
       "lips": "small_bow",
       "body": "willowy"
      },
-     "role": "a railway boundary surveyor",
-     "held": "her right hand levelling the stake spear, her left hand adjusting a pocket transit",
-     "scene": "a steam mountain cutting with rows of survey pegs",
-     "light": "dawn over fresh sleepers",
+     "role": "a railway boundary surveyor marking a safe line through the mountain cutting",
+     "held": "her right hand holding the stake spear level beside a tripod, her left hand turning the fine adjustment wheel beneath the transit telescope",
+     "scene": "A mountain railway cuts through raw rock lined with drill holes. Paired survey pegs march beside the new sleepers as far as the tunnel mouth, where a steam winch trails a long steel cable.",
+     "light": "At daybreak a streak of sunlight along the rails flashes in the transit lens and grazes the cut ends of the sleepers.",
      "colours": "muted pine-green, deep earth-brown and ivory, brass fittings, with small accents of red.",
      "colours_alt": {
       "main": "deep earth-brown",
@@ -31187,10 +31223,10 @@
        "body": "wasp_waist"
       },
       "makeup": "a fine sweep of brown liner, pale pink lips",
-      "role": "a station gate officer",
-      "held": "her right hand holding the spear at her shoulder, her left hand punching a blank brass token in a mounted press",
-      "scene": "a station of cast iron turnstiles below a vaulted roof",
-      "light": "gold light through leaded glass",
+      "role": "a station gate officer checking passage at the uphill terminus",
+      "held": "her right hand keeping the spear upright beside the barrier, her left hand depressing the punch lever over a plain disc in a shallow brass cup",
+      "scene": "Cast iron turnstiles divide the uphill platform into narrow lanes. A rack of pierced tokens stands beneath the vaulted station roof and the nose of a locomotive fills the arch beyond.",
+      "light": "Late afternoon sun passing through amber panes lays a bright fan across the punch and the spokes of the gate.",
       "sil": "pelisse",
       "hair": "chignon",
       "bangs": "wispy",
@@ -31200,7 +31236,8 @@
      "head": "a carved cap with stepped eaves in riveted metal",
      "worn": "twin upright boundary posts clipped to her belt behind each hip with miniature pressure valves",
      "weapon": "a stake spear with a square shank and a broad chisel point — a rack of brass gears drives it to a calibrated depth",
-     "costume": "woven twill and oiled leather, paired angular brows without lettering traced in punched leather, small matching clasps and contrasting edge bindings"
+     "costume": "Waxed railway cloth bears twin rows of punched studs set a measured stride apart in miniature. A little plumb bob hangs from a green watch braid beside the last pair.",
+     "materials": "oiled cloth rubbed smooth at the seams, pine pitch on leather tabs and concentric tool marks on the plummet"
     },
     "cyberpunk": {
      "person": {
@@ -31219,10 +31256,10 @@
       "lips": "small_bow",
       "body": "voluptuous"
      },
-     "role": "a district firewall guard",
-     "held": "her right hand aiming the spear down, her left hand raising a palm to halt access",
-     "scene": "a neon checkpoint with parallel light pillars",
-     "light": "electric orange beams",
+     "role": "a district firewall guard patrolling the narrow entrance to the old quarter",
+     "held": "her right hand angling the spear emitter towards a gap in the paving, her left hand raised palm out between the glowing boundary lines",
+     "scene": "A checkpoint spans the only break in a bank of shuttered shopfronts. Two thin columns of light throw enormous scowling brows across the wet street, with towers stacked above the old eaves.",
+     "light": "After dark orange security beams cross her open palm and catch the chrome rings at the base of the posts.",
      "colours": "vivid pine-green, cool earth-brown and ivory, chrome fittings, with small accents of red.",
      "colours_alt": {
       "main": "cool earth-brown",
@@ -31254,10 +31291,10 @@
        "body": "pear"
       },
       "makeup": "a wash of muted peach across the cheeks, apricot lips",
-      "role": "a navigator of unmarked alleys",
-      "held": "her right hand carrying the spear low, her left hand tilting a pocket route cube",
-      "scene": "a stack of walkways with paired holographic markers",
-      "light": "purple stair lights",
+      "role": "a navigator of unmarked alleys between the stacked terraces of the night market",
+      "held": "her right hand carrying the spear parallel to the walkway rail, her left hand tilting a route cube until its twin dots line up with the stair",
+      "scene": "Narrow bridges fork around the ventilation stacks of a night market. Paired faces hover over one landing, repeated in miniature on a glass lift descending into a maze of awnings.",
+      "light": "Violet strips beneath the steps shine up through the open treads and split into fine lines inside the cube.",
       "sil": "overall_shorts",
       "hair": "double_buns",
       "bangs": "back",
@@ -31267,7 +31304,8 @@
      "head": "a carved cap with stepped eaves in edge-lit black glass",
      "worn": "two narrow illuminated boundary posts hanging from her outer belt below the poncho",
      "weapon": "a stake spear with a square shank and a broad chisel point — two linked emitters mark an access boundary",
-     "costume": "smart fabric and flexible polymer, paired angular brows without lettering traced in electroluminescent piping, small matching clasps and contrasting edge bindings"
+     "costume": "Two strips of reflective fibre split around a raised knot in the brown fabric. Each ends in a tiny chrome clasp with a different pair of luminous carved eyes.",
+     "materials": "waterproof ripstop, a ridged polymer knot and the thin green afterglow of optic threads reflected in smoked chrome"
     },
     "mecha": {
      "person": {
@@ -31286,10 +31324,10 @@
       "lips": "thin_bow",
       "body": "busty_slender"
      },
-     "role": "a sentry of paired relay towers",
-     "held": "her right hand planting the stake spear, her left hand activating a gate switch",
-     "scene": "a mountain colony gate with a pair of signal arrays",
-     "light": "pale light off lunar dust",
+     "role": "a sentry of paired relay towers above the colony's only mountain pass",
+     "held": "her right hand seating the screw anchor of the spear in a deck socket, her left hand pushing the gate switch with the heel of her palm",
+     "scene": "Two relay towers lean out over a pressure gate cut into a lunar ridge. The tracks of a supply crawler converge on a strip of clean deck between banks of powdery dust.",
+     "light": "Early sunlight reflected from the pale regolith reaches under the gate and rims the teeth of the threaded anchor.",
      "colours": "dark pine-green, bright earth-brown and ivory, gunmetal fittings, with small accents of red.",
      "colours_alt": {
       "main": "bright earth-brown",
@@ -31321,10 +31359,10 @@
        "body": "wasp_waist"
       },
       "makeup": "soft shading at the outer lashes, soft rose lips",
-      "role": "a survey frame operator",
-      "held": "her right hand grasping the spear, her left hand raising a triangular prism",
-      "scene": "a rover garage with a projection of a fault line",
-      "light": "white floor lights",
+      "role": "a survey frame operator mapping a fracture along the settlement boundary",
+      "held": "her right hand locking the spear against a floor clamp, her left hand raising a triangular prism into the narrow beam from a survey rover",
+      "scene": "The open garage fronts a field of cracked basalt. A projection of the fault runs across its gridded floor and splits the pair of docking bays where the two survey rovers stand.",
+      "light": "During the night shift white floor lamps light the rover tyres while the prism casts a fork of colour over her wrist.",
       "sil": "wide_leg_frame",
       "hair": "back_braid",
       "bangs": "curtain",
@@ -31334,7 +31372,8 @@
      "head": "a carved cap with stepped eaves in ceramic armour",
      "worn": "twin upright boundary posts clipped to her belt behind each hip with flush magnetic couplings",
      "weapon": "a stake spear with a square shank and a broad chisel point — a screw anchor locks its paired beacons to the deck",
-     "costume": "carbon composite and shock-absorbing mesh, paired angular brows without lettering traced in laser-cut vents, small matching clasps and contrasting edge bindings"
+     "costume": "The two locking plates have different brow angles milled into their faces so the left and right anchors can be told apart by touch. Ivory ceramic fills the grooves.",
+     "materials": "satin gunmetal at the couplers, ceramic set flush against dark armour and a rough grip cast from real pine bark"
     },
     "solarpunk": {
      "person": {
@@ -31353,10 +31392,10 @@
       "lips": "small_bow",
       "body": "soft_plush"
      },
-     "role": "a habitat corridor ranger",
-     "held": "her right hand resting the spear at her side, her left hand holding a tracking tag",
-     "scene": "a forest crossing over a solar expressway with twin sensor posts",
-     "light": "clear sun through a living canopy",
+     "role": "a habitat corridor ranger tracking deer across the expressway canopy",
+     "held": "her right hand steadying the spear sensor beside the crossing rail, her left hand showing the smooth tracking tag recovered from a tuft of fur",
+     "scene": "A planted bridge carries a deer trail above lanes of solar vehicles. Two cedar sensor posts frame a patch of damp clay with fresh tracks, beyond which trees climb a terraced apartment block.",
+     "light": "Clear morning sun through the canopy catches a hair on the tag and fills each hoofprint with a crescent of light.",
      "colours": "light pine-green, fresh earth-brown and ivory, aluminium fittings, with small accents of red.",
      "colours_alt": {
       "main": "fresh earth-brown",
@@ -31388,10 +31427,10 @@
        "body": "petite_curvy"
       },
       "makeup": "a thin violet line above the lashes, rose beige lips",
-      "role": "an accessible trail planner",
-      "held": "her right hand carrying the spear diagonally, her left hand offering a tactile path model",
-      "scene": "a green hillside transit station with branching ramps and photovoltaic canopies",
-      "light": "golden light off pale paving",
+      "role": "an accessible trail planner linking the hill station to the arboretum",
+      "held": "her right hand carrying the spear diagonally clear of the handrail, her left hand presenting a relief model with two gently sloping routes around a hill",
+      "scene": "A hillside transit station opens onto a pair of broad ramps under a roof of solar leaves. Raised strips in the paving guide the way past rain gardens to a glass arboretum.",
+      "light": "Late sunshine bounces off the pale path and throws tiny shadows from the raised junctions on her model.",
       "sil": "wrap_jacket",
       "hair": "side_swept",
       "bangs": "back",
@@ -31401,7 +31440,8 @@
      "head": "a carved cap with stepped eaves in translucent bioglass",
      "worn": "twin upright boundary posts clipped to her belt behind each hip with photosensitive resin seams",
      "weapon": "a stake spear with a square shank and a broad chisel point — a solar collar powers a wildlife crossing sensor",
-     "costume": "solar knit and plant-resin composite, paired angular brows without lettering traced in light-catching seams, small matching clasps and contrasting edge bindings"
+     "costume": "Twin tracks of raised stitching diverge at a smooth wooden button. Tiny pads of recycled cork along one branch reproduce the split hoofprints found on the animal trail.",
+     "materials": "pine veneer sealed in clear plant resin, soft cork dots and fine photovoltaic yarn between the ridges of technical knit"
     }
    }
   },
@@ -31449,9 +31489,9 @@
       "body": "petite_curvy"
      },
      "role": "a money changer by a Ming canal",
-     "held": "her right hand raising a string of blank cash coins, her left hand holding a tiny balance scale",
-     "scene": "a Chinese quay exchange with stacked drawers and woven trays",
-     "light": "sunlight bouncing from the canal",
+     "held": "her right hand lifting a string of square-holed cash just clear of a bamboo tray, her left hand steadying a pocket balance by its silk loop",
+     "scene": "An open exchange on a Ming canal has shallow drawers stacked to the rafters. Bamboo trays of plain cash coins line the sill above a stone landing where a narrow freight boat rocks.",
+     "light": "Morning sun bouncing off the canal ripples across the underside of the balance pans and the rims of the coins.",
      "colours": "saffron, jade-green and cream, silver fittings, with small accents of crimson.",
      "colours_alt": {
       "main": "jade-green",
@@ -31483,11 +31523,11 @@
        "body": "voluptuous"
       },
       "makeup": "a light bloom of coral on the cheeks, soft coral lips",
-      "role": "a keeper of a merchant garden",
-      "held": "her right hand dipping a coin cord into water, her left hand holding a lotus leaf",
-      "scene": "a Ming merchant garden with a round gate and three stepping stones",
-      "light": "green light under broad leaves",
-      "costume": "a wrapped silk robe cinched by a broad patterned sash, split for walking over soft shoes",
+      "role": "a keeper of a merchant garden tending the wishing pond behind a Ming counting house",
+      "held": "her right hand lowering the last coin on a braided cord into the pond, her left hand holding a broad lotus leaf beneath the dripping knot",
+      "scene": "Three round stones cross the lily pond of a Ming merchant's garden. A moon gate frames a covered walk beyond the water, and a little stone toad crouches below the balustrade.",
+      "light": "Filtered midday light turns the veins of the leaf yellow-green and casts a trembling circle around each stepping stone.",
+      "costume": "Jade-green gauze wrapped over a saffron silk lining, a broad sash woven with square holes inside circles, a silver lotus hook, cream piping along the walking slit and soft embroidered shoes",
       "exposure": "a deep neckline with natural cleavage, a deep overlap and a long walking slit",
       "sil": "sash_robe",
       "hair": "side_braid",
@@ -31495,12 +31535,12 @@
       "chest": "cleavage"
      },
      "makeup": "soft shading at the outer lashes, peach pink lips",
-     "costume": "a knee-length open sleeveless bijia over a fitted cross-collar blouse and long skirt with coin knots",
+     "costume": "A saffron silk bijia open to the knee over a cream cross-collar blouse and jade-green pleated skirt, crimson coin knots with silver centres and cloth slippers embroidered with three dots",
      "exposure": "a deep neckline with natural cleavage, a low collar and bare wrists",
      "label": "MING CHINA",
      "traits_label": "Jin chan traits",
      "traits": "three tiny gold spots in a triangle on each shoulder and delicate webbing at the base of her fingers",
-     "materials": "woven cloth, triplets of plain cash coins without writing picked out in silk thread, polished fittings and natural skin",
+     "materials": "fine damask with a watery sheen, plump twists of silk cord, the smooth green edge of polished jade and worn rims on cast cash coins",
      "top": "highest point of her hair or head ornaments",
      "sharp": "her eyes, hands and the fine details of her clothing",
      "constraint": "Ming China dress and architecture, no modern objects or writing",
@@ -31525,10 +31565,10 @@
       "lips": "wide_smile",
       "body": "willowy"
      },
-     "role": "a treasurer of a wishing fountain",
-     "held": "her right hand holding the ring blade, her left hand lifting a single wet coin",
-     "scene": "an enchanted square with water falling upward into a marble basin",
-     "light": "sun on suspended drops",
+     "role": "a treasurer of a wishing fountain who weighs the wishes left in the basin",
+     "held": "her right hand holding the chakram by its inner grip beside her hip, her left hand lifting one wet coin out of a rising stream",
+     "scene": "In a marble court the water of a wishing fountain falls upwards into a suspended bowl. Coins hover at different heights above the dry lower basin, casting round shadows on the mosaic.",
+     "light": "High summer sun strikes the suspended drops and projects a tiny square of light through the coin onto her palm.",
      "colours": "rich saffron, pale jade-green and cream, antique gold fittings, with small accents of crimson.",
      "colours_alt": {
       "main": "pale jade-green",
@@ -31560,10 +31600,10 @@
        "body": "tall_curvy"
       },
       "makeup": "a fine sweep of brown liner, pale pink lips",
-      "role": "a caravan luck broker",
-      "held": "her right hand gripping the chakram through its opening, her left hand rolling three beads in her palm",
-      "scene": "a bazaar of flying rugs under striped canopies",
-      "light": "soft reflected lantern glow",
+      "role": "a caravan luck broker trading charms along the aerial silk road",
+      "held": "her right hand gripping the padded bar inside the ring blade, her left hand rolling three polished fortune beads along the creases of her palm",
+      "scene": "Flying carpets lie moored to the balconies of a desert bazaar. Strings of coin charms weigh down the striped awnings, and a row of covered wagons floats beyond the last stall.",
+      "light": "At dusk lanterns under the awnings paint soft arcs on the blade and kindle a point inside each bead.",
       "sil": "buckle_longcoat",
       "hair": "lob",
       "bangs": "centre",
@@ -31573,7 +31613,8 @@
      "head": "a coronet of linked square-holed discs in enchanted enamel",
      "worn": "coin chains with three weighted drops at one hip with spellbound silk inlays",
      "weapon": "a ring chakram with a square opening and three balanced cutting arcs — three wish stones complete the ring",
-     "costume": "silk and supple leather, triplets of plain cash coins without writing traced in fine embroidery, small matching clasps and contrasting edge bindings"
+     "costume": "A tiny purse of watered silk hangs from a braid threaded through the square centres of three charms. Small glass beads swell like drops on a lotus leaf around each opening.",
+     "materials": "iridescent silk ripples, bevelled jade corners inside a warm metal rim and beads with a single bubble caught in each"
     },
     "steampunk": {
      "person": {
@@ -31592,10 +31633,10 @@
       "lips": "wide_smile",
       "body": "statuesque"
      },
-     "role": "a mint press inspector",
-     "held": "her right hand holding the ring edge away from her body, her left hand checking a blank in callipers",
-     "scene": "a screw press hall with steam driven dies",
-     "light": "window light across polished blanks",
+     "role": "a mint press inspector at the canal city's steam coin works",
+     "held": "her right hand tilting the chakram away from the press bed, her left hand closing a pair of spring callipers around a blank in the gauge slot",
+     "scene": "A steam shaft turns the great screw of a minting press beneath a sawtooth roof. Fresh blanks roll along a grooved chute past three brass gauges to a waiting tray of rejects.",
+     "light": "Slanting afternoon light from the high windows skims the blank faces and exposes a burr on the test piece.",
      "colours": "muted saffron, deep jade-green and cream, brass fittings, with small accents of crimson.",
      "colours_alt": {
       "main": "deep jade-green",
@@ -31628,9 +31669,9 @@
       },
       "makeup": "a wash of muted peach across the cheeks, apricot lips",
       "role": "a champion of a steam resort racquet club collecting her arcade prize",
-      "held": "her right hand holding the chakram at hip level, her left hand spinning a prize token",
-      "scene": "a glass arcade of brass coin games and bouncing targets",
-      "light": "a garland of warm bulbs",
+      "held": "her right hand resting the ring weapon against a padded hip guard, her left hand tossing a freshly won token into a spin above her thumb",
+      "scene": "A glazed passage connects the grass courts of a steam resort to a gallery of mechanical games. Felt balls leap between brass targets and a single token waits in the prize chute.",
+      "light": "At sundown warm bulbs strung over the arcade repeat around the spinning token and shine through the glass targets.",
       "sil": "tennis_whites",
       "hair": "low_pony",
       "bangs": "back",
@@ -31640,7 +31681,8 @@
      "head": "a coronet of linked square-holed discs in riveted metal",
      "worn": "coin chains with three weighted drops at one hip with miniature pressure valves",
      "weapon": "a ring chakram with a square opening and three balanced cutting arcs — a ratchet advances three brass counterweights",
-     "costume": "woven twill and oiled leather, triplets of plain cash coins without writing traced in punched leather, small matching clasps and contrasting edge bindings"
+     "costume": "Saffron thread traces the path of a coin through a maze of green piping. A spring clip with three dimpled buttons holds a prize disc in a round leather mount.",
+     "materials": "brushed coin blanks with sharp square apertures, lacquered calfskin, tightly spun cotton and little crescents of grease inside the clip"
     },
     "cyberpunk": {
      "person": {
@@ -31659,10 +31701,10 @@
       "lips": "wide_smile",
       "body": "long_legged"
      },
-     "role": "a digital escrow agent",
-     "held": "her right hand carrying the ring blade vertically, her left hand scanning a payment chip",
-     "scene": "a neon exchange booth with three glowing verification loops",
-     "light": "turquoise from below",
+     "role": "a digital escrow agent releasing payments at the waterfront exchange",
+     "held": "her right hand keeping the chakram vertical beside the exchange slot, her left hand sliding a payment chip under the last of three luminous loops",
+     "scene": "A narrow exchange booth projects over the waterfront. Three verification loops glow at different depths behind a smoked partition, with streams of ferry lights passing between the towers across the bay.",
+     "light": "Near midnight turquoise light from the counter passes through the chip and outlines the fingers above the scanner.",
      "colours": "vivid saffron, cool jade-green and cream, chrome fittings, with small accents of crimson.",
      "colours_alt": {
       "main": "cool jade-green",
@@ -31694,10 +31736,10 @@
        "body": "voluptuous"
       },
       "makeup": "soft shading at the outer lashes, soft rose lips",
-      "role": "a detector of forged tokens",
-      "held": "her right hand holding the chakram flat, her left hand raising a translucent test disc",
-      "scene": "an underpass market with floating geometric price lights without writing",
-      "light": "pink reflections on wet steel",
+      "role": "a detector of forged tokens working the booths beneath the elevated market",
+      "held": "her right hand holding the chakram flat as a dark backing, her left hand rotating a translucent test token over the blade's square opening",
+      "scene": "A market occupies the ribbed underside of a transit viaduct. Coloured discs hover above wet steel counters, and the tracks curve away between towers wrapped in cables and pink vapour.",
+      "light": "During the evening rush reflected pink light runs along the wet steel and reveals a second rim inside the token.",
       "sil": "sweater_dress",
       "hair": "twin_tails",
       "bangs": "back",
@@ -31707,7 +31749,8 @@
      "head": "a coronet of linked square-holed discs in edge-lit black glass",
      "worn": "coin chains with three weighted drops at one hip with a flexible circuit mesh",
      "weapon": "a ring chakram with a square opening and three balanced cutting arcs — the edges pulse in sequence to verify a transfer",
-     "costume": "smart fabric and flexible polymer, triplets of plain cash coins without writing traced in electroluminescent piping, small matching clasps and contrasting edge bindings"
+     "costume": "A square window cut into a circular clasp reveals three verification lights. Fine conductive threads fan out from the corners and vanish into a pattern of overlapping cash coins.",
+     "materials": "translucent jade polymer, chrome bright enough to mirror each pulse and a soft saffron knit shot through with metallic fibres"
     },
     "mecha": {
      "person": {
@@ -31726,10 +31769,10 @@
       "lips": "cat_mouth",
       "body": "busty_slender"
      },
-     "role": "an orbital cargo arbitrator",
-     "held": "her right hand holding the ring weapon low, her left hand calibrating a portable balance",
-     "scene": "a rotating cargo court with spherical pods",
-     "light": "white light from docking ports",
+     "role": "an orbital cargo arbitrator settling weight disputes at the rotating docks",
+     "held": "her right hand carrying the ring weapon low beside the cargo cradle, her left hand turning the zeroing dial of a balance fixed to the rail",
+     "scene": "A rotating customs court holds two spherical freight pods on opposite arms of a balance. Behind the transparent dock wall, a string of smaller pods curves towards the planet below.",
+     "light": "At orbital sunrise white light pours through the docking ports and grazes the thin gap beneath the lighter pod.",
      "colours": "dark saffron, bright jade-green and cream, gunmetal fittings, with small accents of crimson.",
      "colours_alt": {
       "main": "bright jade-green",
@@ -31761,10 +31804,10 @@
        "body": "hourglass"
       },
       "makeup": "a thin violet line above the lashes, rose beige lips",
-      "role": "a pilot catching spent magnetic rings",
-      "held": "her right hand holding the chakram aloft, her left hand adjusting a capture switch",
-      "scene": "a sealed recovery deck facing a ring accelerator",
-      "light": "a halo of blue guide lights",
+      "role": "a pilot catching spent magnetic rings at the end of the accelerator track",
+      "held": "her right hand raising the chakram to meet the path of a drifting ring, her left hand arming the magnetic catch on a waist control",
+      "scene": "A sealed recovery bay faces the last bend of an orbital accelerator. Empty clamps stand open along the track and a spent magnetic ring hangs just short of a deep mesh cradle.",
+      "light": "On the dark side of the orbit blue guide lamps draw concentric halos across the capture arcs and the waiting cradle.",
       "sil": "hover_boots",
       "hair": "half_up",
       "bangs": "blunt",
@@ -31774,7 +31817,8 @@
      "head": "a coronet of linked square-holed discs in ceramic armour",
      "worn": "coin chains with three weighted drops at one hip with flush magnetic couplings",
      "weapon": "a ring chakram with a square opening and three balanced cutting arcs — three magnetic latches capture loose cargo",
-     "costume": "carbon composite and shock-absorbing mesh, triplets of plain cash coins without writing traced in laser-cut vents, small matching clasps and contrasting edge bindings"
+     "costume": "Rows of round sockets with square cores secure the load sensors. Each has three small contact points, with a narrow band of coloured enamel around the one taking the strain.",
+     "materials": "abrasion marks on magnetic alloy, compression seals in green elastomer and the hard gleam of vitrified enamel beside dark composite"
     },
     "solarpunk": {
      "person": {
@@ -31793,10 +31837,10 @@
       "lips": "wide_smile",
       "body": "wasp_waist"
      },
-     "role": "a steward of shared solar credits",
-     "held": "her right hand holding the ring by its grip, her left hand offering a reusable power token",
-     "scene": "a solar neighbourhood exchange beneath transparent garden lifts",
-     "light": "bright sun on moving glass",
+     "role": "a steward of shared solar credits at the neighbourhood power exchange",
+     "held": "her right hand holding the chakram clear of the charging pad, her left hand presenting a reusable power token with three cells glowing around its centre",
+     "scene": "Glass garden lifts travel between the apartment terraces above a neighbourhood energy exchange. Circular charging pads surround a pool of lotus flowers fed by rain channels from the solar roofs.",
+     "light": "Late morning sunshine passes through a moving lift and sends a bright square across the token and the pool.",
      "colours": "light saffron, fresh jade-green and cream, aluminium fittings, with small accents of crimson.",
      "colours_alt": {
       "main": "fresh jade-green",
@@ -31828,10 +31872,10 @@
        "body": "pear"
       },
       "makeup": "soft taupe around the eyes, light peach lips",
-      "role": "a seed bank accountant",
-      "held": "her right hand holding the ring to her side, her left hand balancing three seed capsules",
-      "scene": "a rooftop seed library with circular drawers and planted facades",
-      "light": "diffuse light from solar skylights",
+      "role": "a seed bank accountant recording deposits in the rooftop vault",
+      "held": "her right hand holding the ring at her side by its insulated grip, her left hand balancing three clear seed capsules over an empty drawer",
+      "scene": "Round drawers slide out of a cool storage wall in the rooftop seed library. A sample tray holds three sprouted beans, and climbing vines shade the neighbouring towers beyond a glass partition.",
+      "light": "Soft afternoon light through translucent solar panes shows the curled roots inside the capsules and warms the drawer fronts.",
       "sil": "balloon_trousers",
       "hair": "updo",
       "bangs": "side",
@@ -31841,7 +31885,8 @@
      "head": "a coronet of linked square-holed discs in translucent bioglass",
      "worn": "coin chains with three weighted drops at one hip with photosensitive resin seams",
      "weapon": "a ring chakram with a square opening and three balanced cutting arcs — three solar segments share a common charge",
-     "costume": "solar knit and plant-resin composite, triplets of plain cash coins without writing traced in light-catching seams, small matching clasps and contrasting edge bindings"
+     "costume": "Three pea-sized cells nest inside a circular fitting with an open centre. The surrounding fabric carries a pattern of branching lotus veins woven from fibres that collect sunlight.",
+     "materials": "silky lotus fibre, thin flexible solar film, frosted aluminium and tiny seedlike cells suspended in clear bioresin"
     }
    }
   },
@@ -31889,9 +31934,9 @@
       "body": "pear"
      },
      "role": "a toll keeper on a Kyushu post road",
-     "held": "her right hand holding a bamboo staff against the ground, her left hand testing the empty air with her palm",
-     "scene": "a moonlit Edo pass between two banks of bamboo, a sudden line across the dust",
-     "light": "cold moonlight outlining an invisible barrier",
+     "held": "her right hand tapping the ferrule of a bamboo staff against a line in the dust, her left hand pressed flat against apparently empty air",
+     "scene": "Bamboo closes over a post road in the hills of Edo-period Kyushu. Just beyond a tiny toll shelter the wheel ruts stop in a perfectly straight line, although the road ahead looks clear.",
+     "light": "Cold moonlight silvers the bamboo tips and picks out a low ridge of dust at the invisible wall.",
      "colours": "slate-grey, indigo and ivory, silver fittings, with small accents of persimmon.",
      "colours_alt": {
       "main": "indigo",
@@ -31923,11 +31968,11 @@
        "body": "statuesque"
       },
       "makeup": "a fine sweep of brown liner, pale pink lips",
-      "role": "a plasterer finishing a castle lane",
-      "held": "her right hand holding a short trowel, her left hand balancing a cedar plaster board",
-      "scene": "an Edo castle lane with a wet lime wall below layered tiles",
-      "light": "low sun bringing out ridges in the plaster",
-      "costume": "a loose short happi over a cotton chest band and brief work shorts, a low sash and sandals",
+      "role": "a plasterer finishing a castle lane along the outer moat of a Kyushu stronghold",
+      "held": "her right hand drawing a narrow iron trowel across a damp joint, her left hand balancing a cedar board heaped with fresh lime at waist height",
+      "scene": "A lane follows the outer moat of a Kyushu castle below courses of dark roof tiles. Reed lath shows through an unfinished patch of wall, with a watchtower rising beyond the turn.",
+      "light": "Low afternoon sun rakes across the wet lime and leaves a ribbon of shadow behind the trowel blade.",
+      "costume": "A short indigo happi worn open over an ivory cotton chest wrap and slate work shorts, tile ends printed along the hem, a low sash with a silver hook and straw sandals",
       "exposure": "a deep neckline with natural cleavage, exposed midriff and legs",
       "sil": "open_coat_shorts",
       "hair": "bob",
@@ -31935,12 +31980,12 @@
       "chest": "sideboob"
      },
      "makeup": "a thin violet line above the lashes, light coral lips",
-     "costume": "a quilted wrap coat to mid-thigh with a sash, fitted trousers and high padded boots",
+     "costume": "A slate-grey wrap coat quilted to mid-thigh in staggered rows like a castle wall, indigo sash with a persimmon cord, narrow cotton trousers and tall padded boots with silver ankle clasps",
      "exposure": "a deep neckline with natural cleavage, a loose front crossing and turned cuffs",
      "label": "EDO JAPAN",
      "traits_label": "Nurikabe traits",
      "traits": "a fine white plaster pattern over her collarbones and tiny slate ridges above the ankles",
-     "materials": "woven cloth, offset courses of tile picked out in silk thread, polished fittings and natural skin",
+     "materials": "chalky lime over woven lath, dry bamboo polished by the palm, dense cotton batting and dull silver rubbed bright along a ridge",
      "top": "highest point of her hair or head ornaments",
      "sharp": "her eyes, hands and the fine details of her clothing",
      "constraint": "Edo Japan dress and architecture, no modern objects or writing",
@@ -31966,9 +32011,9 @@
       "body": "tall_curvy"
      },
      "role": "a keeper of a maze that changes at every turn",
-     "held": "her right hand resting the shield on edge, her left hand tracing a doorway in air",
-     "scene": "a labyrinth of moving stone slabs with a sliver of sky",
-     "light": "light leaking under walls",
+     "held": "her right hand resting the tower shield on its lower edge, her left hand outlining a narrow doorway in the air with two fingers",
+     "scene": "A maze of freestanding slabs is closing around an empty courtyard. A wedge of sky between two enormous stones narrows to a point above a threshold still strewn with fallen leaves.",
+     "light": "At sunset light slipping under the moving slabs paints a thin bar across her boots and the shield catch.",
      "colours": "rich slate-grey, pale indigo and ivory, antique gold fittings, with small accents of persimmon.",
      "colours_alt": {
       "main": "pale indigo",
@@ -32001,9 +32046,9 @@
       },
       "makeup": "a wash of muted peach across the cheeks, apricot lips",
       "role": "a shrine gate keeper testing a hidden entrance",
-      "held": "her right hand holding the shield at her side, her left hand tapping a low hinge with a wand",
-      "scene": "a mountain arch with a staircase visible only below the threshold",
-      "light": "blue floor crystals",
+      "held": "her right hand keeping the shield clear of the stone sill, her left hand tapping a low hinge with the tip of a long white wand",
+      "scene": "A mountain arch stands against a blank cliff behind the shrine. Seen through the gap beneath the sill, a flight of steps descends between crystal outcrops towards an underground lake.",
+      "light": "In the blue hour crystals under the threshold cast ripples of light up the wand and along the arch.",
       "sil": "shrine_maiden",
       "hair": "hime",
       "bangs": "wispy",
@@ -32013,7 +32058,8 @@
      "head": "a stepped ridge of miniature roof tiles in enchanted enamel",
      "worn": "sliding wall plates mounted on a narrow back rail with spellbound silk inlays",
      "weapon": "a folding tower shield with a release catch along its bottom edge — a keystone charm conceals the gap in its base",
-     "costume": "silk and supple leather, offset courses of tile traced in fine embroidery, small matching clasps and contrasting edge bindings"
+     "costume": "Bands of figured damask slide past one another in a pattern of coursed stone. A single loose corner reveals a tiny ivory key set flat against the lowest embroidered block.",
+     "materials": "shifting highlights on woven stone patterns, powdered moonstone in the joints and a thin metal lip under the hidden key"
     },
     "steampunk": {
      "person": {
@@ -32033,9 +32079,9 @@
       "body": "long_legged"
      },
      "role": "a canal patrol officer testing the emergency floodgates",
-     "held": "her right hand bracing the shield, her left hand lifting a lock pin",
-     "scene": "a canal lock with steam pistons under a steel gantry",
-     "light": "low glints off the water",
+     "held": "her right hand bracing the folded shield against the lock railing, her left hand lifting a brass safety pin from the floodgate control housing",
+     "scene": "Two steam pistons hang from a steel gantry above a canal lock. Water boils through a gap under the emergency gate, and rooftops crowd the far bank behind a line of mooring rings.",
+     "light": "The first sun on the water sends low flickers up the piston rods and across the wet lock pin.",
      "colours": "muted slate-grey, deep indigo and ivory, brass fittings, with small accents of persimmon.",
      "colours_alt": {
       "main": "deep indigo",
@@ -32067,10 +32113,10 @@
        "body": "hourglass"
       },
       "makeup": "soft shading at the outer lashes, soft rose lips",
-      "role": "a racing course barrier marshal",
-      "held": "her right hand holding the folded shield, her left hand raising a plain pennant",
-      "scene": "a steam carriage racetrack with telescoping crash barriers",
-      "light": "bright light through trackside steam",
+      "role": "a racing course barrier marshal checking the sliding guards at the last bend",
+      "held": "her right hand holding the folded shield by its leather handle, her left hand raising a plain pennant above the last section of crash rail",
+      "scene": "A banked track curves past a timber grandstand and a row of telescoping barriers. Steam carriages wait in separate starting bays beyond the bend, wheels half hidden by escaping vapour.",
+      "light": "Bright noon light breaks through the steam in patches and shows a gap between the last two sections of rail.",
       "sil": "jockey_silks",
       "hair": "chignon",
       "bangs": "side",
@@ -32080,7 +32126,8 @@
      "head": "a stepped ridge of miniature roof tiles in riveted metal",
      "worn": "sliding wall plates mounted on a narrow back rail with miniature pressure valves",
      "weapon": "a folding tower shield with a release catch along its bottom edge — a steam cylinder retracts each sliding section",
-     "costume": "woven twill and oiled leather, offset courses of tile traced in punched leather, small matching clasps and contrasting edge bindings"
+     "costume": "Staggered lengths of waterproof braid overlap like the leaves of a floodgate. A pull tab of fired ivory enamel marks the one joint that opens the whole row.",
+     "materials": "steam beading on proofed silk, turned brass hinge pins and dark grease visible where the sliding plates nest together"
     },
     "cyberpunk": {
      "person": {
@@ -32099,10 +32146,10 @@
       "lips": "soft_full",
       "body": "petite_curvy"
      },
-     "role": "a designer of invisible safety barriers",
-     "held": "her right hand raising the shield, her left hand testing a transparent field with a fingertip",
-     "scene": "a pedestrian skyway over a neon junction",
-     "light": "white grid reflections",
+     "role": "a designer of invisible safety barriers for the city's elevated pedestrian network",
+     "held": "her right hand raising the shield to shoulder height, her left hand testing the clear field with one fingertip just outside the illuminated contact point",
+     "scene": "A glass footway turns sharply over a neon junction. The railing ends halfway around the curve, but raindrops hang in a vertical sheet above the traffic where the missing section would be.",
+     "light": "White inspection grids projected after dark bend around the fingertip and repeat in the droplets suspended over the junction.",
      "colours": "vivid slate-grey, cool indigo and ivory, chrome fittings, with small accents of persimmon.",
      "colours_alt": {
       "main": "cool indigo",
@@ -32134,10 +32181,10 @@
        "body": "soft_plush"
       },
       "makeup": "a thin violet line above the lashes, rose beige lips",
-      "role": "an alley rescue medic",
-      "held": "her right hand supporting the shield, her left hand offering a locator beacon",
-      "scene": "a barricaded neon lane with a low escape hatch",
-      "light": "pulsing green exit lights",
+      "role": "an alley rescue medic opening escape routes through the shuttered district",
+      "held": "her right hand propping the shield beneath a descending shutter, her left hand extending a green locator beacon towards the open hatch beside her",
+      "scene": "An alley of shuttered clinics ends in a stack of transparent barricades. A low rescue hatch opens into a service tunnel, and a folded stretcher rests against a bank of humming vents.",
+      "light": "At midnight green pulses from the beacon travel along the hatch rim and reveal the stretcher through the clear panels.",
       "sil": "medic",
       "hair": "updo",
       "bangs": "curtain",
@@ -32147,7 +32194,8 @@
      "head": "a stepped ridge of miniature roof tiles in edge-lit black glass",
      "worn": "sliding wall plates mounted on a narrow back rail with a flexible circuit mesh",
      "weapon": "a folding tower shield with a release catch along its bottom edge — a low contact strip releases a transparent barrier",
-     "costume": "smart fabric and flexible polymer, offset courses of tile traced in electroluminescent piping, small matching clasps and contrasting edge bindings"
+     "costume": "A grid of clear flexible tiles almost disappears against the indigo fabric. Touching the lowest corner lights a broken line of pale thread that traces the concealed exit.",
+     "materials": "transparent pressure film with faint interference colours, brushed chrome at the corners and tight stretch mesh beneath the tiles"
     },
     "mecha": {
      "person": {
@@ -32166,10 +32214,10 @@
       "lips": "soft_full",
       "body": "wasp_waist"
      },
-     "role": "a deployable wall pilot",
-     "held": "her right hand holding the shield by its main grip, her left hand pulling a release lever",
-     "scene": "a carrier hangar divided by sliding blast doors",
-     "light": "blue light along the deck",
+     "role": "a deployable wall pilot securing the flight deck during launch drills",
+     "held": "her right hand gripping the tower shield beside its central brace, her left hand drawing the release lever out of a recessed deck control",
+     "scene": "A carrier hangar is divided into pressure bays by enormous sliding blast doors. Nested armour leaves rise from the deck between a launch sled and the open mouth of a catapult tunnel.",
+     "light": "Before the night launch blue deck strips cast long reflections along the door tracks and the shield's lower lip.",
      "colours": "dark slate-grey, bright indigo and ivory, gunmetal fittings, with small accents of persimmon.",
      "colours_alt": {
       "main": "bright indigo",
@@ -32201,10 +32249,10 @@
        "body": "statuesque"
       },
       "makeup": "soft taupe around the eyes, light peach lips",
-      "role": "a breaching instructor",
-      "held": "her right hand standing the shield on its edge, her left hand pointing a probe at the lower latch",
-      "scene": "a mock city inside an orbital training dome",
-      "light": "warm floodlights through dust",
+      "role": "a breaching instructor demonstrating the low release inside the orbital dome",
+      "held": "her right hand standing the shield on its hinged edge, her left hand angling a telescopic probe down towards the recessed catch in the lowest plate",
+      "scene": "A mock city fills one sector of a transparent training dome. Cutaway sections of wall expose sliding rails at pavement level, and a planet hangs above the roofs of the empty street.",
+      "light": "On the station's evening cycle warm floodlights catch dust shaken from the joints and strike the tip of the probe.",
       "sil": "asym_frame",
       "hair": "lob",
       "bangs": "blunt",
@@ -32214,7 +32262,8 @@
      "head": "a stepped ridge of miniature roof tiles in ceramic armour",
      "worn": "sliding wall plates mounted on a narrow back rail with flush magnetic couplings",
      "weapon": "a folding tower shield with a release catch along its bottom edge — overlapping ceramic shutters run on twin guide rails",
-     "costume": "carbon composite and shock-absorbing mesh, offset courses of tile traced in laser-cut vents, small matching clasps and contrasting edge bindings"
+     "costume": "Overlapping ceramic shutters carry a staggered relief copied from castle foundations. A recessed gunmetal catch sits inside the lowest block, its thumb pad roughened with fine parallel cuts.",
+     "materials": "dense slate ceramic with powdery edges, polished guide tracks, dark flexible gaskets and ivory grease along the sliding joints"
     },
     "solarpunk": {
      "person": {
@@ -32233,10 +32282,10 @@
       "lips": "cat_mouth",
       "body": "soft_plush"
      },
-     "role": "a planner of movable windbreaks",
-     "held": "her right hand holding the folded shield, her left hand raising a ribbon to test the breeze",
-     "scene": "a solar garden promenade with transparent sliding wind panels",
-     "light": "moving patches of full sun",
+     "role": "a planner of movable windbreaks sheltering the high gardens above the tramway",
+     "held": "her right hand holding the folded shield against her hip, her left hand lifting a narrow test ribbon into the current between two wind panels",
+     "scene": "Clear sliding screens border a high garden promenade above the tramway. Wind bends a strip of tall grasses between the panels while a line of fruit trees stands still behind them.",
+     "light": "Moving patches of midday sun cross the ribbon and reveal the perforations in each tilted row of solar fins.",
      "colours": "light slate-grey, fresh indigo and ivory, aluminium fittings, with small accents of persimmon.",
      "colours_alt": {
       "main": "fresh indigo",
@@ -32268,10 +32317,10 @@
        "body": "busty_slender"
       },
       "makeup": "a light bloom of coral on the cheeks, soft coral lips",
-      "role": "a steward of pedestrian crossings",
-      "held": "her right hand holding the shield low, her left hand signalling a clear path",
-      "scene": "a broad planted crossing above quiet automated lanes and kinetic paving",
-      "light": "sun filtered by a photovoltaic canopy",
+      "role": "a steward of pedestrian crossings on the planted bridges of the solar district",
+      "held": "her right hand lowering the shield until its base touches the crossing sensor, her left hand sweeping forward to signal a clear path across the bridge",
+      "scene": "A broad green crossing spans quiet automated lanes between two stations. Spring tiles flex beneath the retracting wind gates, and planted ramps rise towards a photovoltaic canopy threaded with vines.",
+      "light": "Late sunlight filtered through the canopy lays a staggered pattern across the moving tiles and the open gate.",
       "sil": "cycle_suit",
       "hair": "back_braid",
       "bangs": "back",
@@ -32281,7 +32330,8 @@
      "head": "a stepped ridge of miniature roof tiles in translucent bioglass",
      "worn": "sliding wall plates mounted on a narrow back rail with photosensitive resin seams",
      "weapon": "a folding tower shield with a release catch along its bottom edge — solar fins change pitch to let a crosswind through",
-     "costume": "solar knit and plant-resin composite, offset courses of tile traced in light-catching seams, small matching clasps and contrasting edge bindings"
+     "costume": "Rows of porous photovoltaic scales change angle in a breeze, showing an indigo underside. A small ivory slider shaped like a plaster float controls the pitch from below.",
+     "materials": "recycled sail yarn, pinholes in translucent solar film and the finely brushed surface of an aluminium slider"
     }
    }
   }
