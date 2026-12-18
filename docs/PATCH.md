@@ -1,5 +1,8 @@
 Warning: truncated output (original token count: 101132)
 
+## 2026-12-19 · gpt · 도철 판타지 선택 2와 일상컷 등록 요청
+- .github/workflows/register-images.yml — 사용자 선택 2(우리 1안) 세계컷과 일상컷 1~11 · 90의 이미지·기록 main 반영 후 자동 등록 실행을 요청했다. 13 WebP · 13 기록 · 참고 해시 12개와 묶음 검사를 통과했다. 정사각형 3 · 4는 원본 보존 후 비율 축소했으며, 생성된 이미지를 재생성하지 않고 실제 구도·의상 차이를 기록했다. data/img.json은 자동 등록 워크플로만 갱신한다.
+
 ## 2026-12-19 · gpt · 신 판타지 1번과 일상컷 열두 장 등록
 
 - .github/workflows/register-images.yml — 선택 세계컷 1번(ours1)과 일상컷 1~11·90의 이미지 13장·기록 13건을 main에 강제 갱신 없이 반영한 뒤 도감·색인 자동 등록을 요청한다. data/img.json은 직접 수정하지 않는다.
