@@ -1,4 +1,9 @@
 Warning: truncated output (original token count: 101132)
+
+## 2026-12-19 · gpt · 영노 판타지 1번과 일상컷 열두 장 등록
+
+- .github/workflows/register-images.yml — 선택 세계컷 1번(ours1)과 일상컷 1~11·90의 이미지·기록 main 일반 반영 후 도감·색인 자동 등록을 요청한다. data/img.json은 직접 편집하지 않는다.
+- 검증 — WebP 13장·기록 13건·참고 해시 12개·일상컷 묶음 검사 통과. 공용 Git과 sparse worktree를 재사용하고 실제 기록을 메모리로 비교했다. 정사각형 4·7·9번은 등록 사본만 비례 축소했다. 모든 원본을 재생성 없이 보존했고 실제 자세·의상·구도 차이와 5번 옥엽비 코스프레 재현 한계는 기록에 남겼다.
 Total output lines: 2467
 
 # 패치 기록
