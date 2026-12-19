@@ -32,7 +32,7 @@
 | 화면 | `index.html` · `lib/dex.js` · `lib/bestiary.css` — 도감(신수 카드 → 여섯 세계 · 지시문 복사 · 세계 그림 + 일상컷 칸) · 크게 보기(‹ › · 좌우 화살표 · 밀기 · Esc · 주소 `&p=<파일>`) · 즐겨찾기 `lib/favorites.js`(style-atelier `shared/` 사본 — 손으로 고치지 않는다, `a: bestiary`) · 설명 `lib/cnote.js`(공방 모음 `cnote.js` 사본) |
 | 일상컷 색인 | `tools/casual-index.cjs` → `data/casual-index.json`(크게 보기 · 공방 모음 즐겨찾기의 한글 설명 — 등록 워크플로가 매시 쓴다) |
 | 낱말 | `lib/words.js` — 화면에 나오는 말 |
-| 그림 | GPT 세션 차례 `docs/GPT_WORLD.md` · `tools/prompt-pack.cjs`(지시문 묶음 · GPT 설계 검사 · 올리기) · `tools/api-draw.cjs`(시트, API 로 그릴 때만) · `tools/register-images.py` → `data/img.json`(워크플로 `register-images.yml`) · 그림 저장소 `../bestiary-atelier-img`(기록 · 옛 그림) · `../bestiary-atelier-img-2`(2026-12-09 ~ 12-14 그림, 닫힘) · `../bestiary-atelier-img-3`(새 그림, 2026-12-14) |
+| 그림 | GPT 세션 차례 `docs/GPT_WORLD.md` · `tools/prompt-pack.cjs`(지시문 묶음 · GPT 설계 검사 · 올리기) · `tools/api-draw.cjs`(시트, API 로 그릴 때만) · `tools/register-images.py` → `data/img.json`(워크플로 `register-images.yml`) · 그림 저장소 `../bestiary-atelier-img`(기록 · 옛 그림) · `../bestiary-atelier-img-2`(2026-12-09 ~ 12-14 그림, 닫힘) · `../bestiary-atelier-img-3`(2026-12-14 ~ 12-19 그림, 닫힘) · `../bestiary-atelier-img-4`(새 그림, 2026-12-19) |
 | 일상컷 계획 | `tools/casual-plan.cjs` — 신수 × 세계 열한 장 + 90번(`--check` 검사), 규칙은 `IMAGE_RULES.md` 4 |
 | 일상컷 지시문 | `lib/prompt-casual-bestiary.js`(조립 · 표지 줄 · 신수 장소를 트리에 붙임) · `lib/casual-text.js`(일상컷 글 · SIGN) · 공용 트리 `lib/casual-tree.js` · `lib/casual-tree-v2.js`(화풍공방 shared 사본) |
 | 일상컷 표 | `data/bestiary-casual.json`(장소 묶음 — 세계 목록은 세계마다 24~25 · 전승 31(지역 `regions`) · 일반 장소 세계 글 `general_worlds`(트리 일반 장소 212곳의 판 · 스 · 사 · 메카 · 솔라펑크 글, 트리에 없는 세계만 — 도시와 같이 쓰는 트리 표는 손대지 않는다) · 숨기 · 금지 낱말 · 비슷한 장소 묶음 `similar_places` · 반복 줄이기 `variety`(자세 꼴 · 쏠림 상한 · 보조 축 · 장소 세부 조각 `place_parts` — 장소 줄 `parts` · `tree_parts`, 2026-12-17 5단계) · 신수 칸: 땅 · 표지 · 숨기 · 전승의 땅 · 인물 사건) · `data/casual-own.json`(90번) · `data/casual-tree.json` · `data/casual-tree-v2.json` · `data/world-props.json` · `data/game-cosplay.json` · `data/anime-cosplay.json`(game-atelier 사본) |
@@ -87,7 +87,7 @@
 화면에 나오는 말은 `lib/words.js`. 설계표의 글(신수 이름 · 설명 · 세계 설명)은 자료라서 화면이 그대로 읽는다.
 
 ### 7. 그림은 이 저장소에 두지 않는다
-그림은 옆 저장소 셋 — 새 webp 는 `bestiary-atelier-img-3/img/`(2026-12-14 부터 — 둘째 `bestiary-atelier-img-2` 는 약 1.4 GB 로 닫혔다, 교체만), 기록은 `bestiary-atelier-img/records/`(첫 저장소 img/ 는 약 830 MB 로 닫혔다 — 이미 있는 이름의 교체만, 2026-12-09) — 에, 등록은 이 저장소 `data/img.json`. 세계마다 여섯 장(1 · 2 우리 1안, 3 · 4 우리 2안, 5 · 6 GPT 설계)을 GPT 세션이 그려 사람이 고른다 — 차례는 `docs/GPT_WORLD.md`. 원본 PNG 는 어디에도 올리지 않는다.
+그림은 옆 저장소 넷 — 새 webp 는 `bestiary-atelier-img-4/img/`(2026-12-19 부터 — 둘째 `bestiary-atelier-img-2`(약 1.4 GB) · 셋째 `bestiary-atelier-img-3` 은 닫혔다, 교체만), 기록은 `bestiary-atelier-img/records/`(첫 저장소 img/ 는 약 830 MB 로 닫혔다 — 이미 있는 이름의 교체만, 2026-12-09) — 에, 등록은 이 저장소 `data/img.json`. 세계마다 여섯 장(1 · 2 우리 1안, 3 · 4 우리 2안, 5 · 6 GPT 설계)을 GPT 세션이 그려 사람이 고른다 — 차례는 `docs/GPT_WORLD.md`. 원본 PNG 는 어디에도 올리지 않는다.
 **API 로 그리는 것은 사용자가 그 신수 · 그 세계를 그리라고 말했을 때만** — 크레딧이 나간다. 도구 · 설계를 준비한 뒤엔 멈추고 묻는다(2026-12-04 허락 없이 구미호 24장을 그렸다가 사용자 「이미지 허락없이 왜 계속 만들어?」).
 
 ### 8. 자세 · 손 · 직업컷 글을 같이 본다(2026-12-15 — 사용자 작업 지시문 「자세-모순-고치기」 H-4)

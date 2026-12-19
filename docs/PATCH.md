@@ -2,6 +2,15 @@
 
 파일을 고친 쪽이 변경 이유를 남긴다. 새 항목은 아래 맨 위에 날짜 · 누가 · 제목과 파일별 설명을 적는다.
 
+## 2026-12-19 · claude · 새 그림은 넷째 그림 저장소(bestiary-atelier-img-4)로
+- tools/register-images.py — 사용자 「img-3처럼 뼈대 깔고 코드 저장소에 연결해줘」: 저장소 목록에 img-4 · `--img4` 를 더하고 셋째를 닫는다(닫힌 저장소의 새 이름은 등록 실패). 기록은 그대로 첫 저장소. 바꾸기 전 셋째의 2820장은 모두 img.json 에 적혀 있었다
+- tools/prompt-pack.cjs · tools/api-draw.cjs — imgRepos 에 넷째, 새 webp 는 열린 넷째 저장소로. 옆에 img-4 가 없으면 받으라고 멈춘다. 참고 그림은 넷째 → 셋째 → 둘째 → 첫째
+- tools/casual-plan.cjs — 참고 그림 찾기에 넷째 저장소(BESTIARY_IMG_REPO4)를 먼저 본다
+- lib/img.js · lib/dex.js · index.html — 그림 주소 목록에 img-4(where 3), dex.js ?v=17
+- .github/workflows/register-images.yml — img-4 를 받아(없어도 계속) `--img4` 로 등록
+- tests/prompt-pack.cjs — 새 그림이 넷째 저장소 · where 3 으로 가는지, 닫힌 셋째 저장소에 새 이름이 있으면 멈추는지, 넷째 없이 where 를 지우지 않는지 본다
+- IMAGE_RULES.md · AGENTS.md · docs/GPT_WORLD.md — 넷째 저장소를 받고 쓰는 법(GPT 세션은 img-4 를 옆에 받아야 한다). 그림 저장소 뼈대는 bestiary-atelier-img-4 ab6705c, 모음 사이트 gallery-data.js 에도 넷째 주소
+
 ## 2026-12-19 · gpt · 누리카베 판타지 2번과 일상컷 열두 장 등록
 
 - .github/workflows/register-images.yml — 사용자 선택 2번(ours1) 세계컷과 일상컷 1~11·90의 WebP 13장·기록 13건을 main에 비강제 반영한 뒤 공식 도감·색인 자동 등록을 요청한다. data/img.json은 직접 편집하지 않는다.
