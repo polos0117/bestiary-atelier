@@ -1822,8 +1822,9 @@ const recordRel = (key, world, n, style = STYLE) => `records/${key}/${world}-cas
 /* 참고 그림(사용자가 고른 세계 그림 — images/edits 로 넘긴다)의 sha256 — 그림 저장소 img/ 에 있으면 적고, 없으면 null(그릴 때 채운다). 2026-12-05 사용자 결정 1 */
 const IMG_REPO = process.env.BESTIARY_IMG_REPO || path.join(ROOT, '..', 'bestiary-atelier-img');
 const IMG_REPO2 = process.env.BESTIARY_IMG_REPO2 || path.join(ROOT, '..', 'bestiary-atelier-img-2');   /* 둘째 그림 저장소(새 그림, 2026-12-09) — 거기부터 찾는다 */
-const IMG_REPO3 = process.env.BESTIARY_IMG_REPO3 || path.join(ROOT, '..', 'bestiary-atelier-img-3');   /* 셋째 그림 저장소(새 그림, 2026-12-14) — 거기부터 찾는다 */
-const refSha = ref => { const f = ref && [IMG_REPO3, IMG_REPO2, IMG_REPO].map(d => path.join(d, 'img', ref)).find(x => fs.existsSync(x)); return f ? crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex') : null; };
+const IMG_REPO3 = process.env.BESTIARY_IMG_REPO3 || path.join(ROOT, '..', 'bestiary-atelier-img-3');   /* 셋째 그림 저장소(2026-12-14 ~ 12-19) */
+const IMG_REPO4 = process.env.BESTIARY_IMG_REPO4 || path.join(ROOT, '..', 'bestiary-atelier-img-4');   /* 넷째 그림 저장소(새 그림, 2026-12-19) — 거기부터 찾는다 */
+const refSha = ref => { const f = ref && [IMG_REPO4, IMG_REPO3, IMG_REPO2, IMG_REPO].map(d => path.join(d, 'img', ref)).find(x => fs.existsSync(x)); return f ? crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex') : null; };
 function record(card, world, cut) {
   const { n, ...scene } = cut;
   const r = P.casualRecord(D, card.key, scene, { world, tree, tree2: tree2raw, bc: BC, props: PROPS, cosplay: COSPLAY, anime: ANIME, img: IMG() }, n);

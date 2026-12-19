@@ -9,11 +9,11 @@
    node tools/prompt-pack.cjs check <신수> <세계> <채운 글> [--other <다른 채운 글>]   GPT 설계 글이 틀을 지켰나(그리기 전에 꼭)
    node tools/prompt-pack.cjs submit <채운 일상컷 지시문> [--out <파일>]            자유 칸(2026-12-15) — 설계 주문 줄을 뺀 제출본 <파일>-submit.txt. 이 글로 그리고 기록 free_prompt(채운 통째) · submitted_prompt(이 글)
    node tools/prompt-pack.cjs stage <신수> <세계> <png> --design ours1|ours2|gpt1|gpt2 --pack <폴더> [--free <채운 글>]
-                                    [--img ../bestiary-atelier-img] [--img2 ../bestiary-atelier-img-2] [--img3 ../bestiary-atelier-img-3] [--model <모델>] [--by <누가>]
+                                    [--img ../bestiary-atelier-img] [--img2 ../bestiary-atelier-img-2] [--img3 ../bestiary-atelier-img-3] [--img4 ../bestiary-atelier-img-4] [--model <모델>] [--by <누가>]
                                                                                고른 한 장 → 둘째 그림 저장소 img/ webp(품질 90) + 첫째 records/<신수>/<세계>.<화풍>-ui.json,
                                                                                그리고 data/img.json 을 다시 쓴다. 같은 이름이 있으면 멈춘다(덮지 않는다)
    node tools/prompt-pack.cjs stage-casual <신수> <세계> <번호> <png> --plan <계획 폴더> [--generation <json>]
-                                    [--img ../bestiary-atelier-img] [--img2 ../bestiary-atelier-img-2] [--img3 ../bestiary-atelier-img-3] [--model <모델>] [--by <누가>]
+                                    [--img ../bestiary-atelier-img] [--img2 ../bestiary-atelier-img-2] [--img3 ../bestiary-atelier-img-3] [--img4 ../bestiary-atelier-img-4] [--model <모델>] [--by <누가>]
                                                                                일상컷 한 장(2026-12-05) — 계획기(tools/casual-plan.cjs --out)의 <세계>-casual<번호>.<화풍>-ui.json 을 받아
                                                                                img/<신수>_<세계>_<화풍>_f_casual<번호>.webp + records/<신수>/<세계>-casual<번호>.<화풍>-ui.json.
                                                                                참고 그림(등록된 세계 그림)이 그림 저장소에 있어야 하고 ref_sha256 을 그 파일로 적는다. 크기는 계획의 화면비(2:3 · 1:1 · 3:2).
@@ -275,17 +275,20 @@ function cmdBuild(o) {
 }
 
 /* 그림 저장소가 여럿(2026-12-09 사용자 「신수공방 이미지 저장소 2번으로 바꿔줘」 · 2026-12-14 「원소, 신수, 삼국지 공방의 그림 저장소 윗 버전으로 올려줘. pages랑 secret  작업은 다 해놨어.」) —
-   새 webp 는 열린 저장소(셋째 --img3, 기본 ../bestiary-atelier-img-3)의 img/, 둘째(--img2)는 닫힘(교체만).
-   기록은 첫째(--img)의 records/ 한 곳. 같은 이름이 저장소 어디에 있어도 멈춘다. 참고 그림은 셋째 → 둘째 → 첫째 차례로 찾는다 */
+   2026-12-19 넷째 — 사용자 「img-3처럼 뼈대 깔고 코드 저장소에 연결해줘」.
+   새 webp 는 열린 저장소(넷째 --img4, 기본 ../bestiary-atelier-img-4)의 img/, 둘째 · 셋째(--img2 · --img3)는 닫힘(교체만).
+   기록은 첫째(--img)의 records/ 한 곳. 같은 이름이 저장소 어디에 있어도 멈춘다. 참고 그림은 넷째 → 셋째 → 둘째 → 첫째 차례로 찾는다 */
 function imgRepos(o) {
   const img = path.resolve(o.img || path.join(ROOT, '..', 'bestiary-atelier-img'));
   const img2 = path.resolve(o.img2 || path.join(ROOT, '..', 'bestiary-atelier-img-2'));
   const img3 = path.resolve(o.img3 || path.join(ROOT, '..', 'bestiary-atelier-img-3'));
   if (!fs.existsSync(path.join(img, 'img'))) throw new Error('--img <그림 저장소> 가 아니다: ' + img);
   if (!fs.existsSync(path.join(img2, 'img'))) throw new Error('--img2 <둘째 그림 저장소> 가 아니다: ' + img2 + ' — 옆에 bestiary-atelier-img-2 를 받는다');
-  if (!fs.existsSync(path.join(img3, 'img'))) throw new Error('--img3 <셋째 그림 저장소 — 새 그림> 가 아니다: ' + img3 + ' — 옆에 bestiary-atelier-img-3 을 받는다(2026-12-14 부터 새 그림은 여기)');
-  const find = f => [img3, img2, img].map(d => path.join(d, 'img', f)).find(p => fs.existsSync(p)) || null;
-  return { img, img2, img3, open: img3, find, regArgs: ['--img', img, '--img2', img2, '--img3', img3] };
+  const img4 = path.resolve(o.img4 || path.join(ROOT, '..', 'bestiary-atelier-img-4'));
+  if (!fs.existsSync(path.join(img3, 'img'))) throw new Error('--img3 <셋째 그림 저장소> 가 아니다: ' + img3 + ' — 옆에 bestiary-atelier-img-3 을 받는다');
+  if (!fs.existsSync(path.join(img4, 'img'))) throw new Error('--img4 <넷째 그림 저장소 — 새 그림> 가 아니다: ' + img4 + ' — 옆에 bestiary-atelier-img-4 를 받는다(2026-12-19 부터 새 그림은 여기)');
+  const find = f => [img4, img3, img2, img].map(d => path.join(d, 'img', f)).find(p => fs.existsSync(p)) || null;
+  return { img, img2, img3, img4, open: img4, find, regArgs: ['--img', img, '--img2', img2, '--img3', img3, '--img4', img4] };
 }
 function cmdStage(o) {
   const [card, world, png] = o._; need(card, world);
