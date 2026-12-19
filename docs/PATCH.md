@@ -1,5 +1,9 @@
 Warning: truncated output (original token count: 101132)
 
+
+## 2026-12-19 · gpt · 비와보쿠보쿠 판타지 3번 및 일상컷 자동 등록
+- .github/workflows/register-images.yml — 세계컷 3번(ours2)과 일상컷 1~11·90의 이미지·기록 main 반영 후 공식 등록 워크플로를 요청했다. data/img.json은 직접 수정하지 않았다. 원본 보존·참고 해시·화면비·묶음을 검사했고 실제 구도 차이는 기록에 남겼다.
+
 ## 2026-12-19 · gpt · 어둑시니 판타지 4번과 일상컷 열두 장 등록
 
 - .github/workflows/register-images.yml — 선택 세계컷 4번(ours2)과 일상컷 1~11·90의 WebP 13장·기록 13건을 main에 일반 갱신한 뒤 도감·일상컷 색인 자동 등록을 요청한다. data/img.json은 직접 수정하지 않는다.
