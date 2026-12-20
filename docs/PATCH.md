@@ -4,6 +4,9 @@
 
 
 
+## 2026-12-20 · gpt · 기 스팀펑크 4번과 일상컷 자동 등록 요청
+- .github/workflows/register-images.yml — 선택한 세계컷(ours2)과 일상컷 1~11·90의 이미지·기록 main 반영을 확인하고 기존 자동 등록을 실행한다. data/img.json은 등록 워크플로가 작성한다. 원본은 재생성 없이 보존하고 관찰된 차이는 생성 기록에 남겼다.
+
 ## 2026-12-20 · gpt · 비와보쿠보쿠 스팀펑크 2번과 일상컷 열두 장 등록
 
 - .github/workflows/register-images.yml — 선택 세계컷 2번(ours1)과 일상컷 1~11·90의 WebP 13장·기록 13건을 최신 main 위에 비강제 반영하고 공식 도감·색인 자동 등록을 요청한다. data/img.json은 직접 수정하지 않는다.
