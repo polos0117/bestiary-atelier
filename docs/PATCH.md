@@ -1,7 +1,17 @@
+Warning: truncated output (original token count: 100378)
+Total output lines: 2553
+
 # 패치 기록
 
 파일을 고친 쪽이 변경 이유를 남긴다. 새 항목은 아래 맨 위에 날짜 · 누가 · 제목과 파일별 설명을 적는다.
 
+
+## 2026-12-20 · gpt · 기 사이버펑크 6번과 일상컷 열두 장 등록
+
+- 선택 세계컷 6번(gpt2)과 일상컷 1~11·90의 WebP 13장·생성 기록 13건을 최신 main을 부모로 비강제 반영했다. 이미지 ec8e89cfbaf32f53218dcf2630cfe40a59d96d84 · 기록 ba57967e73ddbec3da23948054fcd86fd77e15e9.
+- 검증 — 일상컷 묶음·크기·참고 해시 12건 확인. 공용 Git 현재 기록 9,805건에서 사용 장면 9,011컷과 기 전승·판타지·스팀펑크 각 11컷을 메모리로 비교했다. 다른 캐릭터 이미지·과거 기록 파일은 작업 폴더에 복사하지 않았다.
+- 원본 — 재생성 없이 보존. 정사각형 1·3·8·9번은 등록 사본만 비례 축소했다. 2번 서기, 6번 짧아진 드레스, 7번 늑대 코스튬 귀·꼬리 소품, 9번 발끝 물결 미표현과 다른 자세·구도·의상 차이를 기록했다.
+- .github/workflows/register-images.yml — 공식 도감·색인 자동 등록을 요청한다. data/img.json·data/casual-index.json은 직접 수정하지 않는다.
 
 ## 2026-12-20 · gpt · 비와보쿠보쿠 사이버펑크 4번과 일상컷 열두 장 등록
 
@@ -1153,14 +1163,7 @@ Total output lines: 1735
 
 
 ## 2026-12-11 · gpt · 발람 메카 4번과 일상컷 12장 등록 요청
-- .github/workflows/register-images.yml — 우리 2안 선택 4번과 일상컷 1~11·90 도감·설명 색인 자동 등록 요청. 이미지 main e078667ef2a53e6f4d250da485da1aac7560801b, 기록 main 2f36de01804ac8dc24c216885cc4fbf0542472a5. WebP 13장 크기·참고 해시·일상컷 묶음 검사 통과. 정사각형 2·8·9번은 자르지 않고 1024×1024로 축소하고 의상·구도·소품 차이는 generation.actual_notes에 보존. 생성 원본 재생성·삭제 없음. 공용 Git·별도 worktree·sparse-checkout 사용, 다른 신수는 장면·코스프레 정보 3228개만 추출해 중복 조사, 발람 다른 네 세계 44개 장면과 비교. 연결된 GitHub 경로로 최신 main 위에 일반 fast-forward 반영.
-
-
-## 2026-12-11 · gpt · 요정 메카 6번과 일상컷 12장 등록 요청
-- .github/workflows/register-images.yml — GPT 2안 선택 6번과 일상컷 1~11·90 도감·설명 색인 자동 등록 요청. 이미지 main f0281c6245cc8410cf9bceb83b44ac65445461d8, 기록 main 926ebeda028ccdb41f96b20f885f4f993141bfc5. WebP 13장 크기·참고 해시·일상 묶음 검사 통과. 4·6·8·90번은 자르지 않고 정사각형 1024로 축소, 자세·의상 차이는 generation.actual_notes에 기록. 원본 재생성·삭제 없이 보존. 공용 Git·별도 worktree·sparse-checkout 사용, 중복 비교에는 장면 메타데이터만 재사용.
-
-## 2026-12-11 · gpt · 루살카 메카 1번과 일상컷 12장 등록 요청
-- .github/workflows/register-images.yml — 우리 1안 세계컷 선택 1번과 일상컷 1~11·90 자동 도감·설명 색인 등록 요청. 이미지 main cfa3ab534c39fd59e2995ec3bd0738e77522e015b, 기록 main 65e2fdf10576c56e5ef334b4d4e4973278e2a2eb. 생성본 재생성·삭제 없이 보존, 정사각형 4·6·7번은 자르지 않고 1024×1024로 축소. 의상·구도·소품 차이는 generation.actua…1132 tokens truncated…
+- .github/workflows/register-images.yml — 우리 2안 선택 4번과 일상컷 1~11·90 도감·설명 색인 자동 등록 요청. 이미지 main e078667ef2a53e6f4d250da485da1aac7560801b, 기록 main 2f36de01804ac8dc24c216885cc4fbf0542472a5. WebP 13장 크기·참고 해시·일상컷 묶음 검사 통과. 정사각형 2·8·9번은 자르지 않고 1024×1024로 축소하고 의상·구도·소품 차이는…378 tokens truncated…
 - .github/workflows/register-images.yml — 둘째 그림 저장소 ce33a81(webp)과 첫째 0a48314(기록)의 나가 스팀펑크 2.5 API 세계 그림(우리 1안 2번)과 일상컷 1-11,90 등록 요청 줄.
 
 ## 2026-12-10 · claude · 나가 판타지 세계컷 1번과 일상컷 12장 등록 요청
