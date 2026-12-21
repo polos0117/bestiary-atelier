@@ -3,6 +3,14 @@
 파일을 고친 쪽이 변경 이유를 남긴다. 새 항목은 아래 맨 위에 날짜 · 누가 · 제목과 파일별 설명을 적는다.
 
 
+## 2026-12-21 · gpt · 기지무나 판타지 3번과 일상컷 12장 등록 요청
+
+- 선택 세계컷 3번(ours2)과 일상컷 1~11·90, 이미지·기록 13쌍을 공용 Git 기반 별도 sparse worktree에서 준비했다. 다른 캐릭터 이미지·과거 기록 전체는 복사하지 않았다. 공용 Git 기록 10,389건과 사용 장면 9,574컷, 전승 11컷을 메모리로 읽었다.
+- 13쌍의 규격·원본 해시·참고 해시 12건·업로드 Git blob 해시와 일상컷 묶음 검사를 통과했다. 정사각형 1·2·3번 게시용 사본만 비율 유지 축소했고, 생성 원본은 재생성 없이 보존했다. 실제 의상·자세·구도 차이와 코스프레 식별 한계는 생성 기록에 남겼다.
+- 이미지 main bfa7a6523e0f0b6ebb2375cf89a4bcb8d23c7685 · 기록 main ade9925065a4f869e612ce9759a1939bd389f4f7. 셸 push 인증 부재로 연결된 GitHub 기능에서 최신 main의 자식 커밋을 expected_sha 확인·force=false로 반영했다. 강제 push·기존 파일 삭제 없음.
+- .github/workflows/register-images.yml — 공식 자동 도감·일상컷 색인 등록을 요청한다. data/img.json·data/casual-index.json은 직접 편집하지 않는다.
+
+
 ## 2026-12-21 · gpt · 야광귀 판타지 2번과 일상컷 12장 등록 요청
 
 - .github/workflows/register-images.yml — 선택 세계컷 2번(ours1)과 일상컷 1~11·90의 공식 도감·색인 자동 등록을 요청한다. data/img.json·data/casual-index.json은 직접 편집하지 않는다.
