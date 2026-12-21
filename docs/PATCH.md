@@ -21,6 +21,14 @@
 - data/casual-own.json — 열 신수의 90번 직업컷. 검사가 잡은 넷을 고침: 웅녀 사이버펑크 · 백록 사이버펑크 · 기지무나 스팀펑크의 시선 글(추천 시선과 어긋난 「watching / gazing out」 을 걷음), 백록 솔라펑크는 씨앗 도서관에서 `counter_work` 자세가 안 돼 `camera_shot`(서서 두 손으로 소품 쓰기)으로.
 - tools/look-spread.py — `LORE_V1` · `LORE_V2` 에 열 종, `LONG` 에 쇼조(붉은 긴 머리가 전설의 표지).
 - README.md · AGENTS.md · docs/NEW_CREATURE.md — 여든 종 목록 · 수 · 나이 몫 · 실루엣 상한. index.html — `DESIGN_V` 13.
+## 2026-12-21 · gpt · 기 솔라펑크 1번과 일상컷 열두 장 등록
+
+- 사용자 선택 1번(ours1) 세계컷과 일상컷 1~11·90, WebP 13장과 생성 기록 13건을 기 전용 sparse worktree에서 준비했다. 공용 partial clone을 재사용하고 다른 신수 이미지·과거 기록 전체를 복사하지 않았다.
+- 공용 Git 현재 기록 10,118건을 메모리로 읽어 공방 사용 장면 9,275컷과 기의 이전 다섯 세계 각 11컷을 계획에 반영했다.
+- 13쌍의 이미지·기록 규격과 원본 해시, 일상컷 참고 해시 12건, 공식 이미지 스캔 및 일상컷 묶음 검사 통과. 정사각형 2·3·4·7·90번은 등록 사본만 비례 축소하고 원본을 보존했다. 모든 생성은 재생성 없이 보존했으며 의상·자세·구도와 드랙스 코스프레 식별 한계는 생성 기록에 남겼다.
+- 이미지 main 867b0950fddc4a8a8a22a82605af21330b92e371 · 기록 main 1c9e3ad77c7b89af51f611854559a27ad7b1a2b2. 최신 main의 자식 커밋을 expected_sha 확인 및 force=false로 반영해 다른 작업을 보존했다.
+- .github/workflows/register-images.yml — 공식 도감·일상컷 색인 자동 등록을 요청한다. data/img.json·data/casual-index.json은 직접 편집하지 않는다.
+
 
 ## 2026-12-21 · gpt · 비와보쿠보쿠 솔라펑크 선택 등록과 기존 도감 보존
 
