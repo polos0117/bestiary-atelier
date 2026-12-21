@@ -32873,9 +32873,9 @@
       "chest": "underboob"
      },
      "alt": {
-      "costume": "a Joseon travelling sieve-pedlar's dress — a short wide-sleeved jacket of ember-orange cotton over a white breast-band, a short pleated divided skirt of midnight-indigo hemp above the knee, white leg-wraps bound with straw-yellow cords, straw sandals, a stack of new bamboo sieves on a wooden carrying frame on her back; cotton, hemp, straw and bamboo",
-      "exposure": "the short jacket worn open over the white breast-band in a deep neckline with natural cleavage, its wide sleeves pushed back to bare her forearms, a bare midriff above the low pleated skirt and bare thighs above the leg-wraps.",
-      "sil": "pleated_divided",
+      "costume": "a Joseon travelling sieve-pedlar's dress — a short wide-sleeved jacket of ember-orange cotton over a white breast-band, a short wrap skirt of midnight-indigo hemp tied at one hip above the knee, white leg-wraps bound with straw-yellow cords, straw sandals, a stack of new bamboo sieves on a wooden carrying frame on her back; cotton, hemp, straw and bamboo",
+      "exposure": "the short jacket worn open over the white breast-band in a deep neckline with natural cleavage, its wide sleeves pushed back to bare her forearms, a bare midriff above the low wrap skirt and bare thighs above the leg-wraps.",
+      "sil": "jacket_wrap_skirt",
       "person": {
        "eye_color": "clear violet",
        "hair": {
