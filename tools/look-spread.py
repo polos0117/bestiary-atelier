@@ -37,7 +37,7 @@ PINS = {
 LONG = {'unicorn', 'qinglong', 'sphinx', 'wendigo', 'yakshini', 'huldra', 'rusalka', 'yukionna', 'peri', 'shojo'}   # 2026-12-11 유키온나(긴 흑발 설녀) · 페리(세밀화의 긴 머리) · 2026-12-21 쇼조(붉은 긴 머리)
 # 전승 1안 — 이미 쓴 옷(worlds.lore.costume)의 꼴. 2026-12-07 실루엣 표를 늘리며 옷 글에 더 맞는 새 꼴로: 청룡 당 유군(가슴 위 높은 허리) → high_waist,
 # 텐구 짧은 하카마 → pleated_divided(옷 글은 그대로)
-LORE_V1 = {'gumiho': 'long_wrap', 'unicorn': 'fitted_gown', 'medusa': 'draped', 'siren': 'two_piece', 'qinglong': 'high_waist',
+LORE_V1 = {'girtablilu': 'spiral_shawl', 'ratatoskr': 'peplos', 'kraken': 'cape_gown', 'enenra': 'waist_tied_robe', 'momiji': 'karaori_hakama', 'zhiyong': 'long_open_coat', 'tieshan': 'cloud_collar_skirt', 'hudie': 'round_collar_robe', 'gangcheori': 'fur_vest_skirt', 'cheonma': 'belted_tunic_pleats', 'gumiho': 'long_wrap', 'unicorn': 'fitted_gown', 'medusa': 'draped', 'siren': 'two_piece', 'qinglong': 'high_waist',
            'phoenix': 'column', 'sphinx': 'two_piece', 'tengu': 'pleated_divided', 'wendigo': 'hunter', 'succubus': 'fitted_gown',
            'jinn': 'tunic_trousers', 'yakshini': 'two_piece', 'naga': 'long_wrap', 'asena': 'kaftan', 'huldra': 'tiered_skirts', 'rusalka': 'long_wrap', 'fae': 'cape_gown', 'balam': 'short_tunic', 'anansi': 'high_waist', 'baekho': 'period_armour',
            'haetae': 'high_waist', 'qilin': 'layered_robe', 'hyeonmu': 'period_armour', 'jujak': 'tunic_trousers', 'bulgasari': 'pleated_divided',
@@ -50,7 +50,7 @@ LORE_V1 = {'gumiho': 'long_wrap', 'unicorn': 'fitted_gown', 'medusa': 'draped', 
            }   # 2026-12-12 새 신수 열 — 세계 80칸, 꼴을 27~29 갈래로 늘려 실루엣마다 세 번까지(검사기). 2026-12-13 또 열 — 100칸, 34~37 갈래
 # 전승 2안 — 그 땅 옷으로 어색한 것만 손으로(텐구 기둥 드레스 → 겹옷, 스핑크스 겹옷 → 이집트 시스 드레스, 세이렌 겹옷 → 띠 두른 겉옷).
 # 2026-12-07 — 전승 2안 옷 글(alt.costume)은 손으로 쓴 그 땅 옷이라 실루엣을 옷 글에 맞춰 모두 박는다(유니콘 옆 트인 서코트 → sideless_surcoat, 봉황 주름 감싼 옷 → pleated_wrap)
-LORE_V2 = {'gumiho': 'short_tunic', 'unicorn': 'sideless_surcoat', 'medusa': 'hunter', 'siren': 'sash_robe', 'qinglong': 'cape_gown',
+LORE_V2 = {'girtablilu': 'cuirass_strips', 'ratatoskr': 'hunter', 'kraken': 'slashed_sleeves', 'enenra': 'jacket_wrap_skirt', 'momiji': 'off_sleeve_robe', 'zhiyong': 'cloud_collar_skirt', 'tieshan': 'dudou_gauze', 'hudie': 'long_open_coat', 'gangcheori': 'jacket_wrap_skirt', 'cheonma': 'round_collar_robe', 'gumiho': 'short_tunic', 'unicorn': 'sideless_surcoat', 'medusa': 'hunter', 'siren': 'sash_robe', 'qinglong': 'cape_gown',
            'phoenix': 'pleated_wrap', 'sphinx': 'column', 'tengu': 'layered_robe', 'wendigo': 'cape_gown', 'succubus': 'sash_robe',
            'jinn': 'kaftan', 'yakshini': 'draped', 'naga': 'pleated_wrap', 'asena': 'period_armour', 'huldra': 'veil_mantle', 'rusalka': 'draped', 'fae': 'veil_mantle', 'balam': 'column', 'anansi': 'short_tunic', 'baekho': 'sash_robe',
            'haetae': 'layered_robe', 'qilin': 'pleated_wrap', 'hyeonmu': 'fur_parka', 'jujak': 'pleated_divided', 'bulgasari': 'work_apron',
