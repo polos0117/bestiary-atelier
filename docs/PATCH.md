@@ -63,6 +63,14 @@
 - 이미지 main ec69a3affdd0a1540e07f666258e89b87ab787fd · 기록 main 4643def3fb48080fe935ac3c2d2c99ba523e9b52. 로컬 커밋 뒤 셸 쓰기 인증 부재로 연결된 GitHub의 최신 main 부모·expected_sha·force=false로 반영했다.
 - .github/workflows/register-images.yml — 공식 도감·일상컷 색인 자동 등록을 요청한다. data/img.json·data/casual-index.json은 직접 편집하지 않는다.
 
+## 2026-12-24 · gpt · 호접 사이버펑크 1번과 일상컷 12장
+
+- 선택 1번(ours1) 세계컷과 일상컷 1~11·90의 WebP·생성 기록 13쌍을 공용 Git·별도 sparse worktree에서 추가하고 main에 일반 반영했다. 기존 작업 삭제·강제 push 없음.
+- 공식 선택 스캐너, 13쌍 규격, 원본·참고·제출 지시문 해시와 일상컷 묶음 검사를 통과했다. 기록 11,430건·사용 장면 10,510컷과 호접 전승·판타지·스팀펑크 각 11컷을 메모리에서 대조했다.
+- 정사각형 2·4·8·90번은 등록 사본만 크롭 없이 비례 축소했다. 생성 원본 보존, 차단·재시도·임의 재생성 없음. 1·4번은 인물 사건이 기본 자세보다 우선했고, 5번 코스프레 식별 불확실, 11번 팔 연결이 몸통 옆에서 겹쳐 부자연스러운 부분을 generation.visual_review에 남겼다.
+- 이미지 main 047b3d888e787448fce2da9e200f94d1458a5351 · 기록 main d751457b29f649090409b9c75bcae7402ff116fd. 셸 Git 쓰기 인증 부재로 연결된 GitHub에서 최신 main 부모·expected_sha·force=false로 반영했다. 원격 26개 blob 해시를 확인했다.
+- .github/workflows/register-images.yml — 공식 도감·일상컷 색인 자동 등록을 요청한다. data/img.json·data/casual-index.json은 직접 편집하지 않는다.
+
 ## 2026-12-23 · gpt · 철선공주 스팀펑크 4번과 일상컷 12장
 
 - 선택 4번(ours2) 세계컷과 일상 1~11·90의 WebP·생성 기록 13쌍을 공용 Git·별도 sparse worktree에서 추가하고 원격 main에 일반 반영했다. 기존 작업 삭제·강제 push 없음.
