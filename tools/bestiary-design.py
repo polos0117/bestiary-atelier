@@ -544,7 +544,7 @@ def check(D, V=None):
     alt_person_errors(D, V, picked2, err)
     ncs = len(D.get('creatures') or [])
     for w, n in sil_use.items():
-        cap = max(3, -(-2 * ncs // len(V['SIL'][w])))   # 2026-12-12 신수 마흔 — 한 세계 80칸이 실루엣 수 × 3 을 넘어 고르게 나눈 몫(올림)까지
+        cap = max(3 if w == 'lore' else 6, -(-2 * ncs // len(V['SIL'][w])))   # 2026-12-25 다섯 세계 45 갈래 — 표가 늘어도 여섯 번은 그대로(이미 그린 칸을 옮기지 않게) · 2026-12-12 신수 마흔 — 한 세계 80칸이 실루엣 수 × 3 을 넘어 고르게 나눈 몫(올림)까지
         for k, v in n.items():
             if v > cap:
                 err.append(f'{w} 실루엣 {k} 를 {v} 번 썼다 — {cap} 번까지(tools/look-spread.py)')

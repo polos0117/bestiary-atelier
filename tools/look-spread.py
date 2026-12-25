@@ -70,7 +70,8 @@ FACE_HARD = ('soft_square', 'diamond', 'long')
 
 
 # 한 나라 옷 꼴 실루엣은 그 나라 신수만(2026-12-07 신수 스물 — 슬라브 루살카 · 고구려 백호에 기모노 갑옷, 크메르 나가 · 튀르크 아세나에 치파오가 나왔다)
-NATION_SIL = {'qipao': {'Chinese'}, 'kimono_armour': {'Japanese'}}
+NATION_SIL = {'qipao': {'Chinese'}, 'kimono_armour': {'Japanese'},
+              'cheollik_armour': {'Korean'}, 'neo_jeogori': {'Korean'}, 'ribbon_wrap_skirt': {'Korean'}, 'xia_robe': {'Chinese'}}   # 2026-12-25 다섯 세계 45 갈래
 
 
 def sil_ok(c, k):

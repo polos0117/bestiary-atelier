@@ -41838,7 +41838,7 @@
       "scene": "a narrow shop cut into the wall of a high-fantasy canyon: shelves of tiny coloured bottles that hum faintly, a velvet-topped counter, silver listening horns on hooks and a round window opening on rope bridges over the gorge.",
       "light": "slanting copper-pink evening sun through the round window, breaking into blue and green flecks as it passes the bottles.",
       "aura": "a thread of silver sound uncurls from the bottle and circles her fingers",
-      "sil": "puff_coatdress",
+      "sil": "merchant_vest",
       "hair": "pixie",
       "bangs": "centre",
       "chest": "sideboob"
@@ -41848,7 +41848,7 @@
      "skin_mark": "a ring-shaped birthmark, like a ripple, below her right collarbone",
      "aura": "her voice hangs in the snow as pale silver rings that open a path through the white",
      "look": {
-      "sil": "buckle_longcoat",
+      "sil": "gambeson_dress",
       "hair": "back_braid",
       "bangs": "side",
       "chest": "cleavage"
@@ -41910,7 +41910,7 @@
       "scene": "the wings of a grand music hall just before her entrance: ropes and counterweights, a painted moon hanging on wires, a stool with a glass of water, brass limelights and a slice of glowing empty stage beyond the curtain.",
       "light": "white limelight cutting past the curtain edge across her face and shoulder, dusty amber gaslight in the dark behind her.",
       "aura": "faint silver outlines of sound flutter from the trumpet like moths",
-      "sil": "trouser_suit",
+      "sil": "opera_cloak",
       "hair": "bob",
       "bangs": "curtain",
       "chest": "sideboob"
@@ -41920,7 +41920,7 @@
      "skin_mark": "a small mole at the outer edge of her right brow",
      "aura": "the steam around the horn shivers into neat rings",
      "look": {
-      "sil": "ulster_cape",
+      "sil": "knickerbocker",
       "hair": "twin_tails",
       "bangs": "back",
       "chest": "cleavage"
@@ -41982,10 +41982,10 @@
       "scene": "a tiny broadcast booth on a hillside of antennas above a megacity: foam walls, a mixing desk of glowing sliders without lettering, a cold cup of tea, a sleeping cat on the amplifier and the city spread out behind rain-streaked glass.",
       "light": "one low warm desk lamp, a row of green level lights on her chin and blurred city colours crawling down the wet window.",
       "aura": "thin silver rings spread from the microphone and pass through the glass into the night",
-      "sil": "puffer",
+      "sil": "noir_trench",
       "hair": "chignon",
       "bangs": "centre",
-      "chest": "sideboob"
+      "chest": "cleavage"
      },
      "makeup": "a glassy base, a wash of cool pink across the lids, a sheer mauve-pink lip",
      "hair_care": "a slim silver data-ring threaded on one side lock",
@@ -42054,7 +42054,7 @@
       "scene": "a cramped relay cabin on the rim of a gas giant: a curved desk of worn switches without letters, a blanket over the chair, a fern in a sealed jar, a wall of silent green traces and a storm-banded planet filling the window.",
       "light": "slow peach light reflected from the giant planet, crossed by one green trace that suddenly begins to move.",
       "aura": "rings of soft light leave the antenna outside and widen toward the dark",
-      "sil": "stealth_frame",
+      "sil": "bridge_uniform",
       "hair": "lob",
       "bangs": "curtain",
       "chest": "cleavage"
@@ -42126,7 +42126,7 @@
       "scene": "a curved sea wall planted with beach roses in a solarpunk harbour city: forty slim organ pipes rising in a row, tidal gates below, a tool cart with fat tyres, gulls standing in the wind and sailing ferries far out.",
       "light": "breezy late-afternoon light, long bars of shadow from the pipes and warm reflections climbing up from the water.",
       "aura": "low silver notes roll off the pipes and flatten the wave crests for a moment",
-      "sil": "tailored",
+      "sil": "rain_cape",
       "hair": "hime",
       "bangs": "side",
       "chest": "cleavage"
@@ -42136,7 +42136,7 @@
      "skin_mark": "a fine-line tattoo of a sound wave around her left wrist",
      "aura": "the grass bends away from her in slow circles whenever she hums",
      "look": {
-      "sil": "jumpsuit",
+      "sil": "climbing_rig",
       "hair": "double_buns",
       "bangs": "back",
       "chest": "sideboob"
@@ -42316,7 +42316,7 @@
      "skin_mark": "a small crescent birthmark on the back of her right hand",
      "aura": "the wind drops and every wave within reach lies down flat",
      "look": {
-      "sil": "monk",
+      "sil": "cheollik_armour",
       "hair": "chignon",
       "bangs": "curtain",
       "chest": "cleavage"
@@ -42388,7 +42388,7 @@
      "skin_mark": "a faint pale line like a bamboo joint around her left wrist",
      "aura": "the fog folds itself back in even waves with every held note",
      "look": {
-      "sil": "tennis_whites",
+      "sil": "lounge_robe",
       "hair": "double_buns",
       "bangs": "side",
       "chest": "cleavage"
@@ -42450,7 +42450,7 @@
       "scene": "a tiny flat wedged beneath an elevated expressway: a wall half covered with black tiles, a futon rolled against a shelf, a kettle that has stopped rattling, laundry on a line and headlights streaming silently past the pane.",
       "light": "moving bands of white and red traffic light, softened to a slow tide, with one warm paper lamp near the floor.",
       "aura": "sound waves become visible as pale lines and sink into her palm",
-      "sil": "mod_dress",
+      "sil": "tech_smock",
       "hair": "half_up",
       "bangs": "side",
       "chest": "sideboob"
@@ -42460,7 +42460,7 @@
      "skin_mark": "narrow ring tattoos of green light spaced along her right forearm",
      "aura": "a dome of silence spreads out and raindrops stop trembling on the wires",
      "look": {
-      "sil": "tactical",
+      "sil": "neo_jeogori",
       "hair": "updo",
       "bangs": "blunt",
       "chest": "cleavage"
@@ -42522,7 +42522,7 @@
       "scene": "a control balcony hung over an indoor ocean: curved white walls painted with false sky, huge wave paddles slowing to rest, small trawlers with lit cabins, gulls on the light fittings and a dripping yellow buoy.",
       "light": "simulated sunset fading through peach to lilac on the ceiling, long wobbling reflections climbing over her and the wall.",
       "aura": "the last ripples line up in neat rings and vanish below her",
-      "sil": "idol_unit",
+      "sil": "engineer_rig",
       "hair": "pixie",
       "bangs": "side",
       "chest": "cleavage"
@@ -42532,7 +42532,7 @@
      "skin_mark": "two link-ports side by side below her left collarbone, like the holes of a flute",
      "aura": "twin rings of light glide toward each other and join behind her",
      "look": {
-      "sil": "long_plate_skirt",
+      "sil": "ribbon_thrusters",
       "hair": "side_swept",
       "bangs": "curtain",
       "chest": "underboob"
@@ -42594,7 +42594,7 @@
       "scene": "an open-sided workshop under a leaf-shaped solar roof: racks of drying culms sorted by thickness, curls of green shaving on the floor, half-finished flutes in a rack, a lazy ceiling fan and a bamboo hillside behind.",
       "light": "soft late-morning shade with bright coins of sun shifting across the bench and the pale shavings.",
       "aura": "a single clear tone floats over the shavings and settles them",
-      "sil": "utility_kilt",
+      "sil": "ribbon_wrap_skirt",
       "hair": "twin_tails",
       "bangs": "centre",
       "chest": "cleavage"
@@ -42604,7 +42604,7 @@
      "skin_mark": "a row of three small freckles along her left forearm, evenly spaced",
      "aura": "the inner lagoon goes glassy in a widening circle",
      "look": {
-      "sil": "solar_poncho",
+      "sil": "rain_cape",
       "hair": "high_pony",
       "bangs": "wispy",
       "chest": "cleavage"
@@ -42774,7 +42774,7 @@
       "scene": "a market of moored barges on a high-fantasy lake: heaps of melons and silk, awnings on tall poles, a vast dark canopy sewn with silver stars sliding out overhead, and mountains still pink at the far shore.",
       "light": "true sunset at the canopy's edge, soft invented starlight beneath it and warm lamplight touching her hands.",
       "aura": "voices drop and small lamps wake one by one wherever the canopy's shadow lands",
-      "sil": "priestess",
+      "sil": "ceremonial_cape",
       "hair": "side_braid",
       "bangs": "wispy",
       "chest": "cleavage"
@@ -42846,7 +42846,7 @@
       "scene": "a rooftop portrait studio with a slanting glass ceiling: a tall bellows camera on brass legs, a painted garden backdrop, an empty velvet chair, blue roller blinds half drawn and glass plates drying in a rack.",
       "light": "steady north daylight pouring down through the glass roof while the street windows behind already show night.",
       "aura": "dust specks hang unmoving in the light, as though the minute itself had stopped",
-      "sil": "mourning_gown",
+      "sil": "polonaise",
       "hair": "low_pony",
       "bangs": "centre",
       "chest": "cleavage"
@@ -42918,7 +42918,7 @@
       "scene": "a hushed lounge high in a megacity tower: rows of cocoon couches with folded blankets, a slow aquarium wall, thick navy curtains closing by themselves and the last lit windows of the next building going out.",
       "light": "dim indigo light with one fading pearl-white sphere beneath her face, the city glow narrowing to a strip.",
       "aura": "each slow blink of hers takes the room one shade darker",
-      "sil": "fishtail_gown",
+      "sil": "film_robe",
       "hair": "updo",
       "bangs": "wispy",
       "chest": "cleavage"
@@ -42928,7 +42928,7 @@
      "skin_mark": "a hairline gold circuit running straight down between her shoulder blades",
      "aura": "street lamps all down the chasm dim politely as the sun comes in",
      "look": {
-      "sil": "biker",
+      "sil": "parachute",
       "hair": "bob",
       "bangs": "back",
       "chest": "cleavage"
@@ -42990,7 +42990,7 @@
       "scene": "a round control room at the hub of a farm ring: petal-shaped mirrors turning outside, one field sector white with frost and the next green with shoots, a potted plum branch, worn cushions and a teacup held by a magnet.",
       "light": "bands of gold mirror-light sweeping slowly around the room, followed by bands of cool blue shade.",
       "aura": "frost and blossom trade places along the edge of the table as she breathes",
-      "sil": "fin_corset",
+      "sil": "bridge_uniform",
       "hair": "wolf_cut",
       "bangs": "blunt",
       "chest": "cleavage"
@@ -43000,7 +43000,7 @@
      "skin_mark": "a vertical row of three tiny link-ports down the nape of her neck",
      "aura": "the shadow line on the crater floor moves each time she lowers her eyelids",
      "look": {
-      "sil": "flare_sleeve",
+      "sil": "ribbon_thrusters",
       "hair": "lob",
       "bangs": "side",
       "chest": "sideboob"
@@ -43062,7 +43062,7 @@
       "scene": "a wide veranda hall beside a planted canal: rows of hammocks between timber posts, water trickling down a cooling wall, floor cushions, sleeping cats, ceiling fans of palm leaf and bright trams passing beyond the trees.",
       "light": "slices of white midday sun narrowing between the reeds, cool green-blue shade gathering across the floor.",
       "aura": "a mild breeze follows her breath from one hammock to the next",
-      "sil": "asym_drape",
+      "sil": "pleat_column",
       "hair": "back_braid",
       "bangs": "curtain",
       "chest": "sideboob"
@@ -43072,7 +43072,7 @@
      "skin_mark": "a fine-line half-sun tattoo on the inside of her right wrist",
      "aura": "frost lifts off the railings in curls wherever the beam goes",
      "look": {
-      "sil": "cape_wide",
+      "sil": "padded_vest",
       "hair": "long_loose",
       "bangs": "centre",
       "chest": "cleavage"
@@ -43243,7 +43243,7 @@
       "scene": "the lower floor of a high-fantasy river mill: a man-high whetstone driven by a waterwheel, wet flagstones, racks of ploughs, shears and jewelled daggers side by side, a sleepy otter by the sluice and willows outside.",
       "light": "greenish light thrown up from the millrace, trembling over the ceiling, with a short spray of orange sparks at the wheel.",
       "aura": "silver water lines run out of the stone and settle into the steel",
-      "sil": "falconer",
+      "sil": "craft_apron",
       "hair": "low_pony",
       "bangs": "blunt",
       "chest": "cleavage"
@@ -43253,7 +43253,7 @@
      "skin_mark": "a slim straight birthmark, like a chisel stroke, under her left collarbone",
      "aura": "the lines in the bronze begin to flow, and the blade hums and swings a finger's width to the left",
      "look": {
-      "sil": "mail_dress",
+      "sil": "xia_robe",
       "hair": "double_buns",
       "bangs": "back",
       "chest": "sideboob"
@@ -43315,7 +43315,7 @@
       "scene": "a silent top-floor workroom above a steam-port: a velvet-lined tray of coils, a small spirit lamp, rows of open clock movements without numerals, a cat asleep in the coat basket and ships' masts at the window.",
       "light": "clear north light on the workbench, a tiny blue lamp flame and an orange harbour sunset caught only in the lens.",
       "aura": "every pendulum in the room falls quietly into step",
-      "sil": "riding_habit",
+      "sil": "bib_apron",
       "hair": "back_braid",
       "bangs": "side",
       "chest": "cleavage"
@@ -43325,10 +43325,10 @@
      "skin_mark": "a tiny notch-shaped mark on her right thumb",
      "aura": "the whole span answers her tap with one long pure note",
      "look": {
-      "sil": "aviator",
+      "sil": "knickerbocker",
       "hair": "bob",
       "bangs": "centre",
-      "chest": "underboob"
+      "chest": "cleavage"
      }
     },
     "cyberpunk": {
@@ -43387,7 +43387,7 @@
       "scene": "a glass-fronted booth in a stacked night market: a miniature induction furnace, drawers of coloured metal powders, a rack of finished gleaming nail tips, a ring lamp and a curtain of rain over the walkway.",
       "light": "a white ring lamp close on her hands, a pinprick of molten orange and blurred violet neon in the wet glass.",
       "aura": "flecks of bronze dust hang around her fingers and swirl like water",
-      "sil": "boilersuit",
+      "sil": "tech_smock",
       "hair": "side_swept",
       "bangs": "side",
       "chest": "cleavage"
@@ -43459,7 +43459,7 @@
       "scene": "the outer maintenance trench of a turning colony ring: curved hull plates, a tethered tool sledge, coils of filler wire, handrails rubbed bright and a slow blue-white world rolling past underneath.",
       "light": "a violet-white arc point at her glove, tiny golden beads floating away from it and earthlight along the hull.",
       "aura": "the fresh seam ripples like water before it sets",
-      "sil": "heavy_frame",
+      "sil": "engineer_rig",
       "hair": "twin_tails",
       "bangs": "back",
       "chest": "sideboob"
@@ -43469,7 +43469,7 @@
      "skin_mark": "a flat oval link-port between her collarbones",
      "aura": "two radar rings pulse out from her frame and only one of them comes back",
      "look": {
-      "sil": "cuirassier",
+      "sil": "half_cape_plates",
       "hair": "high_pony",
       "bangs": "centre",
       "chest": "cleavage"
@@ -43531,7 +43531,7 @@
       "scene": "a leafy crossroads between timber apartment houses: a three-wheeled cart with a parasol and a drawer of stones, a queue of shears and kitchen knives on a cloth, a public fountain, window gardens and a gliding tram.",
       "light": "gentle golden hour through street trees, small bright flashes jumping from each finished edge onto the wall.",
       "aura": "drops from the whetstone run uphill for a moment and make a wave",
-      "sil": "trench_mini",
+      "sil": "work_shirt",
       "hair": "pixie",
       "bangs": "wispy",
       "chest": "cleavage"
@@ -43541,10 +43541,10 @@
      "skin_mark": "a fine-line wave tattoo circling her right forearm",
      "aura": "the poured metal settles in rings, like a pond after a pebble",
      "look": {
-      "sil": "cropped_jacket",
+      "sil": "support_brace",
       "hair": "lob",
       "bangs": "blunt",
-      "chest": "underboob"
+      "chest": "cleavage"
      }
     }
    }
@@ -43717,7 +43717,7 @@
       "scene": "an empty palace ballroom on the afternoon before a feast: a pale parquet floor inlaid with a great spiral, gilded pillars, tall windows with frost on the lower panes, a small musicians' gallery and stacked velvet chairs.",
       "light": "slanting winter sun in long window shapes over the parquet, a warm bounce on her legs and dust shining in the beams.",
       "aura": "the ribbon keeps circling on its own after her hand has stopped",
-      "sil": "ballgown",
+      "sil": "veil_dancer",
       "hair": "updo",
       "bangs": "centre",
       "chest": "cleavage"
@@ -43789,13 +43789,13 @@
       "scene": "the lobby of a grand hotel at check-in hour: a cage lift with scrolled brass bars, potted palms, a sweeping stair, stacked travelling trunks, two armchairs turned toward each other and a round skylight of amber glass.",
       "light": "late-afternoon amber falling from the skylight, crystal lamps just lit along the stair and small bright glints on the lift gate.",
       "aura": "the steam of the two cups twines together into one spiral",
-      "sil": "officer",
+      "sil": "conductor_coat",
       "hair": "low_pony",
       "bangs": "centre",
       "chest": "cleavage"
      },
      "look": {
-      "sil": "overalls",
+      "sil": "steam_pack",
       "hair": "half_up",
       "bangs": "back",
       "chest": "sideboob"
@@ -43861,13 +43861,13 @@
       "scene": "a six-seat food counter wedged beneath a district wall: a huge steaming pot, trays of pleated wontons, a paper lamp, stools of two different colours, dripping pipes and two streets glowing in clashing hues on either side.",
       "light": "warm lamplight through thick steam on her face, green neon leaking in from the left and magenta from the right.",
       "aura": "the broth turns slowly by itself, one pale spiral in the middle",
-      "sil": "jersey",
+      "sil": "street_apron",
       "hair": "double_buns",
       "bangs": "blunt",
       "chest": "cleavage"
      },
      "look": {
-      "sil": "hoodie",
+      "sil": "parachute",
       "hair": "chignon",
       "bangs": "side",
       "chest": "sideboob"
@@ -43933,7 +43933,7 @@
       "scene": "a round rehearsal deck at the hub of a ring colony: padded violet walls, looping guide rails, a floor marked with overlapping footprints, a slowly drifting water bottle and a broad window where the starfield wheels past.",
       "light": "cool starlight sweeping by in slow bands, a peach-coloured lamp strip along the rail and a gentle fill from the padded walls.",
       "aura": "loose dust gathers into a slow galaxy that turns around her ankles",
-      "sil": "plate_minidress",
+      "sil": "wheel_unit",
       "hair": "hime",
       "bangs": "wispy",
       "chest": "cleavage"
@@ -43999,7 +43999,7 @@
       "scene": "a bright pottery hall in a former tram depot: tall standing wheels, open shelves of lopsided bowls in yellow and orange glazes, a glass-doored solar kiln, trailing plants along the roof trusses and a garden street beyond.",
       "light": "broad north light from the glass roof, a warm orange glow behind the kiln door and wet shine on the turning clay.",
       "aura": "flecks of slip lift off the wheel and circle once before they fall",
-      "sil": "balloon_trousers",
+      "sil": "linen_apron",
       "hair": "half_up",
       "bangs": "blunt",
       "chest": "cleavage"
@@ -44012,7 +44012,7 @@
       "why": "1안 사프란 주색을 안개 라벤더로, 되살린 청동 대신 결 낸 구리, 주사 주황 · 먹은 둘째로 · 먹 덧색 대신 사프란 노랑"
      },
      "look": {
-      "sil": "tiered_skirt",
+      "sil": "wind_kaftan",
       "hair": "wolf_cut",
       "bangs": "curtain",
       "chest": "cleavage"
@@ -44187,10 +44187,10 @@
       "scene": "a round tower room lined with dozens of tall draped mirrors: a spiral stair, one uncovered glass showing only sunlit clouds, a broom against the rail, coils of tasselled cord on hooks and dust sheets folded on a trunk.",
       "light": "soft daylight pouring out of the uncovered mirror as if from a window, one candle flame on her other side and cool dark up the stair.",
       "aura": "a small cloud slips out over the mirror frame and drifts to the ceiling",
-      "sil": "hooded_cloak",
+      "sil": "spiral_band",
       "hair": "double_buns",
       "bangs": "side",
-      "chest": "underboob"
+      "chest": "cleavage"
      },
      "look": {
       "sil": "kimono_armour",
@@ -44259,7 +44259,7 @@
       "scene": "a signal platform on a high ridge above a sea of cloud: a tripod-mounted heliograph with two round mirrors, a stone hut with a weather vane, coiled rope, a telescope on a rail and snow summits stepping away in a line.",
       "light": "hard brilliant mountain sun, a white starburst on the tilted mirror and cold blue shade behind the hut.",
       "aura": "an answering spark blinks from the farthest summit",
-      "sil": "explorer",
+      "sil": "knickerbocker",
       "hair": "side_swept",
       "bangs": "blunt",
       "chest": "cleavage"
@@ -44331,13 +44331,13 @@
       "scene": "a one-chair hair salon under a railway arch: a round mirror full of nothing but lamp glare, a shelf of wigs in candy colours, jars of light-dye, a rain-streaked window and a red leather chair waiting empty.",
       "light": "a ring lamp giving clean white light on her face, violet street neon through the wet glass and warm spill from a small bulb.",
       "aura": "loose clippings of light curl on the floor and fade",
-      "sil": "medic",
+      "sil": "tech_smock",
       "hair": "hime",
       "bangs": "back",
       "chest": "cleavage"
      },
      "look": {
-      "sil": "mesh_maxi",
+      "sil": "noir_trench",
       "hair": "wolf_cut",
       "bangs": "blunt",
       "chest": "cleavage"
@@ -44403,7 +44403,7 @@
       "scene": "the polishing cradle of an orbital observatory: honeycomb mirror segments taller than she is, each filled with blurred starlight, a rail-mounted work platform, sealed jars of polish and the thin blue curve of a planet beneath.",
       "light": "the first line of sunrise along the planet's edge, soft gold spreading across the honeycomb and dim red safety lamps on the rail.",
       "aura": "starlight pools in the segment under her hand like water",
-      "sil": "work_frame",
+      "sil": "harness_pilot",
       "hair": "high_pony",
       "bangs": "wispy",
       "chest": "cleavage"
@@ -44476,13 +44476,13 @@
       "scene": "a glass-walled conservation studio beside a museum courtyard: a long pale-wood bench, padded easels, bronze mirror backs cast with cranes and pines, small dishes of polishing powder, a fern wall and quiet garden paths outside.",
       "light": "even skylight softened by leaves, one small warm lamp grazing the raised bronze pattern and a clean gleam growing in its centre.",
       "aura": "a tiny cloud passes inside the freshly cleared bronze",
-      "sil": "petal_skirt",
+      "sil": "linen_apron",
       "hair": "side_braid",
       "bangs": "back",
       "chest": "underboob"
      },
      "look": {
-      "sil": "halter_skirt",
+      "sil": "bolero_jumpsuit",
       "hair": "updo",
       "bangs": "side",
       "chest": "cleavage"
@@ -44664,7 +44664,7 @@
       "chest": "cleavage"
      },
      "look": {
-      "sil": "shrine_maiden",
+      "sil": "scale_halter",
       "hair": "low_pony",
       "bangs": "wispy",
       "chest": "cleavage"
@@ -44736,7 +44736,7 @@
       "chest": "cleavage"
      },
      "look": {
-      "sil": "sailor",
+      "sil": "oilcloth_waders",
       "hair": "updo",
       "bangs": "curtain",
       "chest": "sideboob"
@@ -44802,7 +44802,7 @@
       "scene": "a tiny radio booth on the ninetieth floor: a glowing mixing desk, a big foam-covered microphone on an arm, sound-proof wedges in navy, a cold cup of tea, a sketchbook of wave doodles and city lights blurred by sea fog.",
       "light": "low teal light from the desk meters, one coral on-air lamp above her and a soft bluish haze at the window.",
       "aura": "the level meters ripple outward like rings on water",
-      "sil": "netrunner",
+      "sil": "shag_jacket",
       "hair": "wolf_cut",
       "bangs": "curtain",
       "chest": "cleavage"
@@ -44874,13 +44874,13 @@
       "scene": "a paint bay inside a carrier: the huge white shoulder plate of a frame lowered to eye level, masking tape, trays of colour cups, drying lamps on wheeled stands, a drop cloth spattered in teal and coral and a sketch pinned to a strut.",
       "light": "clean white drying lamps from both sides, a soft teal bounce off the wet paint and darkness high in the bay.",
       "aura": "the wet wave on the armour gleams as if it were already moving",
-      "sil": "slim_armour",
+      "sil": "jacket_unit",
       "hair": "side_swept",
       "bangs": "blunt",
       "chest": "sideboob"
      },
      "look": {
-      "sil": "ring_segment",
+      "sil": "radiator_sails",
       "hair": "chignon",
       "bangs": "back",
       "chest": "cleavage"
@@ -44947,13 +44947,13 @@
       "scene": "a sunny pigment workshop on a canal corner: a thick glass grinding slab, jars of powders from pearl to navy, seaweed drying on racks under a skylight, painted test tiles across one wall and a garden bridge outside.",
       "light": "high noon through the skylight, vivid coloured light passing through the jars onto the wall and clean white bounce from the slab.",
       "aura": "a drop of teal rolls uphill across the slab to join the rest",
-      "sil": "wrap_dress",
+      "sil": "linen_apron",
       "hair": "lob",
       "bangs": "back",
       "chest": "cleavage"
      },
      "look": {
-      "sil": "coat_dress",
+      "sil": "sail_dress",
       "hair": "hime",
       "bangs": "side",
       "chest": "sideboob"
@@ -45124,7 +45124,7 @@
       "scene": "a crooked upstairs landing in a high-fantasy inn: staircases leaving in six directions, painted doors of every size, a tray with bread and honey on a chair, patched rugs and a snowy window at the turn.",
       "light": "buttery candlelight spilling out of the opening door, blue snowlight on the stairs and a warm draught lifting the candle flames.",
       "aura": "doors along the landing click open and shut in greeting",
-      "sil": "brigandine",
+      "sil": "merchant_vest",
       "hair": "chignon",
       "bangs": "curtain",
       "chest": "sideboob"
@@ -45196,7 +45196,7 @@
       "scene": "a wooden lookout platform above a mechanical maze: clipped green hedges gliding on hidden rails, striped tents, a bandstand, a helter-skelter, a pier of white ironwork and airships over a glittering sea.",
       "light": "salty bright afternoon sun, hedge shadows swinging slowly like clock hands across the gravel.",
       "aura": "a faint golden line appears along the gravel, leading straight to the centre",
-      "sil": "hussar_breeches",
+      "sil": "polonaise",
       "hair": "lob",
       "bangs": "back",
       "chest": "cleavage"
@@ -45206,7 +45206,7 @@
      "skin_mark": "a small star-shaped freckle below her right eye",
      "aura": "a deep hum passes through the rails and every signal turns clear ahead of her",
      "look": {
-      "sil": "leg_brace",
+      "sil": "conductor_coat",
       "hair": "wolf_cut",
       "bangs": "wispy",
       "chest": "cleavage"
@@ -45268,7 +45268,7 @@
       "scene": "a six-seat room hidden in the megacity's inner alleys: a horseshoe counter of red clay, cream plaster walls with one continuous carved line, pots on a low flame, coats on pegs and a glass star turning overhead.",
       "light": "low golden light from the glass star scattering dots over the walls, blue alley dusk behind the curtain.",
       "aura": "footsteps outside wander, hesitate and turn unfailingly toward her door",
-      "sil": "shirt_dress",
+      "sil": "corset_trousers",
       "hair": "back_braid",
       "bangs": "side",
       "chest": "cleavage"
@@ -45278,10 +45278,10 @@
      "skin_mark": "a bronze-lined maze tattoo, one single unbroken path, on her left upper arm",
      "aura": "the correct turning lights up faintly half a second before she takes it",
      "look": {
-      "sil": "poncho_cape",
+      "sil": "ruched_dress",
       "hair": "hime",
       "bangs": "back",
-      "chest": "underboob"
+      "chest": "cleavage"
      }
     },
     "mecha": {
@@ -45340,7 +45340,7 @@
       "scene": "a service ledge inside a colony lift shaft kilometres deep: stacked ring floors with lit gardens, parallel guide rails, one stalled glass car just beneath, tool lockers and a slow rising wind.",
       "light": "stripes of garden-green and white light from each passing floor, her lamp a warm round spot on the glass car below.",
       "aura": "the rope hums softly and the stalled car settles as if calmed",
-      "sil": "racing_fairing",
+      "sil": "harness_pilot",
       "hair": "long_loose",
       "bangs": "centre",
       "chest": "underboob"
@@ -45350,7 +45350,7 @@
      "skin_mark": "a star-shaped link-port glow at the base of her throat",
      "aura": "one bright line of light runs ahead of her along the floor, turning each corner before she does",
      "look": {
-      "sil": "lamellar",
+      "sil": "shell_back",
       "hair": "low_pony",
       "bangs": "blunt",
       "chest": "cleavage"
@@ -45412,10 +45412,10 @@
       "scene": "a round timber deck on a hill above a solarpunk city that has dimmed its lamps: reclining chairs, a tea urn, a low stone wall set with glowing pebbles, silhouettes of wind towers and the Milky Way overhead.",
       "light": "deep clear starlight, a faint amber ring of pebble lights at floor level and the last turquoise at the edge of the sea.",
       "aura": "thin lines of light join the stars above her for a moment, like a path",
-      "sil": "knit_set",
+      "sil": "padded_vest",
       "hair": "high_pony",
       "bangs": "wispy",
-      "chest": "underboob"
+      "chest": "cleavage"
      },
      "makeup": "freckled sun-warm skin, a dab of balm on the lids, a light watermelon-pink lip",
      "hair_care": "a sprig of flowering thyme pushed through a loop of thread",
@@ -45598,7 +45598,7 @@
       "scene": "a walkway high among giant trees in a high-fantasy realm at dusk: rope bridges, round wooden houses, rows of glass lanterns on curled iron hooks, ferns in the forks of branches and the first windows shining through mist.",
       "light": "blue-green dusk under the leaves, one new lantern spilling honey-coloured light on her cheek and small pale wings catching it.",
       "aura": "the lanterns farther along wake by themselves before she reaches them",
-      "sil": "sky_captain",
+      "sil": "craft_apron",
       "hair": "hime",
       "bangs": "curtain",
       "chest": "cleavage"
@@ -45670,7 +45670,7 @@
       "scene": "a pleasure garden in the hour before opening: clipped trees draped with wires, a silent round dance floor, a brass dynamo behind a hedge, striped ticket booths without signs, a tall stepladder and an evening sky turning violet.",
       "light": "violet dusk over the hedges, the first hundred lamps glowing warm and green in the leaves around her head and a brass gleam from the dynamo.",
       "aura": "the bulbs nearest her light up although the current is still off",
-      "sil": "cage_crinoline",
+      "sil": "bib_apron",
       "hair": "half_up",
       "bangs": "back",
       "chest": "cleavage"
@@ -45742,10 +45742,10 @@
       "scene": "a windswept helipad on a high rooftop: launch trays with empty drone slots, a coiled power line, folded crowd barriers, a vast flower of green and gold points hanging over the city and lit bridges far below.",
       "light": "shimmering green-gold light from the swarm overhead, deep blue night behind and red aircraft lamps blinking at the roof corners.",
       "aura": "the swarm breathes in and out in time with her hands",
-      "sil": "skater",
+      "sil": "light_cage",
       "hair": "bob",
       "bangs": "curtain",
-      "chest": "underboob"
+      "chest": "cleavage"
      },
      "look": {
       "sil": "hooded_cloak",
@@ -45814,10 +45814,10 @@
       "scene": "a junction of tunnels inside an asteroid colony: six round hatches in worn paint, a bench of empty suit helmets, warning lamps, a rock wall sprayed with sealant and a potted aloe strapped to a pipe.",
       "light": "a turning amber warning lamp sweeping across the hatches, cool white tunnel light behind her and a green ready lamp above the wheel.",
       "aura": "the ready lamps turn green one tunnel ahead of her",
-      "sil": "twin_arm",
+      "sil": "jacket_unit",
       "hair": "side_braid",
       "bangs": "centre",
-      "chest": "underboob"
+      "chest": "cleavage"
      },
      "look": {
       "sil": "wing_pack",
@@ -45887,7 +45887,7 @@
       "scene": "an open glass workshop on a pedestrian street: a clean hydrogen torch on a stone bench, crates of sorted bottle glass by colour, strings of finished beads across the window, a clay kiln, potted palms and cargo bicycles outside.",
       "light": "a small bright flame lighting her hands and face, coloured spots from the bead strings on the wall and soft morning light from the street.",
       "aura": "the finished beads keep glowing faintly after they have cooled",
-      "sil": "sarong_knot",
+      "sil": "work_shirt",
       "hair": "wolf_cut",
       "bangs": "blunt",
       "chest": "sideboob"
@@ -46069,7 +46069,7 @@
       "scene": "the middle of a covered stone bridge over a deep river lock: timber gates streaming with water, a toll window with brass scales and stacked coins, sacks and spice jars on a sledge, painted beams and fog lying on the canal.",
       "light": "a grey-gold foggy dawn, lantern light warm on her cheek and the wet gates and small bright sparks on the coins.",
       "aura": "the lock fills by itself to exactly the mark she has named",
-      "sil": "capelet_coat",
+      "sil": "scribe_stole",
       "hair": "lob",
       "bangs": "back",
       "chest": "cleavage"
@@ -46141,7 +46141,7 @@
       "scene": "a glass conductor's kiosk at the head of a long exhibition basin: tiers of keys and brass stops, curved columns, tall jets of water crossing in arches, empty gilt chairs along the terrace and an iron-and-glass palace behind.",
       "light": "evening floodlights in rose and turquoise shining through the jets, gas globes along the terrace and a soft lamp on the keys.",
       "aura": "the jets bow, cross and rise again a beat before her fingers land",
-      "sil": "bustle_gown",
+      "sil": "gear_gown",
       "hair": "long_loose",
       "bangs": "blunt",
       "chest": "cleavage"
@@ -46213,13 +46213,13 @@
       "scene": "a hushed trading floor on the hundredth storey after closing: curved desks of dark glass, abstract glowing river-shaped graphs without any numbers, a forgotten tie on a chair, an aquarium wall and the smoggy city sunset.",
       "light": "copper sunset across the desks, blue graph light on her hands and slow aquarium ripples along the ceiling.",
       "aura": "the glowing graphs start to flow like real streams, all toward her",
-      "sil": "wrap_coat",
+      "sil": "corset_trousers",
       "hair": "low_pony",
       "bangs": "curtain",
       "chest": "cleavage"
      },
      "look": {
-      "sil": "cape_blazer",
+      "sil": "ruched_dress",
       "hair": "half_up",
       "bangs": "wispy",
       "chest": "cleavage"
@@ -46285,13 +46285,13 @@
       "scene": "the coolant gallery of a carrier engine: transparent pipes as thick as tree trunks full of glowing blue fluid, yellow-handled levers, drip trays, a folding stool, a tea flask on a magnet and a narrow catwalk above the reactor shell.",
       "light": "moving blue light from the pipes across her face and arms, one warm work lamp on the bulkhead and deep shadow below the grating.",
       "aura": "the blue current in the pipes turns to follow her finger",
-      "sil": "manipulator_pack",
+      "sil": "harness_pilot",
       "hair": "bob",
       "bangs": "centre",
       "chest": "cleavage"
      },
      "look": {
-      "sil": "knight_frame",
+      "sil": "radiator_sails",
       "hair": "pixie",
       "bangs": "wispy",
       "chest": "sideboob"
@@ -46357,13 +46357,13 @@
       "scene": "an open-air design pavilion beside a newly built stepwell: a long table with a pale stone model, tiers of pink steps going down to clear water behind her, shade sails, a rain chain, potted neem trees and bicycles along the rail.",
       "light": "golden late-afternoon sun raking over the steps, cool water-light on the underside of the shade sail and a warm bounce from the stone.",
       "aura": "a trickle of water finds its way down the little model by itself",
-      "sil": "peplum",
+      "sil": "bolero_jumpsuit",
       "hair": "side_braid",
       "bangs": "centre",
       "chest": "cleavage"
      },
      "look": {
-      "sil": "cape_dress",
+      "sil": "work_shirt",
       "hair": "chignon",
       "bangs": "back",
       "chest": "cleavage"
