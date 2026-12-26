@@ -41838,7 +41838,7 @@
       "scene": "a narrow shop cut into the wall of a high-fantasy canyon: shelves of tiny coloured bottles that hum faintly, a velvet-topped counter, silver listening horns on hooks and a round window opening on rope bridges over the gorge.",
       "light": "slanting copper-pink evening sun through the round window, breaking into blue and green flecks as it passes the bottles.",
       "aura": "a thread of silver sound uncurls from the bottle and circles her fingers",
-      "sil": "merchant_vest",
+      "sil": "puff_coatdress",
       "hair": "pixie",
       "bangs": "centre",
       "chest": "sideboob"
@@ -41848,7 +41848,7 @@
      "skin_mark": "a ring-shaped birthmark, like a ripple, below her right collarbone",
      "aura": "her voice hangs in the snow as pale silver rings that open a path through the white",
      "look": {
-      "sil": "gambeson_dress",
+      "sil": "buckle_longcoat",
       "hair": "back_braid",
       "bangs": "side",
       "chest": "cleavage"
@@ -42316,7 +42316,7 @@
      "skin_mark": "a small crescent birthmark on the back of her right hand",
      "aura": "the wind drops and every wave within reach lies down flat",
      "look": {
-      "sil": "cheollik_armour",
+      "sil": "monk",
       "hair": "chignon",
       "bangs": "curtain",
       "chest": "cleavage"
@@ -42774,7 +42774,7 @@
       "scene": "a market of moored barges on a high-fantasy lake: heaps of melons and silk, awnings on tall poles, a vast dark canopy sewn with silver stars sliding out overhead, and mountains still pink at the far shore.",
       "light": "true sunset at the canopy's edge, soft invented starlight beneath it and warm lamplight touching her hands.",
       "aura": "voices drop and small lamps wake one by one wherever the canopy's shadow lands",
-      "sil": "ceremonial_cape",
+      "sil": "priestess",
       "hair": "side_braid",
       "bangs": "wispy",
       "chest": "cleavage"
@@ -43243,7 +43243,7 @@
       "scene": "the lower floor of a high-fantasy river mill: a man-high whetstone driven by a waterwheel, wet flagstones, racks of ploughs, shears and jewelled daggers side by side, a sleepy otter by the sluice and willows outside.",
       "light": "greenish light thrown up from the millrace, trembling over the ceiling, with a short spray of orange sparks at the wheel.",
       "aura": "silver water lines run out of the stone and settle into the steel",
-      "sil": "craft_apron",
+      "sil": "falconer",
       "hair": "low_pony",
       "bangs": "blunt",
       "chest": "cleavage"
@@ -43253,7 +43253,7 @@
      "skin_mark": "a slim straight birthmark, like a chisel stroke, under her left collarbone",
      "aura": "the lines in the bronze begin to flow, and the blade hums and swings a finger's width to the left",
      "look": {
-      "sil": "xia_robe",
+      "sil": "mail_dress",
       "hair": "double_buns",
       "bangs": "back",
       "chest": "sideboob"
@@ -43717,7 +43717,7 @@
       "scene": "an empty palace ballroom on the afternoon before a feast: a pale parquet floor inlaid with a great spiral, gilded pillars, tall windows with frost on the lower panes, a small musicians' gallery and stacked velvet chairs.",
       "light": "slanting winter sun in long window shapes over the parquet, a warm bounce on her legs and dust shining in the beams.",
       "aura": "the ribbon keeps circling on its own after her hand has stopped",
-      "sil": "veil_dancer",
+      "sil": "ballgown",
       "hair": "updo",
       "bangs": "centre",
       "chest": "cleavage"
@@ -44187,10 +44187,10 @@
       "scene": "a round tower room lined with dozens of tall draped mirrors: a spiral stair, one uncovered glass showing only sunlit clouds, a broom against the rail, coils of tasselled cord on hooks and dust sheets folded on a trunk.",
       "light": "soft daylight pouring out of the uncovered mirror as if from a window, one candle flame on her other side and cool dark up the stair.",
       "aura": "a small cloud slips out over the mirror frame and drifts to the ceiling",
-      "sil": "spiral_band",
+      "sil": "hooded_cloak",
       "hair": "double_buns",
       "bangs": "side",
-      "chest": "cleavage"
+      "chest": "underboob"
      },
      "look": {
       "sil": "kimono_armour",
@@ -44664,7 +44664,7 @@
       "chest": "cleavage"
      },
      "look": {
-      "sil": "scale_halter",
+      "sil": "shrine_maiden",
       "hair": "low_pony",
       "bangs": "wispy",
       "chest": "cleavage"
@@ -45124,7 +45124,7 @@
       "scene": "a crooked upstairs landing in a high-fantasy inn: staircases leaving in six directions, painted doors of every size, a tray with bread and honey on a chair, patched rugs and a snowy window at the turn.",
       "light": "buttery candlelight spilling out of the opening door, blue snowlight on the stairs and a warm draught lifting the candle flames.",
       "aura": "doors along the landing click open and shut in greeting",
-      "sil": "merchant_vest",
+      "sil": "brigandine",
       "hair": "chignon",
       "bangs": "curtain",
       "chest": "sideboob"
@@ -45598,7 +45598,7 @@
       "scene": "a walkway high among giant trees in a high-fantasy realm at dusk: rope bridges, round wooden houses, rows of glass lanterns on curled iron hooks, ferns in the forks of branches and the first windows shining through mist.",
       "light": "blue-green dusk under the leaves, one new lantern spilling honey-coloured light on her cheek and small pale wings catching it.",
       "aura": "the lanterns farther along wake by themselves before she reaches them",
-      "sil": "craft_apron",
+      "sil": "sky_captain",
       "hair": "hime",
       "bangs": "curtain",
       "chest": "cleavage"
@@ -46069,7 +46069,7 @@
       "scene": "the middle of a covered stone bridge over a deep river lock: timber gates streaming with water, a toll window with brass scales and stacked coins, sacks and spice jars on a sledge, painted beams and fog lying on the canal.",
       "light": "a grey-gold foggy dawn, lantern light warm on her cheek and the wet gates and small bright sparks on the coins.",
       "aura": "the lock fills by itself to exactly the mark she has named",
-      "sil": "scribe_stole",
+      "sil": "capelet_coat",
       "hair": "lob",
       "bangs": "back",
       "chest": "cleavage"
