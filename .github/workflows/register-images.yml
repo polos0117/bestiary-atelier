@@ -1072,3 +1072,5 @@ jobs:
 
 
 # Registration request: enenra cyberpunk selection 2 (ours1), casual 1-11 and 90; images afcdaa3f8fc5a2be4751dd44d43eafca06d1c47d; records 305a85a649b70bbbec880ca300939c7012872731; originals preserved, force=false (2026-12-24 KST).
+# Registration request: jangsan steampunk bestiary_cine_gloss_r2 ours1 selection 2 + casual 1-11,90; images 0e9b8db2200f8a7d9fbcdf297f81a8d9d787fd32; records e48cadd0c3dc8700e18eea38e939baf19aaaf336; 13 official-staged pairs, dimensions, original/reference/submitted hashes and casual bundle verified; 12054 shared Git records and 11097 usage cuts read in memory, prior lore/fantasy 11 cuts each; originals preserved without retries or regeneration; force=false (2026-12-26 KST).
+
