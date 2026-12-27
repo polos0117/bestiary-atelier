@@ -5,6 +5,15 @@
 
 
 
+## 2026-12-28 · gpt · 마카라 솔라펑크 선택 6번과 일상컷 12장
+
+- 사용자 선택 6번(gpt2) 원본을 보존하고 공식 stage·stage-casual 및 선택 등록 스캐너로 세계컷과 일상컷 1~11·90의 WebP 품질 90과 생성 기록 13쌍을 등록했다. 공용 partial Git·별도 sparse worktree·전용 브랜치를 재사용하고 마카라 파일만 가져왔다.
+- 공용 Git 기록 12,547건을 메모리로 읽어 사용 장면 11,517컷과 마카라의 다른 다섯 세계 각 11컷을 대조했다. 공식 선택 등록·일상컷 묶음·크기·원본/등록/참고/제출 해시 및 원격 Git blob 26개를 검증했다. 정사각형 1·4·7번은 등록 사본만 1254에서 1024로 크롭 없이 비례 축소했다.
+- 완성된 원본을 모두 유지했으며 생성 차단·재시도·노출검열 재생성은 없었다. 계획과 다른 시선·자세·의상 해석, 코스프레의 문신 잔존은 generation.observed_deviations에 남겼다.
+- 이미지 main 7ad3a199cbbc48567f4b0a2f86151406686a5fd4 · 기록 main 672efb2a558fc0b25f726c5f8d37ba67bd4e0cec. 셸 Git 쓰기 인증 부재로 연결 GitHub에서 검증한 같은 트리와 최신 main 부모·expected_sha·force=false를 사용해 fast-forward로 반영했다. 기존 작업 삭제·강제 갱신 없이 다른 변경을 보존했다.
+- tools/check.cjs — 7개 통과. 기존 docs/PATCH.md의 2026-12-27→2026-12-28 정렬 오류와 실행 환경의 Playwright Chromium 부재로 2개 실패했다. 이미지·도감 화면 코드는 수정하지 않았다.
+- .github/workflows/register-images.yml — 도감과 일상컷 색인 공식 자동 등록 요청. data/img.json·data/casual-index.json은 직접 편집·커밋하지 않는다. 보고 시트 두 장은 Library 저장 공간 한도로 저장하지 못했으며 다운로드용 작업 파일을 보존했다.
+
 ## 2026-12-27 · gpt · 미노타우르스 솔라펑크 선택 4번과 일상컷 12장
 
 - 사용자 선택 4번(ours2) 원본을 유지하고 공식 stage·stage-casual 및 선택 등록 스캐너로 세계컷과 일상컷 1~11·90의 WebP 품질 90·생성 기록 13쌍을 추가했다. 공용 partial Git·별도 sparse worktree·작업 브랜치를 재사용하고 대상 캐릭터 외 이미지와 과거 기록 전체는 복사하지 않았다.
