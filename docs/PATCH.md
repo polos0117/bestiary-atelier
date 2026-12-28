@@ -13,6 +13,16 @@
 - tests/casual-tables.cjs · tests/casual-plan.cjs — 신수별 장소의 꼴 · 분량 · 물가 · 금지 낱말, 최근 장소 세기
 - IMAGE_RULES.md · AGENTS.md · docs/NEW_CREATURE.md — 이어 짜는 차례, 새 신수에 장소 넣는 법
 
+
+## 2026-12-28 · gpt · 자청비 전승 선택 6번과 일상컷 12장
+
+- 사용자 선택 6번(gpt2)을 보존하고 공식 stage·stage-casual 및 선택 등록 스캐너로 세계컷과 일상컷 1~11·90의 WebP 품질 90과 생성 기록 13쌍을 추가했다. 공용 partial Git · 별도 sparse worktree · 전용 브랜치를 사용했으며 다른 캐릭터 이미지는 받지 않았다.
+- 현재 Git 일상 기록 11,613건을 메모리에서 읽어 장소 · 자세 · 코스프레 중복을 대조했다. 자청비의 기존 다른 세계 기록은 없다. 공식 일상컷 묶음 검사와 13쌍 크기 · 원본 · 제출 · 참고 해시 검사, 기존 도감 항목 보존 검사를 통과했다. 정사각형 2·6번의 등록 사본만 1254에서 1024로 크롭 없이 비례 축소했다.
+- 모든 원본을 보존했으며 생성 차단 · 재시도 · 노출검열 재생성은 없었다. 의상 · 구도 · 사건 우선 자세 · 표지 장신구 해석 차이는 generation.visual_review에 남겼다. 실제 생성 도구는 image_gen.imagegen이며 도구가 세부 모델 식별자를 제공하지 않아 generation.model은 image_gen으로 기록했다.
+- 이미지 main 759231d97c6394bb3e1de1b3dd58646dccd4c5bd · 기록 main 2acee9b9c029b412a2a90baf4bb7c6bc3859b7b7. 로컬 커밋 뒤 셸 쓰기 인증 부재로 연결 GitHub에서 같은 트리와 최신 main 부모 · expected_sha · force=false로 fast-forward 반영했다. 26개 업로드 blob과 두 트리의 SHA가 로컬과 일치했다.
+- .github/workflows/register-images.yml — 도감과 일상컷 색인 공식 자동 등록 요청. data/img.json · data/casual-index.json은 직접 편집 · 커밋하지 않는다. 보고 시트 두 장은 Library 저장 공간 한도로 저장하지 못해 다운로드용 작업 파일을 보존했다.
+
+
 ## 2026-12-28 · claude · 새 그림은 다섯째 그림 저장소(bestiary-atelier-img-5)로
 
 - tools/register-images.py — 사용자 「신수 이미지 저장소 4번으로 바꿔줘. 저장소는 만들어놨어.」: 저장소 목록의 4 번(첫 저장소가 0 번)은 새로 만든 bestiary-atelier-img-5 다. 저장소 목록에 img-5 · `--img5` 를 더하고 넷째를 닫는다(닫힌 저장소의 새 이름은 등록 실패). 바꾸기 전 넷째의 2975장은 모두 img.json 에 적혀 있었다. 기록은 그대로 첫 저장소
