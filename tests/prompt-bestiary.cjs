@@ -11,15 +11,17 @@ for (const c of D.creatures) {
     const at = c.key + ' ' + w + ' ' + v + '안';
     const r = P.build(D, c.key, w, v);
     const X = c.worlds[w][v === 2 ? 'alt' : 'look'], L = P.LOOK, Pn = P.personOf(c, w, v);   /* 2안은 다른 사람(2026-12-08 — alt.person 을 1안 위에 얹는다) */
+    const v2 = L.lookV(c, w) === 2;
     assert.deepEqual(r.missing, [], at + ': 빈 칸 ' + r.missing.join(','));
     const t = r.text;
     assert.match(t, /^A full-body character image, vertical 2:3 \(1024×1536\): the .+, reimagined as an adult woman — .+\.\n\n1\. STYLE\n/, at + ': 머리 줄');
     for (const h of ['1. STYLE', '2. CHARACTER', '3. COSTUME AND EQUIPMENT — ', '4. SCENE', '5. CONSTRAINTS']) assert(t.includes(h), at + ': 칸 ' + h);
-    for (const s of [P.STYLE_HEAD, P.faceStyle(c.people), P.SKIN, L.BODY[Pn.body].en + L.BODY_TAIL]) assert(t.includes(s), at + ': 화풍 · 몸 글이 빠졌다');
+    for (const s of [P.STYLE_HEAD, v2 ? P.faceStyle2(c.people) : P.faceStyle(c.people), P.SKIN, v2 ? L.BODY2[Pn.body].en + L.BODY_TAIL2 : L.BODY[Pn.body].en + L.BODY_TAIL]) assert(t.includes(s), at + ': 화풍 · 몸 글이 빠졌다');
     assert(t.includes('Silhouette: ' + L.SIL[w][X.sil].en), at + ': 그 안의 실루엣');
     assert(t.includes(L.HAIR[X.hair].en + ', ' + L.BANGS[X.bangs].en), at + ': 그 안의 머리 · 앞머리');
     assert(t.includes('Face: ' + P.faceLine(c, w, v)), at + ': 얼굴 줄(그 안의 그 사람)');
     assert(t.includes(L.FACE.face_shape[Pn.face_shape].en + '; '), at + ': 얼굴형(그 안의 그 사람)');
+    assert.equal(t.includes('\nSeen first in her face: ' + L.faceKey(Pn) + '.\n'), v2, at + ': 얼굴에서 먼저 보이는 두 곳은 외형 글 2판에만');
     assert(t.includes(P.hairOf(c, w, v)), at + ': 그 안의 머리색');
     if (P.makeupOf(c, w, v)) assert(t.includes('Makeup: ' + P.makeupOf(c, w, v).replace(/\.?$/, '.')), at + ': 그 안의 화장');
     assert(/fully open with the iris clearly visible/.test(t), at + ': 눈 뜸');
@@ -53,6 +55,10 @@ for (const c of D.creatures) {
 }
 assert.throws(() => P.build(D, 'gumiho', 'modern'), /없는 세계/);
 assert.deepEqual(P.build(D, 'nobody', 'lore').missing, ['creature']);
+/* 외형 글 2판(2026-12-28 「2차 말고 1차로 하자」) — 새 신수만, 그려 놓은 신수 · 세계는 옛 글. 얼굴 낱말마다 먼저 보이는 점수가 있다 */
+{ const L = P.LOOK, of = k => P.find(D, k);
+  assert.equal(L.lookV(of('jacheong'), 'lore'), 1); assert.equal(L.lookV(of('jacheong'), 'mecha'), 2); assert.equal(L.lookV(of('gumiho'), 'lore'), 1); assert.equal(L.lookV(of('golem'), 'lore'), 2);
+  for (const f of L.FACE_FIELDS) assert.deepEqual(Object.keys(L.FACE_KEY[f]).sort(), Object.keys(L.FACE[f]).sort(), f + ': FACE_KEY 점수가 빠졌다'); }
 const cut = JSON.parse(JSON.stringify(D));
 delete cut.creatures[0].worlds.mecha.weapon;
 assert.deepEqual(P.build(cut, cut.creatures[0].key, 'mecha').missing, ['mecha.weapon'], '빈 무기는 missing 으로');

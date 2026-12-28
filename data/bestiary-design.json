@@ -46391,7 +46391,11 @@
    ],
    "intro": "Jacheongbi, the Jeju heroine who set out in a man's clothes and brought the five grains down from the sky",
    "look": {
-    "age": "early_20s"
+    "age": "early_20s",
+    "v": 2,
+    "v1_worlds": [
+     "lore"
+    ]
    },
    "hair_feature": "thick, springy {main} hair with {accent} strands that stand out like ears of grain",
    "personality": "quick-spoken, stout-hearted and sure of her own mind; she confesses first and never waits to be chosen.",
@@ -46860,7 +46864,8 @@
    ],
    "intro": "Jigwi, the fire spirit of Silla whose faithful longing caught light around a golden bracelet",
    "look": {
-    "age": "mid_20s"
+    "age": "mid_20s",
+    "v": 2
    },
    "hair_feature": "long, softly drifting {main} hair, its ends lit by {accent} strands like threads of fire",
    "personality": "constant, shy and tender-hearted; she can wait for years, and worries only that she will fall asleep.",
@@ -47328,7 +47333,8 @@
    ],
    "intro": "Shan Gui, the mountain spirit of the Songs of Chu, dressed in vines and waiting in the rain for the one she loves",
    "look": {
-    "age": "baby_faced"
+    "age": "baby_faced",
+    "v": 2
    },
    "hair_feature": "long, rain-heavy {main} hair with loose {accent} strands that curl like tendrils",
    "personality": "shy at first and quick to smile with her eyes; her patience has no bottom.",
@@ -47796,7 +47802,8 @@
    ],
    "intro": "Meng Po, the keeper of the bridge of forgetting, whose five-flavoured soup lets the past go quiet",
    "look": {
-    "age": "late_20s"
+    "age": "late_20s",
+    "v": 2
    },
    "hair_feature": "smooth, heavy {main} hair with {accent} strands that sway like slow water",
    "personality": "warm, unhurried and discreet; she knows a great many secrets and has never told one.",
@@ -48265,10 +48272,11 @@
    ],
    "intro": "pulao, the small loud dragon cast on top of Chinese bells, one of the nine sons of the dragon, who roars best when a whale frightens her",
    "look": {
-    "age": "baby_faced"
+    "age": "baby_faced",
+    "v": 2
    },
    "hair_feature": "springy {main} hair that flares outward at the ends like a bell mouth, streaked with {accent}",
-   "personality": "big-voiced, easily startled and warm to the core — she jumps first, rings out second and then checks that everyone else is safe.",
+   "personality": "big-voiced, easily startled and warm to the core — she jumps first, rings out second, then checks that everyone is safe.",
    "expression": "wide, attentive eyes and a softly closed mouth, a little nervous and very kind",
    "worlds": {
     "lore": {
@@ -48735,7 +48743,8 @@
    ],
    "intro": "fuguruma-yohi, the Japanese spirit of a wheeled letter-chest, gathered out of all the feeling shut inside old love letters",
    "look": {
-    "age": "mid_20s"
+    "age": "mid_20s",
+    "v": 2
    },
    "hair_feature": "smooth {main} hair with one long {accent} ribbon-like streak, soft as folded paper",
    "personality": "gracious, discreet and wholly devoted to other people's romances — she will carry anyone's words through a storm and swallow her own.",
@@ -49204,7 +49213,8 @@
    ],
    "intro": "karakasa, the prankish Japanese spirit of an old oil-paper umbrella, who startles people in the rain and then shelters them all the way home",
    "look": {
-    "age": "nineteen"
+    "age": "nineteen",
+    "v": 2
    },
    "hair_feature": "lively {main} hair with thin {accent} streaks set at even spaces like umbrella ribs",
    "personality": "impish, restless and soft-hearted — rain puts her in high spirits, and no one she frightens ever walks home wet.",
@@ -49673,7 +49683,8 @@
    ],
    "intro": "cerberus, the hound who keeps the gate of the Greek underworld, three in one, stern with everyone and helpless before honey cake",
    "look": {
-    "age": "early_20s"
+    "age": "early_20s",
+    "v": 2
    },
    "hair_feature": "sleek {main} hair with three slim plaits side by side, each bound in {accent} cord",
    "personality": "blunt, loyal and strict about rules — she counts everyone in and out, but music shuts her eyes and honey cake opens any door.",
@@ -50143,10 +50154,11 @@
    ],
    "intro": "carbuncle, the shy light-bearer of Chilean mining lore, a small shelled creature whose brow holds a jewel like a live coal and goes dark at any sound",
    "look": {
-    "age": "nineteen"
+    "age": "nineteen",
+    "v": 2
    },
    "hair_feature": "soft, dense {main} hair with a hidden underlayer of {accent} that shows only when she moves",
-   "personality": "wary, sharp-eared and quietly generous — she hides her light from strangers and shows all of it to the one person she trusts.",
+   "personality": "wary, sharp-eared and quietly generous — she hides her light from strangers and shows it all to one person she trusts.",
    "expression": "large, listening eyes and a small closed mouth, still as someone counting footsteps",
    "worlds": {
     "lore": {
@@ -50614,7 +50626,8 @@
    ],
    "intro": "the Golem, the silent guardian of Jewish folklore shaped from river clay in old Prague to keep people safe",
    "look": {
-    "age": "early_20s"
+    "age": "early_20s",
+    "v": 2
    },
    "hair_feature": "thick, weighty {main} hair with {accent} strands set through it like bands of glaze",
    "personality": "almost wordless, warm-handed and utterly dependable; she keeps every request to the letter.",

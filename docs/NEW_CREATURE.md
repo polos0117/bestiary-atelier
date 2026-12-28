@@ -21,7 +21,7 @@ JSON 은 파이썬으로 읽고 쓴다(`json.dump(…, ensure_ascii=False, inden
 - 사용자가 갈래 · 지역 · 수를 말했으면 그대로. 고른 까닭과 뺀 후보를 패치 기록에 적는다.
 
 ## 2. 신수마다 고정하는 값(맨 위 칸)
-`key`(소문자 · 숫자 · `_`) · `ko` · `origin` · `region`(east · west · south · mideast · africa · americas · oceania) · `people`(얼굴 계통) · `mood` · `second` · `avoid_face` · `summary` · `sign` · `src` · `intro` · `look`(`{"age": …}` 하나만) · `hair_feature`(「… {main} hair … {accent} …」 꼴) · `personality` · `expression` · `worlds`.
+`key`(소문자 · 숫자 · `_`) · `ko` · `origin` · `region`(east · west · south · mideast · africa · americas · oceania) · `people`(얼굴 계통) · `mood` · `second` · `avoid_face` · `summary` · `sign` · `src` · `intro` · `look`(`{"age": …, "v": 2}` — v 2 는 외형 글 2판, 새 신수는 꼭) · `hair_feature`(「… {main} hair … {accent} …」 꼴) · `personality` · `expression` · `worlds`.
 - `mood` 는 열셋 가운데 셋: trick · elegant · agile · noble · flowing · fierce · dark · regal · sea · playful · bold · warrior · cold.
 - **나이 몫** — 전체 수의 19세 20% · 동안 20% · 20대 초 25% · 중 20% · 후 15%(`nineteen` · `baby_faced` · `early_20s` · `mid_20s` · `late_20s`). 지금 백열 종은 22 · 22 · 28 · 22 · 16. 새로 넣는 수를 더한 목표에 맞춰 직접 박고 `python3 -I -X utf8 tools/bestiary-design.py ages --dry` 가 「바꾼 신수 0」 이어야 한다(`--dry` 없이 돌리지 않는다). 열 종을 더하면 다섯 나이대에 둘씩.
 - `expression` 은 과장 없이(다문 입 옅은 미소 · 차분한 눈). 결이 fierce 여도 히죽 · 비웃음 · 사나움 낱말은 검사가 막는다.

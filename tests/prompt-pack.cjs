@@ -17,7 +17,7 @@ for (const c of D.creatures) for (const w of P.WORLDS) {
   const ours = P.build(D, c.key, w, 1).text;
   for (const h of ['Age:', 'Personality:', 'Anatomy:'].concat(w === 'lore' ? [c.worlds[w].traits_label] : [])) ok(line(t, h) && line(t, h) === line(ours, h), '박힌 줄 ' + h + ': ' + c.key + ' ' + w);
   ok(line(t, 'Face:').endsWith(c.worlds[w].person.skin.replace(/[.;,\s]+$/, '') + '.'), '피부는 박혀 있다: ' + c.key + ' ' + w);
-  ok(line(t, 'Body and hair:').startsWith('Body and hair: ' + L.BODY[c.worlds[w].person.body].en), '몸은 박혀 있다: ' + c.key + ' ' + w);
+  ok(line(t, 'Body and hair:').startsWith('Body and hair: ' + (L.lookV(c, w) === 2 ? L.BODY2 : L.BODY)[c.worlds[w].person.body].en) && !/Seen first in her face/.test(t), '몸은 박혀 있다: ' + c.key + ' ' + w);
 }
 
 /* 2. 채운 글 — 맞는 것과 틀린 것 */

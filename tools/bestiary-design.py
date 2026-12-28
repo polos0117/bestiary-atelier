@@ -302,6 +302,8 @@ def new_cell_errors(D, drawn=None):
             m = EXAGGERATED.search(str(c.get('expression', '')))
             if m:
                 err.append(f'[{key}] 기본 표정에 과장된 말({m.group(0)}) — 다문 입 옅은 미소 · 차분한 눈 쪽으로(2026-12-10)')
+        if (c.get('look') or {}).get('v') != 2 and not any((key, w) in drawn for w in ws):
+            err.append(f'[{key}] look.v — 새 신수는 2 (외형 글 2판, lib/look-bestiary.js BODY2 · faceKey, 2026-12-28)')
         for w, x in ws.items():
             if (key, w) in drawn:
                 continue
@@ -406,8 +408,11 @@ def check(D, V=None):
         for f in ('eye_color', 'lip', 'skin', 'mark', 'build', 'hair', 'body') + tuple(V['FACE_FIELDS']):
             if f in c:
                 err.append(f'{at} {f} 는 세계마다 다르다 — worlds.<세계>.person 으로(2026-12-06)')
-        if set(c.get('look') or {}) - {'age'}:
-            err.append(f'{at} look 에는 age 하나만 — 얼굴 · 몸은 worlds.<세계>.person')
+        lk = c.get('look') or {}
+        if set(lk) - {'age', 'v', 'v1_worlds'}:
+            err.append(f'{at} look 에는 age · v · v1_worlds 만 — 얼굴 · 몸은 worlds.<세계>.person')
+        if lk.get('v', 2) != 2 or ('v1_worlds' in lk and ('v' not in lk or not set(lk['v1_worlds']) <= set(WORLDS))):
+            err.append(f'{at} look.v 는 2 (외형 글 2판) · v1_worlds 는 옛 글로 그린 세계 목록(2026-12-28)')
         ws = c.get('worlds') or {}
         if sorted(ws) != sorted(WORLDS):
             err.append(f'{at} 세계는 여섯 모두 — 빠진 것 ' + ' · '.join(w for w in WORLDS if w not in ws))

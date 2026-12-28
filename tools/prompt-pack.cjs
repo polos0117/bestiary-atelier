@@ -51,6 +51,7 @@ function template(card, world) {
   const r = P.build(T, card, world, 1);
   if (r.missing.length) throw new Error('설계가 비었다: ' + r.missing.join(', '));
   let t = r.text
+    .replace(/\nSeen first in her face: .*/, '')   /* 외형 글 2판의 「먼저 보이는 두 곳」 은 우리 1안 얼굴이다 — GPT 설계는 새 얼굴이라 뺀다(2026-12-28) */
     .replace('Face: ' + face, 'Face: [FACE_SHAPE]; [EYES], fully open with the iris clearly visible; [BROWS]; [NOSE]; [LIPS]; ' + bare(W.person.skin) + '.')
     .replace('[HELD], [EXPRESSION].', '[HELD]; [EXPRESSION].')
     .replace('Silhouette: ' + S.en, 'Silhouette: [SILHOUETTE]')
