@@ -68,6 +68,32 @@ for (const w of ['lore', 'fantasy']) {
   ok(K.fillErrors('gumiho', w, fill('gumiho', w, 0), fill('gumiho', w, 1, facePick('gumiho', w, 0))).some(e => /얼굴이 다른 GPT/.test(e)), '두 GPT 얼굴 같음을 못 잡음');
 }
 ok(K.fillErrors('gumiho', 'fantasy', fill('gumiho', 'fantasy', 0, { EXPOSURE: 'a bare back' })).some(e => /Exposure/.test(e)), '실루엣과 다른 노출을 못 잡음');
+/* 안마다의 몫(2026-12-28 「좀 다양화 시켜줬으면 해」, tools/gpt-deal.cjs) — 모든 신수 × 세계에서 몫이 모자라지 않고, 두 안이 안 겹치고, 얼굴은 우리 두 안과 셋 이상 다르다 */
+{ const Deal = require('../tools/gpt-deal.cjs'), T = Deal.T, seen = {};
+  for (const ax of ['place', 'light']) for (const r of T[ax]) { ok(r.words && r.words.length, ax + ' ' + r.key + ': 영어 낱말'); ok(!r.words.some(w => new RegExp(T.ban[ax === 'place' ? 'scene' : 'light'].re, 'i').test(w)), ax + ' ' + r.key + ': 막는 말과 부딪힌다'); }
+  for (const c of D.creatures) for (const w of P.WORLDS) {
+    const at = c.key + ' ' + w, ds = K.deals(c.key, w), ours = [K.oursFill(c.key, w, 1), K.oursFill(c.key, w, 2)], id = x => x.key || (Array.isArray(x) ? x[0] : x);
+    for (const ax of ['sil', 'hair', 'bangs', 'eye_hue', 'hair_hue', 'role', 'place', 'light', 'hands', 'tone', 'detail', 'mood']) {
+      const want = T.pick[ax === 'sil' && w === 'lore' ? 'sil_lore' : ax]; ok(ds.every(d => d[ax].length === want), at + ': 몫이 모자라다 ' + ax);
+      ok(!ds[0][ax].some(x => ds[1][ax].some(y => id(x) === id(y))), at + ': 두 안의 몫이 겹친다 ' + ax); }
+    for (const d of ds) { for (const o of ours) ok(Deal.FACE5.filter(k => d.face[k] === o.face[k]).length <= 2, at + ': 우리 얼굴과 너무 같다');
+      ok(d.face.eyes !== 'monolid' || c.region === 'east', at + ': 홑꺼풀은 동쪽만'); ok(!C.huesOf(ours[0].HAIR_MAIN).some(h => d.hair_hue.includes(h)), at + ': 우리 1안 머리색');
+      (seen[w + d.face.eyes] = seen[w + d.face.eyes] || []).push(at); }
+    ok(ds[0].face.face_shape !== ds[1].face.face_shape, at + ': 두 안의 얼굴형'); }
+  const most = Math.max(...P.WORLDS.flatMap(w => Object.keys(L.FACE.eyes).map(e => (seen[w + e] || []).length)));
+  ok(most <= D.creatures.length * 2 * 0.15, '한 세계에서 한 눈 모양이 열에 하나 반을 넘는다: ' + most);
+  /* 몫대로 채운 글은 통과, 몫 밖 · 막는 말은 잡는다 */
+  const ds = K.deals('gumiho', 'fantasy'), F = L.FACE, HUE = { blue: 'sea-blue', green: 'emerald', grey: 'silver-grey', brown: 'chestnut-brown', red: 'garnet-red', pink: 'rose-pink', orange: 'copper', purple: 'violet', teal: 'teal', black: 'jet-black', white: 'pearl-white', yellow: 'honey-blonde' };
+  const dealt = (d, extra) => fill('gumiho', 'fantasy', d.g - 1, Object.assign({ FACE_SHAPE: F.face_shape[d.face.face_shape].en, EYES: F.eyes[d.face.eyes].en.replace('{c}', HUE[d.eye_hue[0]]), BROWS: F.brows[d.face.brows].en, NOSE: F.nose[d.face.nose].en,
+    LIPS: F.lips[d.face.lips].en.replace('{c}', 'soft peach'), HAIR_MAIN: HUE[d.hair_hue[0]], SILHOUETTE: d.sil[0][1].en, EXPOSURE: d.sil[0][1].exposure, HAIRSTYLE: d.hair[0][1].en, BANGS: d.bangs[0][1].en,
+    ROLE: 'a wandering card player ' + d.g, SCENE: 'a wide ' + d.place[0].words[0] + ' number ' + d.g, LIGHT: d.light[0].words[0] + ' over everything', HELD: 'both hands holding a painted box' }, extra || {}));
+  const g1 = dealt(ds[0]), g2 = dealt(ds[1]);
+  for (const [a, b] of [[g1, g2], [g2, g1]]) ok(K.fillErrors('gumiho', 'fantasy', a, b).concat(K.dealErrors('gumiho', 'fantasy', a, b)).length === 0, '몫대로 채운 글이 틀림: ' + K.fillErrors('gumiho', 'fantasy', a, b).concat(K.dealErrors('gumiho', 'fantasy', a, b)).join(' / '));
+  const bad = (x, re) => ok(K.dealErrors('gumiho', 'fantasy', dealt(ds[0], x)).some(e => re.test(e)), '몫 밖을 못 잡음: ' + re);
+  bad({ ROLE: 'the keeper of a quiet tower' }, /지킴이/); bad({ SCENE: 'a floating garden' }, /옥상/); bad({ HELD: 'one hand on a brass lever, the other at her waist' }, /허리께/); bad({ LIGHT: 'soft warm late-afternoon light' }, /늦은 오후/);
+  bad({ SILHOUETTE: ds[1].sil[0][1].en }, /실루엣/); bad({ HAIR_MAIN: HUE[ds[1].hair_hue[0]] }, /머리 주색/); bad({ NOSE: Object.values(F.nose).find(x => x !== F.nose[ds[0].face.nose]).en }, /얼굴 nose/);
+  ok(K.dealErrors('gumiho', 'fantasy', g1, g1).some(e => /같은 몫/.test(e)), '두 안이 같은 몫을 쓴 것을 못 잡음');
+  const br = K.freeBrief('golem', 'mecha'); ok(/### gpt1 의 몫/.test(br) && /### gpt2 의 몫/.test(br) && !/## 얼굴형 목록/.test(br), '주문서에 몫이 실린다'); }
 const lc = K.choices('gumiho', 'lore');
 ok(lc.hairs.every(([, v]) => v.lore !== false), '전승 목록에 요즘 머리');
 ok(K.choices('unicorn', 'fantasy').hairs.every(([, v]) => v.len !== 'short'), '긴 머리 신수에 짧은 머리');

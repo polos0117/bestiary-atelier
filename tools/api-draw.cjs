@@ -100,7 +100,7 @@ async function cmdWorld(o) {
 async function cmdFree(o) {
   const [card, world] = o._; need(card, world); fs.mkdirSync(o.out, { recursive: true });
   const text = fs.readFileSync(o.text, 'utf8').trim(), tag = o.tag || 'gpt1', name = world + '-' + tag;
-  const errs = Pack.fillErrors(card, world, text, o.other ? fs.readFileSync(o.other, 'utf8') : null);
+  const other = o.other ? fs.readFileSync(o.other, 'utf8') : null, errs = Pack.fillErrors(card, world, text, other).concat(Pack.dealErrors(card, world, text, other));
   if (errs.length) throw new Error('GPT 설계 글이 틀을 안 지켰다 — 그리지 않는다:\n  ' + errs.join('\n  '));
   const prompt = text.replace(/^SUMMARY:.*\n+/, '');
   const gen = await draw({ model: o.model, quality: o.quality, prompt, out: o.out, name });

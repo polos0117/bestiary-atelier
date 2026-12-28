@@ -183,7 +183,36 @@ function fillErrors(card, world, text, other) {
   return errs;
 }
 
+/* 안마다의 몫(tools/gpt-deal.cjs) — 채운 글이 어느 안의 몫인지는 얼굴이 가장 많이 맞는 쪽. 다른 GPT 안을 같이 주면 서로 다른 몫이어야 한다.
+   check · api-draw free 만 본다(stage 는 틀만 — 몫이 생기기 전에 그려 고른 그림도 올라가게) */
+const Deal = require('./gpt-deal.cjs');
+const deals = (card, world) => Deal.deal(D, card, world, choices(card, world), [oursFill(card, world, 1), oursFill(card, world, 2)]);
+function dealErrors(card, world, text, other) {
+  const ds = deals(card, world), clean = t => String(t).replace(/\r/g, '').trim().replace(/^SUMMARY:.*\n+/, '');
+  const read = t => { const f = readFill(card, world, clean(t)); if (!f) return null; const fc = faceOf(card, world, f), n = d => Deal.FACE5.filter(k => fc[k] === d.face[k]).length; return { f, fc, d: n(ds[1]) > n(ds[0]) ? ds[1] : ds[0] }; };
+  const a = read(text), b = other ? read(other) : null;
+  if (!a) return [];   /* 틀이 깨진 것은 fillErrors 가 말한다 */
+  const e = Deal.miss(a.d, a.f, a.fc, L.FACE).map(x => 'gpt' + a.d.g + ' 몫 — ' + x);
+  if (b && b.d === a.d) e.push('두 GPT 설계가 같은 몫(gpt' + a.d.g + ')을 썼다');
+  return e;
+}
+/* 앞에 고른 GPT 설계 — 같은 세계 최근 여덟 · 같은 신수의 다른 세계. 옆에 그림 저장소 기록이 있을 때만(없으면 빈 줄) */
+const RECENT_DIR = path.join(ROOT, '..', 'bestiary-atelier-img', 'records');
+function recent(card, world) {
+  if (!fs.existsSync(RECENT_DIR)) return [];
+  const rows = [], ko = Object.fromEntries(D.creatures.map(c => [c.key, c.ko]));
+  for (const k of fs.readdirSync(RECENT_DIR)) for (const w of k === card ? P.WORLDS : [world]) for (const st of [P.STYLE_KEY, P.API_KEY]) {
+    const f = path.join(RECENT_DIR, k, w + '.' + st + '-ui.json'); if (!fs.existsSync(f)) continue;
+    let r; try { r = JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { continue; }
+    const g = r.generation || {}, d = r.design || g.design || ''; if (!/^gpt/.test(d) && k !== card) continue;
+    const t = [r.prompt || '', g.submitted_prompt || ''].sort((a, b) => b.length - a.length)[0], role = (/reimagined as an adult woman — (.+?)\.(?:\s|$)/.exec(t) || [])[1] || '', sc = (/^World: (.+)$/m.exec(t) || [])[1] || '';
+    rows.push({ k, w, at: String(r.imported || g.date || ''), s: '- ' + (ko[k] || k) + ' · ' + D.worlds[w].ko + ': ' + (((L.SIL[w] || {})[r.sil || g.sil] || {}).ko || '') + ' · ' + role.slice(0, 90) + ' · ' + sc.slice(0, 110) });
+  }
+  const own = rows.filter(x => x.k === card && x.w !== world), near = rows.filter(x => x.k !== card).sort((a, b) => (a.at < b.at ? 1 : -1)).slice(0, 8);
+  return own.length + near.length ? ['## 앞에 고른 그림(이와 닮은 역할 · 장면 · 옷을 피한다)', ...own.map(x => x.s), ...near.map(x => x.s), ''] : [];
+}
 function freeBrief(card, world) {
+  const ds = deals(card, world);
   const c = P.find(D, card), lore = world === 'lore', ch = choices(card, world);
   const o = [oursFill(card, world, 1), oursFill(card, world, 2)];
   const L1 = c.worlds[world].look, L2 = c.worlds[world].alt, F = L.FACE, fk = (g, k) => F[g][k].ko;
@@ -197,13 +226,13 @@ function freeBrief(card, world) {
     '',
     '## 지킬 것',
     '- 같은 신수다 — 나이 · 몸 · 피부 · 성격' + (lore ? ' · 몸 특징 줄' : ' · 「몸은 사람」 줄') + '은 틀에 박혀 있다. 고치지 않는다.',
-    '- **얼굴은 새 사람으로**(2026-12-08): [FACE_SHAPE] · [BROWS] · [NOSE] 는 목록에서 글자 그대로, [EYES] · [LIPS] 는 목록 글의 `{c}` 자리에 눈색 · 입술색을 넣어서. 다섯 칸 가운데 셋 이상이 우리 1안 · 2안과 다르게, gpt1 · gpt2 끼리도 셋 이상 다르게.',
+    '- **얼굴은 새 사람으로**(2026-12-08): 아래 몫의 글을 글자 그대로, [EYES] · [LIPS] 는 `{c}` 자리에 눈색 · 입술색을 넣어서. 몫은 다섯 칸 가운데 셋 이상이 우리 1안 · 2안과 다르게, gpt1 · gpt2 끼리도 셋 이상 다르게 나눠 놓았다.',
     '- 눈색은 우리 두 안의 갈래(' + banHue.join(' · ') + ')를 피한다. [HAIR_MAIN] 머리 주색은 우리 1안 갈래(' + huesOf(o[0].HAIR_MAIN).join(' · ') + ')를 피하고 2안(' + o[1].HAIR_MAIN + ')과도 다른 갈래로' +
       (hasAccent(c) ? ', [HAIR_ACCENT] 는 머리 특징의 덧색' : '') + '. gpt1 · gpt2 는 눈색 · 머리 주색 갈래도 서로 다르게.',
     '- [MAKEUP] 화장 한 줄(눈 · 볼 · 입술) — 입술 말은 [LIPS] 색과 맞춘다. [EXPRESSION] 표정 한마디 — 성격 줄에 어울리게, 우리 것(' + o[0].EXPRESSION + ')과 다르게.' +
       (ch.dark ? ' 어두운 피부 — 붉은 · 진한 입술 말 없이.' : ''),
-    '- [SILHOUETTE] 는 아래 실루엣 목록에서 하나를 **글자 그대로**' + (lore ? '. [COSTUME] · [EXPOSURE] 는 그 꼴에 맞는 ' + (c.origin || '그 땅') + '의 옷과 노출(과감 — 깊은 목선 · 맨어깨 · 맨허리 · 높은 트임 가운데서)을 새로 쓴다.' : ', [EXPOSURE] 는 그 실루엣의 노출 글을 **글자 그대로** — 가슴 재단을 바꾸려면 그 글에서 「cleavage」 가 든 첫 마디(쉼표 앞까지)를 「' + L.CHEST.underboob.en + '」(언더붑)이나 「' + L.CHEST.sideboob.en + '」(사이드붑)로 바꾸고, 그 마디에서 「cleavage」 뒤 꼬리는 그대로 둔다. [DETAILS] 는 꼴 없는 세부(재질 · 문양 · 장신구, 신수 「' + c.sign + '」 결)만.'),
-    '- [HAIRSTYLE] 은 머리 목록에서, [BANGS] 는 앞머리 목록에서 글자 그대로. gpt1 · gpt2 는 실루엣 · 머리 모양 · 옷 · 장면이 서로 다르게.',
+    '- [SILHOUETTE] 는 그 안의 몫에서 하나를 **글자 그대로**' + (lore ? '. [COSTUME] · [EXPOSURE] 는 그 꼴에 맞는 ' + (c.origin || '그 땅') + '의 옷과 노출(과감 — 깊은 목선 · 맨어깨 · 맨허리 · 높은 트임 가운데서)을 새로 쓴다.' : ', [EXPOSURE] 는 그 실루엣의 노출 글을 **글자 그대로** — 가슴 재단을 바꾸려면 그 글에서 「cleavage」 가 든 첫 마디(쉼표 앞까지)를 「' + L.CHEST.underboob.en + '」(언더붑)이나 「' + L.CHEST.sideboob.en + '」(사이드붑)로 바꾸고, 그 마디에서 「cleavage」 뒤 꼬리는 그대로 둔다. [DETAILS] 는 꼴 없는 세부(재질 · 문양 · 장신구, 신수 「' + c.sign + '」 결)만.'),
+    '- [HAIRSTYLE] · [BANGS] 도 그 안의 몫에서 글자 그대로. gpt1 · gpt2 는 실루엣 · 머리 모양 · 옷 · 장면이 서로 다르게.',
     lore ? '' : '- [HEAD] · [WORN] · [WEAPON] 은 세 표지 — 뜻은 우리 설계와 같게(머리 장식 · 입는 장비나 머리 · 「' + c.sign + '」을 실은 무기 한 자루), 생김새는 새로. 몸에 돋게 쓰지 않는다.',
     '- [ROLE] 역할 한마디 · [MATERIALS] 재질 빛 · [SHARP] 가장 또렷한 곳 · [HELD] 손에 든 것 · [SCENE] 장면 · [LIGHT] 빛 · [TOP] 머리끝(구도)' + (o[0].FRAME ? ' · [FRAME] 틀 안에 둘 것' : '') + ' — 우리 1안 · 2안과 다르게.',
     '- 그리지 않는 것: 어린 티 · 알몸 · 읽히는 글자 · 실존 캐릭터 · 끔찍한 것 · 실사로 끄는 얼굴 · 몸 말.',
@@ -216,29 +245,21 @@ function freeBrief(card, world) {
     ...(o[0].SCENE === o[1].SCENE ? ['- 장면(1 · 2안 같다): ' + o[0].SCENE] : ['- 장면 1안: ' + o[0].SCENE, '- 장면 2안: ' + o[1].SCENE]),
     '- 역할 1안: ' + o[0].ROLE + (o[1].ROLE !== o[0].ROLE ? ' · 2안: ' + o[1].ROLE : ''),
     '',
-    '## 얼굴형 목록',
-    ...ch.face_shape.map(([k, v]) => '- ' + v.ko + ': ' + v.en),
+    ...recent(card, world),
+    '## 안마다 받은 몫(2026-12-28 — 고른 GPT 설계 249장이 지킴이 · 기술자 역할, 옥상 · 공중 장면, 보라 눈, 같은 얼굴 두셋에 몰려 있었다)',
     '',
-    '## 눈 목록({c} 에 눈색)',
-    ...ch.eyes.map(([k, v]) => '- ' + v.ko + ': ' + v.en),
+    '몫 안에서 이 신수의 전설에 가장 잘 붙는 것을 고르고, 그 세계 것으로 옮겨 쓴다. 무난한 쪽으로 두루뭉술하게 쓰지 말고 고른 것이 그림에서 한눈에 보이게 쓴다. `check` 가 몫을 본다.',
+    '**쓰지 않는 것**: ' + Object.values(Deal.T.ban).map(b => b.ko).join(' · ') + '.',
     '',
-    '## 눈썹 목록',
-    ...ch.brows.map(([k, v]) => '- ' + v.ko + ': ' + v.en),
+    ...ds.flatMap(d => [...Deal.brief(d, L.FACE), '']),
+    '## 실루엣 글(고른 것을 글자 그대로)',
+    ...ds.flatMap(d => d.sil.map(([k, v]) => '- gpt' + d.g + ' · ' + v.ko + ' `' + k + '`\n  - Silhouette: ' + v.en + (lore ? '' : '\n  - Exposure: ' + v.exposure))),
     '',
-    '## 코 목록',
-    ...ch.nose.map(([k, v]) => '- ' + v.ko + ': ' + v.en),
+    '## 머리 모양 글',
+    ...ds.flatMap(d => d.hair.map(([k, v]) => '- gpt' + d.g + ' · ' + v.ko + ': ' + v.en)),
     '',
-    '## 입술 목록({c} 에 입술색)',
-    ...ch.lips.map(([k, v]) => '- ' + v.ko + ': ' + v.en),
-    '',
-    '## 실루엣 목록(하나를 글자 그대로)',
-    ...ch.sils.map(([k, v]) => '- ' + v.ko + ' `' + k + '`\n  - Silhouette: ' + v.en + (lore ? '' : '\n  - Exposure: ' + v.exposure)),
-    '',
-    '## 머리 모양 목록',
-    ...ch.hairs.map(([k, v]) => '- ' + v.ko + ': ' + v.en),
-    '',
-    '## 앞머리 목록',
-    ...ch.bangs.map(([k, v]) => '- ' + v.ko + ': ' + v.en),
+    '## 앞머리 글',
+    ...ds.flatMap(d => d.bangs.map(([k, v]) => '- gpt' + d.g + ' · ' + v.ko + ': ' + v.en)),
     '',
     '## 틀',
     '',
@@ -410,7 +431,7 @@ function main() {
   if (cmd === 'submit') return submit(o._[0], o.out);
   if (cmd === 'check') {
     const [card, world, file] = o._, text = fs.readFileSync(file, 'utf8');
-    const errs = fillErrors(card, world, text, o.other ? fs.readFileSync(o.other, 'utf8') : null);
+    const other = o.other ? fs.readFileSync(o.other, 'utf8') : null, errs = fillErrors(card, world, text, other).concat(dealErrors(card, world, text, other));
     console.log(errs.length ? '틀림\n  ' + errs.join('\n  ') : '맞음 — ' + P.words(text) + ' 낱말');
     return errs.length ? 1 : 0;
   }
@@ -418,4 +439,4 @@ function main() {
   return 2;
 }
 if (require.main === module) { try { process.exit(main()); } catch (e) { console.error(e.message); process.exit(1); } }
-module.exports = { template, readFill, fillErrors, freeBrief, choices, oursFill, faceOf };
+module.exports = { template, readFill, fillErrors, dealErrors, deals, freeBrief, choices, oursFill, faceOf };

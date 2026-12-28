@@ -26,6 +26,7 @@
 |---|---|
 | 설계표 | `data/bestiary-design.json` — 세계 사전 여섯 · 신수(한 사람 × 여섯 세계) |
 | 검사기 | `tools/bestiary-design.py check` |
+| GPT 설계 몫 | `data/gpt-deal.json`(역할 · 장소 · 빛 · 손 · 색 짜임 · 세부 · 표정 · 많이 쓴 말 막기) · `tools/gpt-deal.cjs`(신수 차례 × 세계 × 안으로 나눠 준다 — 주문서와 `prompt-pack check` 가 같이 쓴다, 2026-12-28) |
 | 외형 · 실루엣 낱말 | `lib/look-bestiary.js` — 얼굴 다섯 칸 · 몸 · 머리 모양 · 앞머리 · 세계별 실루엣(노출 포함) |
 | 나누기 | `tools/look-spread.py` — 빈 칸만 고르게 채운다(`--check` 는 쓰인 수만) |
 | 조립기 | `lib/prompt-bestiary.js` — `PromptBestiary.build(D, 신수, 세계, 안)` → `{ text, sections, missing }` · 안은 1(look) · 2(alt) |
