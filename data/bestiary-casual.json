@@ -1,6 +1,6 @@
 {
  "version": 1,
- "note": "신수 공방 일상컷 표(2026-12-05 사용자 결정 — city-atelier 일상컷 꼴을 옮김). 장소 갈래 — 전승의 땅(creatures.<신수>.lore_land · 트리 열쇠 ll_<신수>_<k> · 그 신수만) · 도시괴담(urban_legend · ul_<k>) · 꿈의 세계(dream · dr_<k>) · 세계 목록(world.<세계> · wd_<세계>_<k> · 그 세계만, 전승 목록은 regions 의 신수만) + 공용 일반 장소(data/casual-tree.json · extra_places — World 줄이 그 세계로). 장소 줄: key · ko · base(트리 장소 — 받침 · 자세 추천 · 소품을 빌린다) · en(Place 줄) · indoor · times · seasons · weathers(빈 목록이면 날씨 없음) · outfits(받는 의상 계열, 없으면 base 그대로) · hide(사람 사이에 숨기 컷을 받는 곳) · gear(무기 손질 컷을 받는 곳 — 세계 목록만) · regions(전승 목록만). 사람 사이에 숨기(hide)는 장소가 아닌 상황 축 — 묶음에 꼭 한 장, hide 장소 또는 hide.general_groups 갈래의 일반 장소에서. 인물 사건(creatures.<신수>.events)은 그 신수 전설에서 여덟 이상 · 묶음에 꼭 한 장. 비어 있는 신수는 계획기가 무엇이 없는지 적고 멈춘다",
+ "note": "신수 공방 일상컷 표(2026-12-05 사용자 결정 — city-atelier 일상컷 꼴을 옮김). 장소 갈래 — 전승의 땅(creatures.<신수>.lore_land · 트리 열쇠 ll_<신수>_<k> · 그 신수만) · 신수별 장소(creatures.<신수>.home.<세계> · hm_<신수>_<세계>_<k> · 그 신수 그 세계만, 2026-12-28 새 열 종부터) · 도시괴담(urban_legend · ul_<k>) · 꿈의 세계(dream · dr_<k>) · 세계 목록(world.<세계> · wd_<세계>_<k> · 그 세계만, 전승 목록은 regions 의 신수만) + 공용 일반 장소(data/casual-tree.json · extra_places — World 줄이 그 세계로). 장소 줄: key · ko · base(트리 장소 — 받침 · 자세 추천 · 소품을 빌린다) · en(Place 줄) · indoor · times · seasons · weathers(빈 목록이면 날씨 없음) · outfits(받는 의상 계열, 없으면 base 그대로) · hide(사람 사이에 숨기 컷을 받는 곳) · gear(무기 손질 컷을 받는 곳 — 세계 목록만) · regions(전승 목록만). 사람 사이에 숨기(hide)는 장소가 아닌 상황 축 — 묶음에 꼭 한 장, hide 장소 또는 hide.general_groups 갈래의 일반 장소에서. 인물 사건(creatures.<신수>.events)은 그 신수 전설에서 여덟 이상 · 묶음에 꼭 한 장. 비어 있는 신수는 계획기가 무엇이 없는지 적고 멈춘다",
  "times": [
   {
    "key": "dawn",
@@ -146,6 +146,10 @@
   "lore_land": {
    "ko": "전승의 땅",
    "en": "the land of her own legend"
+  },
+  "home": {
+   "ko": "신수 장소",
+   "en": "a place of her own in this world"
   },
   "urban_legend": {
    "ko": "도시괴담",
@@ -1941,6 +1945,229 @@
      "funicular_car"
     ],
     "why": "산비탈을 오르며 창밖을 내려다보는 객차 — 케이블카 · 푸니쿨라"
+   },
+   "home_station_hall": {
+    "places": [
+     "hm_golem_steampunk_luggage_hall",
+     "wd_steampunk_grand_station",
+     "street_station"
+    ],
+    "worlds": [
+     "steampunk"
+    ],
+    "why": "증기 시대 큰 역 안 — 유리 지붕 · 기관차 · 짐수레"
+   },
+   "home_arrivals": {
+    "places": [
+     "hm_cerberus_mecha_returnees_hall",
+     "wd_mecha_spaceport"
+    ],
+    "worlds": [
+     "mecha"
+    ],
+    "why": "우주 기지의 도착 홀 — 줄 선 승무원 · 의자 줄"
+   },
+   "home_mecha_bay": {
+    "places": [
+     "hm_jigwi_mecha_heat_shield_shop",
+     "hm_mengpo_mecha_veil_deck",
+     "hm_pulao_mecha_resonance_bay",
+     "wd_mecha_frame_hangar",
+     "wd_mecha_parts_shop"
+    ],
+    "worlds": [
+     "mecha"
+    ],
+    "why": "기체 정비칸 — 서 있는 기체 · 작업대 · 부품"
+   },
+   "home_mecha_mess": {
+    "places": [
+     "hm_golem_mecha_miners_mess",
+     "hm_jacheong_mecha_bread_deck",
+     "wd_mecha_mess_deck"
+    ],
+    "worlds": [
+     "mecha"
+    ],
+    "why": "교대 일꾼들의 식탁"
+   },
+   "home_mecha_tank": {
+    "places": [
+     "hm_pulao_mecha_echo_tank",
+     "hm_cerberus_mecha_melt_tank",
+     "wd_mecha_zero_g_pool",
+     "water_dive_pool"
+    ],
+    "worlds": [
+     "mecha"
+    ],
+    "why": "깊은 물 수조 — 둥근 유리벽 · 빛 고리"
+   },
+   "home_mecha_bar": {
+    "places": [
+     "hm_mengpo_mecha_broth_station",
+     "wd_mecha_earth_bar"
+    ],
+    "worlds": [
+     "mecha"
+    ],
+    "why": "우주 창 앞의 바 자리"
+   },
+   "home_mecha_field": {
+    "places": [
+     "hm_jacheong_mecha_sowing_floor",
+     "wd_mecha_hydro_farm"
+    ],
+    "worlds": [
+     "mecha"
+    ],
+    "why": "돔 · 콜로니 안 밭"
+   },
+   "home_roof_water": {
+    "places": [
+     "hm_jigwi_cyberpunk_rooftop_onsen",
+     "hm_pulao_cyberpunk_subwoofer_pool",
+     "wd_cyberpunk_roof_pool",
+     "water_infinity",
+     "pool_party"
+    ],
+    "worlds": [
+     "cyberpunk"
+    ],
+    "why": "빌딩 옥상의 물 — 탑들을 뒤로 한 물가"
+   },
+   "home_cyber_club": {
+    "places": [
+     "hm_cerberus_cyberpunk_three_door_landing",
+     "wd_cyberpunk_lower_club",
+     "night_club"
+    ],
+    "worlds": [
+     "cyberpunk"
+    ],
+    "why": "지하 클럽"
+   },
+   "home_cyber_bar": {
+    "places": [
+     "hm_mengpo_cyberpunk_nameless_bar",
+     "hm_fuguruma_cyberpunk_paper_speakeasy",
+     "night_bar",
+     "night_jazz"
+    ],
+    "worlds": [
+     "cyberpunk"
+    ],
+    "why": "숨은 작은 바"
+   },
+   "home_vending": {
+    "places": [
+     "hm_karakasa_cyberpunk_vending_canopy",
+     "vending_alley"
+    ],
+    "worlds": [
+     "cyberpunk"
+    ],
+    "why": "자판기 불빛 골목"
+   },
+   "home_post_office": {
+    "places": [
+     "hm_fuguruma_steampunk_lost_letter_office",
+     "wd_steampunk_tube_post_hall",
+     "tube_post"
+    ],
+    "worlds": [
+     "steampunk"
+    ],
+    "why": "놋쇠 관이 벽을 덮은 우체국"
+   },
+   "home_night_train": {
+    "places": [
+     "hm_fuguruma_steampunk_mail_van",
+     "hm_mengpo_steampunk_compartment_lounge",
+     "wd_steampunk_sleeper_car",
+     "train_sleeper"
+    ],
+    "worlds": [
+     "steampunk"
+    ],
+    "why": "밤 기차 객실"
+   },
+   "home_steam_bath": {
+    "places": [
+     "hm_cerberus_steampunk_strongroom_bath",
+     "wd_steampunk_steam_bath",
+     "spa_hammam"
+    ],
+    "worlds": [
+     "steampunk"
+    ],
+    "why": "타일 증기탕"
+   },
+   "home_tavern": {
+    "places": [
+     "hm_pulao_fantasy_watch_supper",
+     "hm_shangui_fantasy_wayfarers_post",
+     "wd_fantasy_tavern",
+     "night_bar"
+    ],
+    "worlds": [
+     "fantasy"
+    ],
+    "why": "나무 주막 안"
+   },
+   "home_ember_market": {
+    "places": [
+     "hm_jigwi_fantasy_ember_market",
+     "wd_fantasy_spirit_market"
+    ],
+    "worlds": [
+     "fantasy"
+    ],
+    "why": "불빛 가득한 밤 장터"
+   },
+   "home_forest_pond": {
+    "places": [
+     "hm_shangui_solarpunk_sky_pond",
+     "wd_solarpunk_swim_pond",
+     "water_pool"
+    ],
+    "worlds": [
+     "solarpunk"
+    ],
+    "why": "옥상 자연 수영 연못"
+   },
+   "home_star_dome": {
+    "places": [
+     "hm_carbuncle_solarpunk_star_dome",
+     "wd_solarpunk_stargazing_deck",
+     "planetarium"
+    ],
+    "worlds": [
+     "solarpunk"
+    ],
+    "why": "별 보는 자리"
+   },
+   "home_solar_kitchen": {
+    "places": [
+     "hm_cerberus_solarpunk_honey_kitchen",
+     "wd_solarpunk_community_kitchen",
+     "bakery_kitchen"
+    ],
+    "worlds": [
+     "solarpunk"
+    ],
+    "why": "마을이 같이 쓰는 부엌"
+   },
+   "home_bee_roof_paper": {
+    "places": [
+     "hm_mengpo_solarpunk_jar_kiln",
+     "hm_fuguruma_solarpunk_paper_mill",
+     "pottery_studio"
+    ],
+    "worlds": [
+     "solarpunk"
+    ],
+    "why": "옅은 색 손작업 공방"
    }
   }
  },
@@ -52807,7 +53034,9 @@
       "wd_cyberpunk_blossom_canal",
       "wd_mecha_ring_cafe",
       "wd_solarpunk_forest_cafe",
-      "ul_rooftop_bar"
+      "ul_rooftop_bar",
+      "hm_jacheong_steampunk_hill_canteen",
+      "hm_jacheong_solarpunk_planning_table"
      ],
      "frames": [
       "chest_up",
@@ -52838,7 +53067,8 @@
       "wd_cyberpunk_lower_club",
       "wd_mecha_locker_room",
       "wd_solarpunk_amphitheatre",
-      "backstage_dressing"
+      "backstage_dressing",
+      "hm_jacheong_cyberpunk_stair_checkpoint"
      ],
      "frames": [
       "waist_up",
@@ -52869,7 +53099,9 @@
       "wd_cyberpunk_hydro_market",
       "wd_mecha_mess_deck",
       "wd_solarpunk_seed_library",
-      "ul_convenience_store"
+      "ul_convenience_store",
+      "hm_jacheong_fantasy_seed_granary",
+      "hm_jacheong_cyberpunk_seed_vault_loft"
      ],
      "frames": [
       "chest_up",
@@ -52900,7 +53132,10 @@
       "wd_cyberpunk_late_office",
       "wd_mecha_briefing_room",
       "wd_solarpunk_green_flat",
-      "street_office"
+      "street_office",
+      "hm_jacheong_steampunk_seed_testing",
+      "hm_jacheong_cyberpunk_seed_vault_loft",
+      "hm_jacheong_mecha_sowing_floor"
      ],
      "frames": [
       "three_quarter",
@@ -52931,7 +53166,10 @@
       "wd_cyberpunk_sky_tram",
       "wd_mecha_spaceport",
       "wd_solarpunk_solar_tram",
-      "travel_rural_station"
+      "travel_rural_station",
+      "hm_jacheong_cyberpunk_stair_checkpoint",
+      "hm_jacheong_mecha_planter_cockpit",
+      "hm_jacheong_solarpunk_lava_wall_path"
      ],
      "frames": [
       "three_quarter",
@@ -52962,7 +53200,9 @@
       "wd_cyberpunk_holo_arcade",
       "wd_mecha_sim_room",
       "wd_solarpunk_bike_coop",
-      "boardgame_cafe"
+      "boardgame_cafe",
+      "hm_jacheong_fantasy_wagon_ring",
+      "hm_jacheong_solarpunk_planning_table"
      ],
      "frames": [
       "waist_up",
@@ -52993,7 +53233,12 @@
       "wd_cyberpunk_roof_dojo",
       "wd_mecha_crew_gym",
       "wd_solarpunk_garden_canal",
-      "sports_track"
+      "sports_track",
+      "hm_jacheong_fantasy_terrace_spring",
+      "hm_jacheong_steampunk_boiler_bath",
+      "hm_jacheong_cyberpunk_cistern_pool",
+      "hm_jacheong_mecha_irrigation_pond",
+      "hm_jacheong_solarpunk_tide_pool_baths"
      ],
      "frames": [
       "waist_up",
@@ -53024,7 +53269,10 @@
       "wd_cyberpunk_farm_lift",
       "wd_mecha_hydro_farm",
       "wd_solarpunk_roof_farm",
-      "lavender_field"
+      "lavender_field",
+      "hm_jacheong_fantasy_mill_kitchen",
+      "hm_jacheong_steampunk_seed_testing",
+      "hm_jacheong_mecha_sowing_floor"
      ],
      "frames": [
       "chest_up",
@@ -53055,7 +53303,10 @@
       "wd_steampunk_bathing_beach",
       "wd_mecha_dome_beach",
       "wd_solarpunk_turbine_meadow",
-      "lighthouse_cliff"
+      "lighthouse_cliff",
+      "hm_jacheong_cyberpunk_gap_garden",
+      "hm_jacheong_mecha_irrigation_pond",
+      "hm_jacheong_solarpunk_lava_wall_path"
      ],
      "frames": [
       "three_quarter",
@@ -53087,7 +53338,9 @@
       "wd_cyberpunk_capsule_flat",
       "wd_mecha_crew_cabin",
       "wd_solarpunk_rain_garden",
-      "home_balcony"
+      "home_balcony",
+      "hm_jacheong_cyberpunk_gap_garden",
+      "hm_jacheong_solarpunk_drone_loft"
      ],
      "frames": [
       "waist_up",
@@ -53118,7 +53371,11 @@
       "wd_cyberpunk_noodle_bar",
       "wd_mecha_med_lounge",
       "wd_solarpunk_community_kitchen",
-      "ul_night_diner"
+      "ul_night_diner",
+      "hm_jacheong_fantasy_wagon_ring",
+      "hm_jacheong_steampunk_crew_wagon",
+      "hm_jacheong_mecha_bread_deck",
+      "hm_jacheong_solarpunk_drone_loft"
      ],
      "frames": [
       "chest_up",
@@ -53149,7 +53406,10 @@
       "wd_cyberpunk_stair_market",
       "wd_mecha_colony_park",
       "wd_solarpunk_harvest_plaza",
-      "festival_booth"
+      "festival_booth",
+      "hm_jacheong_fantasy_mill_kitchen",
+      "hm_jacheong_steampunk_hill_canteen",
+      "hm_jacheong_mecha_bread_deck"
      ],
      "frames": [
       "three_quarter",
@@ -53160,7 +53420,154 @@
       "jacheong"
      ]
     }
-   ]
+   ],
+   "home": {
+    "fantasy": [
+     {
+      "key": "seed_granary",
+      "ko": "둥근 문 씨앗 곳간",
+      "base": "maintenance_shed",
+      "en": "the inside of a round-doored stone granary — bins of barley, millet and beans, a long sorting bench, brass scoops on hooks and dust turning gold in one shaft of light",
+      "indoor": true
+     },
+     {
+      "key": "terrace_spring",
+      "ko": "보리 계단밭 아래 샘물 웅덩이",
+      "base": "spa_footbath",
+      "en": "a stone spring basin below terraced barley — clear shallow water running from a carved spout, a broad ledge to sit on, a willow leaning over and laundry stones along the edge"
+     },
+     {
+      "key": "wagon_ring",
+      "ko": "밀단 수레를 둘러 세운 야영지",
+      "base": "travel_camp",
+      "en": "a ring of sheaf wagons drawn up beside the harvest road — a cook fire in the middle, folding stools, lanterns on the shafts, horses grazing and white windmills beyond"
+     },
+     {
+      "key": "mill_kitchen",
+      "ko": "잎 돛 풍차의 방앗간 부엌",
+      "base": "home_kitchen",
+      "en": "the kitchen on the ground floor of a leaf-sailed windmill — a wide flour-dusted table, millers passing sacks along, a clay oven with flat loaves and a slow wooden gear turning overhead",
+      "indoor": true,
+      "hide": true
+     }
+    ],
+    "steampunk": [
+     {
+      "key": "crew_wagon",
+      "ko": "증기 쟁기 일꾼들의 바퀴 달린 숙소",
+      "base": "camper_van",
+      "en": "the open tail of a plough crew's living wagon parked on a black hillside — a folding step, a bunk with a patched quilt, a copper kettle, work gloves on a line and harbour lights far below"
+     },
+     {
+      "key": "hill_canteen",
+      "ko": "화산 비탈 천막 식당",
+      "base": "street_noodle_stall",
+      "en": "a canvas canteen on the volcanic hillside — long plank tables, stools, a steaming copper of barley porridge, plough hands in rolled sleeves and a traction engine ticking as it cools",
+      "hide": true
+     },
+     {
+      "key": "boiler_bath",
+      "ko": "보일러 물 받아 쓰는 돌 욕조",
+      "base": "hotspring_pool",
+      "en": "an open-air stone bath filled from the plough engine's boiler — warm water, a copper pipe with a brass tap, lava-rock walls, folded towels on the edge and wide sky over the sea"
+     },
+     {
+      "key": "seed_testing",
+      "ko": "발아를 세는 유리방",
+      "base": "museum_workshop",
+      "en": "a glass-roofed seed testing room — rows of shallow trays with green shoots, brass magnifiers on jointed arms, a tall stool, a worktable of soil jars and small steam pipes keeping it warm",
+      "indoor": true
+     }
+    ],
+    "cyberpunk": [
+     {
+      "key": "gap_garden",
+      "ko": "층 사이 깨진 포장 틈 밭",
+      "base": "street_rooftop",
+      "en": "a forgotten slab between two city levels turned into a secret grain patch — barley standing in cracked pavement, a low broken wall, a rain barrel, bundled cables and hazy towers above"
+     },
+     {
+      "key": "stair_checkpoint",
+      "ko": "화물 계단 검문소 앞",
+      "base": "subway_platform",
+      "en": "a freight-stair checkpoint between city levels — glowing scanner arches, a metal bench along the wall, porters queueing with crates, a tired guard in a booth and fog on the steps",
+      "indoor": true,
+      "hide": true
+     },
+     {
+      "key": "seed_vault_loft",
+      "ko": "씨앗 숨긴 다락 아지트",
+      "base": "skylight_attic",
+      "en": "a low attic hideout under a slanted skylight — hundreds of little seed drawers in a salvaged cabinet, a floor mattress with a quilt, a violet grow lamp and rain running down the glass",
+      "indoor": true
+     },
+     {
+      "key": "cistern_pool",
+      "ko": "버려진 저수조 수영장",
+      "base": "water_indoor_pool",
+      "en": "an abandoned rooftop cistern used as a swimming pool — still teal water lit from below, thick concrete columns, a tiled edge, reeds growing in a corner and a round window on the skyline",
+      "indoor": true
+     }
+    ],
+    "mecha": [
+     {
+      "key": "sowing_floor",
+      "ko": "월면 돔의 첫 보리밭",
+      "base": "orchard_pick",
+      "en": "the sowing floor under a lunar dome — a bright square of green barley in black regolith furrows, irrigation rails, a step stool, a resting six-legged planting frame and a blue planet beyond the rim"
+     },
+     {
+      "key": "planter_cockpit",
+      "ko": "파종 기체의 열린 조종석",
+      "base": "plane_cockpit",
+      "en": "the open cockpit of a six-legged planting frame — a worn pilot seat, two control grips, a row of tiny seed capsules clipped above the canopy and green furrows below the glass",
+      "indoor": true,
+      "gear": true
+     },
+     {
+      "key": "irrigation_pond",
+      "ko": "돔 관개 연못",
+      "base": "travel_lake",
+      "en": "the irrigation reservoir at the edge of a lunar farm dome — smooth clear water, a grassy bank, a low wall of stacked moon rock, a pump tower and hexagonal panes full of stars"
+     },
+     {
+      "key": "bread_deck",
+      "ko": "돔 농부들의 빵 굽는 식당",
+      "base": "breakfast_corner",
+      "en": "a farm crew's breakfast corner beside the dome airlock — a round table with fresh flat loaves, padded chairs, boots drying by the door, growers coming off shift and a small window on the crater",
+      "indoor": true,
+      "hide": true
+     }
+    ],
+    "solarpunk": [
+     {
+      "key": "lava_wall_path",
+      "ko": "바닷바람 부는 돌담 밭길",
+      "base": "roller_boardwalk",
+      "en": "a smooth path along curved walls of printed lava stone on a tidal island — strips of green and gold barley, a slim handrail, wind towers turning and a turquoise strait beside it"
+     },
+     {
+      "key": "tide_pool_baths",
+      "ko": "밀물이 채우는 바다 수영장",
+      "base": "sea_pool",
+      "en": "a tide-filled sea pool below an island city — white stone steps into clear green water, a warm sitting ledge, planted walls, a slender handrail and small sails out in the strait"
+     },
+     {
+      "key": "planning_table",
+      "ko": "옥상 밭을 정하는 둥근 탁자",
+      "base": "lecture_hall",
+      "en": "a bright planning room for the island's roof farms — a round table with a model city of moss and pale wood, tiered cork seats, trays of seed samples and growers chatting by the window",
+      "indoor": true,
+      "hide": true
+     },
+     {
+      "key": "drone_loft",
+      "ko": "수확 드론 쉬는 처마 밑",
+      "base": "home_veranda",
+      "en": "a shaded veranda where small harvest drones sleep on wooden posts — a low bench, pots of buckwheat in flower, sliding glass doors to her kitchen and sea wind lifting a linen curtain"
+     }
+    ]
+   }
   },
   "jigwi": {
    "land_en": "Silla in the age of Queen Seondeok — the city of Seorabeol, granite pagodas, clay-walled lanes, a round stone observatory, lotus ponds and the pine ridges around the plain",
@@ -53240,7 +53647,10 @@
       "wd_cyberpunk_maglev_car",
       "wd_mecha_spaceport",
       "wd_solarpunk_solar_tram",
-      "ul_bus_stop_rain"
+      "ul_bus_stop_rain",
+      "hm_jigwi_fantasy_fire_road_shrine",
+      "hm_jigwi_steampunk_last_platform",
+      "hm_jigwi_mecha_catch_bay_bench"
      ],
      "frames": [
       "waist_up",
@@ -53271,7 +53681,10 @@
       "wd_cyberpunk_ink_parlour",
       "wd_mecha_crew_cabin",
       "wd_solarpunk_forest_cafe",
-      "street_diner"
+      "street_diner",
+      "hm_jigwi_steampunk_foundry_glass",
+      "hm_jigwi_cyberpunk_message_drop",
+      "hm_jigwi_solarpunk_jewel_counter"
      ],
      "frames": [
       "waist_up",
@@ -53302,7 +53715,10 @@
       "wd_cyberpunk_stair_market",
       "wd_mecha_ring_cafe",
       "wd_solarpunk_timber_market",
-      "ul_crosswalk_crowd"
+      "ul_crosswalk_crowd",
+      "hm_jigwi_fantasy_ember_market",
+      "hm_jigwi_cyberpunk_heat_vent_steps",
+      "hm_jigwi_solarpunk_mirror_terrace"
      ],
      "frames": [
       "chest_up",
@@ -53333,7 +53749,11 @@
       "wd_cyberpunk_aquarium_bar",
       "wd_mecha_star_window",
       "wd_solarpunk_green_flat",
-      "street_cafe"
+      "street_cafe",
+      "hm_jigwi_fantasy_beacon_room",
+      "hm_jigwi_steampunk_last_platform",
+      "hm_jigwi_cyberpunk_one_lit_window",
+      "hm_jigwi_mecha_catch_bay_bench"
      ],
      "frames": [
       "chest_up",
@@ -53364,7 +53784,11 @@
       "wd_cyberpunk_winter_bridge_fair",
       "wd_mecha_launch_deck",
       "wd_solarpunk_lake_sauna",
-      "ice_rink"
+      "ice_rink",
+      "hm_jigwi_steampunk_hot_pipe_pool",
+      "hm_jigwi_cyberpunk_heat_vent_steps",
+      "hm_jigwi_mecha_pod_warming",
+      "hm_jigwi_solarpunk_solar_bathhouse"
      ],
      "cseason": "^winter$",
      "frames": [
@@ -53396,7 +53820,10 @@
       "wd_cyberpunk_noodle_bar",
       "wd_mecha_mess_deck",
       "wd_solarpunk_community_kitchen",
-      "glamping_deck"
+      "glamping_deck",
+      "hm_jigwi_steampunk_foundry_glass",
+      "hm_jigwi_mecha_pod_warming",
+      "hm_jigwi_solarpunk_mirror_terrace"
      ],
      "frames": [
       "waist_up",
@@ -53427,7 +53854,10 @@
       "wd_cyberpunk_blossom_canal",
       "wd_mecha_colony_park",
       "wd_solarpunk_sky_bridge",
-      "ul_overpass"
+      "ul_overpass",
+      "hm_jigwi_steampunk_lamp_depot",
+      "hm_jigwi_cyberpunk_message_drop",
+      "hm_jigwi_solarpunk_jewel_counter"
      ],
      "frames": [
       "chest_up",
@@ -53458,7 +53888,9 @@
       "wd_cyberpunk_late_office",
       "wd_mecha_briefing_room",
       "wd_solarpunk_repair_shop",
-      "museum_workshop"
+      "museum_workshop",
+      "hm_jigwi_steampunk_lamp_depot",
+      "hm_jigwi_mecha_heat_shield_shop"
      ],
      "frames": [
       "waist_up",
@@ -53489,7 +53921,11 @@
       "wd_cyberpunk_sky_balcony",
       "wd_mecha_dome_beach",
       "wd_solarpunk_rain_garden",
-      "street_rooftop"
+      "street_rooftop",
+      "hm_jigwi_fantasy_warm_lake",
+      "hm_jigwi_steampunk_hot_pipe_pool",
+      "hm_jigwi_cyberpunk_rooftop_onsen",
+      "hm_jigwi_mecha_reentry_pool"
      ],
      "frames": [
       "three_quarter",
@@ -53520,7 +53956,11 @@
       "wd_cyberpunk_vr_booth",
       "wd_mecha_sim_room",
       "wd_solarpunk_stargazing_deck",
-      "ul_night_diner"
+      "ul_night_diner",
+      "hm_jigwi_fantasy_beacon_room",
+      "hm_jigwi_cyberpunk_rooftop_onsen",
+      "hm_jigwi_mecha_reentry_pool",
+      "hm_jigwi_solarpunk_solar_bathhouse"
      ],
      "times": [
       "past_midnight"
@@ -53554,7 +53994,10 @@
       "wd_cyberpunk_roof_shrine",
       "wd_mecha_ring_shuttle",
       "wd_solarpunk_wetland_boardwalk",
-      "travel_trail"
+      "travel_trail",
+      "hm_jigwi_fantasy_fire_road_shrine",
+      "hm_jigwi_cyberpunk_one_lit_window",
+      "hm_jigwi_solarpunk_lantern_lawn"
      ],
      "frames": [
       "three_quarter",
@@ -53585,7 +54028,9 @@
       "wd_cyberpunk_glow_bathhouse",
       "wd_mecha_ring_lake",
       "wd_solarpunk_harvest_plaza",
-      "stage_fireworks"
+      "stage_fireworks",
+      "hm_jigwi_fantasy_ember_market",
+      "hm_jigwi_solarpunk_lantern_lawn"
      ],
      "frames": [
       "three_quarter",
@@ -53596,7 +54041,156 @@
       "jigwi"
      ]
     }
-   ]
+   ],
+   "home": {
+    "fantasy": [
+     {
+      "key": "beacon_room",
+      "ko": "봉화지기의 둥근 방",
+      "base": "travel_lodge",
+      "en": "the beacon keeper's round room under the tower top — a narrow bed with a red blanket, a chair turned to the window, bundles of pinewood, a small stove and a spiral stair going up",
+      "indoor": true
+     },
+     {
+      "key": "fire_road_shrine",
+      "ko": "갈림길의 등불 쉼터",
+      "base": "travel_rural_station",
+      "en": "a roofed waiting shelter at a mountain crossroads — a long wooden bench, a rack of travellers' lanterns with one still burning, plain ribbons tied to a post and snow peaks behind"
+     },
+     {
+      "key": "ember_market",
+      "ko": "불씨 파는 장터",
+      "base": "street_market",
+      "en": "a market lane where hearth fire is sold by the potful — glowing clay jars in rows, stallholders with tongs, hanging copper lamps, a leaning counter and warm light on every face",
+      "hide": true
+     },
+     {
+      "key": "warm_lake",
+      "ko": "불씨가 데운 산정 호수",
+      "base": "water_infinity",
+      "en": "a small summit lake warmed by an ember that never went out — steaming clear water to the lip of the cliff, smooth stone edge, dark pines and a chain of far beacon fires"
+     }
+    ],
+    "steampunk": [
+     {
+      "key": "lamp_depot",
+      "ko": "점등원 사무소",
+      "base": "street_office",
+      "en": "the lamplighters' depot of a hill town — long brass lighting poles in a rack, a desk with a duty ledger lying closed, polished lamp glasses on shelves and colleagues buttoning their coats",
+      "indoor": true,
+      "hide": true
+     },
+     {
+      "key": "last_platform",
+      "ko": "늦은 기차를 기다리는 작은 역",
+      "base": "travel_rural_station",
+      "en": "a small hill-town station platform — one green clock lantern, an iron bench, a potted camellia, steam lying along the rails and a signal arm lifted for a late train"
+     },
+     {
+      "key": "foundry_glass",
+      "ko": "유리등 부는 공방",
+      "base": "candle_workshop",
+      "en": "a lamp-glass blowing workshop — a round furnace mouth glowing orange, long pipes on a rest, a marble worktable, unfinished globes cooling on sand and shelves of red and amber glass",
+      "indoor": true
+     },
+     {
+      "key": "hot_pipe_pool",
+      "ko": "온수관 지나는 수영장",
+      "base": "water_indoor_pool",
+      "en": "a tiled swimming bath heated by the town's steam main — green water under an iron-ribbed glass roof, brass pipes along the wall, a warm stone edge and gas globes in the mist",
+      "indoor": true
+     }
+    ],
+    "cyberpunk": [
+     {
+      "key": "message_drop",
+      "ko": "부치지 못한 목소리 보관소",
+      "base": "listening_room",
+      "en": "a tiny archive of unsent voice messages — walls of softly pulsing glass capsules, one deep armchair, headphones on a hook, a low table and an amber light that warms when somebody speaks",
+      "indoor": true
+     },
+     {
+      "key": "one_lit_window",
+      "ko": "불 하나 켜진 아파트 복도",
+      "base": "stair_landing",
+      "en": "an open stair landing of a sleeping megacity block — hundreds of dark doors and one with light under it, a concrete ledge, a humming vent and violet haze beyond the railing",
+      "indoor": true
+     },
+     {
+      "key": "heat_vent_steps",
+      "ko": "온기 나오는 환기구 계단",
+      "base": "pet_dove_square",
+      "en": "broad public steps over a warm subway vent — people sharing hand-heaters and paper cups, a long bench, drifting steam lit orange and a ribbon of traffic light passing overhead",
+      "hide": true
+     },
+     {
+      "key": "rooftop_onsen",
+      "ko": "열섬 옥상 노천탕",
+      "base": "water_infinity",
+      "en": "a hidden rooftop hot pool fed by waste heat from the servers below — steaming water, black tile edge, a red paper lantern, one bent pine in a tub and endless towers"
+     }
+    ],
+    "mecha": [
+     {
+      "key": "catch_bay_bench",
+      "ko": "구조 기체 옆 대기 의자",
+      "base": "street_bus_stop",
+      "en": "the waiting bench beside a rescue frame's catch-bay — a clear blast screen, a heated seat, a coil of glowing cable, helmet hooks and the thin sunrise of a planet through the opening"
+     },
+     {
+      "key": "pod_warming",
+      "ko": "구조된 사람 몸 녹이는 방",
+      "base": "spa_lounge",
+      "en": "a warming lounge for people just pulled from escape pods — wide recliners, silver blankets, a round heater glowing like a hearth, medics with mugs of soup and dim amber walls",
+      "indoor": true,
+      "hide": true
+     },
+     {
+      "key": "heat_shield_shop",
+      "ko": "그을린 방열판 수리장",
+      "base": "maintenance_shed",
+      "en": "a heat-shield repair bay — scorched curved panels leaning in a row, a workbench of brushes and sealant, a pale long mechanical arm at rest and sparks of gold leaf in the tiles",
+      "indoor": true,
+      "gear": true
+     },
+     {
+      "key": "reentry_pool",
+      "ko": "냉각수 수영장",
+      "base": "sea_pool",
+      "en": "an orbital station's coolant pool opened to the off-duty crew — steps down into lukewarm blue water, a padded ledge, handrails and a curved transparent roof with a burning re-entry trail"
+     }
+    ],
+    "solarpunk": [
+     {
+      "key": "mirror_terrace",
+      "ko": "햇빛 모아 금 녹이는 테라스",
+      "base": "sculpture_park",
+      "en": "a sunlit goldsmith's terrace high on a garden tower — a white dish of small mirrors on a stand, a cork-topped bench, trays of single earrings and violet morning-glories along the wall"
+     },
+     {
+      "key": "jewel_counter",
+      "ko": "헌 반지 받는 창구",
+      "base": "street_shop",
+      "en": "a neighbourhood counter where people bring forgotten jewellery to be remade — a pale wood counter, little cork dishes of odd rings, neighbours telling their stories and a round window full of leaves",
+      "indoor": true,
+      "hide": true
+     },
+     {
+      "key": "solar_bathhouse",
+      "ko": "태양열 공중목욕탕",
+      "base": "spa_cedar",
+      "en": "a solar-heated public bath of light cedar and pale composite — a deep warm pool, a sitting step, ferns on the sill, a skylight and copper pipes shining like jewellery",
+      "indoor": true
+     },
+     {
+      "key": "lantern_lawn",
+      "ko": "등 띄우는 저녁 잔디밭",
+      "base": "rooftop_cinema",
+      "en": "a rooftop lawn where neighbours light solar lanterns after dark — floor cushions, a low planter wall, hundreds of small warm globes on strings and garden towers glowing around it",
+      "hide": true
+     }
+    ]
+   }
   },
   "shangui": {
    "land_en": "the mountains of ancient Chu — dark bamboo, vine-hung cliffs, stone springs under pines, magnolia slopes and a gorge that is always full of rain and cloud",
@@ -53676,7 +54270,10 @@
       "wd_cyberpunk_hydro_market",
       "wd_mecha_colony_park",
       "wd_solarpunk_wildflower_terrace",
-      "ul_bus_stop_rain"
+      "ul_bus_stop_rain",
+      "hm_shangui_fantasy_herb_ledge",
+      "hm_shangui_cyberpunk_seedling_stall",
+      "hm_shangui_solarpunk_cutting_exchange"
      ],
      "frames": [
       "chest_up",
@@ -53707,7 +54304,11 @@
       "wd_cyberpunk_sky_tram",
       "wd_mecha_star_window",
       "wd_solarpunk_solar_tram",
-      "ul_overpass"
+      "ul_overpass",
+      "hm_shangui_fantasy_vine_bridge_camp",
+      "hm_shangui_steampunk_signal_box",
+      "hm_shangui_mecha_storm_mess",
+      "hm_shangui_solarpunk_sky_pond"
      ],
      "frames": [
       "three_quarter",
@@ -53738,7 +54339,12 @@
       "wd_cyberpunk_stair_market",
       "wd_mecha_dome_beach",
       "wd_solarpunk_harvest_plaza",
-      "ul_crosswalk_crowd"
+      "ul_crosswalk_crowd",
+      "hm_shangui_fantasy_blown_waterfall",
+      "hm_shangui_steampunk_viaduct_spring",
+      "hm_shangui_cyberpunk_drain_grotto",
+      "hm_shangui_mecha_giant_leaf_pool",
+      "hm_shangui_solarpunk_sky_pond"
      ],
      "frames": [
       "three_quarter",
@@ -53769,7 +54375,10 @@
       "wd_cyberpunk_mod_shop",
       "wd_mecha_locker_room",
       "wd_solarpunk_green_flat",
-      "backstage_dressing"
+      "backstage_dressing",
+      "hm_shangui_steampunk_fern_glasshouse",
+      "hm_shangui_cyberpunk_cat_stairwell",
+      "hm_shangui_solarpunk_balcony_lift"
      ],
      "frames": [
       "chest_up",
@@ -53800,7 +54409,9 @@
       "wd_cyberpunk_late_office",
       "wd_mecha_briefing_room",
       "wd_solarpunk_bio_lab",
-      "library_reading"
+      "library_reading",
+      "hm_shangui_steampunk_signal_box",
+      "hm_shangui_mecha_spore_lab"
      ],
      "frames": [
       "waist_up",
@@ -53831,7 +54442,10 @@
       "wd_cyberpunk_farm_lift",
       "wd_mecha_hydro_farm",
       "wd_solarpunk_wetland_boardwalk",
-      "ul_underpass"
+      "ul_underpass",
+      "hm_shangui_fantasy_wayfarers_post",
+      "hm_shangui_cyberpunk_ledge_forest",
+      "hm_shangui_mecha_canopy_shelf"
      ],
      "frames": [
       "three_quarter",
@@ -53862,7 +54476,10 @@
       "wd_cyberpunk_ink_parlour",
       "wd_mecha_ring_cafe",
       "wd_solarpunk_seed_library",
-      "flower_shop"
+      "flower_shop",
+      "hm_shangui_fantasy_herb_ledge",
+      "hm_shangui_steampunk_fern_glasshouse",
+      "hm_shangui_mecha_spore_lab"
      ],
      "frames": [
       "chest_up",
@@ -53893,7 +54510,9 @@
       "wd_cyberpunk_cat_tower",
       "wd_mecha_cargo_court",
       "wd_solarpunk_forest_cafe",
-      "street_alley"
+      "street_alley",
+      "hm_shangui_cyberpunk_cat_stairwell",
+      "hm_shangui_solarpunk_nest_box_floor"
      ],
      "frames": [
       "waist_up",
@@ -53924,7 +54543,10 @@
       "wd_cyberpunk_noodle_bar",
       "wd_mecha_parts_shop",
       "wd_solarpunk_timber_market",
-      "street_alley"
+      "street_alley",
+      "hm_shangui_steampunk_flower_truck",
+      "hm_shangui_cyberpunk_seedling_stall",
+      "hm_shangui_solarpunk_cutting_exchange"
      ],
      "frames": [
       "three_quarter",
@@ -53955,7 +54577,11 @@
       "wd_cyberpunk_blossom_canal",
       "wd_mecha_launch_deck",
       "wd_solarpunk_rain_garden",
-      "street_bus_stop"
+      "street_bus_stop",
+      "hm_shangui_fantasy_vine_bridge_camp",
+      "hm_shangui_steampunk_viaduct_spring",
+      "hm_shangui_cyberpunk_drain_grotto",
+      "hm_shangui_mecha_canopy_shelf"
      ],
      "frames": [
       "waist_up",
@@ -53986,7 +54612,10 @@
       "wd_cyberpunk_lower_club",
       "wd_mecha_spaceport",
       "wd_solarpunk_sky_bridge",
-      "ferry_terminal"
+      "ferry_terminal",
+      "hm_shangui_fantasy_wayfarers_post",
+      "hm_shangui_mecha_storm_mess",
+      "hm_shangui_solarpunk_balcony_lift"
      ],
      "frames": [
       "waist_up",
@@ -54017,7 +54646,11 @@
       "wd_cyberpunk_roof_shrine",
       "wd_mecha_ring_lake",
       "wd_solarpunk_bee_garden",
-      "greenhouse"
+      "greenhouse",
+      "hm_shangui_steampunk_flower_truck",
+      "hm_shangui_cyberpunk_ledge_forest",
+      "hm_shangui_mecha_giant_leaf_pool",
+      "hm_shangui_solarpunk_nest_box_floor"
      ],
      "cseason": "^spring$",
      "frames": [
@@ -54029,7 +54662,151 @@
       "shangui"
      ]
     }
-   ]
+   ],
+   "home": {
+    "fantasy": [
+     {
+      "key": "vine_bridge_camp",
+      "ko": "덩굴 다리 끝 그물침대",
+      "base": "lodge_terrace",
+      "en": "a pathfinder's ledge at the end of a living vine bridge — a hammock woven of green tendrils, a mossy rail, a small bench, bundled ropes and white fog filling the gorge"
+     },
+     {
+      "key": "herb_ledge",
+      "ko": "향풀 말리는 벼랑집",
+      "base": "drying_terrace",
+      "en": "a cliff-house terrace hung with drying mountain herbs — bunches of fennel and angelica on a line, flat baskets, a low stool, a wooden rail and pillars of rock in the cloud"
+     },
+     {
+      "key": "blown_waterfall",
+      "ko": "바람에 옆으로 흩날리는 폭포",
+      "base": "water_waterfall",
+      "en": "the pool under a waterfall that the wind blows sideways — green water, smooth stepping stones, hanging ferns, a flat wet rock to sit on and a broken arch wrapped in creepers"
+     },
+     {
+      "key": "wayfarers_post",
+      "ko": "구름 산길 짐꾼 주막",
+      "base": "street_diner",
+      "en": "a wayfarers' eating house on the cloud-mountain road — porters with tall back-frames at shared tables, bowls of mushroom broth, a counter of rough cedar and ivy growing in through the window",
+      "indoor": true,
+      "hide": true
+     }
+    ],
+    "steampunk": [
+     {
+      "key": "signal_box",
+      "ko": "기둥 위 나무 신호소",
+      "base": "lighthouse_stair",
+      "en": "the inside of a wooden signal box on stilts — a row of polished brass levers, windows on every side, a high-backed chair, creepers curling round the stair rail and wet cloud forest outside",
+      "indoor": true
+     },
+     {
+      "key": "flower_truck",
+      "ko": "신이화 가득 실은 무개화차",
+      "base": "travel_cablecar",
+      "en": "a flower wagon coupled to a mountain express — crates of magnolia buds packed in moss, a slatted seat, a handrail, growers minding their baskets and tree ferns brushing the windows",
+      "hide": true
+     },
+     {
+      "key": "viaduct_spring",
+      "ko": "돌 고가 밑 이끼 못",
+      "base": "rock_pools",
+      "en": "mossy rock pools beneath a stone viaduct half wrapped in vines — clear shallow water, flat stones, drops falling from every arch and a green locomotive breathing steam high above"
+     },
+     {
+      "key": "fern_glasshouse",
+      "ko": "양치 표본 온실차",
+      "base": "dining_car",
+      "en": "a railway carriage refitted as a fern house — glass cases of tiny ferns, brass misting pipes, a narrow table with two chairs, dew on the windows and mountains sliding past",
+      "indoor": true
+     }
+    ],
+    "cyberpunk": [
+     {
+      "key": "ledge_forest",
+      "ko": "아콜로지 외벽 숲 난간",
+      "base": "travel_trail",
+      "en": "a strip of outlaw forest on the outer wall of a megacity arcology — ferns and ivy over raw concrete, a taut rope line, a flat stone ledge, dripping pipes and soft-coloured light panels in the rain"
+     },
+     {
+      "key": "cat_stairwell",
+      "ko": "고양이 모이는 덩굴 계단참",
+      "base": "stair_landing",
+      "en": "a stair landing overrun with ivy — a dozen street cats on the steps, saucers along the ledge, a round window streaming with rain and one buzzing green lamp",
+      "indoor": true
+     },
+     {
+      "key": "seedling_stall",
+      "ko": "몰래 파는 모종 노점",
+      "base": "flower_market",
+      "en": "an unlicensed seedling stall in a covered alley — pots of moss under little violet lamps, a hand cart, a crowd of umbrellas, customers hiding ferns inside their coats",
+      "hide": true
+     },
+     {
+      "key": "drain_grotto",
+      "ko": "빗물 배수로의 이끼 동굴탕",
+      "base": "sea_cave_skylight",
+      "en": "a storm-drain chamber grown over with moss and orchids — a warm green pool, a concrete ledge softened by roots, one shaft of coloured light and rainwater falling in threads"
+     }
+    ],
+    "mecha": [
+     {
+      "key": "canopy_shelf",
+      "ko": "거대 잎 아래 착륙 선반",
+      "base": "glamping_deck",
+      "en": "a scout's landing shelf on a jungle planet — a deck under one giant leaf, a camp chair, a small heater, a spotted slender frame crouched behind and a cloud sea tearing open below"
+     },
+     {
+      "key": "spore_lab",
+      "ko": "구름숲 표본실",
+      "base": "inventor_lab",
+      "en": "a survey ship's cloud-forest sample room — glowing mushrooms in clear cylinders, a worktable of tweezers and trays, tendrils escaping from a jar and rain ticking on the hull window",
+      "indoor": true
+     },
+     {
+      "key": "storm_mess",
+      "ko": "폭풍 기다리는 탐사대 식탁",
+      "base": "dining_car",
+      "en": "the common table of a survey crew waiting out a storm — bolted benches, tin mugs, card games, wet ponchos on hooks and a long window full of tossing leaves and lightning",
+      "indoor": true,
+      "hide": true
+     },
+     {
+      "key": "giant_leaf_pool",
+      "ko": "잎사귀에 고인 물웅덩이",
+      "base": "water_infinity",
+      "en": "a pool of rainwater held in a leaf the size of a landing pad — warm clear water, a thick curled green rim to lean on, mist and mast-high mushrooms all around"
+     }
+    ],
+    "solarpunk": [
+     {
+      "key": "balcony_lift",
+      "ko": "탑 외벽 정원사 승강대",
+      "base": "balloon_basket",
+      "en": "a rope gardener's open lift basket on the planted face of a tower — a waist-high rim, cuttings in a canvas bag, a pulley, magnolia branches in reach and a river city below"
+     },
+     {
+      "key": "nest_box_floor",
+      "ko": "새 둥지 돌보는 층",
+      "base": "home_balcony",
+      "en": "a deep white balcony kept for nesting birds — pale timber boxes among cassia leaves, a hanging chair, a watering can, a cork floor and light rain passing over the city"
+     },
+     {
+      "key": "cutting_exchange",
+      "ko": "꺾꽂이 나누는 모임방",
+      "base": "flower_shop",
+      "en": "a tower's ground-floor cutting exchange — a long worktable of sprouting jars, neighbours swapping stems, clear shelves of roots in water and a bicycle cart of ferns by the door",
+      "indoor": true,
+      "hide": true
+     },
+     {
+      "key": "sky_pond",
+      "ko": "마흔 층의 연못",
+      "base": "water_pool",
+      "en": "a planted swimming pond on the fortieth floor of a forest tower — soft brown-green water, lily pads, a smooth white edge, a lounger under a fern tree and clouds at eye level"
+     }
+    ]
+   }
   },
   "mengpo": {
    "land_en": "the quiet country around the bridge of forgetting in old Chinese tales — an arched stone bridge in river mist, banks of red spider lilies, a soup house, and the green ponds and streams where she gathers her herbs",
@@ -54109,7 +54886,11 @@
       "wd_cyberpunk_noodle_bar",
       "wd_mecha_mess_deck",
       "wd_solarpunk_community_kitchen",
-      "ul_night_diner"
+      "ul_night_diner",
+      "hm_mengpo_steampunk_river_bath_barge",
+      "hm_mengpo_cyberpunk_nameless_bar",
+      "hm_mengpo_mecha_quiet_ward",
+      "hm_mengpo_solarpunk_bridge_cafe"
      ],
      "frames": [
       "chest_up",
@@ -54140,7 +54921,11 @@
       "wd_cyberpunk_hydro_market",
       "wd_mecha_ring_cafe",
       "wd_solarpunk_mushroom_cellar",
-      "bakery_kitchen"
+      "bakery_kitchen",
+      "hm_mengpo_fantasy_herb_attic",
+      "hm_mengpo_steampunk_tea_galley",
+      "hm_mengpo_cyberpunk_soup_lab",
+      "hm_mengpo_solarpunk_jar_kiln"
      ],
      "frames": [
       "chest_up",
@@ -54171,7 +54956,11 @@
       "wd_cyberpunk_late_office",
       "wd_mecha_briefing_room",
       "wd_solarpunk_forest_cafe",
-      "night_bar"
+      "night_bar",
+      "hm_mengpo_fantasy_jar_cellar",
+      "hm_mengpo_steampunk_compartment_lounge",
+      "hm_mengpo_cyberpunk_memory_locker",
+      "hm_mengpo_solarpunk_letting_go_room"
      ],
      "frames": [
       "chest_up",
@@ -54202,7 +54991,10 @@
       "wd_cyberpunk_maglev_car",
       "wd_mecha_spaceport",
       "wd_solarpunk_garden_canal",
-      "ul_last_train"
+      "ul_last_train",
+      "hm_mengpo_fantasy_jar_cellar",
+      "hm_mengpo_steampunk_river_bath_barge",
+      "hm_mengpo_mecha_broth_station"
      ],
      "frames": [
       "waist_up",
@@ -54233,7 +55025,10 @@
       "wd_cyberpunk_farm_lift",
       "wd_mecha_hydro_farm",
       "wd_solarpunk_wetland_boardwalk",
-      "greenhouse"
+      "greenhouse",
+      "hm_mengpo_fantasy_mist_bathing",
+      "hm_mengpo_mecha_herb_hydro_stream",
+      "hm_mengpo_solarpunk_herb_shallows"
      ],
      "frames": [
       "three_quarter",
@@ -54264,7 +55059,10 @@
       "wd_cyberpunk_lower_club",
       "wd_mecha_earth_bar",
       "wd_solarpunk_green_flat",
-      "night_jazz"
+      "night_jazz",
+      "hm_mengpo_fantasy_toll_house",
+      "hm_mengpo_cyberpunk_nameless_bar",
+      "hm_mengpo_mecha_quiet_ward"
      ],
      "frames": [
       "chest_up",
@@ -54295,7 +55093,10 @@
       "wd_cyberpunk_stair_market",
       "wd_mecha_parts_shop",
       "wd_solarpunk_timber_market",
-      "ul_convenience_store"
+      "ul_convenience_store",
+      "hm_mengpo_fantasy_toll_house",
+      "hm_mengpo_cyberpunk_memory_locker",
+      "hm_mengpo_mecha_veil_deck"
      ],
      "frames": [
       "waist_up",
@@ -54326,7 +55127,11 @@
       "wd_cyberpunk_capsule_flat",
       "wd_mecha_star_window",
       "wd_solarpunk_stargazing_deck",
-      "home_balcony"
+      "home_balcony",
+      "hm_mengpo_fantasy_herb_attic",
+      "hm_mengpo_steampunk_compartment_lounge",
+      "hm_mengpo_mecha_veil_deck",
+      "hm_mengpo_solarpunk_letting_go_room"
      ],
      "times": [
       "past_midnight"
@@ -54360,7 +55165,11 @@
       "wd_cyberpunk_hover_ferry",
       "wd_mecha_launch_deck",
       "wd_solarpunk_tidal_pier",
-      "ul_overpass"
+      "ul_overpass",
+      "hm_mengpo_fantasy_mist_bathing",
+      "hm_mengpo_steampunk_marsh_halt",
+      "hm_mengpo_cyberpunk_fog_canal_steps",
+      "hm_mengpo_solarpunk_herb_shallows"
      ],
      "frames": [
       "three_quarter",
@@ -54391,7 +55200,10 @@
       "wd_cyberpunk_glow_laundromat",
       "wd_mecha_cargo_court",
       "wd_solarpunk_harvest_plaza",
-      "food_truck"
+      "food_truck",
+      "hm_mengpo_steampunk_tea_galley",
+      "hm_mengpo_cyberpunk_soup_lab",
+      "hm_mengpo_mecha_broth_station"
      ],
      "frames": [
       "chest_up",
@@ -54422,7 +55234,10 @@
       "wd_cyberpunk_roof_shrine",
       "wd_mecha_colony_park",
       "wd_solarpunk_wildflower_terrace",
-      "campus_lawn"
+      "campus_lawn",
+      "hm_mengpo_steampunk_marsh_halt",
+      "hm_mengpo_mecha_herb_hydro_stream",
+      "hm_mengpo_solarpunk_jar_kiln"
      ],
      "cseason": "^autumn$",
      "frames": [
@@ -54454,7 +55269,9 @@
       "wd_cyberpunk_blossom_canal",
       "wd_mecha_ring_lake",
       "wd_solarpunk_amphitheatre",
-      "ul_night_market"
+      "ul_night_market",
+      "hm_mengpo_cyberpunk_fog_canal_steps",
+      "hm_mengpo_solarpunk_bridge_cafe"
      ],
      "frames": [
       "waist_up",
@@ -54465,7 +55282,158 @@
       "mengpo"
      ]
     }
-   ]
+   ],
+   "home": {
+    "fantasy": [
+     {
+      "key": "toll_house",
+      "ko": "찬장만 한 다리 위 통행소",
+      "base": "street_noodle_stall",
+      "en": "a tiny toll house on a bridge above the clouds — a counter where travellers trade one sorrow for a bowl of soup, two stools, shelves of sealed jars and rope lamps swaying",
+      "hide": true
+     },
+     {
+      "key": "jar_cellar",
+      "ko": "슬픔 담은 단지 곳간",
+      "base": "wine_cellar",
+      "en": "a vaulted cellar beneath the bridge tower — thousands of tiny sealed jars glowing faintly, a small round table with one stool, a ladder and red lilies growing between the flagstones",
+      "indoor": true
+     },
+     {
+      "key": "mist_bathing",
+      "ko": "안개 강의 얕은 물가",
+      "base": "water_river",
+      "en": "a quiet bend of a misty river below the great bridge — slow silver water, mossy steps, stepping stones, a low railing hung with herbs and red spider lilies on both banks"
+     },
+     {
+      "key": "herb_attic",
+      "ko": "다섯 맛 약초 다락",
+      "base": "skylight_attic",
+      "en": "an attic hung with five kinds of drying herbs — a soft rug and cushions, a round skylight, little drawers with coloured knobs and steam curling up through a gap in the floor",
+      "indoor": true
+     }
+    ],
+    "steampunk": [
+     {
+      "key": "tea_galley",
+      "ko": "급행열차 차 달이는 칸",
+      "base": "bakery_kitchen",
+      "en": "the galley of a night express tea carriage — a white-tiled stove with five singing kettles, a narrow counter, cups swinging on hooks and a rail to hold when the track bends",
+      "indoor": true
+     },
+     {
+      "key": "marsh_halt",
+      "ko": "안개 습지의 간이역",
+      "base": "harbour_jetty",
+      "en": "a wooden halt on stilts above a misty marsh — a plank edge over still water, a mooring post, one lily-shaped gas lamp, red lilies among reeds and rails vanishing into white"
+     },
+     {
+      "key": "compartment_lounge",
+      "ko": "이름 묻지 않는 응접칸",
+      "base": "evening_hotel",
+      "en": "a velvet lounge compartment on a night express — a deep sofa, a tea table with a lidded pot, a long mirror, a brass rail and moonlit marshland racing past the window",
+      "indoor": true
+     },
+     {
+      "key": "river_bath_barge",
+      "ko": "강 위의 목욕 배",
+      "base": "spa_onsen",
+      "en": "a bathing barge moored on a wide slow river — a steaming open tub of herb-green water, a planked edge, a tin chimney, bathers murmuring behind a screen and fog on the banks",
+      "hide": true
+     }
+    ],
+    "cyberpunk": [
+     {
+      "key": "nameless_bar",
+      "ko": "다리 밑 이름 없는 바",
+      "base": "night_bar",
+      "en": "a hidden bar under a canal bridge — a curved counter of white tile, a wall of unlabelled bottles, a tank of red paper lilies in fog, couriers on stools and water-light moving on the ceiling",
+      "indoor": true,
+      "hide": true
+     },
+     {
+      "key": "memory_locker",
+      "ko": "기억 맡기는 보관함 복도",
+      "base": "bath_changing",
+      "en": "a corridor of glowing memory lockers — hundreds of small frosted doors, a long bench down the middle, a rail along the wall and pale blue light that dims one door at a time",
+      "indoor": true
+     },
+     {
+      "key": "fog_canal_steps",
+      "ko": "안개 뿜는 운하 계단",
+      "base": "canal_gondola",
+      "en": "a slim passenger boat on a fogged megacity canal — two facing seats, black water, a paper-shaded lamp at the bow, white tiled bridges passing over and red reflections"
+     },
+     {
+      "key": "soup_lab",
+      "ko": "다섯 맛 맞추는 실험 주방",
+      "base": "potion_lab",
+      "en": "a back-room flavour laboratory — five glass flasks of coloured broth over blue flames, a steel worktable, hanging dried herbs, a wall of droppers and steam caught in a violet lamp",
+      "indoor": true
+     }
+    ],
+    "mecha": [
+     {
+      "key": "veil_deck",
+      "ko": "안개 뿌리는 기체의 정비 갑판",
+      "base": "maintenance_shed",
+      "en": "the service bay of a veil frame — long white mechanical arms folded overhead, tanks of glittering fog, a workbench with filters and a soft mist lying ankle-deep across the floor",
+      "indoor": true,
+      "gear": true
+     },
+     {
+      "key": "quiet_ward",
+      "ko": "잠 못 드는 승무원의 방",
+      "base": "planetarium",
+      "en": "a quiet room for crew who cannot sleep — reclining couches under a dome of slow stars, a trolley of warm cups, a few drowsy people under blankets and red nebula light",
+      "indoor": true,
+      "hide": true
+     },
+     {
+      "key": "herb_hydro_stream",
+      "ko": "수경 정원의 약초 개울",
+      "base": "travel_lake",
+      "en": "an artificial stream through a carrier's garden deck — shallow clear water widening to a pool, a soft grass bank, mugwort and red lilies in white troughs and a curved star window"
+     },
+     {
+      "key": "broth_station",
+      "ko": "함대 사이 중립 국물집",
+      "base": "night_jazz",
+      "en": "a neutral soup counter on a station between two fleets — crews in different uniforms on neighbouring stools, five steaming urns, a round table and a wide window with both lines of ships",
+      "indoor": true,
+      "hide": true
+     }
+    ],
+    "solarpunk": [
+     {
+      "key": "bridge_cafe",
+      "ko": "정원 다리 한가운데 국물 카페",
+      "base": "street_cafe",
+      "en": "a round café in the middle of a wide garden bridge — five steaming pots on solar plates, a pale terrazzo counter, cushions along the parapet, cyclists stopping by and kites over the river",
+      "hide": true
+     },
+     {
+      "key": "herb_shallows",
+      "ko": "다리 밑 약초 얕은 물",
+      "base": "water_river",
+      "en": "the planted shallows beneath a garden bridge — clear ankle-deep water, smooth stepping stones, watermint and mugwort in floating beds, a low rail and rippling light on the white arch"
+     },
+     {
+      "key": "letting_go_room",
+      "ko": "하루를 내려놓는 방",
+      "base": "sports_studio",
+      "en": "a calm wooden-floored room for putting the day down — round floor cushions, a row of empty cups on a ledge, a bar along the glass wall and red lilies in a shallow bowl",
+      "indoor": true
+     },
+     {
+      "key": "jar_kiln",
+      "ko": "다섯 단지 굽는 마을 가마",
+      "base": "pottery_studio",
+      "en": "a neighbourhood pottery with a solar kiln — small white lidded jars drying on shelves, a wheel and stool, a worktable of pale clay and a wide window on a clean river",
+      "indoor": true
+     }
+    ]
+   }
   },
   "pulao": {
    "land_en": "the Chinese coast of the old bell stories — harbour bell towers over foggy water, foundry yards beside slow rivers, timber gate towers hung with green bronze and beaches where she listens for whales before she dares step out",
@@ -54546,7 +55514,10 @@
       "wd_steampunk_workshop",
       "wd_cyberpunk_roof_shrine",
       "wd_mecha_parts_shop",
-      "wd_solarpunk_repair_shop"
+      "wd_solarpunk_repair_shop",
+      "hm_pulao_steampunk_horn_gallery",
+      "hm_pulao_cyberpunk_sound_vault",
+      "hm_pulao_mecha_resonance_bay"
      ],
      "frames": [
       "waist_up",
@@ -54578,7 +55549,10 @@
       "wd_steampunk_lending_library",
       "wd_cyberpunk_late_office",
       "wd_mecha_briefing_room",
-      "wd_solarpunk_seed_library"
+      "wd_solarpunk_seed_library",
+      "hm_pulao_fantasy_watch_supper",
+      "hm_pulao_cyberpunk_sound_vault",
+      "hm_pulao_solarpunk_whale_watch_cafe"
      ],
      "frames": [
       "chest_up",
@@ -54610,7 +55584,10 @@
       "wd_steampunk_mooring_tower",
       "wd_cyberpunk_hover_ferry",
       "wd_mecha_launch_deck",
-      "wd_solarpunk_tidal_pier"
+      "wd_solarpunk_tidal_pier",
+      "hm_pulao_fantasy_bell_platform",
+      "hm_pulao_steampunk_horn_gallery",
+      "hm_pulao_solarpunk_tide_bells"
      ],
      "cweather": "fog",
      "frames": [
@@ -54643,7 +55620,13 @@
       "wd_steampunk_grand_station",
       "wd_cyberpunk_aquarium_bar",
       "wd_mecha_star_window",
-      "wd_solarpunk_sky_bridge"
+      "wd_solarpunk_sky_bridge",
+      "hm_pulao_fantasy_seal_cove",
+      "hm_pulao_steampunk_bathing_jetty",
+      "hm_pulao_cyberpunk_subwoofer_pool",
+      "hm_pulao_mecha_dry_dock_mouth",
+      "hm_pulao_mecha_echo_tank",
+      "hm_pulao_solarpunk_kelp_lagoon"
      ],
      "frames": [
       "chest_up",
@@ -54675,7 +55658,11 @@
       "wd_steampunk_clock_rooftops",
       "wd_cyberpunk_mod_shop",
       "wd_mecha_frame_hangar",
-      "wd_solarpunk_timber_market"
+      "wd_solarpunk_timber_market",
+      "hm_pulao_fantasy_bell_loft",
+      "hm_pulao_steampunk_bell_foundry",
+      "hm_pulao_mecha_dry_dock_mouth",
+      "hm_pulao_solarpunk_bell_garden"
      ],
      "frames": [
       "chest_up",
@@ -54705,7 +55692,11 @@
       "wd_steampunk_observatory",
       "wd_cyberpunk_roof_dojo",
       "wd_mecha_cargo_court",
-      "wd_solarpunk_amphitheatre"
+      "wd_solarpunk_amphitheatre",
+      "hm_pulao_fantasy_bell_platform",
+      "hm_pulao_steampunk_bathing_jetty",
+      "hm_pulao_cyberpunk_parade_truck",
+      "hm_pulao_solarpunk_bell_garden"
      ],
      "frames": [
       "waist_up",
@@ -54736,7 +55727,10 @@
       "wd_steampunk_sleeper_car",
       "wd_cyberpunk_capsule_flat",
       "wd_mecha_crew_cabin",
-      "wd_solarpunk_green_flat"
+      "wd_solarpunk_green_flat",
+      "hm_pulao_steampunk_keeper_cottage",
+      "hm_pulao_cyberpunk_pillow_flat",
+      "hm_pulao_mecha_harbour_galley"
      ],
      "frames": [
       "waist_up",
@@ -54767,7 +55761,10 @@
       "wd_steampunk_piano_parlour",
       "wd_cyberpunk_lower_club",
       "wd_mecha_earth_bar",
-      "wd_solarpunk_harvest_plaza"
+      "wd_solarpunk_harvest_plaza",
+      "hm_pulao_fantasy_watch_supper",
+      "hm_pulao_cyberpunk_parade_truck",
+      "hm_pulao_mecha_harbour_galley"
      ],
      "frames": [
       "chest_up",
@@ -54799,7 +55796,11 @@
       "wd_steampunk_shop_arcade",
       "wd_cyberpunk_holo_arcade",
       "wd_mecha_med_lounge",
-      "wd_solarpunk_forest_cafe"
+      "wd_solarpunk_forest_cafe",
+      "hm_pulao_fantasy_seal_cove",
+      "hm_pulao_steampunk_keeper_cottage",
+      "hm_pulao_cyberpunk_pillow_flat",
+      "hm_pulao_solarpunk_whale_watch_cafe"
      ],
      "frames": [
       "chest_up",
@@ -54831,7 +55832,11 @@
       "wd_steampunk_canal_quay",
       "wd_cyberpunk_glow_bathhouse",
       "wd_mecha_locker_room",
-      "wd_solarpunk_lake_sauna"
+      "wd_solarpunk_lake_sauna",
+      "hm_pulao_fantasy_bell_loft",
+      "hm_pulao_steampunk_bell_foundry",
+      "hm_pulao_mecha_resonance_bay",
+      "hm_pulao_solarpunk_kelp_lagoon"
      ],
      "frames": [
       "chest_up",
@@ -54891,7 +55896,10 @@
       "wd_steampunk_palm_house",
       "wd_cyberpunk_blossom_canal",
       "wd_mecha_ring_lake",
-      "wd_solarpunk_stargazing_deck"
+      "wd_solarpunk_stargazing_deck",
+      "hm_pulao_cyberpunk_subwoofer_pool",
+      "hm_pulao_mecha_echo_tank",
+      "hm_pulao_solarpunk_tide_bells"
      ],
      "frames": [
       "chest_up",
@@ -54902,7 +55910,160 @@
       "pulao"
      ]
     }
-   ]
+   ],
+   "home": {
+    "fantasy": [
+     {
+      "key": "bell_platform",
+      "ko": "바다 절벽 종 단상",
+      "base": "lighthouse_cliff",
+      "en": "a sea-cliff bell platform — a colossal bronze bell between two stone dragons, a wind-worn bench, steps going down to the wall, plain pennants snapping and long swells far below"
+     },
+     {
+      "key": "bell_loft",
+      "ko": "큰 종 아래 밧줄 방",
+      "base": "maintenance_shed",
+      "en": "the rope room beneath a fortress bell — thick navy ropes through the ceiling, a bench of mallets wrapped in felt, a pot of beeswax and small test bells along a beam",
+      "indoor": true,
+      "gear": true
+     },
+     {
+      "key": "seal_cove",
+      "ko": "고래 안 오는 얕은 만",
+      "base": "rock_pools",
+      "en": "a shallow cove too small for any whale — clear tide pools, sleepy seals on warm rocks, flat stones to lie on, a rope hung with shells and fortress cliffs behind"
+     },
+     {
+      "key": "watch_supper",
+      "ko": "파수꾼들의 늦은 식당",
+      "base": "night_bar",
+      "en": "the watchmen's supper hall inside a sea fortress — a long bar of ship timber, stools, bowls of fish stew, off-duty guards laughing and a rack of signal horns on the wall",
+      "indoor": true,
+      "hide": true
+     }
+    ],
+    "steampunk": [
+     {
+      "key": "horn_gallery",
+      "ko": "안개 나팔 기관실",
+      "base": "clock_gears",
+      "en": "the engine gallery of a fog station — twin copper air tanks, the throat of a gigantic flared horn, a brass rail, a wide step to sit on and grey surf through the shutters",
+      "indoor": true
+     },
+     {
+      "key": "keeper_cottage",
+      "ko": "등대곶 관리인의 부엌",
+      "base": "home_kitchen",
+      "en": "the kitchen of a fog-signal keeper's cottage — a blue enamel stove, a scrubbed table with two chairs, a row of little brass handbells on the shelf and sea spray on the window",
+      "indoor": true
+     },
+     {
+      "key": "bell_foundry",
+      "ko": "종 붓는 주물 공장",
+      "base": "repair_kiosk",
+      "en": "the finishing floor of a steam-age bell foundry — bronze bells of every size on trestles, polishers at work, a tuning bench of forks and files and an overhead crane at rest",
+      "indoor": true,
+      "hide": true,
+      "gear": true
+     },
+     {
+      "key": "bathing_jetty",
+      "ko": "곶 아래 바다 목욕 계단",
+      "base": "sea_pool",
+      "en": "a walled sea-bathing pool under a fog station — stone steps into green water, an iron handrail, a sun-bleached ledge, a striped changing hut and the great horn pointing over the waves"
+     }
+    ],
+    "cyberpunk": [
+     {
+      "key": "parade_truck",
+      "ko": "거리 행진 스피커 트럭 위",
+      "base": "amuse_parade",
+      "en": "the roof deck of a parade truck in a megacity canyon — stacked speaker cones, a bronze chime in a steel frame, a safety rail, dancers below and foil ribbons in coloured air",
+      "hide": true
+     },
+     {
+      "key": "sound_vault",
+      "ko": "방음 고무벽 연습실",
+      "base": "studio_sound",
+      "en": "a soundproof practice vault — walls of black foam pyramids, a hanging bronze plate chime, a mixing desk with one chair, coils of cable and a glass booth glowing blue",
+      "indoor": true,
+      "gear": true
+     },
+     {
+      "key": "subwoofer_pool",
+      "ko": "저음에 물결 이는 수영장",
+      "base": "pool_party",
+      "en": "a rooftop party pool that ripples with every bass note — turquoise lit water, loungers, a bar rail, friends dancing at the edge and a holographic whale turning overhead",
+      "hide": true
+     },
+     {
+      "key": "pillow_flat",
+      "ko": "귀 쉬는 푹신한 방",
+      "base": "home_bedroom",
+      "en": "a cushion-lined bedroom for resting the ears — a wide low bed, quilted walls, a shelf of tiny bells with their clappers tied, a dim teal lamp and silent city light outside",
+      "indoor": true
+     }
+    ],
+    "mecha": [
+     {
+      "key": "dry_dock_mouth",
+      "ko": "궤도 조선소 얼음 터는 자리",
+      "base": "orbit_cupola",
+      "en": "a glass control blister at the mouth of an orbital dry dock — weightless air, a frosted freighter hull close outside, splinters of ice glittering loose, ring-shaped tuning pylons and a blue planet",
+      "indoor": true
+     },
+     {
+      "key": "resonance_bay",
+      "ko": "종 품은 기체의 격납칸",
+      "base": "repair_kiosk",
+      "en": "the bay of a bell-chested resonance frame — a bronze dome open in its chest, a tuning bench with felt mallets, a stool, cable loops on hooks and a wall that hums faintly",
+      "indoor": true,
+      "gear": true
+     },
+     {
+      "key": "harbour_galley",
+      "ko": "항구 일꾼들의 국수 창구",
+      "base": "street_noodle_stall",
+      "en": "a noodle counter on an orbital harbour concourse — dockhands on high stools with their helmets beside them, steam rising straight up, a warm lamp and cargo drones gliding past",
+      "hide": true
+     },
+     {
+      "key": "echo_tank",
+      "ko": "물속 울림 시험 수조",
+      "base": "water_dive_pool",
+      "en": "a deep acoustic test tank aboard a shipyard — clear dark-blue water, rings of small lights, a bronze bell hanging under the surface and a curved glass wall with engineers' silhouettes",
+      "indoor": true
+     }
+    ],
+    "solarpunk": [
+     {
+      "key": "tide_bells",
+      "ko": "물결이 울리는 종 부두",
+      "base": "harbour_jetty",
+      "en": "a tide pier hung with seven bronze bells — white arches, paddles turning in the swell, a smooth edge to sit on, mooring posts and garden towers across the harbour"
+     },
+     {
+      "key": "bell_garden",
+      "ko": "바람 종 정원",
+      "base": "sculpture_park",
+      "en": "a hillside garden of wind bells — slender white frames hung with bronze and ceramic chimes, curved benches, lavender between the paths and a clear view of the harbour"
+     },
+     {
+      "key": "whale_watch_cafe",
+      "ko": "고래 분수 보이는 카페",
+      "base": "theme_cafe",
+      "en": "a waterfront café where people come to spot whales — round tables, a counter of recycled glass, visitors with binoculars, wooden whale models on a high shelf and a wide sea window",
+      "indoor": true,
+      "hide": true
+     },
+     {
+      "key": "kelp_lagoon",
+      "ko": "해초 숲 얕은 석호",
+      "base": "water_beach",
+      "en": "a sheltered lagoon beside a kelp farm — warm shallow water, pale sand, lines of green floats, a stretched hammock between two wind masts and no deep water anywhere near"
+     }
+    ]
+   }
   },
   "fuguruma": {
    "land_en": "the old capital of Japan as letters remember it — mansion corridors with a wheeled chest standing in the dark, wisteria roads for night messengers, papermakers' streams and garden bridges where an answer was once awaited",
@@ -54983,7 +56144,11 @@
       "wd_steampunk_grand_station",
       "wd_cyberpunk_capsule_flat",
       "wd_mecha_ring_shuttle",
-      "wd_solarpunk_garden_canal"
+      "wd_solarpunk_garden_canal",
+      "hm_fuguruma_fantasy_moon_road",
+      "hm_fuguruma_steampunk_lost_letter_office",
+      "hm_fuguruma_mecha_courier_cradle",
+      "hm_fuguruma_solarpunk_reflecting_basin"
      ],
      "frames": [
       "waist_up",
@@ -55016,7 +56181,12 @@
       "wd_steampunk_palm_house",
       "wd_cyberpunk_blossom_canal",
       "wd_mecha_star_window",
-      "wd_solarpunk_stargazing_deck"
+      "wd_solarpunk_stargazing_deck",
+      "hm_fuguruma_fantasy_lovers_fountain",
+      "hm_fuguruma_steampunk_post_boat_deck",
+      "hm_fuguruma_cyberpunk_paper_speakeasy",
+      "hm_fuguruma_mecha_thaw_pool",
+      "hm_fuguruma_solarpunk_reflecting_basin"
      ],
      "frames": [
       "chest_up",
@@ -55048,7 +56218,11 @@
       "wd_steampunk_tea_room",
       "wd_cyberpunk_noodle_bar",
       "wd_mecha_ring_cafe",
-      "wd_solarpunk_forest_cafe"
+      "wd_solarpunk_forest_cafe",
+      "hm_fuguruma_fantasy_lovers_fountain",
+      "hm_fuguruma_cyberpunk_paper_speakeasy",
+      "hm_fuguruma_mecha_mail_call",
+      "hm_fuguruma_solarpunk_wisteria_trellis"
      ],
      "frames": [
       "chest_up",
@@ -55079,7 +56253,11 @@
       "wd_steampunk_tube_post_hall",
       "wd_cyberpunk_late_office",
       "wd_mecha_briefing_room",
-      "wd_solarpunk_seed_library"
+      "wd_solarpunk_seed_library",
+      "hm_fuguruma_fantasy_sorting_hall",
+      "hm_fuguruma_steampunk_lost_letter_office",
+      "hm_fuguruma_mecha_mail_call",
+      "hm_fuguruma_solarpunk_answer_booth"
      ],
      "frames": [
       "chest_up",
@@ -55110,7 +56288,11 @@
       "wd_steampunk_piano_parlour",
       "wd_cyberpunk_ink_parlour",
       "wd_mecha_mess_deck",
-      "wd_solarpunk_community_kitchen"
+      "wd_solarpunk_community_kitchen",
+      "hm_fuguruma_fantasy_sorting_hall",
+      "hm_fuguruma_steampunk_stationers",
+      "hm_fuguruma_cyberpunk_ink_bath",
+      "hm_fuguruma_solarpunk_paper_mill"
      ],
      "frames": [
       "chest_up",
@@ -55142,7 +56324,10 @@
       "wd_steampunk_shop_arcade",
       "wd_cyberpunk_stair_market",
       "wd_mecha_cargo_court",
-      "wd_solarpunk_repair_shop"
+      "wd_solarpunk_repair_shop",
+      "hm_fuguruma_fantasy_owl_loft",
+      "hm_fuguruma_cyberpunk_dead_mailboxes",
+      "hm_fuguruma_mecha_reading_berth"
      ],
      "frames": [
       "chest_up",
@@ -55174,7 +56359,11 @@
       "wd_steampunk_sleeper_car",
       "wd_cyberpunk_sky_balcony",
       "wd_mecha_crew_cabin",
-      "wd_solarpunk_green_flat"
+      "wd_solarpunk_green_flat",
+      "hm_fuguruma_fantasy_owl_loft",
+      "hm_fuguruma_steampunk_mail_van",
+      "hm_fuguruma_cyberpunk_letter_flat",
+      "hm_fuguruma_mecha_reading_berth"
      ],
      "frames": [
       "chest_up",
@@ -55206,7 +56395,11 @@
       "wd_cyberpunk_mod_shop",
       "wd_mecha_parts_shop",
       "wd_solarpunk_timber_market",
-      "ul_karaoke_hall"
+      "ul_karaoke_hall",
+      "hm_fuguruma_steampunk_stationers",
+      "hm_fuguruma_cyberpunk_ink_bath",
+      "hm_fuguruma_mecha_thaw_pool",
+      "hm_fuguruma_solarpunk_paper_mill"
      ],
      "frames": [
       "chest_up",
@@ -55237,7 +56430,8 @@
       "wd_steampunk_clock_rooftops",
       "wd_cyberpunk_farm_lift",
       "wd_mecha_spaceport",
-      "wd_solarpunk_sky_bridge"
+      "wd_solarpunk_sky_bridge",
+      "hm_fuguruma_cyberpunk_dead_mailboxes"
      ],
      "frames": [
       "waist_up",
@@ -55269,7 +56463,10 @@
       "wd_cyberpunk_glow_laundromat",
       "wd_mecha_crew_laundry",
       "wd_solarpunk_roof_farm",
-      "ul_rooftop_tank"
+      "ul_rooftop_tank",
+      "hm_fuguruma_steampunk_post_boat_deck",
+      "hm_fuguruma_cyberpunk_letter_flat",
+      "hm_fuguruma_solarpunk_wisteria_trellis"
      ],
      "frames": [
       "waist_up",
@@ -55301,7 +56498,11 @@
       "wd_steampunk_mooring_tower",
       "wd_cyberpunk_maglev_car",
       "wd_mecha_launch_deck",
-      "wd_solarpunk_solar_tram"
+      "wd_solarpunk_solar_tram",
+      "hm_fuguruma_fantasy_moon_road",
+      "hm_fuguruma_steampunk_mail_van",
+      "hm_fuguruma_mecha_courier_cradle",
+      "hm_fuguruma_solarpunk_answer_booth"
      ],
      "frames": [
       "three_quarter",
@@ -55339,7 +56540,157 @@
       "fuguruma"
      ]
     }
-   ]
+   ],
+   "home": {
+    "fantasy": [
+     {
+      "key": "owl_loft",
+      "ko": "편지 부엉이 잠자는 다락",
+      "base": "skylight_attic",
+      "en": "an owl loft above a royal courier house — feathered sleepers along the beams, a rug with cushions, bundles of ribbon-tied packets, a slanted window and one small lamp",
+      "indoor": true
+     },
+     {
+      "key": "sorting_hall",
+      "ko": "칸칸이 편지 꽂힌 분류 홀",
+      "base": "bookstore_aisle",
+      "en": "the sorting hall of a royal courier house — walls of tiny pigeonholes, a wheeled ladder, a reading chair, couriers in travel cloaks and sealed packets tied in coloured cords",
+      "indoor": true,
+      "hide": true
+     },
+     {
+      "key": "lovers_fountain",
+      "ko": "답장 띄우는 분수 못",
+      "base": "spirit_spring",
+      "en": "a moonstone fountain pool where folded answers are floated — glowing shallow water, a broad carved rim, plum petals drifting and little paper boats gathered under a willow"
+     },
+     {
+      "key": "moon_road",
+      "ko": "등꽃 드리운 밤 전령길",
+      "base": "pet_horse",
+      "en": "a courier's bridle road under hanging wisteria — a patient grey horse saddled for the night post, a leather letter case, lantern posts and a palace roofline above the trees"
+     }
+    ],
+    "steampunk": [
+     {
+      "key": "lost_letter_office",
+      "ko": "주인 잃은 편지 사무실",
+      "base": "museum_workshop",
+      "en": "the lost-letter office behind a steam-age post hall — a wall of brass tubes with glass bends, a table of unclaimed envelopes with blank faces, a weighing scale and an arched window",
+      "indoor": true
+     },
+     {
+      "key": "mail_van",
+      "ko": "달리는 우편 열차 칸",
+      "base": "train_sleeper",
+      "en": "the sorting berth of a travelling mail train — a narrow bunk with a wool blanket, canvas sacks, a folding table, a swinging lamp and dark countryside at the window",
+      "indoor": true
+     },
+     {
+      "key": "stationers",
+      "ko": "편지지와 봉랍 파는 가게",
+      "base": "street_shop",
+      "en": "a stationer's shop in a steam-age arcade — drawers of cream paper, sticks of coloured sealing wax, a brass stamping press on the counter, customers choosing ribbons and a bay window",
+      "indoor": true,
+      "hide": true
+     },
+     {
+      "key": "post_boat_deck",
+      "ko": "강 우편선 갑판",
+      "base": "water_yacht",
+      "en": "the deck of a river mail boat — a polished rail, a padded bench, wicker letter hampers, a slim funnel trailing white steam and warm water close below the ladder"
+     }
+    ],
+    "cyberpunk": [
+     {
+      "key": "dead_mailboxes",
+      "ko": "용접된 우편함 늘어선 다리",
+      "base": "moto_layby",
+      "en": "a service bridge lined with dead mailboxes — a parked courier scooter, a dripping rail, one box with its lid pried open, a delivery drone circling and window lights stacked into cloud"
+     },
+     {
+      "key": "paper_speakeasy",
+      "ko": "종이만 받는 비밀 찻집",
+      "base": "night_jazz",
+      "en": "a hidden salon where only paper messages are allowed — small tables with ink sets, a low bar, a pianist, strangers folding notes and a tray of switched-off devices by the door",
+      "indoor": true,
+      "hide": true
+     },
+     {
+      "key": "ink_bath",
+      "ko": "먹빛 탕 있는 여관",
+      "base": "spa_hammam",
+      "en": "a dark-tiled bathhouse beneath a courier inn — a warm stone slab, basins of ink-black water with silver reflections, folded towels and thin violet light behind a paper screen",
+      "indoor": true
+     },
+     {
+      "key": "letter_flat",
+      "ko": "편지로 벽을 바른 방",
+      "base": "home_closet",
+      "en": "a tiny courier's dressing room papered with old blank envelopes — shelves of ribbon spools, a stool, a silk robe on a hook, a lacquered wheeled box and one round lamp",
+      "indoor": true
+     }
+    ],
+    "mecha": [
+     {
+      "key": "courier_cradle",
+      "ko": "우편 기체 착륙대",
+      "base": "plane_stairs",
+      "en": "the boarding steps beside a tall cream courier frame on an ice-moon pad — a handrail furred with frost, tied mailbags, an open chest hatch and a banded giant planet overhead"
+     },
+     {
+      "key": "reading_berth",
+      "ko": "편지 읽는 무중력 침대칸",
+      "base": "orbit_berth",
+      "en": "a weightless sleeping berth on a long-haul mail ship — a padded cocoon, folded letters floating on threads, a tiny reading light and a strap to hold on to",
+      "indoor": true
+     },
+     {
+      "key": "mail_call",
+      "ko": "반년 만의 우편 나누는 식당",
+      "base": "stage_event",
+      "en": "the common hall of a remote station on mail day — crew crowding round a table of tied bundles, chairs pushed back, paper streamers and frost flowers on a small window",
+      "indoor": true,
+      "hide": true
+     },
+     {
+      "key": "thaw_pool",
+      "ko": "얼음 달의 녹인 물 온천",
+      "base": "spa_cedar",
+      "en": "a melt-water bath inside an ice-moon station — a square warm pool with a wooden sitting step, steam against blue ice walls, a porthole and mittens drying on a pipe",
+      "indoor": true
+     }
+    ],
+    "solarpunk": [
+     {
+      "key": "wisteria_trellis",
+      "ko": "등나무 편지 정원",
+      "base": "blossom_lane",
+      "en": "a rooftop letter garden under long white trellises — hanging wisteria, hundreds of small folded notes on cords, benches for two, a slim handrail and leafy towers beyond"
+     },
+     {
+      "key": "paper_mill",
+      "ko": "들꽃 종이 뜨는 공방",
+      "base": "pottery_studio",
+      "en": "a clean little paper studio — vats of pale pulp, petals pressed into drying sheets, a worktable with a stool, open shelves of finished paper and a wide green window",
+      "indoor": true
+     },
+     {
+      "key": "reflecting_basin",
+      "ko": "편지 비치는 둥근 물놀이 못",
+      "base": "water_pool",
+      "en": "a round bathing pool in a rooftop letter garden — still water full of sky and wisteria, a smooth white edge, a lounger under the trellis and folded notes turning slowly on cords above"
+     },
+     {
+      "key": "answer_booth",
+      "ko": "목소리 대신 적는 우편 칸",
+      "base": "street_mall",
+      "en": "a public writing arcade inside a green transit hall — curved timber alcoves with paper and pens, a glass wall, a bench, commuters pausing to write and a small mail tram at the curb",
+      "indoor": true,
+      "hide": true
+     }
+    ]
+   }
   },
   "karakasa": {
    "land_en": "old Edo on a wet evening — arched canal bridges, back lanes full of umbrella makers, tea stalls with dripping eaves, cedar roads between post towns and storehouses where forgotten things wait to turn a hundred years old",
@@ -55420,7 +56771,11 @@
       "wd_steampunk_shop_arcade",
       "wd_cyberpunk_stair_market",
       "wd_mecha_spaceport",
-      "wd_solarpunk_rain_garden"
+      "wd_solarpunk_rain_garden",
+      "hm_karakasa_fantasy_lily_causeway",
+      "hm_karakasa_cyberpunk_awning_maze",
+      "hm_karakasa_mecha_drizzle_plaza",
+      "hm_karakasa_solarpunk_channel_pool"
      ],
      "cweather": "rain|shower|downpour|drizzle",
      "frames": [
@@ -55453,7 +56808,10 @@
       "wd_steampunk_mooring_tower",
       "wd_cyberpunk_sky_balcony",
       "wd_mecha_colony_park",
-      "wd_solarpunk_turbine_meadow"
+      "wd_solarpunk_turbine_meadow",
+      "hm_karakasa_steampunk_instrument_roof",
+      "hm_karakasa_mecha_dome_rail",
+      "hm_karakasa_solarpunk_collector_workshop"
      ],
      "cweather": "windy",
      "frames": [
@@ -55485,7 +56843,10 @@
       "wd_steampunk_bathing_beach",
       "wd_cyberpunk_roof_pool",
       "wd_mecha_dome_beach",
-      "wd_solarpunk_wildflower_terrace"
+      "wd_solarpunk_wildflower_terrace",
+      "hm_karakasa_steampunk_instrument_roof",
+      "hm_karakasa_mecha_rain_control",
+      "hm_karakasa_solarpunk_rain_music_room"
      ],
      "frames": [
       "waist_up",
@@ -55517,7 +56878,11 @@
       "wd_steampunk_tea_room",
       "wd_cyberpunk_noodle_bar",
       "wd_mecha_mess_deck",
-      "wd_solarpunk_forest_cafe"
+      "wd_solarpunk_forest_cafe",
+      "hm_karakasa_fantasy_frog_inn",
+      "hm_karakasa_steampunk_forecast_room",
+      "hm_karakasa_cyberpunk_lost_umbrella_locker",
+      "hm_karakasa_mecha_dome_rail"
      ],
      "frames": [
       "chest_up",
@@ -55550,7 +56915,10 @@
       "wd_steampunk_grand_station",
       "wd_cyberpunk_maglev_car",
       "wd_mecha_ring_shuttle",
-      "wd_solarpunk_repair_shop"
+      "wd_solarpunk_repair_shop",
+      "hm_karakasa_fantasy_umbrella_guild",
+      "hm_karakasa_steampunk_umbrella_factory",
+      "hm_karakasa_cyberpunk_lost_umbrella_locker"
      ],
      "frames": [
       "chest_up",
@@ -55581,7 +56949,10 @@
       "wd_steampunk_workshop",
       "wd_cyberpunk_mod_shop",
       "wd_mecha_parts_shop",
-      "wd_solarpunk_bike_coop"
+      "wd_solarpunk_bike_coop",
+      "hm_karakasa_fantasy_umbrella_guild",
+      "hm_karakasa_steampunk_umbrella_factory",
+      "hm_karakasa_solarpunk_collector_workshop"
      ],
      "frames": [
       "chest_up",
@@ -55612,7 +56983,14 @@
       "wd_steampunk_bandstand_park",
       "wd_cyberpunk_blossom_canal",
       "wd_mecha_colony_park",
-      "wd_solarpunk_wetland_boardwalk"
+      "wd_solarpunk_wetland_boardwalk",
+      "hm_karakasa_fantasy_lily_causeway",
+      "hm_karakasa_fantasy_warm_mudpool",
+      "hm_karakasa_steampunk_rain_barrel_bath",
+      "hm_karakasa_cyberpunk_flooded_stairs",
+      "hm_karakasa_mecha_overflow_tank",
+      "hm_karakasa_solarpunk_umbrella_square",
+      "hm_karakasa_solarpunk_channel_pool"
      ],
      "cweather": "rain|shower|downpour|drizzle",
      "frames": [
@@ -55644,7 +57022,9 @@
       "wd_steampunk_opera_foyer",
       "wd_cyberpunk_holo_arcade",
       "wd_mecha_frame_hangar",
-      "wd_solarpunk_mushroom_cellar"
+      "wd_solarpunk_mushroom_cellar",
+      "hm_karakasa_fantasy_warm_mudpool",
+      "hm_karakasa_cyberpunk_vending_canopy"
      ],
      "frames": [
       "waist_up",
@@ -55676,7 +57056,10 @@
       "wd_steampunk_canal_quay",
       "wd_cyberpunk_sky_tram",
       "wd_mecha_ring_lake",
-      "wd_solarpunk_solar_tram"
+      "wd_solarpunk_solar_tram",
+      "hm_karakasa_fantasy_frog_inn",
+      "hm_karakasa_cyberpunk_flooded_stairs",
+      "hm_karakasa_mecha_drizzle_plaza"
      ],
      "cweather": "rain|shower|downpour|drizzle",
      "frames": [
@@ -55709,7 +57092,9 @@
       "wd_steampunk_palm_house",
       "wd_cyberpunk_late_office",
       "wd_mecha_locker_room",
-      "wd_solarpunk_green_flat"
+      "wd_solarpunk_green_flat",
+      "hm_karakasa_steampunk_forecast_room",
+      "hm_karakasa_mecha_overflow_tank"
      ],
      "frames": [
       "waist_up",
@@ -55741,7 +57126,10 @@
       "wd_steampunk_market_hall",
       "wd_cyberpunk_hydro_market",
       "wd_mecha_hydro_farm",
-      "wd_solarpunk_harvest_plaza"
+      "wd_solarpunk_harvest_plaza",
+      "hm_karakasa_cyberpunk_awning_maze",
+      "hm_karakasa_mecha_rain_control",
+      "hm_karakasa_solarpunk_umbrella_square"
      ],
      "frames": [
       "waist_up",
@@ -55765,7 +57153,10 @@
      ],
      "places": [
       "ll_karakasa_storehouse",
-      "ll_karakasa_tea_stall"
+      "ll_karakasa_tea_stall",
+      "hm_karakasa_steampunk_rain_barrel_bath",
+      "hm_karakasa_cyberpunk_vending_canopy",
+      "hm_karakasa_solarpunk_rain_music_room"
      ],
      "worlds": [
       "lore"
@@ -55780,7 +57171,154 @@
       "karakasa"
      ]
     }
-   ]
+   ],
+   "home": {
+    "fantasy": [
+     {
+      "key": "lily_causeway",
+      "ko": "거대 연잎 늘어선 늪길",
+      "base": "travel_trail",
+      "en": "a drowned causeway among giant lily leaves — flat wet stones, dark water ringed with drops, leaning standing stones with moss beards and a chain of hanging lamps"
+     },
+     {
+      "key": "frog_inn",
+      "ko": "바위 개구리 옆 여관 처마",
+      "base": "home_veranda",
+      "en": "the dripping veranda of a marsh inn — a boulder-sized frog asleep beside the step, a low stool, paper umbrellas drying open, sliding doors and mist over the reeds"
+     },
+     {
+      "key": "umbrella_guild",
+      "ko": "비 전령들의 우산 창고",
+      "base": "vintage_shop",
+      "en": "the umbrella store of the rain-lancers — hundreds of oiled-paper canopies hanging from the rafters, racks of bamboo ribs, a repair chair and wet travellers borrowing one for the road",
+      "indoor": true,
+      "hide": true,
+      "gear": true
+     },
+     {
+      "key": "warm_mudpool",
+      "ko": "비 내리는 늪 온천",
+      "base": "hotspring_pool",
+      "en": "a warm spring in the middle of a marsh — milky water dimpled by drizzle, a smooth wooden edge, reeds, stone lamps with mossy caps and a wide leaf bent over like a roof"
+     }
+    ],
+    "steampunk": [
+     {
+      "key": "instrument_roof",
+      "ko": "기상대 계기 옥상",
+      "base": "street_rooftop",
+      "en": "the instrument roof of a steam-age weather bureau — whirling wind cups, copper rain funnels, umbrella-shaped vanes, a low parapet and slate roofs marching away under quick clouds"
+     },
+     {
+      "key": "forecast_room",
+      "ko": "내기 거는 예보실",
+      "base": "lecture_hall",
+      "en": "the forecast room of a weather bureau — tiered seats, a wall of brass barometers with plain dials, colleagues laying bets over tea and a tall window streaked with rain",
+      "indoor": true,
+      "hide": true
+     },
+     {
+      "key": "umbrella_factory",
+      "ko": "증기 우산 공장",
+      "base": "tailor_room",
+      "en": "a steam-age umbrella factory — silk canopies turning on brass forms, long cutting tables, a tall stool, belts humming overhead and rainbow offcuts across the floorboards",
+      "indoor": true
+     },
+     {
+      "key": "rain_barrel_bath",
+      "ko": "빗물 받아 데운 통 목욕",
+      "base": "spa_onsen",
+      "en": "a rooftop tub fed by warmed rainwater — a round copper-hooped bath, a plank edge, gutters spouting into barrels, a big striped umbrella over it and a mail airship in the cloud"
+     }
+    ],
+    "cyberpunk": [
+     {
+      "key": "awning_maze",
+      "ko": "차양 이어진 골목 미로",
+      "base": "street_alley",
+      "en": "a maze of overlapping awnings at the bottom of a megacity — water sheeting off plastic roofs, strangers huddled along the wall, steaming grates and one dry step to sit on",
+      "hide": true
+     },
+     {
+      "key": "lost_umbrella_locker",
+      "ko": "분실 우산 보관소",
+      "base": "record_shop",
+      "en": "a lost-umbrella depot under an overpass — racks of forgotten umbrellas sorted by colour, a counter with a bell, a stool, a buzzing red lamp and raindrops ticking overhead",
+      "indoor": true
+     },
+     {
+      "key": "flooded_stairs",
+      "ko": "물에 잠긴 지하 계단탕",
+      "base": "spa_footbath",
+      "en": "a flooded stairwell the locals use as a warm foot bath — knee-deep water heated by a pipe, tiled steps to sit on, floating paper lamps and blurred colour from the street"
+     },
+     {
+      "key": "vending_canopy",
+      "ko": "자판기 불빛 우산 쉼터",
+      "base": "vending_alley",
+      "en": "a tiny shelter of patched umbrellas beside a row of vending machines — coloured light on wet asphalt, a crate to lean on, hanging glass beads and rain falling all round"
+     }
+    ],
+    "mecha": [
+     {
+      "key": "dome_rail",
+      "ko": "돔 지붕 밑 정비 난간",
+      "base": "travel_cablecar",
+      "en": "a maintenance gondola under the roof of a colony dome — hexagonal panes streaming with man-made rain, a waist rail, a folding seat, a foam gun and toy-sized farmland beneath",
+      "indoor": true
+     },
+     {
+      "key": "rain_control",
+      "ko": "인공 비 조종실",
+      "base": "studio_sound",
+      "en": "the rain control room of a colony — rows of softly lit sliders, a wide desk and chair, a glass wall over the wet farmland and a red paper umbrella propped in a corner",
+      "indoor": true,
+      "gear": true
+     },
+     {
+      "key": "drizzle_plaza",
+      "ko": "비 오는 날의 콜로니 광장",
+      "base": "pet_dog_walk",
+      "en": "a colony plaza on its scheduled rain day — clusters of umbrellas crossing pale paving, a bench under a clear canopy, shallow puddles and a crimson frame parked by the trees",
+      "hide": true
+     },
+     {
+      "key": "overflow_tank",
+      "ko": "빗물 저장 구체 수영장",
+      "base": "water_indoor_pool",
+      "en": "the rainwater storage tank of a colony used for swimming — a glowing teal pool, a ribbed white wall, a grated edge, sprinklers pattering on the surface and a round viewport",
+      "indoor": true
+     }
+    ],
+    "solarpunk": [
+     {
+      "key": "umbrella_square",
+      "ko": "펼쳐지는 우산 집수기 광장",
+      "base": "street_park",
+      "en": "a round square with giant umbrella-shaped rain collectors — neighbours gathering beneath them, glass channels in the paving, a curved bench, soft grass and ferns nodding by the path",
+      "hide": true
+     },
+     {
+      "key": "collector_workshop",
+      "ko": "집수 우산 고치는 작업실",
+      "base": "bike_basket",
+      "en": "an open-front workshop for the city's rain umbrellas — a cargo bicycle loaded with pale ribs and clear canopy panels, a plain wall of tools and a leafy lane outside"
+     },
+     {
+      "key": "rain_music_room",
+      "ko": "빗소리 듣는 유리방",
+      "base": "piano_room",
+      "en": "a glass-roofed listening room where rain plays a set of tuned bowls — a pale piano, floor cushions, a linen armchair, hanging ferns and water running in bright lines overhead",
+      "indoor": true
+     },
+     {
+      "key": "channel_pool",
+      "ko": "빗물 물길 물놀이터",
+      "base": "waterpark_slide",
+      "en": "a public rain pool at the end of a glass water channel — a smooth white slide, clear shallow water, wide steps, bright canopies overhead and planted towers all around"
+     }
+    ]
+   }
   },
   "cerberus": {
    "land_en": "the edge of the Greek underworld — a sea cave with green bronze doors under a dark cape, meadows of pale asphodel, pomegranate orchards beside a slow black river and the first village up in the sunlight",
@@ -55861,7 +57399,10 @@
       "wd_cyberpunk_lower_club",
       "wd_mecha_mess_deck",
       "wd_solarpunk_community_kitchen",
-      "cinema_lobby"
+      "cinema_lobby",
+      "hm_cerberus_fantasy_pomegranate_court",
+      "hm_cerberus_steampunk_caged_lift_cafe",
+      "hm_cerberus_solarpunk_honey_kitchen"
      ],
      "frames": [
       "chest_up",
@@ -55893,7 +57434,10 @@
       "wd_steampunk_piano_parlour",
       "wd_cyberpunk_vr_booth",
       "wd_mecha_earth_bar",
-      "wd_solarpunk_amphitheatre"
+      "wd_solarpunk_amphitheatre",
+      "hm_cerberus_fantasy_kennel_hall",
+      "hm_cerberus_steampunk_night_watch_bunk",
+      "hm_cerberus_mecha_warden_bunk"
      ],
      "frames": [
       "waist_up",
@@ -55925,7 +57469,11 @@
       "wd_cyberpunk_noodle_bar",
       "wd_mecha_ring_cafe",
       "wd_solarpunk_forest_cafe",
-      "food_truck"
+      "food_truck",
+      "hm_cerberus_steampunk_caged_lift_cafe",
+      "hm_cerberus_cyberpunk_hound_park",
+      "hm_cerberus_mecha_melt_tank",
+      "hm_cerberus_solarpunk_guide_dog_meadow"
      ],
      "frames": [
       "chest_up",
@@ -55957,7 +57505,10 @@
       "wd_steampunk_grand_station",
       "wd_cyberpunk_maglev_car",
       "wd_mecha_ring_shuttle",
-      "wd_solarpunk_solar_tram"
+      "wd_solarpunk_solar_tram",
+      "hm_cerberus_cyberpunk_three_door_landing",
+      "hm_cerberus_mecha_last_airlock",
+      "hm_cerberus_solarpunk_seed_vault_door"
      ],
      "frames": [
       "waist_up",
@@ -55989,7 +57540,11 @@
       "wd_cyberpunk_late_office",
       "wd_mecha_briefing_room",
       "wd_solarpunk_seed_library",
-      "lodge_terrace"
+      "lodge_terrace",
+      "hm_cerberus_fantasy_three_key_gate",
+      "hm_cerberus_steampunk_strongroom_bath",
+      "hm_cerberus_cyberpunk_cloakroom",
+      "hm_cerberus_mecha_returnees_hall"
      ],
      "frames": [
       "chest_up",
@@ -56021,7 +57576,10 @@
       "wd_steampunk_bandstand_park",
       "wd_cyberpunk_stair_market",
       "wd_mecha_colony_park",
-      "wd_solarpunk_harvest_plaza"
+      "wd_solarpunk_harvest_plaza",
+      "hm_cerberus_fantasy_kennel_hall",
+      "hm_cerberus_cyberpunk_hound_park",
+      "hm_cerberus_solarpunk_guide_dog_meadow"
      ],
      "frames": [
       "waist_up",
@@ -56054,7 +57612,10 @@
       "wd_steampunk_opera_foyer",
       "wd_cyberpunk_capsule_flat",
       "wd_mecha_crew_cabin",
-      "wd_solarpunk_green_flat"
+      "wd_solarpunk_green_flat",
+      "hm_cerberus_fantasy_three_key_gate",
+      "hm_cerberus_steampunk_vault_lobby",
+      "hm_cerberus_mecha_last_airlock"
      ],
      "frames": [
       "waist_up",
@@ -56086,7 +57647,11 @@
       "wd_steampunk_palm_house",
       "wd_cyberpunk_hydro_market",
       "wd_mecha_hydro_farm",
-      "wd_solarpunk_roof_farm"
+      "wd_solarpunk_roof_farm",
+      "hm_cerberus_fantasy_pomegranate_court",
+      "hm_cerberus_cyberpunk_styx_pool",
+      "hm_cerberus_mecha_melt_tank",
+      "hm_cerberus_solarpunk_pomegranate_pool"
      ],
      "frames": [
       "chest_up",
@@ -56119,7 +57684,12 @@
       "wd_steampunk_bathing_beach",
       "wd_cyberpunk_sky_balcony",
       "wd_mecha_dome_beach",
-      "wd_solarpunk_wildflower_terrace"
+      "wd_solarpunk_wildflower_terrace",
+      "hm_cerberus_fantasy_under_gate_spring",
+      "hm_cerberus_steampunk_strongroom_bath",
+      "hm_cerberus_cyberpunk_styx_pool",
+      "hm_cerberus_mecha_returnees_hall",
+      "hm_cerberus_solarpunk_pomegranate_pool"
      ],
      "frames": [
       "waist_up",
@@ -56151,7 +57721,10 @@
       "wd_steampunk_observatory",
       "wd_cyberpunk_aquarium_bar",
       "wd_mecha_star_window",
-      "wd_solarpunk_stargazing_deck"
+      "wd_solarpunk_stargazing_deck",
+      "hm_cerberus_steampunk_vault_lobby",
+      "hm_cerberus_cyberpunk_three_door_landing",
+      "hm_cerberus_solarpunk_seed_vault_door"
      ],
      "frames": [
       "chest_up",
@@ -56183,7 +57756,11 @@
       "wd_steampunk_sleeper_car",
       "wd_cyberpunk_cat_tower",
       "wd_mecha_med_lounge",
-      "wd_solarpunk_repair_shop"
+      "wd_solarpunk_repair_shop",
+      "hm_cerberus_steampunk_night_watch_bunk",
+      "hm_cerberus_cyberpunk_cloakroom",
+      "hm_cerberus_mecha_warden_bunk",
+      "hm_cerberus_solarpunk_honey_kitchen"
      ],
      "frames": [
       "chest_up",
@@ -56206,7 +57783,8 @@
      ],
      "places": [
       "ll_cerberus_bronze_gate",
-      "ll_cerberus_asphodel_meadow"
+      "ll_cerberus_asphodel_meadow",
+      "hm_cerberus_fantasy_under_gate_spring"
      ],
      "worlds": [
       "lore"
@@ -56221,7 +57799,159 @@
       "cerberus"
      ]
     }
-   ]
+   ],
+   "home": {
+    "fantasy": [
+     {
+      "key": "three_key_gate",
+      "ko": "열쇠 구멍 셋인 산문 안쪽",
+      "base": "travel_camp",
+      "en": "the yard inside a giants' mountain gate — doors with three keyholes at three heights, a brazier, a camp bench, a rack of travellers' lanterns and snow blowing in at the gap",
+      "gear": true
+     },
+     {
+      "key": "kennel_hall",
+      "ko": "산문 사냥개들의 짚방",
+      "base": "cafe_dog",
+      "en": "a straw-floored hall for the gate hounds — big sleepy shepherd dogs, a table with a bowl of honey cakes, a wooden chair, collars on hooks and a deep window on the pass",
+      "indoor": true
+     },
+     {
+      "key": "pomegranate_court",
+      "ko": "석류나무 안뜰 장날",
+      "base": "festival_booth",
+      "en": "a pass-town courtyard on a fair day — booths of honey cake and split pomegranates, a trestle table, travellers in fur collars, bright awnings and one old tree in the middle",
+      "hide": true
+     },
+     {
+      "key": "under_gate_spring",
+      "ko": "산문 밑 검은 온천",
+      "base": "sea_cave_skylight",
+      "en": "a hot spring in the cave below the mountain gate — black glassy water, a ledge of smooth basalt, clay oil lamps in threes and a single shaft of daylight from above"
+     }
+    ],
+    "steampunk": [
+     {
+      "key": "vault_lobby",
+      "ko": "지하 은행 셋째 자물쇠 앞",
+      "base": "escape_room",
+      "en": "the antechamber of an underground bank — a circular vault door with three brass wheels, a folding desk and chair, pressure pipes along the tiles and a covered plate ringed with crumbs",
+      "indoor": true
+     },
+     {
+      "key": "night_watch_bunk",
+      "ko": "야간 경비원 숙직실",
+      "base": "capsule_hotel",
+      "en": "a night warden's bunk room thirty floors down — a built-in bed with a red blanket, a gas globe, three key rings on three hooks and a music box on the ledge",
+      "indoor": true
+     },
+     {
+      "key": "caged_lift_cafe",
+      "ko": "승강기 옆 꿀과자 찻집",
+      "base": "street_cafe",
+      "en": "a tiny tea counter beside a bank's caged lift — honey pastries under glass domes, two high stools, bank clerks on their break and steam from a brass urn",
+      "indoor": true,
+      "hide": true
+     },
+     {
+      "key": "strongroom_bath",
+      "ko": "옛 금고 안 목욕탕",
+      "base": "spa_hammam",
+      "en": "a bathhouse built inside a retired strongroom — a round steel door standing open, a warm stone slab, a pool edged in black tile, polished deposit boxes and three amber lamps",
+      "indoor": true
+     }
+    ],
+    "cyberpunk": [
+     {
+      "key": "three_door_landing",
+      "ko": "문 셋 있는 클럽 계단참",
+      "base": "night_club",
+      "en": "a basement club landing with three steel doors outlined in red, green and white — a rope of light, a leaning rail, a queue down the steps and bass shivering in puddles",
+      "indoor": true,
+      "hide": true
+     },
+     {
+      "key": "cloakroom",
+      "ko": "클럽 물품 보관실",
+      "base": "home_closet",
+      "en": "the cloakroom behind a megacity club — racks of glowing raincoats, a stool, a shelf of helmets, a tin of honey cakes and the muffled beat through the wall",
+      "indoor": true
+     },
+     {
+      "key": "hound_park",
+      "ko": "로봇개 산책시키는 옥상",
+      "base": "zoo_feeding",
+      "en": "a rooftop run where neighbours bring their real and robot dogs — a low rail, artificial turf, water bowls, glowing collars darting about and towers fading into haze",
+      "hide": true
+     },
+     {
+      "key": "styx_pool",
+      "ko": "검은 물 지하 수영 바",
+      "base": "beach_club",
+      "en": "an after-hours swim club beside a black underground canal — dark mirror-still water, cushioned loungers, a low table with split pomegranates and one line of red light along the edge"
+     }
+    ],
+    "mecha": [
+     {
+      "key": "last_airlock",
+      "ko": "월면 기지 마지막 기밀문",
+      "base": "maintenance_shed",
+      "en": "the lowest airlock of a moon base — a three-leaf pressure door, a tool bench, crates stacked by the wall, a broad-chested black frame at rest and frost along the seals",
+      "indoor": true,
+      "gear": true
+     },
+     {
+      "key": "warden_bunk",
+      "ko": "기밀문 옆 당직 침상",
+      "base": "travel_lodge",
+      "en": "a warden's duty room beside the airlock — a fold-down bed, a small table with a cake tin, three indicator lamps, a wool blanket and a thick round window on grey hills",
+      "indoor": true
+     },
+     {
+      "key": "returnees_hall",
+      "ko": "돌아온 사람 세는 입구 홀",
+      "base": "travel_airport",
+      "en": "the arrivals hall of a moon base — tired crews filing through a gate with their helmets off, a row of seats, a counting rail, warm floor lights and relatives waving",
+      "indoor": true,
+      "hide": true
+     },
+     {
+      "key": "melt_tank",
+      "ko": "월면 얼음 녹이는 수조",
+      "base": "water_dive_pool",
+      "en": "a deep tank of melted moon ice — black clear water, three rings of light at three depths, a curved glass wall, slow bubbles and a small grey crater view beyond",
+      "indoor": true
+     }
+    ],
+    "solarpunk": [
+     {
+      "key": "seed_vault_door",
+      "ko": "언덕 씨앗 금고 문 앞",
+      "base": "lodge_terrace",
+      "en": "the terrace before a seed vault set in a green hill — a round door of pale timber and glass, wild thyme, a bench with a covered cake dish and solar orchards below"
+     },
+     {
+      "key": "honey_kitchen",
+      "ko": "꿀떡 굽는 마을 화덕",
+      "base": "bakery_kitchen",
+      "en": "a neighbourhood bakehouse with a solar oven — trays of honey cakes, a long pale counter, volunteers dusting flour, jars of thyme honey and a doorway full of light",
+      "indoor": true,
+      "hide": true
+     },
+     {
+      "key": "guide_dog_meadow",
+      "ko": "안내견 뛰노는 풀밭",
+      "base": "baseball_diamond",
+      "en": "an open meadow where guide dogs are trained — low white hoops in short grass, a water trough, a wooden kerb, three puppies chasing one ball and slim wind towers"
+     },
+     {
+      "key": "pomegranate_pool",
+      "ko": "석류나무 그늘 수영장",
+      "base": "water_resort",
+      "en": "a clear pool in a terraced pomegranate orchard — smooth pale edge, woven recycled-fibre loungers, red fruit reflected in the water and a hillside of glinting solar leaves"
+     }
+    ]
+   }
   },
   "carbuncle": {
    "land_en": "the dry north of Chile in miners' tales — mine mouths open to the stars, white salt lakes under volcanoes, mule roads between adobe halts, thorny calafate bushes and dunes where a small red light goes on and off",
@@ -56302,7 +58032,9 @@
       "wd_steampunk_lending_library",
       "wd_cyberpunk_late_office",
       "wd_mecha_briefing_room",
-      "wd_solarpunk_seed_library"
+      "wd_solarpunk_seed_library",
+      "hm_carbuncle_fantasy_stone_nest",
+      "hm_carbuncle_cyberpunk_tunnel_hideout"
      ],
      "frames": [
       "chest_up",
@@ -56332,7 +58064,9 @@
       "wd_steampunk_bandstand_park",
       "wd_cyberpunk_blossom_canal",
       "wd_mecha_colony_park",
-      "wd_solarpunk_wildflower_terrace"
+      "wd_solarpunk_wildflower_terrace",
+      "hm_carbuncle_mecha_night_basin",
+      "hm_carbuncle_solarpunk_cactus_steps"
      ],
      "frames": [
       "waist_up",
@@ -56364,7 +58098,10 @@
       "wd_steampunk_canal_quay",
       "wd_cyberpunk_farm_lift",
       "wd_mecha_ring_shuttle",
-      "wd_solarpunk_wetland_boardwalk"
+      "wd_solarpunk_wetland_boardwalk",
+      "hm_carbuncle_fantasy_crystal_gallery",
+      "hm_carbuncle_steampunk_lamp_cage",
+      "hm_carbuncle_solarpunk_night_market_dim"
      ],
      "frames": [
       "waist_up",
@@ -56397,7 +58134,10 @@
       "wd_steampunk_opera_foyer",
       "wd_cyberpunk_capsule_flat",
       "wd_mecha_sim_room",
-      "wd_solarpunk_green_flat"
+      "wd_solarpunk_green_flat",
+      "hm_carbuncle_steampunk_lamp_cage",
+      "hm_carbuncle_cyberpunk_data_vault",
+      "hm_carbuncle_solarpunk_star_dome"
      ],
      "frames": [
       "waist_up",
@@ -56429,7 +58169,11 @@
       "wd_steampunk_tea_room",
       "wd_cyberpunk_noodle_bar",
       "wd_mecha_ring_cafe",
-      "wd_solarpunk_forest_cafe"
+      "wd_solarpunk_forest_cafe",
+      "hm_carbuncle_fantasy_gem_cutters_row",
+      "hm_carbuncle_steampunk_pit_head_canteen",
+      "hm_carbuncle_mecha_crawler_bunks",
+      "hm_carbuncle_solarpunk_night_market_dim"
      ],
      "frames": [
       "chest_up",
@@ -56461,7 +58205,10 @@
       "wd_cyberpunk_sky_balcony",
       "wd_mecha_hydro_farm",
       "wd_solarpunk_rain_garden",
-      "glamping_deck"
+      "glamping_deck",
+      "hm_carbuncle_fantasy_colour_river",
+      "hm_carbuncle_cyberpunk_coolant_springs",
+      "hm_carbuncle_mecha_brine_pool"
      ],
      "frames": [
       "chest_up",
@@ -56493,7 +58240,11 @@
       "wd_steampunk_workshop",
       "wd_cyberpunk_roof_shrine",
       "wd_mecha_star_window",
-      "wd_solarpunk_stargazing_deck"
+      "wd_solarpunk_stargazing_deck",
+      "hm_carbuncle_fantasy_stone_nest",
+      "hm_carbuncle_steampunk_copper_pool",
+      "hm_carbuncle_cyberpunk_tunnel_hideout",
+      "hm_carbuncle_solarpunk_cactus_steps"
      ],
      "frames": [
       "waist_up",
@@ -56526,7 +58277,12 @@
       "wd_steampunk_shop_arcade",
       "wd_cyberpunk_mod_shop",
       "wd_mecha_parts_shop",
-      "wd_solarpunk_repair_shop"
+      "wd_solarpunk_repair_shop",
+      "hm_carbuncle_fantasy_crystal_gallery",
+      "hm_carbuncle_steampunk_assay_office",
+      "hm_carbuncle_cyberpunk_salvage_bench",
+      "hm_carbuncle_mecha_core_library",
+      "hm_carbuncle_solarpunk_salt_pool"
      ],
      "frames": [
       "chest_up",
@@ -56559,7 +58315,12 @@
       "wd_steampunk_observatory",
       "wd_cyberpunk_hover_ferry",
       "wd_mecha_earth_bar",
-      "wd_solarpunk_lake_sauna"
+      "wd_solarpunk_lake_sauna",
+      "hm_carbuncle_fantasy_colour_river",
+      "hm_carbuncle_steampunk_copper_pool",
+      "hm_carbuncle_cyberpunk_coolant_springs",
+      "hm_carbuncle_mecha_brine_pool",
+      "hm_carbuncle_solarpunk_salt_pool"
      ],
      "frames": [
       "chest_up",
@@ -56591,7 +58352,11 @@
       "wd_steampunk_market_hall",
       "wd_cyberpunk_stair_market",
       "wd_mecha_cargo_court",
-      "wd_solarpunk_timber_market"
+      "wd_solarpunk_timber_market",
+      "hm_carbuncle_fantasy_gem_cutters_row",
+      "hm_carbuncle_steampunk_assay_office",
+      "hm_carbuncle_cyberpunk_salvage_bench",
+      "hm_carbuncle_mecha_core_library"
      ],
      "frames": [
       "chest_up",
@@ -56623,7 +58388,10 @@
       "wd_steampunk_clock_rooftops",
       "wd_cyberpunk_roof_dojo",
       "wd_mecha_frame_hangar",
-      "wd_solarpunk_sky_bridge"
+      "wd_solarpunk_sky_bridge",
+      "hm_carbuncle_steampunk_pit_head_canteen",
+      "hm_carbuncle_cyberpunk_data_vault",
+      "hm_carbuncle_mecha_crawler_bunks"
      ],
      "frames": [
       "waist_up",
@@ -56647,7 +58415,9 @@
      ],
      "places": [
       "ll_carbuncle_star_plateau",
-      "ll_carbuncle_calafate_thicket"
+      "ll_carbuncle_calafate_thicket",
+      "hm_carbuncle_mecha_night_basin",
+      "hm_carbuncle_solarpunk_star_dome"
      ],
      "worlds": [
       "lore"
@@ -56662,7 +58432,156 @@
       "carbuncle"
      ]
     }
-   ]
+   ],
+   "home": {
+    "fantasy": [
+     {
+      "key": "crystal_gallery",
+      "ko": "집채만 한 수정 회랑",
+      "base": "travel_trail",
+      "en": "a gallery of giant crystals under a mountain — clusters taller than houses, a narrow path of flat stones, a rope handline, a ledge to rest on and drifting coloured sparks"
+     },
+     {
+      "key": "colour_river",
+      "ko": "빛깔 모이는 지하 강",
+      "base": "water_river",
+      "en": "an underground river that catches every gem's colour — slow luminous water, smooth stones, a low carved railing, glow-moths over the surface and a rope bridge high above"
+     },
+     {
+      "key": "gem_cutters_row",
+      "ko": "보석 깎는 장인 골목",
+      "base": "street_shop",
+      "en": "a gem-cutters' shop in an undermountain city — velvet trays of uncut stones, treadle wheels, dwarven customers arguing prices, a stone counter and a window onto lantern-lit bridges",
+      "indoor": true,
+      "hide": true
+     },
+     {
+      "key": "stone_nest",
+      "ko": "바위틈 숨은 침실",
+      "base": "glamping_tent",
+      "en": "a hidden sleeping hollow between two boulders — a nest of furs and cushions, a curtain for a door, a low rock wall set with garnets and one ember-red glow",
+      "indoor": true
+     }
+    ],
+    "steampunk": [
+     {
+      "key": "lamp_cage",
+      "ko": "갱 승강기와 등 선반",
+      "base": "orbit_elevator_car",
+      "en": "a mine lift cage with folding brass gates — a slatted bench, a shelf of polished safety lamps, cables humming and walls of blue-green copper ore sliding past the bars",
+      "indoor": true
+     },
+     {
+      "key": "assay_office",
+      "ko": "광석 시험소",
+      "base": "potion_lab",
+      "en": "a mine assay office — little crucibles and scales, a worktable of ore samples, glass jars of coloured salts, a high chair and a gaslight with a green shade",
+      "indoor": true
+     },
+     {
+      "key": "pit_head_canteen",
+      "ko": "갱 입구 광부 식당",
+      "base": "street_diner",
+      "en": "the pit-head canteen of a copper town — miners with lamps on their belts, long tables, enamel mugs, a hot counter and big windows on the winding tower",
+      "indoor": true,
+      "hide": true
+     },
+     {
+      "key": "copper_pool",
+      "ko": "구릿빛 물 고인 채석장",
+      "base": "rock_pools",
+      "en": "a flooded old quarry with copper-green water — flat warm rocks, shallow shelves, a wooden ladder, an idle steam crane on the rim and high desert sky"
+     }
+    ],
+    "cyberpunk": [
+     {
+      "key": "data_vault",
+      "ko": "버려진 서버 금고",
+      "base": "dive_den",
+      "en": "an abandoned data vault — aisles of dead server towers furred with dust, a salvaged reclining chair, gold-edged boards spilling from a cabinet and black water like glass on the floor",
+      "indoor": true
+     },
+     {
+      "key": "salvage_bench",
+      "ko": "폐부품 보석상",
+      "base": "nail_salon",
+      "en": "a salvage jeweller's booth in an underground arcade — trays of glittering chips and copper wire, a magnifier lamp, two chairs at a small table and browsers three deep",
+      "indoor": true,
+      "hide": true
+     },
+     {
+      "key": "tunnel_hideout",
+      "ko": "터널 끝 은신처",
+      "base": "home_bedroom",
+      "en": "a secret den at the end of a cable tunnel — a mattress of folded quilts, a blackout curtain, shelves of scavenged gems and a single red lamp the size of a coin",
+      "indoor": true
+     },
+     {
+      "key": "coolant_springs",
+      "ko": "서버 냉각수 온천",
+      "base": "water_indoor_pool",
+      "en": "a cooling pool beneath a buried server farm — warm turquoise water, a grated edge, tiny repair drones blinking like fireflies, thick pipes and a long observation window",
+      "indoor": true
+     }
+    ],
+    "mecha": [
+     {
+      "key": "night_basin",
+      "ko": "사막 행성의 밤 시추장",
+      "base": "travel_dunes",
+      "en": "a night drilling site on a desert planet — rippled indigo dunes, glassy salt plates, a ring of dim sensor stakes, a shell-backed frame half buried and two small moons"
+     },
+     {
+      "key": "core_library",
+      "ko": "시추 표본 도서관",
+      "base": "library_reading",
+      "en": "a survey ship's core-sample library — long clear tubes of banded rock on shelves, a reading table with a lamp, padded chairs and a dust-gold desert through the porthole",
+      "indoor": true
+     },
+     {
+      "key": "crawler_bunks",
+      "ko": "탐사 크롤러 침상칸",
+      "base": "train_sleeper",
+      "en": "the bunk car of a desert crawler — stacked berths with curtains, a folding table, off-shift drillers whispering over cards, a warm red lamp and dark dunes rolling past",
+      "indoor": true,
+      "hide": true
+     },
+     {
+      "key": "brine_pool",
+      "ko": "소금 결정 온천",
+      "base": "hotspring_pool",
+      "en": "a warm brine pool on a desert planet — rose-coloured water, a rim of white salt crystals smooth enough to sit on, a clear wind dome and glowing dust drifting outside"
+     }
+    ],
+    "solarpunk": [
+     {
+      "key": "star_dome",
+      "ko": "불 끈 마을의 천문대",
+      "base": "planetarium",
+      "en": "the inside of a desert observatory with its white dome half open — reclining seats, a slim telescope, dim red floor lights and the whole southern sky above a darkened town",
+      "indoor": true
+     },
+     {
+      "key": "cactus_steps",
+      "ko": "안개 그물 선인장 정원",
+      "base": "sculpture_park",
+      "en": "a terraced cactus garden fed by fog nets — curved clay benches, round stones, flowering prickly pears, silver mesh sails holding dew and pale domes on the hill"
+     },
+     {
+      "key": "night_market_dim",
+      "ko": "별밤의 어두운 장터",
+      "base": "amuse_night",
+      "en": "a town market held with its lamps turned low for the stars — amber glow-lines on the paving, stalls of fruit and silver, neighbours speaking softly and a wide dark sky",
+      "hide": true
+     },
+     {
+      "key": "salt_pool",
+      "ko": "염호 물빛 옥상 풀",
+      "base": "water_infinity",
+      "en": "a mineral pool on the edge of a desert town — pale turquoise water level with the horizon, a smooth clay-white rim, a shade sail and volcano cones far away"
+     }
+    ]
+   }
   },
   "golem": {
    "land_en": "old Prague and its river — clay banks along the Vltava, a long stone bridge with towers, narrow gabled lanes, well courts, kiln yards and mill weirs",
@@ -56742,7 +58661,12 @@
       "wd_cyberpunk_capsule_flat",
       "wd_mecha_crew_laundry",
       "wd_solarpunk_community_kitchen",
-      "spa_jjimjil"
+      "spa_jjimjil",
+      "hm_golem_fantasy_clay_bank",
+      "hm_golem_steampunk_canal_lock",
+      "hm_golem_cyberpunk_sunken_plaza",
+      "hm_golem_mecha_dust_washdown",
+      "hm_golem_solarpunk_clay_lake"
      ],
      "frames": [
       "three_quarter",
@@ -56773,7 +58697,11 @@
       "wd_cyberpunk_stair_market",
       "wd_mecha_cargo_court",
       "wd_solarpunk_timber_market",
-      "flower_shop"
+      "flower_shop",
+      "hm_golem_fantasy_bridge_middle",
+      "hm_golem_steampunk_luggage_hall",
+      "hm_golem_mecha_miners_mess",
+      "hm_golem_solarpunk_builders_lunch"
      ],
      "frames": [
       "waist_up",
@@ -56804,7 +58732,10 @@
       "wd_cyberpunk_winter_bridge_fair",
       "wd_mecha_med_lounge",
       "wd_solarpunk_lake_sauna",
-      "ice_rink"
+      "ice_rink",
+      "hm_golem_fantasy_quiet_kiln_house",
+      "hm_golem_steampunk_brickworks",
+      "hm_golem_cyberpunk_blanket_hall"
      ],
      "cseason": "^winter$",
      "frames": [
@@ -56836,7 +58767,8 @@
       "wd_cyberpunk_sky_balcony",
       "wd_mecha_star_window",
       "wd_solarpunk_sky_bridge",
-      "home_entry"
+      "home_entry",
+      "hm_golem_cyberpunk_shelter_ramp"
      ],
      "times": [
       "past_midnight"
@@ -56870,7 +58802,10 @@
       "wd_cyberpunk_mod_shop",
       "wd_mecha_parts_shop",
       "wd_solarpunk_repair_shop",
-      "museum_workshop"
+      "museum_workshop",
+      "hm_golem_steampunk_porters_room",
+      "hm_golem_cyberpunk_gold_repair",
+      "hm_golem_mecha_clay_greenroom"
      ],
      "frames": [
       "chest_up",
@@ -56901,7 +58836,11 @@
       "wd_cyberpunk_maglev_car",
       "wd_mecha_launch_deck",
       "wd_solarpunk_tidal_pier",
-      "street_station"
+      "street_station",
+      "hm_golem_fantasy_giants_smithy",
+      "hm_golem_cyberpunk_shelter_ramp",
+      "hm_golem_mecha_red_corridor",
+      "hm_golem_solarpunk_rammed_wall_yard"
      ],
      "frames": [
       "waist_up",
@@ -56932,7 +58871,9 @@
       "wd_cyberpunk_blossom_canal",
       "wd_mecha_colony_park",
       "wd_solarpunk_forest_cafe",
-      "ul_overpass"
+      "ul_overpass",
+      "hm_golem_mecha_miners_mess",
+      "hm_golem_solarpunk_earth_house"
      ],
      "frames": [
       "chest_up",
@@ -56963,7 +58904,11 @@
       "wd_cyberpunk_hover_ferry",
       "wd_mecha_hydro_farm",
       "wd_solarpunk_wetland_boardwalk",
-      "water_river"
+      "water_river",
+      "hm_golem_fantasy_clay_bank",
+      "hm_golem_steampunk_canal_lock",
+      "hm_golem_cyberpunk_sunken_plaza",
+      "hm_golem_solarpunk_clay_lake"
      ],
      "frames": [
       "three_quarter",
@@ -56994,7 +58939,10 @@
       "wd_cyberpunk_ink_parlour",
       "wd_mecha_crew_cabin",
       "wd_solarpunk_green_flat",
-      "studio_art"
+      "studio_art",
+      "hm_golem_steampunk_brickworks",
+      "hm_golem_cyberpunk_gold_repair",
+      "hm_golem_mecha_clay_greenroom"
      ],
      "frames": [
       "chest_up",
@@ -57025,7 +58973,10 @@
       "wd_cyberpunk_noodle_bar",
       "wd_mecha_mess_deck",
       "wd_solarpunk_harvest_plaza",
-      "street_diner"
+      "street_diner",
+      "hm_golem_fantasy_giants_smithy",
+      "hm_golem_mecha_red_corridor",
+      "hm_golem_solarpunk_builders_lunch"
      ],
      "frames": [
       "waist_up",
@@ -57056,7 +59007,10 @@
       "wd_cyberpunk_sky_tram",
       "wd_mecha_spaceport",
       "wd_solarpunk_garden_canal",
-      "ul_underpass"
+      "ul_underpass",
+      "hm_golem_fantasy_bridge_middle",
+      "hm_golem_steampunk_luggage_hall",
+      "hm_golem_solarpunk_rammed_wall_yard"
      ],
      "frames": [
       "three_quarter",
@@ -57087,7 +59041,12 @@
       "wd_cyberpunk_cat_tower",
       "wd_mecha_ring_lake",
       "wd_solarpunk_wildflower_terrace",
-      "campus_lawn"
+      "campus_lawn",
+      "hm_golem_fantasy_quiet_kiln_house",
+      "hm_golem_steampunk_porters_room",
+      "hm_golem_cyberpunk_blanket_hall",
+      "hm_golem_mecha_dust_washdown",
+      "hm_golem_solarpunk_earth_house"
      ],
      "frames": [
       "waist_up",
@@ -57098,7 +59057,159 @@
       "golem"
      ]
     }
-   ]
+   ],
+   "home": {
+    "fantasy": [
+     {
+      "key": "bridge_middle",
+      "ko": "이끼 낀 돌다리 한가운데",
+      "base": "travel_lookout",
+      "en": "the middle of a massive stone bridge — mossy parapets, a toll tower with a tiled spire, carters and pedlars streaming past, a broad brown river and a castle hill of roofs",
+      "hide": true
+     },
+     {
+      "key": "clay_bank",
+      "ko": "발자국 남는 강가 진흙터",
+      "base": "water_beach",
+      "en": "a smooth clay bank on a wide river — warm shallow water, soft ochre ground that keeps every footprint, driftwood, a moored raft and thirty stone arches in the distance"
+     },
+     {
+      "key": "giants_smithy",
+      "ko": "거인용 화덕 있는 대장간",
+      "base": "repair_kiosk",
+      "en": "a castle smithy built for giants — an oversized anvil, a hearth like a doorway, a heavy workbench, hammers on wall pegs and a high window with swallows",
+      "indoor": true,
+      "gear": true
+     },
+     {
+      "key": "quiet_kiln_house",
+      "ko": "가마 옆 따뜻한 방",
+      "base": "home_living",
+      "en": "a small room warmed by the kiln behind its wall — a deep armchair, a rag rug, a table with one gold-mended cup, clay pots on the sill and slow afternoon quiet",
+      "indoor": true
+     }
+    ],
+    "steampunk": [
+     {
+      "key": "luggage_hall",
+      "ko": "트렁크 산더미 도착 홀",
+      "base": "street_station",
+      "en": "the luggage hall of a great steam terminus — a pyramid of trunks and hatboxes, brass trolleys, a porter's bench, hurrying passengers and a black engine sighing under the glass",
+      "indoor": true,
+      "hide": true
+     },
+     {
+      "key": "porters_room",
+      "ko": "수석 짐꾼의 쉼방",
+      "base": "bath_changing",
+      "en": "the porters' rest room at a railway terminus — lockers of polished wood, a long bench, caps on hooks, a chipped teapot and a round window over the platforms",
+      "indoor": true
+     },
+     {
+      "key": "brickworks",
+      "ko": "벽돌 굽는 증기 공장",
+      "base": "pottery_studio",
+      "en": "a steam brickworks — a slowly turning wheel, a worktable of wet clay, rows of terracotta bricks on racks, a stool and heat shimmering at the kiln mouth",
+      "indoor": true
+     },
+     {
+      "key": "canal_lock",
+      "ko": "운하 갑문 물웅덩이",
+      "base": "harbour_jetty",
+      "en": "the basin beside a steam-powered canal lock — a broad stone edge over deep green water, iron bollards, a narrowboat waiting and mist pouring from the great gates"
+     }
+    ],
+    "cyberpunk": [
+     {
+      "key": "shelter_ramp",
+      "ko": "침수 구역 대피소 입구",
+      "base": "stage_open_air",
+      "en": "the entrance ramp of a flood shelter in the drowned under-levels — a round blast door, sandbags like seats, volunteers with stacked blankets, cables overhead and black water at the foot",
+      "hide": true
+     },
+     {
+      "key": "blanket_hall",
+      "ko": "대피소 온기 나눔방",
+      "base": "spa_jjimjil",
+      "en": "a heated-floor room deep in a flood shelter — thick mats, folded blankets, a big clay water jar, soft orange lamps and steam on the pipes along the wall",
+      "indoor": true
+     },
+     {
+      "key": "gold_repair",
+      "ko": "금 때우는 수선 노점",
+      "base": "street_bookstall",
+      "en": "a mending stall under an elevated road — cracked cups and screens rejoined with glowing gold seams, a small table, a stool, a patient queue and rain beyond the awning",
+      "hide": true
+     },
+     {
+      "key": "sunken_plaza",
+      "ko": "물에 잠긴 광장 수영터",
+      "base": "water_infinity",
+      "en": "a drowned plaza now used for swimming — clear dark water over old paving, a concrete rim, tilted street lamps still glowing below the surface and towers rising straight out"
+     }
+    ],
+    "mecha": [
+     {
+      "key": "red_corridor",
+      "ko": "버티는 기체 뒤 안전 복도",
+      "base": "weight_room",
+      "en": "a hangar corner where heavy-frame pilots train — racks of weights, a padded bench, a squat round-shouldered frame standing guard and red planet light through the hatch",
+      "indoor": true,
+      "gear": true
+     },
+     {
+      "key": "clay_greenroom",
+      "ko": "콜로니 흙 만지는 방",
+      "base": "museum_workshop",
+      "en": "a colony room where miners shape red planet clay after shifts — a round worktable, little lopsided bowls, a stool, a lamp like a sun and dust on the window",
+      "indoor": true
+     },
+     {
+      "key": "miners_mess",
+      "ko": "교대 광부들의 식탁",
+      "base": "street_diner",
+      "en": "the shift canteen of a mining colony — orange-suited miners shoulder to shoulder, long bolted tables, trays of dumplings, a serving counter and a wide pane over the pit",
+      "indoor": true,
+      "hide": true
+     },
+     {
+      "key": "dust_washdown",
+      "ko": "붉은 먼지 씻는 물방",
+      "base": "home_bath",
+      "en": "a private wash-down bath beside a mine airlock — a deep square tub, red dust swirling out of clear water, a ribbed bulkhead, warm lamps and a neat stack of towels",
+      "indoor": true
+     }
+    ],
+    "solarpunk": [
+     {
+      "key": "rammed_wall_yard",
+      "ko": "다진 흙벽 짓는 마당",
+      "base": "skate_park",
+      "en": "a building yard of curving rammed-earth walls in coloured layers — smooth ramps of packed clay, timber forms, a low ledge, swallows at the eaves and planted towers beyond"
+     },
+     {
+      "key": "earth_house",
+      "ko": "흙벽 집 볕 드는 창가",
+      "base": "window_seat",
+      "en": "a deep window seat in a rammed-earth house — striped ochre walls, linen cushions, a gold-mended bowl of figs, a skylight and a quiet river outside the glass",
+      "indoor": true
+     },
+     {
+      "key": "builders_lunch",
+      "ko": "흙집 동네 점심 식탁",
+      "base": "stage_wedding",
+      "en": "a long shared lunch in a half-finished community hall — builders and future neighbours at one table, bright chairs, bowls of salad, open window frames and wall forms stacked neatly",
+      "indoor": true,
+      "hide": true
+     },
+     {
+      "key": "clay_lake",
+      "ko": "강가 진흙 놀이 물터",
+      "base": "travel_lake",
+      "en": "a clean clay-bottomed swimming bay on a city river — warm shallow water, a soft grass bank, a curved earthen breakwater, smooth ochre stones and solar boats gliding by"
+     }
+    ]
+   }
   }
  },
  "tree_parts": {

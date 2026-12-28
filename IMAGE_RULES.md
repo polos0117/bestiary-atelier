@@ -72,6 +72,8 @@ node tools/casual-plan.cjs <신수> --world <세계> --lower 3=moderate[,90=low]
 node tools/prompt-pack.cjs stage-casual <신수> <세계> <번호> <png> --plan pack/<신수>/casual [--generation <json>] --img ../bestiary-atelier-img --img2 ../bestiary-atelier-img-2 --img3 ../bestiary-atelier-img-3 --img4 ../bestiary-atelier-img-4 --img5 ../bestiary-atelier-img-5
 ```
 
+장소 고르기(2026-12-28 사용자 「일상컷도 반복되는 장면이 많은거 같아」 → 「장소 둘 다 진행」): 장소 무게는 그 세계의 최근 스물네 묶음에서 쓴 횟수로 보고, 바로 앞 여섯 묶음(신수 × 화풍 — 안 그린 계획도)이 쓴 곳 · 그려 놓으면 같은 곳은 거의 안 고른다. 그래서 신수를 이어 짤 때는 **앞 신수의 계획 폴더를 `pack/` 에 두거나 기록을 먼저 올리고(git pull) 다음 신수를 짠다** — 안 그러면 앞 신수가 쓴 곳을 모른다. 신수별 장소(표 `creatures.<신수>.home.<세계>`, 열쇠 `hm_<신수>_<세계>_<k>`)가 있는 신수는 그곳이 묶음에 서너 장 먼저 든다.
+
 계획기가 읽는 것(2026-12-09 — 사용자 「중복 조사」): 그림 저장소 `records/` 전체 쓴 횟수(화풍 이름에 숫자가 든 판 · `_r2` · `api25` 포함, 저장소가 없으면 멈춘다 — 일부러 비우려면 `--usage none`) · 그 신수 다른 세계 컷(`--records` 를 줘도 그림 저장소 · `--out` 계획 폴더에서 같이) · 아직 안 그린 다른 신수 계획(기본 `pack/` 과 `--out` 의 두 칸 위를 네 칸까지 — `--pending` 으로 바꾸거나 `none`). 무엇을 읽었는지는 `plan.json` 의 `read`.
 
 - 그리기 — GPT 세션은 사용자가 세계 그림을 고른 세계면 이어서 그린다(`docs/GPT_WORLD.md` 5, 사용자 2026-12-05 「응 이어서 그리게 바꿔줘」). **API 로는 사용자가 신수 · 세계 · 장 수를 말했을 때만**(크레딧). 어느 쪽이든 사람이 본 뒤 올린다. 크기는 계획의 화면비(1024×1536 · 1024×1024 · 1536×1024).

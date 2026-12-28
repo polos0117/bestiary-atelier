@@ -76,6 +76,25 @@ for (const k of FILLED) {
   for (const e of G.events) if (String(e.en || '').split(/\s+/).length < EVENT_WORDS) thin.push(k + ' 사건 ' + e.key);
   for (const r of G.lore_land) if (String(r.en || '').split(/\s+/).length < LAND_WORDS) thin.push(k + ' 땅 ' + r.key);
   for (const r of G.lore_land) { for (const f of ['key', 'ko', 'base', 'en']) assert(r[f], k + '.lore_land.' + r.key + ': ' + f); assert(treeHas(r.base), k + '.lore_land.' + r.key + ': 받침'); }
+  /* 신수별 장소(home, 2026-12-28) — 있으면 다섯 세계 모두 넷 이상(물가 하나씩은 — 수영복 칸이 세계 목록의 한두 곳으로 몰렸다), 글 분량 · 받침 · 금지 낱말 · 한 신수 안에서 같은 열쇠 없음 */
+  if (G.home) {
+    assert.deepEqual(Object.keys(G.home).sort(), WORLDS.filter(w => w !== 'lore').sort(), k + '.home: 다섯 세계 모두');
+    const hk = new Set();
+    for (const [w, rows] of Object.entries(G.home)) {
+      assert(rows.length >= 4, `${k}.home.${w}: 넷 이상`);
+      assert(rows.some(r => (T2.v2.places[r.base] || []).some(f => /water/.test(f))), `${k}.home.${w}: 물가 하나`);
+      const re = P.bannedRe(BC, w);
+      for (const r of rows) {
+        const at = `${k}.home.${w}.${r.key}`, en = String(r.en || '');
+        for (const f of ['key', 'ko', 'base', 'en']) assert(r[f], at + ': ' + f);
+        assert(treeHas(r.base), at + ': 받침'); assert(!hk.has(r.key), at + ': 열쇠가 겹친다'); hk.add(r.key);
+        if (en.split(/\s+/).length < EVENT_WORDS) thin.push(k + ' 신수 장소 ' + r.key);
+        assert(!re || !re.test(en), at + ': 금지 낱말 「' + ((en.match(re) || [''])[0]) + '」');
+        assert(!/\b(girl|teen|child|children|kids?|schoolgirl|academy)\b/i.test(en), at + ': 미성년 낱말');
+        assert(C2.place(T2, `hm_${k}_${w}_${r.key}`), at + ': 트리에 붙는다');
+      }
+    }
+  }
   for (const e of G.events) {
     const at = k + '.events.' + e.key;
     for (const f of ['key', 'kind', 'ko', 'en', 'places', 'frames']) assert(e[f] && (!Array.isArray(e[f]) || e[f].length), at + ': ' + f);

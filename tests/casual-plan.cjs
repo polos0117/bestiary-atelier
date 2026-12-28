@@ -450,6 +450,14 @@ function trimS(s) { return String(s).replace(/\s+/g, ' ').trim(); }
     for (const p of g.places) assert(gen.has(p), 'similar_places ' + k + ' — 없는 장소 ' + p);
     for (const w of g.worlds || []) assert(WORLDS.includes(w), 'similar_places ' + k + ' — 세계 ' + w);
   }
+  /* 최근 장소(near) · 신수별 장소(home) — 2026-12-28 사용자 「장소 둘 다 진행」: 최근 스물넷 묶음 안에서만 세고, 바로 앞 여섯 묶음이 쓴 곳은 LAST_W, 그 세계 것만 */
+  { const sets = Array.from({ length: 30 }, (_, i) => ({ world: 'mecha', order: '1|' + String(i).padStart(2, '0'), places: ['p' + i, 'same'] })), n = M.nearPlaces([...sets, { world: 'fantasy', order: '9', places: ['elsewhere'] }], 'mecha');
+    assert.equal(n.place.same, M.NEAR_SETS); assert(!n.place.p0 && n.place.p29 === 1 && !n.place.elsewhere, '최근 묶음 · 그 세계만 센다');
+    assert.equal(Object.keys(n.last).filter(k => k !== 'same').length, M.LAST_SETS, '바로 앞 묶음'); assert(n.last.p29 && !n.last.p20);
+    const cuts = [['a', 'mecha', 'cafe'], ['a', 'fantasy', 'home_kitchen']].map(([c, w, place]) => M.tagScene({ place }, w, c)), u = M.sceneUsage('', 'x', cuts, 'mecha');
+    assert(!u.near && !JSON.stringify(cuts).includes('_world'), '기록 없이(none) 짜면 옛 무게 · 세계 표는 기록에 안 남는다');
+    for (const k of Object.keys(P.placeIndex(BC)).filter(k => k.startsWith('hm_'))) { const pr = P.placeRow(BC, k), row = globalThis.AtelierCasualTreeV2.place(M.T2, k); assert(pr.creature && pr.world && row.worlds_only.length === 1 && row.worlds_only[0] === pr.world, k + ' — 그 신수 · 그 세계만');
+      assert.deepEqual(M.T2.v2.place_lands[k], [pr.creature], k); } }
   assert(M.looksSame('tube_post', 'wd_steampunk_tube_post_hall', 'steampunk'), '갓파 스팀펑크 2 · 5번 기송관 우체국은 한 묶음');
   assert(!M.looksSame('street_laundromat', 'ul_laundromat', 'fantasy') && M.looksSame('street_laundromat', 'ul_laundromat', 'lore'), '세계가 정해진 묶음은 그 세계에서만');
   assert.equal(M.SHAPE_OF.get('rail_rear'), M.SHAPE_OF.get('rail_rear_3q'), '난간 뒷모습 둘은 같은 꼴');

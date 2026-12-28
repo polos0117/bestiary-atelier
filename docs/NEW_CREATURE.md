@@ -56,6 +56,7 @@ JSON 은 파이썬으로 읽고 쓴다(`json.dump(…, ensure_ascii=False, inden
 ## 5. 일상컷 쪽
 - `data/bestiary-casual.json`
   - `creatures.<key>`: `land_en` · `sign_en` · `hide`{`conceal`,`giveaway`} · `lore_land` 여덟 곳(`base` 는 트리에 있는 장소 열쇠) · `events` 열둘 안팎(전설에서 나온 일 — `kind` · `exprs` · `frames` · `places` 는 표에 실제로 있는 값만, `types` 는 `["<key>"]`).
+  - `creatures.<key>.home`: 신수별 장소(2026-12-28 새 열 종부터) — 다섯 세계(전승 말고)마다 네 곳 이상 `{ key, ko, base, en, indoor?, hide?, gear? }`. 도시 공방 생활 장면의 신수판이다: 그 신수의 전승과 그 세계에서 맡은 일(설계표 `role` · `scene`)에서 나온, 그녀가 실제로 드나들 곳. 물가 하나(수영복 칸) · 쉬는 곳 · 사람 많은 곳(`hide`) · 일터나 바깥을 섞고, 여섯 세계에서 같은 곳을 옷만 갈아입히지 않는다. 글은 18 낱말 이상, 무엇이 있는지 여섯 가지 안팎(앉거나 기댈 것 하나는 꼭), 그 세계 금지 낱말 없이. 어울리는 자기 사건(`events[].places`)에 `hm_<key>_<세계>_<k>` 를 넣고, 세계 목록 · 일반 장소와 같은 곳으로 보이면 `similar_places` 에 묶는다.
   - `heritage.creatures.<key>`: 고향 옷 묶음(korea · china · japan … 없으면 `[]`).
   - `places.world.lore` 의 일반 전승 장소 — 같은 지역 신수가 붙은 곳의 `creatures` 목록에 더한다(동쪽: `mountain_shrine` · `village_well` · `bamboo_grove`).
   - 계절이 뜻인 사건(설 · 눈 · 한여름)은 그 계절로 묶는다(`cseason`, 장소 `seasons`).
