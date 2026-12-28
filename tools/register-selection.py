@@ -103,7 +103,7 @@ def main():
     out = ROOT / 'data/img.json'
     old = json.loads(out.read_text())
     design = json.loads((ROOT / 'data/bestiary-design.json').read_text())
-    roots = [Path(getattr(a, 'img' + (str(i + 1) if i else ''))) for i in range(4)]
+    roots = [Path(getattr(a, 'img' + (str(i + 1) if i else ''))) for i in range(len(REG.SHARDS))]
     merged, count = selected_registration(old, design, roots, a.card, a.world, a.style)
     if not a.check:
         out.write_text(serialize(merged), encoding='utf-8')

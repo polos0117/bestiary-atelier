@@ -5,6 +5,19 @@
 
 
 
+## 2026-12-28 · claude · 새 그림은 다섯째 그림 저장소(bestiary-atelier-img-5)로
+
+- tools/register-images.py — 사용자 「신수 이미지 저장소 4번으로 바꿔줘. 저장소는 만들어놨어.」: 저장소 목록의 4 번(첫 저장소가 0 번)은 새로 만든 bestiary-atelier-img-5 다. 저장소 목록에 img-5 · `--img5` 를 더하고 넷째를 닫는다(닫힌 저장소의 새 이름은 등록 실패). 바꾸기 전 넷째의 2975장은 모두 img.json 에 적혀 있었다. 기록은 그대로 첫 저장소
+- tools/register-selection.py — 저장소 수를 넷으로 박아 둔 것을 목록 길이로
+- tools/prompt-pack.cjs · tools/api-draw.cjs · tools/casual-plan.cjs — 새 webp 는 다섯째로, 참고 그림은 다섯째부터 찾는다. 옆에 img-5 가 없으면 올리기가 받으라고 멈춘다
+- lib/img.js · lib/dex.js · index.html — 그림 주소 목록에 img-5(where 4), dex.js ?v=18
+- .github/workflows/register-images.yml — img-5 를 받아(없어도 계속) `--img5` 로 등록
+- tests/prompt-pack.cjs — 새 그림이 다섯째 · where 4 로 가는지, 닫힌 넷째에 새 이름이 있으면 멈추는지, 다섯째 없이 where 를 지우지 않는지
+- IMAGE_RULES.md · AGENTS.md · docs/GPT_WORLD.md — GPT 세션은 img-5 를 옆에 받아야 한다. 모음 사이트 gallery-data.js 에도 다섯째 주소
+- docs/PATCH.md — 28일 항목 사이에 끼어 있던 미노타우르스 항목(27일)을 날짜 차례로 옮겼다(내용 그대로)
+
+
+
 ## 2026-12-28 · gpt · 마카라 솔라펑크 선택 6번과 일상컷 12장
 
 - 사용자 선택 6번(gpt2) 원본을 보존하고 공식 stage·stage-casual 및 선택 등록 스캐너로 세계컷과 일상컷 1~11·90의 WebP 품질 90과 생성 기록 13쌍을 등록했다. 공용 partial Git·별도 sparse worktree·전용 브랜치를 재사용하고 마카라 파일만 가져왔다.
@@ -13,6 +26,14 @@
 - 이미지 main 7ad3a199cbbc48567f4b0a2f86151406686a5fd4 · 기록 main 672efb2a558fc0b25f726c5f8d37ba67bd4e0cec. 셸 Git 쓰기 인증 부재로 연결 GitHub에서 검증한 같은 트리와 최신 main 부모·expected_sha·force=false를 사용해 fast-forward로 반영했다. 기존 작업 삭제·강제 갱신 없이 다른 변경을 보존했다.
 - tools/check.cjs — 7개 통과. 기존 docs/PATCH.md의 2026-12-27→2026-12-28 정렬 오류와 실행 환경의 Playwright Chromium 부재로 2개 실패했다. 이미지·도감 화면 코드는 수정하지 않았다.
 - .github/workflows/register-images.yml — 도감과 일상컷 색인 공식 자동 등록 요청. data/img.json·data/casual-index.json은 직접 편집·커밋하지 않는다. 보고 시트 두 장은 Library 저장 공간 한도로 저장하지 못했으며 다운로드용 작업 파일을 보존했다.
+
+## 2026-12-28 · gpt · 아제 솔라펑크 선택 5번과 일상컷 12장
+
+- 사용자 선택 5번(gpt1) 원본을 보존하고 공식 stage·stage-casual 및 선택 등록 스캐너로 세계컷·일상컷 1~11·90의 WebP 품질 90과 생성 기록 13쌍을 추가했다. 공용 partial Git·별도 sparse worktree·전용 브랜치를 재사용하고 아제 대상 파일만 가져왔다.
+- 공용 Git 기록 12,534건을 메모리에서 읽어 사용 장면 11,505컷과 아제의 다른 다섯 세계 각 11컷을 비교했다. 13쌍 크기·선택 원본·등록·참고·제출 해시, 자유 설계·코스프레 기록과 일상컷 묶음 검사를 통과했다. 정사각형 3·4·7번은 등록 사본만 1254에서 1024로 크롭 없이 비례 축소했다.
+- 생성 차단·재시도·재생성 없이 원본을 보존했다. 사건 우선 자세·구도, 2번 팔짱·브라렛 재질, 3번 바지 재단, 5번 코스프레 원작 세부 미검증·짧은 캣수트, 6번 숨기 장식·표정, 9번 윙크·손 배치, 10번 크롭, 11번 겉옷 끈, 90번 머리 장식 크기 등 실제 차이는 generation.visual_review에 기록했다.
+- 캐릭터별 로컬 커밋 후 셸 쓰기 인증 부재로 연결 GitHub에서 최신 main 부모·expected_sha·force=false로 반영했다. 이미지 main e760fca464d8e36abd62d4b9313944e87034c012 · 기록 main 8fc1ed3f100a86f2d47d00d8c98dd2c43e7b94de. 업로드한 26개 Git blob 해시가 로컬과 일치했다. 기존 작업 삭제·강제 갱신 없이 다른 변경을 보존했다.
+- .github/workflows/register-images.yml — 도감·일상컷 색인 공식 자동 등록 요청. data/img.json·data/casual-index.json은 직접 편집·커밋하지 않는다. 보고 시트 두 장은 Library 저장 공간 한도로 저장에 실패해 다운로드용 파일을 보존했다.
 
 ## 2026-12-27 · gpt · 미노타우르스 솔라펑크 선택 4번과 일상컷 12장
 
@@ -24,14 +45,6 @@
 - .github/workflows/register-images.yml — 도감·일상컷 색인 공식 자동 등록 요청. data/img.json·data/casual-index.json은 직접 편집·커밋하지 않는다. 보고 시트 두 장은 저장 공간 한도로 영구 저장하지 못했으며 다운로드용 작업 파일을 보존했다.
 
 
-
-## 2026-12-28 · gpt · 아제 솔라펑크 선택 5번과 일상컷 12장
-
-- 사용자 선택 5번(gpt1) 원본을 보존하고 공식 stage·stage-casual 및 선택 등록 스캐너로 세계컷·일상컷 1~11·90의 WebP 품질 90과 생성 기록 13쌍을 추가했다. 공용 partial Git·별도 sparse worktree·전용 브랜치를 재사용하고 아제 대상 파일만 가져왔다.
-- 공용 Git 기록 12,534건을 메모리에서 읽어 사용 장면 11,505컷과 아제의 다른 다섯 세계 각 11컷을 비교했다. 13쌍 크기·선택 원본·등록·참고·제출 해시, 자유 설계·코스프레 기록과 일상컷 묶음 검사를 통과했다. 정사각형 3·4·7번은 등록 사본만 1254에서 1024로 크롭 없이 비례 축소했다.
-- 생성 차단·재시도·재생성 없이 원본을 보존했다. 사건 우선 자세·구도, 2번 팔짱·브라렛 재질, 3번 바지 재단, 5번 코스프레 원작 세부 미검증·짧은 캣수트, 6번 숨기 장식·표정, 9번 윙크·손 배치, 10번 크롭, 11번 겉옷 끈, 90번 머리 장식 크기 등 실제 차이는 generation.visual_review에 기록했다.
-- 캐릭터별 로컬 커밋 후 셸 쓰기 인증 부재로 연결 GitHub에서 최신 main 부모·expected_sha·force=false로 반영했다. 이미지 main e760fca464d8e36abd62d4b9313944e87034c012 · 기록 main 8fc1ed3f100a86f2d47d00d8c98dd2c43e7b94de. 업로드한 26개 Git blob 해시가 로컬과 일치했다. 기존 작업 삭제·강제 갱신 없이 다른 변경을 보존했다.
-- .github/workflows/register-images.yml — 도감·일상컷 색인 공식 자동 등록 요청. data/img.json·data/casual-index.json은 직접 편집·커밋하지 않는다. 보고 시트 두 장은 Library 저장 공간 한도로 저장에 실패해 다운로드용 파일을 보존했다.
 
 ## 2026-12-27 · claude · 신수 열 종 추가(백 → 백열) · 전승 실루엣 열일곱 더(72 갈래)
 
