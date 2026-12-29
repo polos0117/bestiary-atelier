@@ -49,6 +49,7 @@ const bad = [
       /* 머리 · 눈 색 고루(2026-12-12 「많이 안쓴것도 좀 쓰게」) — 1안 · 2안 중 하나는 덜 쓴 갈래, 눈은 호박 · 금 없이, 모르는 색 낱말 없이 */
       ['새 신수 흔한 머리색만', t => nw(t, c => { const W = c.worlds.mecha; W.person.hair.main = 'jet-black'; W.alt.person.hair = { main: 'warm chestnut-brown', accent: 'gold' }; }), /mecha 머리 주색 — 1안 · 2안 중 하나는 덜 쓴/],
       ['새 신수 흔한 눈색만', t => nw(t, c => { const W = c.worlds.solarpunk; W.person.eye_color = 'soft brown'; W.alt.person.eye_color = 'clear green'; }), /solarpunk 눈색 — 1안 · 2안 중 하나는 덜 쓴/],
+      ['새 신수 둥근 얼굴 + 풍만', t => nw(t, c => { c.worlds.fantasy.person.face_shape = 'round'; c.worlds.fantasy.person.body = 'voluptuous'; }), /fantasy 1안 둥근 얼굴 \+ voluptuous 몸/],
       ['새 신수 호박 눈', t => nw(t, c => { c.worlds.fantasy.person.eye_color = 'warm amber'; }), /fantasy 1안 눈색 「warm amber」 — 새 칸 눈은 호박/],
       ['새 신수 모르는 눈색', t => nw(t, c => { c.worlds.cyberpunk.alt.person.eye_color = 'clear starlight'; }), /cyberpunk 2안 눈색 「clear starlight」 — 갈래를 모르는/]
     ];

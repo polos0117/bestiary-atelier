@@ -46779,11 +46779,11 @@
        "main": "sunlit barley yellow",
        "accent": "lagoon teal"
       },
-      "face_shape": "round",
+      "face_shape": "petite",
       "eyes": "almond",
       "brows": "soft_round",
       "nose": "straight_narrow",
-      "lips": "cat_mouth",
+      "lips": "small_bow",
       "body": "soft_plush"
      },
      "role": "the field planner of a tidal-island city, who walks its barley terraces every dawn and decides what each roof will grow next",
@@ -48077,10 +48077,10 @@
         "accent": "ice cyan"
        },
        "eyes": "almond",
-       "brows": "soft_round",
+       "brows": "straight_short",
        "lips": "soft_full",
        "nose": "straight_narrow",
-       "face_shape": "round",
+       "face_shape": "heart",
        "body": "voluptuous"
       },
       "makeup": "a bare clinical base, a coral flick, a toasted-almond pink lip",

@@ -67,6 +67,8 @@ DARK_NO_LIPS = ('soft_full', 'heart')
 # 각진 · 긴 얼굴형은 새 칸에 주지 않는다(2026-12-10 사용자 「얼굴이 제일 크던데 난. 우리쪽 설계에 각진 얼굴이나 과장된 표정등이 나오던데」 — 그때 고른 그림 없는 칸을
 # 둥근 · 타원 · 하트 · 작은 · V 라인으로 바꿨고, 새 신수를 더할 때도 같게 「신수공방에도 추가 하는 신수가 있으면 조정한 내용 반영 같이 할 수 있게 해줘」). 검사기 tools/bestiary-design.py FACE_HARD 와 같은 말
 FACE_HARD = ('soft_square', 'diamond', 'long')
+# 둥근 얼굴과 같이 주지 않는 몸 — 얼굴까지 살쪄 보인다(2026-12-29 사용자 「얼굴까지 뚱뚱해져서 이상해」 · 「그래도 통통하네」, 산귀 · 맹파 사이버). 검사기 · tools/gpt-deal.cjs 와 같은 말
+ROUND_NO_BODY = ('voluptuous', 'soft_plush')
 
 
 # 한 나라 옷 꼴 실루엣은 그 나라 신수만(2026-12-07 신수 스물 — 슬라브 루살카 · 고구려 백호에 기모노 갑옷, 크메르 나가 · 튀르크 아세나에 치파오가 나왔다)
@@ -169,7 +171,7 @@ def spread(D, V):
                     if worst() == 0:
                         break
             if not per.get('body'):
-                cand = [v for v in V['BODY'] if v != base['body']]
+                cand = [v for v in V['BODY'] if v != base['body'] and not (per.get('face_shape') == 'round' and v in ROUND_NO_BODY)]
                 per['body'] = pick(cand, c['key'] + w + 'body', lambda v: mine['body'][v], lambda v: wused['body'][v])
                 wused['body'][per['body']] += 1
     # 세계 — 실루엣 · 머리 · 앞머리, 1안(look) 다음 2안(alt)
@@ -366,7 +368,7 @@ def spread_alt(D, V):
                     if worst() == 0:
                         break
             if not A.get('body'):
-                cand = [v for v in V['BODY'] if v != base['body']]
+                cand = [v for v in V['BODY'] if v != base['body'] and not (A.get('face_shape') == 'round' and v in ROUND_NO_BODY)]
                 A['body'] = pick(cand, c['key'] + w + 'altbody', lambda v: wused['body'][v], lambda v: mine['body'][v])
                 wused['body'][A['body']] += 1
             faces.append((c['key'], A))

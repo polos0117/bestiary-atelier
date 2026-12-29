@@ -38,6 +38,7 @@ STAGE_ALT = ('role', 'held', 'scene', 'light')   # 2안 장면 칸(2026-12-10) �
 # 신수 · 세계(새로 더한 신수)만 오류: 각진 · 긴 얼굴형 없음(FACE_HARD — tools/look-spread.py 와 같은 말) · 1안 · 2안 손 글은 두 손 · 2안 역할 · 손 · 장면 · 빛을 1안과 다르게 넷 다 ·
 # 그림 없는 신수의 기본 표정은 과장 없이(EXAGGERATED — 2026-12-10 「각진 얼굴이나 과장된 표정」 을 고친 17종처럼 다문 입 옅은 미소 · 차분한 눈). 그린 칸은 고른 그림이 있어 알림만
 FACE_HARD = ('soft_square', 'diamond', 'long')
+ROUND_NO_BODY = ('voluptuous', 'soft_plush')   # 둥근 얼굴과 같이 두면 얼굴까지 살쪄 보인다(2026-12-29 — tools/look-spread.py 와 같은 말)
 DRAWN_STYLES = ('bestiary_cine_gloss_r2', 'bestiary_api25')
 EXAGGERATED = re.compile(r'\b(smirk\w*|grin\w*|sneer\w*|snarl\w*|glar\w*|scowl\w*|laugh\w*|fang\w*|fierce\w*|menac\w*|wicked\w*|predator\w*|mischiev\w*|sly\w*|wide smile|open[- ]mouth\w*|bared|pout\w*|raised brows?|arched brows?|cocked)\b', re.I)
 HANDS = re.compile(r'\b(hands?|palms?|fingers?|fingertips|wrists?|forearms?|arms?|grip|grips|gripping|holding|holds|held)\b', re.I)
@@ -311,6 +312,8 @@ def new_cell_errors(D, drawn=None):
             for n, P in (('1안', x.get('person') or {}), ('2안', b.get('person') or {})):
                 if P.get('face_shape') in FACE_HARD:
                     err.append(f'{wat} {n} 얼굴형 {P["face_shape"]} — 새 칸엔 각진 · 긴 얼굴형 없이(FACE_HARD, 2026-12-10)')
+                if P.get('face_shape') == 'round' and P.get('body') in ROUND_NO_BODY:
+                    err.append(f'{wat} {n} 둥근 얼굴 + {P["body"]} 몸 — 얼굴까지 살쪄 보인다, 새 칸엔 둘 중 하나만(ROUND_NO_BODY, 2026-12-29)')
             for hv, hn in ((x.get('held'), 'held'), (b.get('held'), 'alt.held')):
                 if not hv or len(HANDS.findall(hv)) < 2:
                     err.append(f'{wat}.{hn} — 새 칸은 두 손이 다 하는 일을 쓴다(2026-12-10): {str(hv or "")[:60]}')
