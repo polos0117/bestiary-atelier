@@ -2102,6 +2102,226 @@
      "en": "a compact clear-bodied four-string guitar lit from inside"
     }
    }
+  },
+  "bubble_wand": {
+   "ko": "비눗방울 막대",
+   "worlds": {
+    "fantasy": {
+     "en": "a carved wooden bubble wand"
+    },
+    "steampunk": {
+     "en": "a polished brass bubble wand"
+    },
+    "cyberpunk": {
+     "en": "a slim bubble wand with a tiny light in its handle"
+    },
+    "mecha": {
+     "en": "a white bubble wand"
+    },
+    "solarpunk": {
+     "en": "a bamboo bubble wand"
+    }
+   }
+  },
+  "instant_photo": {
+   "ko": "즉석 사진",
+   "worlds": {
+    "fantasy": {
+     "en": "a small enchanted picture card whose image is still slowly appearing"
+    },
+    "steampunk": {
+     "en": "a freshly developed sepia picture card"
+    },
+    "cyberpunk": {
+     "en": "a freshly printed instant photo with a faint holographic edge"
+    },
+    "mecha": {
+     "en": "a freshly printed instant photo"
+    },
+    "solarpunk": {
+     "en": "a freshly printed instant photo on recycled paper"
+    }
+   }
+  },
+  "ice_pop": {
+   "ko": "아이스바",
+   "worlds": {
+    "fantasy": {
+     "en": "a frost-kissed frozen fruit ice on a wooden stick"
+    },
+    "steampunk": {
+     "en": "a frozen fruit ice on a wooden stick"
+    },
+    "cyberpunk": {
+     "en": "a bright two-colour ice pop on a stick"
+    },
+    "mecha": {
+     "en": "an ice pop on a stick"
+    },
+    "solarpunk": {
+     "en": "a garden-fruit ice pop on a wooden stick"
+    }
+   }
+  },
+  "watermelon": {
+   "ko": "수박 한 조각",
+   "worlds": {
+    "fantasy": {
+     "en": "a wedge of watermelon"
+    },
+    "steampunk": {
+     "en": "a wedge of watermelon"
+    },
+    "cyberpunk": {
+     "en": "a wedge of watermelon"
+    },
+    "mecha": {
+     "en": "a wedge of watermelon"
+    },
+    "solarpunk": {
+     "en": "a wedge of watermelon"
+    }
+   }
+  },
+  "yarn_ball": {
+   "ko": "털실 뭉치",
+   "worlds": {
+    "fantasy": {
+     "en": "a ball of soft faintly shimmering yarn"
+    },
+    "steampunk": {
+     "en": "a ball of soft yarn"
+    },
+    "cyberpunk": {
+     "en": "a ball of soft yarn threaded with fine light-fibre"
+    },
+    "mecha": {
+     "en": "a ball of soft yarn"
+    },
+    "solarpunk": {
+     "en": "a ball of soft plant-dyed yarn"
+    }
+   }
+  },
+  "kite": {
+   "ko": "연",
+   "worlds": {
+    "fantasy": {
+     "en": "a painted silk dragon kite on a string"
+    },
+    "steampunk": {
+     "en": "a paper kite with thin brass ribs on a string"
+    },
+    "cyberpunk": {
+     "en": "a paper kite with a glowing tail on a string"
+    },
+    "mecha": {
+     "en": "a light solar-film kite on a string"
+    },
+    "solarpunk": {
+     "en": "a paper kite on a string"
+    }
+   }
+  },
+  "map": {
+   "ko": "종이 지도",
+   "worlds": {
+    "fantasy": {
+     "en": "a folded parchment map"
+    },
+    "steampunk": {
+     "en": "a folded linen-backed map"
+    },
+    "cyberpunk": {
+     "en": "a folded paper map with softly glowing lines"
+    },
+    "mecha": {
+     "en": "a folded colony map"
+    },
+    "solarpunk": {
+     "en": "a folded paper map"
+    }
+   }
+  },
+  "letter": {
+   "ko": "편지",
+   "worlds": {
+    "fantasy": {
+     "en": "a handwritten parchment letter"
+    },
+    "steampunk": {
+     "en": "a handwritten letter"
+    },
+    "cyberpunk": {
+     "en": "a rare handwritten paper letter"
+    },
+    "mecha": {
+     "en": "a handwritten letter"
+    },
+    "solarpunk": {
+     "en": "a handwritten letter"
+    }
+   }
+  },
+  "vinyl": {
+   "ko": "레코드판",
+   "worlds": {
+    "fantasy": {
+     "en": "a round engraved song disc"
+    },
+    "steampunk": {
+     "en": "a polished shellac gramophone record"
+    },
+    "cyberpunk": {
+     "en": "a vinyl record"
+    },
+    "mecha": {
+     "en": "a vinyl record"
+    },
+    "solarpunk": {
+     "en": "a vinyl record"
+    }
+   }
+  },
+  "lunchbox": {
+   "ko": "2단 도시락",
+   "worlds": {
+    "fantasy": {
+     "en": "a two-tier carved wooden lunchbox"
+    },
+    "steampunk": {
+     "en": "a two-tier enamel lunch tin"
+    },
+    "cyberpunk": {
+     "en": "a two-tier lunchbox"
+    },
+    "mecha": {
+     "en": "a two-tier lunchbox"
+    },
+    "solarpunk": {
+     "en": "a two-tier bamboo lunchbox"
+    }
+   }
+  },
+  "picnic_basket": {
+   "ko": "소풍 바구니",
+   "worlds": {
+    "fantasy": {
+     "en": "a woven willow picnic basket"
+    },
+    "steampunk": {
+     "en": "a wicker picnic basket with polished brass clasps"
+    },
+    "cyberpunk": {
+     "en": "a picnic basket"
+    },
+    "mecha": {
+     "en": "a picnic basket"
+    },
+    "solarpunk": {
+     "en": "a wicker picnic basket"
+    }
+   }
   }
  }
 }

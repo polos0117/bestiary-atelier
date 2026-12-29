@@ -4,6 +4,11 @@
 
 
 
+## 2026-12-29 · claude · 공통 일상컷 1순위 — 직업 체험 장소 · 사건 · 소품
+- data/casual-tree.json · data/casual-tree-v2.json — 사용자 「각 공방만의 컷들중에 공통 일상컷으로 만들만한 장면들이 있으면 검토해줘」 → 「main 올리고 1순위도 진행」. 화풍공방 공통 표에서 옮긴 것: 장소 열 · 사건 스물 · 소품 열하나
+- data/bestiary-casual.json — 메카 · 솔라펑크 장소 글, 그려 놓으면 같은 곳
+- data/world-props.json — 새 소품의 세계 글
+
 ## 2026-12-28 · claude · 일상컷 옷 · 꾸밈 · 옷 색 늘리기, 겨울 옷 자리
 - data/casual-tree.json · data/casual-tree-v2.json — 사용자 「일상컷 의상이랑 색상등도 더 늘려줘. … 드레스, 털옷,털모자,목도리,귀마개,장갑 등등」. 화풍공방 공통 표에서 옮긴 옷 69 · 꾸밈 42 · 겨울 자리 표(winter_wear)
 - lib/casual-tree-v2.js — 겨울 옷 · 겨울 소품은 물가 · 목욕 · 더운 철에 안 붙는다(화풍공방 사본)

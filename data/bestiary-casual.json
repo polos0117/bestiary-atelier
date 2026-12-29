@@ -2168,6 +2168,27 @@
      "solarpunk"
     ],
     "why": "옅은 색 손작업 공방"
+   },
+   "cm_lamp_bench": {
+    "places": [
+     "jewel_bench",
+     "clock_repair"
+    ],
+    "why": "작은 등 아래 세밀한 손일 책상 — 보석 세공대 · 시계방"
+   },
+   "cm_glow_furnace": {
+    "places": [
+     "smithy_visit",
+     "glass_workshop"
+    ],
+    "why": "난간 너머 주황빛 가마 — 대장간 · 유리 공방"
+   },
+   "cm_bottle_shelves": {
+    "places": [
+     "perfume_lab",
+     "candle_workshop"
+    ],
+    "why": "작은 병 선반과 은은한 향의 작업실 — 조향실 · 향초 공방"
    }
   }
  },
@@ -11724,6 +11745,106 @@
    "solarpunk": {
     "ko": "바람 조각 공원",
     "en": "an open-air wind-sculpture park — a wide wildflower lawn with tall timber arches and slowly turning curved forms, a huge bronze listening bowl as high as a person that throws sound back, a gravel path and a long wooden bench"
+   }
+  },
+  "weaving_studio": {
+   "mecha": {
+    "ko": "정착지 직물실",
+    "en": "a textile bay in a colony craft deck — a tall white frame loom with a half-finished cloth and a low bench, skeins of dyed yarn hanging along the wall, a worktable of bobbins and a wide viewport of soft daylight"
+   },
+   "solarpunk": {
+    "ko": "풀빛 염색 공방",
+    "en": "a weaving and plant-dye studio of mass timber and glass — a tall floor loom with a half-finished cloth and a low bench, skeins of leaf-dyed yarn hanging along the wall, a worktable of bobbins and a window onto green terraces"
+   }
+  },
+  "smithy_visit": {
+   "mecha": {
+    "ko": "기체 정비 대장간",
+    "en": "a small forge bay beside a mech hangar — a compact glowing forge behind a low rail, an anvil on an alloy block, a worktable laid out with small finished hooks and bells, hammers hanging in rows on the wall and a tall viewport"
+   },
+   "solarpunk": {
+    "ko": "햇빛 대장간",
+    "en": "a sun-powered smithy of timber and brick — a clean glowing forge behind a low rail, an anvil on a wooden block, a worktable laid out with small finished hooks and bells, hammers hanging in rows on the wall and a tall window onto a garden"
+   }
+  },
+  "jewel_bench": {
+   "mecha": {
+    "ko": "결정 세공실",
+    "en": "a crystal-cutting room in an orbital colony — a curved white bench with a stool and an angled lamp, trays of loose coloured crystals, a glass cabinet of finished rings along the wall and a tall viewport"
+   },
+   "solarpunk": {
+    "ko": "유리 온실 보석방",
+    "en": "a jeweller's studio of timber and glass — a curved wooden bench with a stool and an angled lamp, trays of loose sea-glass and coloured stones, a glass cabinet of finished rings along the wall and a tall window onto green leaves"
+   }
+  },
+  "doll_hospital": {
+   "mecha": {
+    "ko": "정착지 인형 수선실",
+    "en": "a cosy toy-mending room in a colony — shelves of mended bears and small plush robots waiting in rows, a worktable with buttons in jars, thread and stuffing, a cushioned stool and a warm lamp by the viewport"
+   },
+   "solarpunk": {
+    "ko": "고쳐 쓰는 인형방",
+    "en": "a cosy toy repair shop of timber and glass — shelves of mended bears and cloth dolls waiting in rows, a worktable with buttons in jars, thread and stuffing, a cushioned stool and a warm lamp by a window of green leaves"
+   }
+  },
+  "wood_shop": {
+   "mecha": {
+    "ko": "정착지 목공실",
+    "en": "a woodworking bay in a colony garden deck — a long white workbench with a vice and a half-finished chair of pale wood, chisels and planes hanging in rows on the wall, curls of wood shavings on the floor, a tall stool and a wide viewport"
+   },
+   "solarpunk": {
+    "ko": "마을 공유 목공방",
+    "en": "a shared woodworking studio of mass timber and glass — a long workbench with a vice and a half-finished chair, chisels and planes hanging in rows on the wall, pale curls of wood shavings on the floor, a tall stool and a wide window onto trees"
+   }
+  },
+  "clock_repair": {
+   "mecha": {
+    "ko": "함선 시계실",
+    "en": "a chronometer shop in an orbital colony — dozens of round ship's clocks and tall pendulum clocks along pale panels, a narrow counter with an open pocket watch under a small lamp, a high stool and a wide viewport"
+   },
+   "solarpunk": {
+    "ko": "해시계 시계방",
+    "en": "a clock shop of timber and glass — dozens of wooden wall clocks and tall pendulum clocks along pale panels, a narrow counter with an open pocket watch under a small lamp, a high stool and a bay window full of leaves"
+   }
+  },
+  "glass_workshop": {
+   "mecha": {
+    "ko": "정착지 유리 공방",
+    "en": "a glassblowing bay in a colony craft deck — a round furnace mouth glowing orange behind a waist-high rail, shelves of coloured glass vases and floats catching the light, a cooling table of small ornaments and a high viewport"
+   },
+   "solarpunk": {
+    "ko": "햇빛 유리 공방",
+    "en": "a solar-furnace glass studio of timber and brick — a round furnace mouth glowing orange behind a waist-high rail, shelves of coloured glass vases and floats catching the light, a cooling table of small ornaments and a high window"
+   }
+  },
+  "herb_shop": {
+   "mecha": {
+    "ko": "정착지 약초실",
+    "en": "a herbalist's shop in a colony garden dome — a whole wall of small white drawers, bundles of dried herbs hanging overhead, a long counter with a small scale and paper packets, a tall stool and a sunny viewport"
+   },
+   "solarpunk": {
+    "ko": "텃밭 약초방",
+    "en": "a herbalist's shop of timber and glass — a whole wall of small wooden drawers, bundles of dried herbs hanging overhead, a long counter with a brass scale and paper packets, a tall stool and a sunny window onto a kitchen garden"
+   }
+  },
+  "radio_booth": {
+   "mecha": {
+    "ko": "함선 방송실",
+    "en": "a small ship's broadcast booth in an orbital colony — a round table with a microphone on a swing arm, pale padded walls, a padded chair, a small red lamp above the door and a wide glass window onto the control room"
+   },
+   "solarpunk": {
+    "ko": "마을 라디오 부스",
+    "en": "a small community radio booth of timber and cork — a round table with a big microphone on a swing arm, cork-panelled walls, a padded chair, a small red lamp above the door and a wide glass window onto a planted control room"
+   }
+  },
+  "perfume_lab": {
+   "mecha": {
+    "ko": "정착지 조향실",
+    "en": "a perfumer's studio in a colony garden deck — tiered white shelves of small amber bottles curving around a semicircular desk, a fan of paper scent strips in a glass, a velvet stool and tall sheer curtains glowing with daylight"
+   },
+   "solarpunk": {
+    "ko": "온실 조향실",
+    "en": "a perfumer's studio beside a greenhouse — tiered timber shelves of small amber bottles curving around a semicircular desk, a fan of paper scent strips in a glass, a velvet stool and tall sheer curtains glowing green with leaves"
    }
   }
  },
