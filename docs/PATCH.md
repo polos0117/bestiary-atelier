@@ -5,6 +5,16 @@
 
 
 
+## 2026-12-29 · gpt · 맹파 사이버펑크 최신 규칙 재작업 선택 3번과 일상컷 12장
+
+- 원격 main e8cab6be742c3232a102700f7b1cb5982e2d7ad0의 실제 규칙·설계·조립기를 읽고 작업 HEAD와 바이트 대조한 뒤 생성했다. 구 지시문으로 만든 세계컷 여섯 장은 보존하고 별도 재작업 시트의 사용자 선택 3번(ours2)을 사용했다. 선택 이미지 지시문과 원격 규칙·제출본 해시는 generation.rule_verification에 남겼다.
+- 세계컷 1장과 일상컷 1~11·90을 공식 stage·stage-casual 및 선택 등록 스캐너로 검증했다. 이미지·기록 13쌍의 크기와 원본·제출본·실제 첨부 PNG·등록 참고 WebP 해시, 기존 도감 항목 보존 및 등록 기록의 일상컷 묶음 검사를 통과했다.
+- 공용 partial Git과 작업별 sparse worktree·브랜치를 재사용했다. 최신 일상 기록 12,009건을 메모리에서 읽어 사용량 11,973컷과 맹파 전승·판타지·스팀펑크 각 11컷을 대조했다. 다른 캐릭터 이미지와 과거 기록 전체를 작업 폴더에 복사하지 않았다.
+- 정사각형 2·4·6·7·8·90번은 1254×1254 원본을 보존하고 등록 사본만 1024×1024로 크롭 없이 비례 축소했다. 차단·재시도·완성본 재생성은 없었다. 3·6·9번의 실제 자세 등 계획과 다른 표현은 generation.visual_review에 기록했다. 보고용 일상컷 시트 두 장을 저장했다.
+- 캐릭터별 로컬 커밋 후 연결 GitHub에서 26개 blob과 두 tree SHA를 로컬과 대조하고 최신 main 부모·expected_sha·force=false로 반영했다. 이미지 main 2371a0d6e5cf67204ae5271c5cad46839cc6ed4a · 기록 main 149c743a280c09c73c68fde2014889bc6975b08e. 기존 작업과 다른 신수 변경을 보존했다.
+- .github/workflows/register-images.yml — 도감·일상컷 색인의 자동 등록을 요청한다. data/img.json·data/casual-index.json은 워크플로가 작성하며 직접 편집·커밋하지 않는다.
+
+
 ## 2026-12-29 · claude · 「둥근 얼굴 + 풍만한 몸 짝 없애기」 되돌리기
 
 - lib/look-bestiary.js · data/bestiary-design.json · tools/look-spread.py · tools/bestiary-design.py · tools/gpt-deal.cjs · tests/design.cjs — 첫 번째 고침(「통통한 볼」 · 「더 묵직한」 뺀 글) 상태로. 통통하던 맹파 사이버 2안은 GPT 가 옛 글로 그린 것이었고, API 로 전 · 후를 견주니 첫 번째 고침만으로 통통하지 않아 사용자가 그쪽을 골랐다(「1번이 난거 같아」)
