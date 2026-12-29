@@ -11846,6 +11846,36 @@
     "ko": "온실 조향실",
     "en": "a perfumer's studio beside a greenhouse — tiered timber shelves of small amber bottles curving around a semicircular desk, a fan of paper scent strips in a glass, a velvet stool and tall sheer curtains glowing green with leaves"
    }
+  },
+  "paper_marbling": {
+   "mecha": {
+    "ko": "궤도 제지실",
+    "en": "an orbital paper studio under a curved observation dome — shallow trays of swirling ink on a long table by the window, a high stool and sheets drying above tall shelves of pigments"
+   },
+   "solarpunk": {
+    "ko": "빗물 물들이기방",
+    "en": "a reed paper workshop fed by rooftop rain channels — shallow trays of swirling ink on a long table by the window, a high stool and sheets drying above tall shelves of pigments"
+   }
+  },
+  "mosaic_tray": {
+   "mecha": {
+    "ko": "달 암석 공방",
+    "en": "a lunar base craft room lined with mineral samples — a window above a round table scattered with colored stone chips, half-filled wooden trays, a stool and tall shelves of sorted pieces"
+   },
+   "solarpunk": {
+    "ko": "자투리 돌 공방",
+    "en": "a garden cooperative turning reclaimed stone into mosaics — a window above a round table scattered with colored stone chips, half-filled wooden trays, a stool and tall shelves of sorted pieces"
+   }
+  },
+  "ornament_gallery": {
+   "mecha": {
+    "ko": "정거장 축제 전시실",
+    "en": "a space station festival gallery overlooking a frozen moon — a bare branching display tree hung with tiny bells, a ribbon table by the window, a stool and high shelves of painted ornaments"
+   },
+   "solarpunk": {
+    "ko": "솔방울 장식점",
+    "en": "a winter conservatory shop filled with pine cones and orange peel stars — a bare branching display tree hung with tiny bells, a ribbon table by the window, a stool and high shelves of painted ornaments"
+   }
   }
  },
  "creatures": {
