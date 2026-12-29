@@ -4,6 +4,10 @@
 
 
 
+## 2026-12-29 · claude · 필수 갈래 옷 — 겨울 · 연말 역할극 열둘 · 수영복 넷
+- data/casual-tree.json · data/casual-tree-v2.json — 사용자 「일상쪽 의상을 변형해서 필수 갈래 의상쪽에 추가할 수 있는지도 검토해줘」 → 「둘 다 넣기」. 화풍공방 공통 표에서 옮긴 역할극 열둘 · 수영복 넷, 크리스마스 파티 옷은 겨울 옷으로(더운 자리 · 더운 철에 안 나온다)
+- lib/casual-tree-v2.js — 덮는 옷(표 winter_wear.covered)은 노출 단계를 낮추고 상황 노출을 뺀다
+
 ## 2026-12-29 · claude · 공통 일상컷 1순위 — 직업 체험 장소 · 사건 · 소품
 - data/casual-tree.json · data/casual-tree-v2.json — 사용자 「각 공방만의 컷들중에 공통 일상컷으로 만들만한 장면들이 있으면 검토해줘」 → 「main 올리고 1순위도 진행」. 화풍공방 공통 표에서 옮긴 것: 장소 열 · 사건 스물 · 소품 열하나
 - data/bestiary-casual.json — 메카 · 솔라펑크 장소 글, 그려 놓으면 같은 곳
