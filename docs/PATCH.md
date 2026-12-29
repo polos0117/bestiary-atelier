@@ -5,6 +5,11 @@
 
 
 
+## 2026-12-29 · claude · 「둥근 얼굴 + 풍만한 몸 짝 없애기」 되돌리기
+
+- lib/look-bestiary.js · data/bestiary-design.json · tools/look-spread.py · tools/bestiary-design.py · tools/gpt-deal.cjs · tests/design.cjs — 첫 번째 고침(「통통한 볼」 · 「더 묵직한」 뺀 글) 상태로. 통통하던 맹파 사이버 2안은 GPT 가 옛 글로 그린 것이었고, API 로 전 · 후를 견주니 첫 번째 고침만으로 통통하지 않아 사용자가 그쪽을 골랐다(「1번이 난거 같아」)
+- index.html — 판 번호
+
 ## 2026-12-29 · claude · 둥근 얼굴 + 풍만 · 말랑한 몸 짝 없애기
 
 - lib/look-bestiary.js — 풍만 · 말랑한 몸(외형 글 2판)을 「날씬한 뼈대 · 가는 팔 · 목 · 허리」 가 먼저 오게 다시 썼다. 맹파 사이버 2안이 그래도 통통했다(사용자)

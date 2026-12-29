@@ -8,7 +8,6 @@ const P = require('../lib/prompt-bestiary.js'), L = P.LOOK, C = require('../lib/
 const T = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'gpt-deal.json'), 'utf8'));
 const FACE5 = ['face_shape', 'eyes', 'brows', 'nose', 'lips'];
 const FACE_HARD = ['soft_square', 'diamond', 'long'];   /* 각진 · 긴 얼굴형은 새 칸에 안 준다(2026-12-10, tools/look-spread.py 와 같은 말) */
-const ROUND_NO_BODY = ['voluptuous', 'soft_plush'];   /* 이 몸(1안 값이 박힌다)엔 둥근 얼굴을 안 준다 — 얼굴까지 살쪄 보인다(2026-12-29, tools/look-spread.py 와 같은 말) */
 const HUES = ['blue', 'green', 'grey', 'brown', 'red', 'pink', 'orange', 'purple', 'teal', 'black'], HAIR_HUES = HUES.concat(['white', 'yellow']);
 
 const num = s => parseInt(crypto.createHash('sha256').update(s).digest('hex').slice(0, 12), 16);
@@ -30,7 +29,6 @@ function loreSils(D, card) {
 function deal(D, card, world, ch, ours) {
   const at = D.creatures.findIndex(c => c.key === card), K = T.pick, out = [], lore = world === 'lore', ls = lore ? loreSils(D, card) : null;
   const eyeNo = new Set(C.huesOf(ours[0].EYE_COLOR).concat(C.huesOf(ours[1].EYE_COLOR))), hairNo = new Set(C.huesOf(ours[0].HAIR_MAIN).concat(C.huesOf(ours[1].HAIR_MAIN)));
-  const noRound = ROUND_NO_BODY.includes(D.creatures[at].worlds[world].person.body);
   const dup = (a, b) => FACE5.filter(f => a[f] === b[f]).length;
   for (const g of [0, 1]) {
     const n = at * 2 + g, prev = out[0], w = world + '|', free = (ax, x) => !prev || !prev[ax].some(y => (y.key || y[0] || y) === (x.key || x[0] || x));
@@ -45,7 +43,7 @@ function deal(D, card, world, ch, ours) {
     d.lip = take(ch.dark ? T.lip_dark : T.lip, w + 'lip', n, 1)[0];
     /* 얼굴 다섯 칸 — 칸마다 섞은 줄에서 하나씩. 우리 두 안 · 다른 GPT 안과 셋 이상 다를 때까지 한 칸씩 민다 */
     for (let s = 0; s < 400 && !d.face; s++) {
-      const F = {}; FACE5.forEach((f, i) => { const l = shuffled(ch[f].map(x => x[0]).filter(k => f !== 'face_shape' || (!FACE_HARD.includes(k) && !(noRound && k === 'round'))), w + f, x => x); F[f] = l[(n + (s ? Math.floor(s / Math.pow(3, i)) : 0)) % l.length]; });
+      const F = {}; FACE5.forEach((f, i) => { const l = shuffled(ch[f].map(x => x[0]).filter(k => f !== 'face_shape' || !FACE_HARD.includes(k)), w + f, x => x); F[f] = l[(n + (s ? Math.floor(s / Math.pow(3, i)) : 0)) % l.length]; });
       if (ours.every(o => dup(F, o.face) <= 2) && (!prev || (F.face_shape !== prev.face.face_shape && dup(F, prev.face) <= 2))) d.face = F;
     }
     if (!d.face) throw new Error('얼굴 몫을 못 나눴다: ' + card + ' ' + world);
